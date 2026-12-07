@@ -9,3 +9,5 @@ December 7, 2026. Original v1.0.0 through v4.0.0 ZIPs are in `packages/`, with t
 - [Model substitution](study/models/README.md). The v1 through v3 Rust graphs ran both SmolLM2-135M and Qwen2.5-3B at orders 1, 2 and 3. Inference receipts and decision accuracy are in each stage's study directory.
 
 Full Python-to-Rust benchmark parity remains open. Continue intake with v5 using a small local occupant for each base responsibility. The live model comparison is available on demand. The numerical-sense office now starts with the native centroid learner and reproduces the five-seed replay from an empty model state. Independent review is pending on the stacked reconstruction branches.
+
+The archived Python SQLite schema is preserved through v4. The native Rust runtime currently keeps its learned state in process memory. [Storage inventory and restart checks](study/v04/README.md#sqlite-and-restart-behavior).

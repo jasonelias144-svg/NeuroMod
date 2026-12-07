@@ -16,7 +16,7 @@ The live prior crossed its adjustment threshold at 14 of the 40 eligible stage e
 
 ## Independent Rust reconstruction
 
-The dependency-free crate advances to 0.4.0. One order-1 office takes four types of observation. Its native occupant has a small, fixed-capacity memory and uses no external model weights. The observation type selects the body. A completed stage supplies an adversity measurement, which the occupant can use to reduce its stride or place greater weight on avoiding recent revisits. Body-local coordinates expire across a portal. The last four episode summaries can persist.
+The dependency-free crate advances to 0.4.0. One order-1 office takes four types of observation. Its native occupant has a small, fixed-capacity memory and uses no external model weights. The observation type selects the body. A completed stage supplies an adversity measurement, which the occupant can use to reduce its stride or place greater weight on avoiding recent revisits. Body-local coordinates expire across a portal. The last four episode summaries stay available across portals in the same process. Exiting the worker clears them.
 
 The compiled Rust worker took the decisions in the four original Python simulators. The adapter converted local observations and commands, including the room's visual pattern, musical key and text payload. The Python worlds determined movement, discoveries, objective completion, falls and distances. We started a fresh worker per campaign and kept it running through its four bodies. Five seeds and four itineraries yielded the results below. [Per-campaign receipts](native.tsv) · [Replay](replay.py) · [Rust implementation](../../rust/src/v4.rs)
 
@@ -29,6 +29,12 @@ The compiled Rust worker took the decisions in the four original Python simulato
 | 28. Portal continuity | The same resident acts in all four bodies. A Rust regression compares the next body's first stride after an adverse episode with its stride from a fresh start. | The carryover can change a motor command. Its effect on Rust campaign success is open. The paired 82.76% finding above concerns the original Python system. |
 
 The crate passed 30 Rust tests, including six v4 cases. The first Rust replay had two conspicuous failures worth retaining in the history. With only cue and revisit scoring the graph navigator reached 4/20 goals. Adding recent-edge feedback took it to 8/20 on the same development cases. The first gait stayed upright but missed the walking criterion on all 20 tracks. Searching the separate nominal track improved the campaign walking result to 15/20. These campaign seeds were used during development, so they are useful regression fixtures. A fresh evaluation would be needed to estimate generalization.
+
+## SQLite and restart behavior
+
+The archived Python releases v1 through v4 contain the same SQLite memory schema definitions. The [reference CLI](../../reference/python/v4.0.0/fractal_cli.py) opens a shared scratchpad with a full-text episode index, a routing-trust database, and a bounded episode database per specialist. The bounded stores in the CLI retain up to 200 episodes per specialist. The [module memory](../../reference/python/v4.0.0/cls_module_memory.py) and [bounded module memory](../../reference/python/v4.0.0/bounded_memory.py) use different layouts for their episode tables. The reference also defines a [telemetry ledger](../../reference/python/v4.0.0/fractal_registry.py) and a [per-order cache](../../reference/python/v4.0.0/order_promotion.py).
+
+In a two-process check, the Python writer committed and closed its files. A fresh Python reader recovered a scratchpad value, found a verified episode by full-text search and reloaded the routing update. The original four-body campaign keeps its [worldview in memory](../../reference/python/v4.0.0/cross_substrate_switcher.py). The native Rust reconstruction through v4 likewise keeps the explorer's recent lessons in memory and has no SQLite reader or writer. In a Rust restart check, adversity changed the quadruped's next stride within a worker. A fresh worker given the same leg observation produced the original stride. Cross-language database compatibility remains open.
 
 ## Reproduce
 
