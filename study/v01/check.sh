@@ -31,3 +31,6 @@ python3 study/v01/check_reference.py
 python3 study/v01/maze_seeds.py > "$work/maze.tsv"
 diff -u study/v01/maze_results.tsv "$work/maze.tsv"
 cargo test --offline --locked --manifest-path "$root/rust/Cargo.toml"
+cargo build --offline --locked --manifest-path "$root/rust/Cargo.toml" --example maze --target-dir "$work/rust"
+python3 study/v01/check_rust_maze.py "$work/rust/debug/examples/maze" > "$work/rust-maze.tsv"
+diff -u study/v01/rust_maze_results.tsv "$work/rust-maze.tsv"

@@ -26,4 +26,10 @@ Both languages use [the same four cases](cascade.tsv). Starting with 4 as input,
 
 Rust reserves a fraction of the remaining allowance for each child. At depth two with 20 milliseconds and ten tokens, the original default slice grants 100 milliseconds and 64 tokens. The new default slice grants 12 milliseconds and six tokens. Reservations bound the declared allocations within a group. Measuring a real backend's consumption or cancelling it at a wall-clock deadline remains future work. Rust uses the most recently verified peer as its first choice. Python's weighted trust and confidence updates are a separate comparison still to make.
 
-The seven Rust tests cover the budget rules and the first compositional routing behavior. The ten-task ladder and the multi-seed results above are Python measurements. The next Rust comparison is the blind T-maze with and without working memory.
+The seven Rust tests cover the budget rules and the first compositional routing behavior. The ten-task ladder and the multi-seed results above are Python measurements. A second Rust experiment tests the memory mechanism in the original Python maze.
+
+## Rust working-memory experiment
+
+A Rust specialist learns which arm to choose from the terminal reward. It can run alone or behind a second module that remembers the start cue. The Python driver owns the original environment and only sends the current observation to the Rust process during play. Both conditions walk forward in the corridor by design. At the junction the learner must select an arm. This isolates the value of carrying the cue through the same specialist interface.
+
+At each of five seeds, each condition trained for 160 episodes in an eight-step corridor, then froze its policy. Evaluation included 20 left and 20 right cues in shuffled order at both the training length and a held-out length of 23. At both lengths and every seed, the agent with memory solved 40/40 and the agent without memory solved 20/40. This controlled arm-choice result and the Python full-navigation scores measure different tasks. The Rust experiment does not implement the original neurogenic learner or establish overall parity with its ten rungs. [Per-seed counts](rust_maze_results.tsv) · [Rust learner and memory module](../../rust/examples/maze.rs) · [Driver using the frozen environment](check_rust_maze.py)
