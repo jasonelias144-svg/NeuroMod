@@ -1,0 +1,1 @@
+{"actions": {"practice": 50, "return": 960}, "consolidated_max_absolute_error_ms": {"cycle": 17, "heron": 17823, "on_site": 0, "walker": 21}, "matched_cases": 240, "pin": "b52df02f87ffb42d9ca84b15e22090d98b1ad819", "successes": {"consolidated": 180, "entry": 60, "reset": 60, "warm": 180}}

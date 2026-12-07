@@ -10,15 +10,13 @@ from neuromod2 import plazas
 from neuromod2.errands import RouteCost
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(
-    0,
-    str(
-        HERE
-        / f"NeuroMod-v{json.loads((HERE / 'manifest.json').read_bytes())['version']}.zip"
-        if (HERE / "manifest.json").exists()
-        else HERE.parents[1] / "reference/python/v18.0.0"
-    ),
-)
+manifest = HERE / "manifest.json"
+if manifest.exists():
+    version = json.loads(manifest.read_bytes())["version"]
+    archive = HERE / f"NeuroMod-v{version}.zip"
+    sys.path[:0] = [str(archive / archive.stem), str(archive)]
+else:
+    sys.path.insert(0, str(HERE.parents[1] / "reference/python/v18.0.0"))
 
 import growing_canvas_governance_sim as canvas
 import plot_hosted_subworlds_sim as sub

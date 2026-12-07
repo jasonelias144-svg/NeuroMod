@@ -172,6 +172,16 @@ ROLES = (
         "greeting.probes",
         "greeting.results",
     ),
+    (
+        "timing.entry",
+        "timing.samples",
+        "timing.bench",
+        "rendezvous.warm",
+        "rendezvous.consolidated",
+        "rendezvous.intervals",
+        "rendezvous.trials",
+        "rendezvous.scores",
+    ),
 )
 
 
@@ -305,6 +315,12 @@ Run `python3 walk_replay.py` to choose a path from the SQLite weights, or add `-
 ## V19 · A greeting within earshot
 
 Run `python3 greeting_replay.py` for an offline decision, or choose the entry or coarse checkpoint with `--stage`. STUDY.md describes the two rounds and the remaining error at the acoustic boundary.
+"""
+    if level >= 20:
+        readme += """
+## V20 · Keeping an appointment
+
+Run `python3 rendezvous_replay.py` to restore a departure from the SQLite weights offline. Compare four memory conditions using `--stage`. STUDY.md describes what survived a cold return.
 """
     contents = {
         "README.md": readme.encode(),
@@ -470,6 +486,25 @@ Run `python3 greeting_replay.py` for an offline decision, or choose the entry or
             "v18-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 20:
+        study = ROOT / "study/neuromod2-v20"
+        contents["greeting-study.md"] = contents["STUDY.md"]
+        contents["greeting-world-audit.json"] = contents["world-audit.json"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["timing_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "rendezvous_replay.py",
+            "rendezvous_study.py",
+            "rendezvous.mjs",
+            "check_journeys.py",
+            "rendezvous-receipts.jsonl",
+            "rendezvous-results.jsonl",
+            "world-audit.json",
+            "sqlite_audit.py",
+            "compare_scratchpads.py",
+            "v19-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -496,6 +531,14 @@ Run `python3 greeting_replay.py` for an offline decision, or choose the entry or
                     for role in roles
                 }
                 provenance = {
+                    "timing.entry": "signed_clock_fitted_on_verified_delay_examples",
+                    "timing.samples": "original_delay_calibration_examples",
+                    "timing.bench": "native_finite_rule_course_scores",
+                    "rendezvous.warm": "after_two_contexts_practice",
+                    "rendezvous.consolidated": "after_context_scoped_transfer_and_reset",
+                    "rendezvous.intervals": "intersected_arrival_observations",
+                    "rendezvous.trials": "arrivals_on_pinned_wayfarer_engine",
+                    "rendezvous.scores": "four_executed_conditions_on_matched_returns",
                     "presence.entry": "expiry_threshold_from_gemini_home_presence",
                     "presence.calibration": "original_eligible_home_presence_examples",
                     "presence.bench": "native_multiverse_rule_scores",
@@ -586,6 +629,7 @@ Run `python3 greeting_replay.py` for an offline decision, or choose the entry or
                 ("duet.json", "commons.reader"),
                 ("errand.json", "errand.return"),
                 ("greeting.json", "greeting.return"),
+                ("rendezvous.json", "rendezvous.consolidated"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)

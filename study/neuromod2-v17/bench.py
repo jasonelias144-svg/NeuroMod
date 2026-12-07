@@ -15,8 +15,9 @@ from neuromod2.poetics import telos, listener, spiral, polyphony
 HERE = Path(__file__).resolve().parent
 manifest = HERE / "manifest.json"
 if manifest.exists():
-    upstream = HERE / f"NeuroMod-v{json.loads(manifest.read_bytes())['version']}.zip"
-    sys.path.insert(0, str(upstream))
+    version = json.loads(manifest.read_bytes())["version"]
+    archive = HERE / f"NeuroMod-v{version}.zip"
+    sys.path[:0] = [str(archive / archive.stem), str(archive)]
 else:
     sys.path.insert(0, str(HERE.parents[1] / "reference/python/v17.0.0"))
 

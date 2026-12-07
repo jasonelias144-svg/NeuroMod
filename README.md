@@ -72,3 +72,7 @@ The same route-cost model learns from Gemini's plaza exercises and then takes er
 ## NeuroMod2 v19.0.0
 
 A resident carries an expiry rule learned from Gemini's HomeRoom into Wayfarer Commons and uses a series of sound checks to learn the reach of a chime. [Study and scope](study/neuromod2-v19/README.md) · [Full offline model](packages/NeuroMod2-v19.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v19.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v19.0.0-colab.zip)
+
+## NeuroMod2 v20.0.0
+
+A clock reader trained on Gemini’s TriNet delay examples learns separate bicycle and walking times in Wayfarer Commons. Four matched conditions test which timing lessons survive clearing temporary memory. [Study and scope](study/neuromod2-v20/README.md) · [Full offline model](packages/NeuroMod2-v20.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v20.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v20.0.0-colab.zip)

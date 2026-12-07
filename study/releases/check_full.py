@@ -457,6 +457,29 @@ def check(level, root):
                                 models[role].choose(trial["slack"], trial["distance"])
                                 == trial[field]
                             )
+            if level >= 20:
+                from neuromod2.rendezvous import Rendezvous
+
+                checkpoints = {
+                    key: models[role]
+                    for key, role in (
+                        ("entry", "timing.entry"),
+                        ("warm", "rendezvous.warm"),
+                        ("consolidated", "rendezvous.consolidated"),
+                    )
+                }
+                state = checkpoints["warm"].snapshot()
+                state["fast"] = [0] * len(state["fast"])
+                checkpoints["reset"] = Rendezvous(state)
+                for trial in models["rendezvous.trials"]:
+                    if trial["phase"] == "return":
+                        q = trial["request"]
+                        assert (
+                            checkpoints[trial["stage"]].wait(
+                                q["now"], q["beat"], q["form"]
+                            )
+                            == q["wait"]
+                        )
         if level >= 16:
             from architecture import compare
 
@@ -509,5 +532,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 20):
+        for edition in range(1, 21):
             check(edition, Path(tmp))

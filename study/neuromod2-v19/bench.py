@@ -8,15 +8,14 @@ from neuromod2 import multiverse_rules as rules
 from neuromod2.greeting import Greeting
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(
-    0,
-    str(
-        HERE
-        / f"NeuroMod-v{json.loads((HERE / 'manifest.json').read_bytes())['version']}.zip"
-        if (HERE / "manifest.json").exists()
-        else HERE.parents[1] / "reference/python/v19.0.0"
-    ),
-)
+manifest = HERE / "manifest.json"
+if manifest.exists():
+    version = json.loads(manifest.read_bytes())["version"]
+    archive = HERE / f"NeuroMod-v{version}.zip"
+    sys.path[:0] = [str(archive / archive.stem), str(archive)]
+else:
+    sys.path.insert(0, str(HERE.parents[1] / "reference/python/v19.0.0"))
+
 import world_hierarchy_governance_sim as hierarchy
 import portable_individual_lifecycle_sim as individual
 import coupled_adapter_scheduler_sim as coupled
