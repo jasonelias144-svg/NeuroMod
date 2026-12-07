@@ -2,6 +2,8 @@
 
 Two small PyTorch policies learned to exchange a category and a mode. Across five seeds they communicated both withheld combinations before the channel changed. One pair lost a distinction it had learned and recovered only one of those combinations after retraining. This is the leading example in the [quickstart](../../neuromod2/README.md). [Original package](../../packages/NeuroMod-v2.0.0.zip) · [PyTorch package](../../packages/NeuroMod2-v2.0.0.zip)
 
+[Open the CPU demo notebook](NeuroMod2_v2_Colab.ipynb) to try the packaged radio, change the channel, and retune both participants. It downloads the ZIP at a specific commit and verifies its SHA-256 before installing.
+
 ## What we measured
 
 Each of the seven new probes ran on seeds 7, 19, 36, 42 and 99. Six probes use the original environment or transition rules. The association probe uses a separate controlled graph. Codes, policies and checkpoints in the new package come from the native implementation. [All 35 records](results.jsonl) · [Probe code](bench.py) · [Radio training and controls](radio_trial.py)
