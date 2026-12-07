@@ -1,0 +1,120 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuromod"
+version = "6.0.0"
+description = "NeuroMod (Neuro-Modular / Neuromodulatory) Fractal AI Architecture — zero-dependency Python 3 reference stack for continual learning, multi-agent societies, interior cognition, multimodal senses, embodied locomotion, jigsaw worldviews, multi-year sharded growth, spiral perspective, philosophical inquiry, interactive knowledge taxonomy navigation, epistemic humility, active causal science, theory of mind, Socratic pedagogy, multi-scale temporal foresight, and autonomous co-discovery"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = []
+keywords = [
+    "neuromod",
+    "fractal-ai",
+    "neurogenic",
+    "working-memory",
+    "continual-learning",
+    "intrinsic-motivation",
+    "open-ended-learning",
+    "multi-agent",
+    "epistemic-trust",
+    "emergent-communication",
+    "homeostasis",
+    "interior-simulation",
+    "subconscious-memory",
+    "intuition",
+    "philosophical-inquiry",
+    "knowledge-taxonomy",
+    "epistemic-humility",
+    "causal-science",
+    "theory-of-mind",
+    "socratic-pedagogy",
+    "temporal-foresight",
+    "zero-dependency",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+neuromod = "neuromod_cli:main"
+
+[tool.setuptools]
+py-modules = [
+    "neuromod_version",
+    "neuromod_cli",
+    "fractal_ummi_v2",
+    "order1_substrate",
+    "ummi_gateway",
+    "fractal_hardened",
+    "sqlite_memory",
+    "cls_module_memory",
+    "bounded_memory",
+    "domain_classifier",
+    "parallel_ensemble",
+    "fractal_registry",
+    "order_promotion",
+    "subsumption_kernel",
+    "fractal_blueprint",
+    "architecture_mutator",
+    "architecture_canary",
+    "self_evolving_runtime",
+    "fractal_package",
+    "neurogenic_kernel",
+    "neurogenic_colony",
+    "substrate_resolvers",
+    "fractal_serve",
+    "simulation_gym",
+    "interactive_gym",
+    "hard_challenges",
+    "pomdp_memory_challenge",
+    "gated_memory_challenge",
+    "hierarchical_12ax_challenge",
+    "executive_reversal_package",
+    "fractal_benchmark_suite",
+    "continuous_pomdp_cartpole",
+    "continuous_regime_shift",
+    "intrinsic_motivation_sandbox",
+    "world_model_imagination",
+    "open_ended_curriculum",
+    "multi_agent_society",
+    "emergent_communication",
+    "homeostatic_division_of_labor",
+    "interior_simulation_theater",
+    "subconscious_memory_lake",
+    "intuition_engine",
+    "purpose_aligned_intuition",
+    "sensory_cortices",
+    "output_action_cortices",
+    "continuous_evolution_engine",
+    "theory_practice_dialectic",
+    "expansion_contraction_sandbox",
+    "hierarchical_action_planner",
+    "physics_locomotion_sim",
+    "topological_navigation_sim",
+    "sphere_avatar_world",
+    "worldview_manta_sim",
+    "cross_substrate_switcher",
+    "acorn_oak_growth_sim",
+    "spiral_perspective_sim",
+    "dialectical_inquiry_sim",
+    "metaphysical_contemplation_sim",
+    "practical_ethics_sim",
+    "identity_becoming_sim",
+    "knowledge_taxonomy_nav_sim",
+    "epistemic_calibration_sim",
+    "causal_science_sim",
+    "theory_of_mind_sim",
+    "socratic_pedagogy_sim",
+    "temporal_foresight_sim",
+    "autonomous_inquiry_capstone",
+]

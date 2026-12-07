@@ -13,7 +13,41 @@ def best(row):
     return max(range(len(row)), key=row.__getitem__)
 
 
-def evaluate(db, seed, record=0):
+def triage_decision(state, values):
+    """Portable counterpart of the native float64 Torch readout."""
+    if any(value is None for value in values):
+        return {"action": "zoom"}
+
+    def dot(a, b):
+        return sum(x * y for x, y in zip(a, b, strict=True))
+
+    size = state["surface"]
+    a = state["arrays"]
+    rows = [
+        [(v - c) / s for v, c, s in zip(values, center, spread, strict=True)]
+        for center, spread in zip(a["center"], a["spread"], strict=True)
+    ]
+    distances = [dot(row[:size], row[:size]) / size for row in rows]
+    idx = min(range(len(rows)), key=distances.__getitem__)
+    if distances[idx] > a["limits"][idx][0]:
+        return {"action": "flag", "reason": "surface"}
+    design = rows[idx][:size] + [1.0]
+    expected = [dot(design, column) for column in zip(*a["relation"][idx], strict=True)]
+    errors = [
+        (v - e) / n
+        for v, e, n in zip(values[size:], expected, a["noise"][idx], strict=True)
+    ]
+    if dot(errors, errors) / len(errors) > a["limits"][idx][1]:
+        return {"action": "flag", "reason": "relation"}
+    score = dot(rows[idx] + [1.0], a["head"][idx]) / a["temperature"][idx]
+    return {
+        "action": "answer",
+        "label": int(score >= 0),
+        "confidence": 1 / (1 + math.exp(-abs(score))),
+    }
+
+
+def evaluate(db, seed, record=0, case=0):
     def state(name):
         row = db.execute(
             "SELECT data FROM states WHERE seed=? AND role=?", (seed, name)
@@ -82,6 +116,22 @@ def evaluate(db, seed, record=0):
         results["observation"] = observation["id"]
         results["successive_interpretations"] = predictions
         results["reference_label"] = archive["past_answer_key"][observation["id"]]
+    if "triage" in roles:
+        probe = state("triage.cases")["cases"][case]
+        model = state("triage")
+        first = triage_decision(model, probe["visible"])
+        answer = (
+            triage_decision(model, probe["full"])
+            if first["action"] == "zoom"
+            else first
+        )
+        results["triage_case"] = {
+            "id": probe["id"],
+            "first": first["action"],
+            "decision": answer,
+            "reference_label": probe["key"],
+            "reference_regime": probe["regime"],
+        }
     return results
 
 
@@ -97,6 +147,13 @@ def main():
         choices=range(48),
         default=0,
         help="archived v5 observation to revisit",
+    )
+    p.add_argument(
+        "--case",
+        type=int,
+        choices=range(120),
+        default=0,
+        help="v6 triage observation to replay",
     )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
@@ -139,7 +196,7 @@ def main():
                 raise ValueError("stored weight digest mismatch")
             result = json.loads(row[0])
         else:
-            result = evaluate(db, args.seed, args.record)
+            result = evaluate(db, args.seed, args.record, args.case)
         print(json.dumps(result, indent=2, ensure_ascii=False))
 
 

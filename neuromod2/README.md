@@ -61,3 +61,7 @@ with Memory("resident.sqlite") as memory:
 ```
 
 When installing from the ZIP, unzip it and run `python -m pip install .` inside its top-level directory. It also contains the unit tests (`python -m pytest -q tests`). A checkout adds the original worlds and the five-seed comparison harness.
+
+## Discovery in v6
+
+`from neuromod2.triage import Triage` loads the specialist class. Call `Triage.shipped().decide(observation)` with a feature vector. A missing measurement prompts a request for more information. A structural anomaly can trigger a flag, while a recognized pattern produces a label and confidence. The full edition contains 120 examples for each of five seeds. From its extracted directory run `python3 play.py --case 0` for a working example and `python3 discovery.py --replay 7` for the linked investigation, teaching and planning experiments.
