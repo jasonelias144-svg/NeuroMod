@@ -1,0 +1,56 @@
+"""Restore any resident checkpoint with its installed NeuroMod2/PyTorch runtime."""
+
+import hashlib
+import json
+import sqlite3
+from contextlib import closing
+from pathlib import Path
+
+import torch
+from neuromod2.control import Motor, MotorBank
+from neuromod2.sequence import AdaptiveTable, CueAttention
+
+from neuromod2 import BinaryNeuron
+
+
+def load(role, seed=7, database=None):
+    path = Path(database) if database else Path(__file__).with_name("model.sqlite")
+    with closing(
+        sqlite3.connect(path.resolve().as_uri() + "?mode=ro&immutable=1", uri=True)
+    ) as db:
+        row = db.execute(
+            "SELECT data,sha256 FROM states WHERE seed=? AND role=?", (seed, role)
+        ).fetchone()
+    if row is None:
+        raise KeyError((seed, role))
+    raw, checksum = row
+    if hashlib.sha256(raw).hexdigest() != checksum:
+        raise ValueError("checkpoint is corrupt")
+    data = json.loads(raw)
+    if role == "sign":
+        module = BinaryNeuron(len(data["weights"]))
+    elif role in ("cue", "decoy"):
+        module = CueAttention(len(data["logits"]))
+    elif role.startswith("executive.") or role == "flat_control":
+        return AdaptiveTable.restore(data).eval()
+    elif role in ("radio.before", "radio.after"):
+        from neuromod2.radio import RadioPair
+
+        return RadioPair.restore(data)
+    elif role == "balance":
+        bank = MotorBank()
+        bank.motors = [Motor(w).eval() for w in data["motors"]]
+        bank.active = data["active"]
+        return bank, Motor(data["stateless"]).eval()
+    elif role in ("senses", "practice.senses"):
+        from neuromod2.senses import SensorBank
+
+        module = SensorBank(data["labels"])
+        data = data["centroids"]
+    else:
+        return data
+    state = module.state_dict()
+    module.load_state_dict(
+        {k: torch.tensor(v, dtype=state[k].dtype) for k, v in data.items()}
+    )
+    return module.eval()

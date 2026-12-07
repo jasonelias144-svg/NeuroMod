@@ -20,3 +20,9 @@ sh study/v01/check.sh
 [NeuroMod2 v1.0.0](study/neuromod2-v1/README.md) began a separate Python/PyTorch line using the original v1 package as its reference. The [five-seed study](study/neuromod2-v1/README.md) covers the ten historical challenge topics, numerical and SQLite compatibility, and the reversed-rule executive included in the [installable source ZIP](packages/NeuroMod2-v1.0.0.zip).
 
 The [v2 quickstart](neuromod2/README.md) lets two learned policies exchange a message, encounter a channel change, and persist their new convention in SQLite.
+
+## Download ready-to-use weights
+
+[Full NeuroMod2 v3.0.0](packages/NeuroMod2-v3.0.0-full.zip) · [Full v2.0.0](packages/NeuroMod2-v2.0.0-full.zip) · [Full v1.0.0](packages/NeuroMod2-v1.0.0-full.zip)
+
+Each full edition opens directly on your computer with a populated SQLite database. Unzip and run `python3 play.py` for offline inference. Use `python3 play.py --list` to inspect the available roles. The [v3 release guide](study/neuromod2-v3/README.md) also links the small Colab kit, native source and original package.

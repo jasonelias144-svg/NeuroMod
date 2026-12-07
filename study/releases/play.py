@@ -1,0 +1,100 @@
+"""Read and run shipped weights with just Python and SQLite. Opens the database read-only."""
+
+import argparse
+import hashlib
+import json
+import math
+import sqlite3
+from contextlib import closing
+from pathlib import Path
+
+
+def best(row):
+    return max(range(len(row)), key=row.__getitem__)
+
+
+def evaluate(db, seed):
+    def state(name):
+        row = db.execute(
+            "SELECT data FROM states WHERE seed=? AND role=?", (seed, name)
+        ).fetchone()
+        if row is None:
+            raise KeyError((seed, name))
+        return json.loads(row[0])
+
+    sign = state("sign")
+    results = {"sign_on_positive_x": int(sign["weights"][0] + sign["bias"] >= 0)}
+    cells = state("executive.after")["cells"]
+    results["reversed_rule_targets"] = [c["context"] for c in cells if c["logit"] >= 0]
+    roles = {r[0] for r in db.execute("SELECT role FROM states WHERE seed=?", (seed,))}
+    if "radio.before" in roles:
+        weights = state("radio.before")["weights"]
+        sent = [best(weights[f"speakers.{i}.logits"][v]) for i, v in enumerate((2, 1))]
+        decoded = [
+            best(weights[f"listeners.{i}.logits"][v]) for i, v in enumerate(sent)
+        ]
+        results.update(sent=sent, decoded=decoded)
+    if "senses" in roles:
+        senses = state("senses")
+        # A pure six-cycle tone has all its non-DC Fourier magnitude in bin six.
+        cosines = [
+            row[5] / math.sqrt(sum(x * x for x in row))
+            for row in senses["centroids"]["AUDITORY"]
+        ]
+        results["six_cycle_tone"] = senses["labels"][best(cosines)]
+    return results
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument(
+        "--database", type=Path, default=Path(__file__).with_name("model.sqlite")
+    )
+    p.add_argument("--seed", type=int, default=7)
+    options = p.add_mutually_exclusive_group()
+    options.add_argument(
+        "--list",
+        action="store_true",
+        help="show stored native roles and array sizes in bytes",
+    )
+    options.add_argument(
+        "--weights", metavar="ROLE", help="print the complete stored JSON for a role"
+    )
+    options.add_argument(
+        "--original",
+        action="store_true",
+        help="print Gemini's original complete executive weight document",
+    )
+    args = p.parse_args()
+    with closing(
+        sqlite3.connect(
+            args.database.resolve().as_uri() + "?mode=ro&immutable=1", uri=True
+        )
+    ) as db:
+        if args.list:
+            result = db.execute(
+                "SELECT role,length(data) FROM states WHERE seed=? ORDER BY role",
+                (args.seed,),
+            ).fetchall()
+        elif args.weights or args.original:
+            if args.original:
+                row = db.execute(
+                    "SELECT data,sha256 FROM documents WHERE name='executive_weights.json'"
+                ).fetchone()
+            else:
+                row = db.execute(
+                    "SELECT data,sha256 FROM states WHERE seed=? AND role=?",
+                    (args.seed, args.weights),
+                ).fetchone()
+            if row is None:
+                p.error("role or seed absent; check --list")
+            if hashlib.sha256(row[0]).hexdigest() != row[1]:
+                raise ValueError("stored weight digest mismatch")
+            result = json.loads(row[0])
+        else:
+            result = evaluate(db, args.seed)
+        print(json.dumps(result, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

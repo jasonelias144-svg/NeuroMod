@@ -1,4 +1,13 @@
-# NeuroMod2 v2.0.0
+# NeuroMod2 v3.0.0
+
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v3/study/neuromod2-v3/README.md)
+
+Version 3 adds five sensor channels, checked creative actions, a progress-driven course, a verse editor, a design search and a planner that can consult memory. Use the packaged sensor weights to hear the same instrument before and after its tuning changes.
+
+```sh
+neuromod2 instrument studio.sqlite RESOURCE_SIGNAL
+neuromod2 instrument studio.sqlite RESOURCE_SIGNAL --shift 3 --wav retuned.wav
+```
 
 A CPU-first Python and PyTorch implementation of the NeuroMod design. Version 2 adds learned two-party communication, verified peer advice, worker roles, rehearsal, associative recall and purpose-directed attention. The installable package contains the learners, recursive offices, local memory and planners. Python's SQLite must include FTS5. Install a CPU PyTorch wheel for your platform if needed, then install this directory with `python -m pip install ./neuromod2` from the repository root.
 

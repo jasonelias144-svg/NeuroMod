@@ -32,8 +32,14 @@ def main(argv=None):
     )
     sequence.add_argument("symbols", nargs="+", choices=list("12ABCXYZ"))
     sequence.add_argument("--checkpoint", type=Path)
+    from . import studio_cli
+
+    studio_cli.commands(sub)
     radio_cli.add_commands(sub)
     args = parser.parse_args(argv)
+    if args.action == "instrument":
+        print(json.dumps(studio_cli.play(args)))
+        return
     if args.action in ("signal", "tune"):
         print(json.dumps(radio_cli.run(args)))
         return
