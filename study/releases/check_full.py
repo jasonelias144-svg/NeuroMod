@@ -343,6 +343,45 @@ def check(level, root):
                     == "bypass"
                 )
                 assert all(len(v) <= 16 for v in models["synthesis.ledgers"].values())
+            if level >= 14:
+                head = models["patterns.lantern"]
+                assert len(models["patterns.calibration"]["readings"]) == 512
+                assert len(models["patterns.trials"]) == 128
+                for pair in models["patterns.trials"]:
+                    for parts in pair.values():
+                        for row in parts.values():
+                            for name in ("history", "dial"):
+                                assert (
+                                    head.predict(row["path"], name == "history")
+                                    == row[name]
+                                )
+                assert all(len(v) <= 16 for v in models["patterns.ledgers"].values())
+                subprocess.run(
+                    [
+                        sys.executable,
+                        "-I",
+                        "-S",
+                        str(d / "lantern_replay.py"),
+                        "--seed",
+                        str(seed),
+                        "--pair",
+                        "127",
+                    ],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                )
+        if level >= 14:
+            subprocess.run(
+                [
+                    sys.executable,
+                    "-I",
+                    "-S",
+                    str(d / "sqlite_audit.py"),
+                    "--previous",
+                    str(archives / "NeuroMod2-v13.0.0-full.zip"),
+                ],
+                check=True,
+            )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -377,5 +416,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 14):
+        for edition in range(1, 15):
             check(edition, Path(tmp))

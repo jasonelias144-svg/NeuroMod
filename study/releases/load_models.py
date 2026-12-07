@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "patterns.lantern":
+        from neuromod2.lantern import LanternReader
+
+        return LanternReader(data).eval()
     if role == "synthesis.patch":
         from neuromod2.patch import PatchReader
 
