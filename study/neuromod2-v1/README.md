@@ -45,3 +45,5 @@ sh study/neuromod2-v1/check.sh
 ```
 
 The command runs native tests, cross-checks the archive, rebuilds the trained executive into a temporary directory, compares it byte-for-byte, exercises its freshly loaded decisions and repeats every probe. Use `python study/neuromod2-v1/bench.py --only ax --seeds 7` for one quick comparison. The original suite remains available via `sh study/v01/check.sh`. The new measurements used Python 3.12.14, PyTorch 2.8.0+cpu, NumPy 2.3.5 and SQLite 3.53.1. For other library versions, expect possible differences in numerical results and policy search.
+
+The [Colab notebook](NeuroMod2_v1_Colab.ipynb) installs the standalone ZIP pinned by Git commit and SHA-256, then exercises training, cross-process recall and the packaged executive. It uses the CPU and needs no API key or Drive mount. The notebook cells were exercised locally with the public source URL.
