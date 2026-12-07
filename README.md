@@ -2,6 +2,8 @@
 
 Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex is rebuilding the design in Rust from the original questions and comparing observable behavior at each stage.
 
+An order-1 role describes a job and its input/output contract. The graph calls that role. A separate occupant supplies the implementation and holds what it learns. Development starts with the smallest local occupant that can do the job. For example, the numerical-sense role starts empty and learns from labeled readings in-process. Larger models can later implement the same contract. [Role design and optional model experiments](study/models/README.md).
+
 | Version | Original | Reproduction and reconstruction |
 | --- | --- | --- |
 | 1.0.0 | [ZIP](packages/NeuroMod-v1.0.0.zip) · [Frozen Python tree](reference/python/v1.0.0) | [Benchmarks, new probes and Rust progress](study/v01/README.md) |

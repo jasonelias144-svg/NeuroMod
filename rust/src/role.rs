@@ -5,9 +5,11 @@ use std::{cell::RefCell, num::NonZeroU8, rc::Rc};
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Profile {
     pub model: String,
+    /// Bytes of external model weights used by the occupant; zero for an in-process learner built from scratch.
     pub weights_bytes: u64,
 }
 
+/// The current implementation of a responsibility. Learned state belongs to its backend.
 pub struct Occupant<I, O> {
     pub profile: Profile,
     backend: Box<dyn Module<I, O>>,
@@ -19,6 +21,7 @@ impl<I, O> Occupant<I, O> {
     }
 }
 
+/// An office retains its ID, architectural order and typed request/reply contract across appointments.
 pub struct Role<I, O> {
     id: Rc<str>,
     order: NonZeroU8,
@@ -34,6 +37,11 @@ impl<I, O> Clone for Role<I, O> {
 impl<I, O> Role<I, O> {
     pub fn new(id: &str, order: NonZeroU8, default: Occupant<I, O>) -> Self {
         Self { id: Rc::from(id), order, active: Rc::new(RefCell::new(default)) }
+    }
+
+    /// Appoint an initial occupant at the base of a hierarchy. The caller defines the task contract.
+    pub fn order_one(id: &str, default: Occupant<I, O>) -> Self {
+        Self::new(id, NonZeroU8::MIN, default)
     }
 
     pub fn id(&self) -> &str { &self.id }

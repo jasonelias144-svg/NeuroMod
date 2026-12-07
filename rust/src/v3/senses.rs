@@ -1,5 +1,7 @@
 //! Reliability-weighted observations and a compact learned numerical sense.
 use std::collections::BTreeMap;
+use crate::{Budget, Failure, Module};
+use crate::role::{Occupant, Profile, Role};
 
 /// Slots in order: visual, audio, text, numerical and general telemetry.
 /// The caller supplies one vote per available modality, with measured confidence.
@@ -53,4 +55,29 @@ impl<const N: usize> NumericalSense<N> {
         }
         winner
     }
+}
+
+/// A supplied label teaches the occupant. An unlabeled reading requests a prediction.
+pub struct NumericalReading {
+    pub values: [f64; 3],
+    pub label: Option<usize>,
+}
+
+impl<const N: usize> Module<NumericalReading, Option<usize>> for NumericalSense<N> {
+    fn invoke(&mut self, reading: &NumericalReading, budget: Budget) -> Result<Option<usize>, Failure> {
+        if budget.tokens == 0 || budget.latency_ms == 0 {
+            return Err(Failure::BudgetExhausted);
+        }
+        match reading.label {
+            Some(label) => Ok(self.observe(label, reading.values).then_some(label)),
+            None => Ok(self.recognize(reading.values)),
+        }
+    }
+}
+
+/// The replay's base office starts with an empty, in-process four-class learner.
+/// A reply is the accepted label, predicted label, or None if the occupant abstains.
+pub fn numerical_role() -> Role<NumericalReading, Option<usize>> {
+    let profile = Profile { model: "online-centroid-4".into(), weights_bytes: 0 };
+    Role::order_one("numerical-sense", Occupant::new(profile, NumericalSense::<4>::default()))
 }
