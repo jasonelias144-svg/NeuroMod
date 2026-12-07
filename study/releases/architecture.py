@@ -73,6 +73,8 @@ def census(path):
                     "systems.amplifier",
                     "poetics.foundation",
                     "commons.reader",
+                    "plaza.entry",
+                    "errand.return",
                 ):
                     counted[role]["graph"] = resident.architecture()
             by_seed[str(seed)] = {

@@ -434,6 +434,17 @@ def check(level, root):
                             == trial["choice"]
                         )
                 assert models["commons.results"]["return"]["answered"] == 64
+            if level >= 18:
+                for trial in models["errand.walks"]:
+                    if trial["phase"] == "return":
+                        for role, field in (
+                            ("errand.return", "choice"),
+                            ("plaza.entry", "entry"),
+                        ):
+                            assert (
+                                models[role].choose(trial["options"], trial["stop"])
+                                == trial[field]
+                            )
         if level >= 16:
             from architecture import compare
 
@@ -486,5 +497,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 18):
+        for edition in range(1, 19):
             check(edition, Path(tmp))
