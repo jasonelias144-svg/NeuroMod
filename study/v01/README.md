@@ -4,7 +4,7 @@ The first prompt asked whether small specialists could be coordinated and presen
 
 ## Python reproduction on December 7, 2026
 
-The supplied `NeuroMod-v1.0.0.zip` is 192,412 bytes, SHA-256 `a69a7ea5b90ac2d2a6efb049bbbcf1043a685299a9cbc621c3f10d122acd9833`. [All 51 members](../../reference/python/v1.0.0) matched the ZIP byte for byte after removal of the common top-level directory. The pre-release budget excerpt also occurs verbatim in the frozen `fractal_ummi_v2.py`.
+The supplied [NeuroMod-v1.0.0.zip](../../packages/NeuroMod-v1.0.0.zip) is 192,412 bytes, SHA-256 `a69a7ea5b90ac2d2a6efb049bbbcf1043a685299a9cbc621c3f10d122acd9833`. [All 51 members](../../reference/python/v1.0.0) matched the ZIP byte for byte after removal of the common top-level directory. The pre-release budget excerpt also occurs verbatim in the frozen `fractal_ummi_v2.py`.
 
 - The shipped test command passed **96 tests**, using Python 3.12.14 and the standard library. Its manifest lists 33 test modules.
 - A fresh run of the complete ladder passed **10/10**. Every rung record, including scores and details, matched the archived `benchmarks.json`. Only elapsed time differed in that file. The exported executive weights and blueprint matched byte for byte.
