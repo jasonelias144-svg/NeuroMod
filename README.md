@@ -4,12 +4,14 @@ Can a group of locally runnable specialists present the same interface as one sp
 
 | Version | Original | Reproduction and reconstruction |
 | --- | --- | --- |
-| 1.0.0 | [Frozen Python tree](reference/python/v1.0.0) | [Benchmarks, new probes and Rust progress](study/v01/README.md) |
+| 1.0.0 | [ZIP](packages/NeuroMod-v1.0.0.zip) · [Frozen Python tree](reference/python/v1.0.0) | [Benchmarks, new probes and Rust progress](study/v01/README.md) |
+| 2.0.0 | [ZIP](packages/NeuroMod-v2.0.0.zip) · [Frozen Python tree](reference/python/v2.0.0) | [Seven new mechanisms and paired replays](study/v02/README.md) |
 
-The first study covers v1 through v25 in order. Each snapshot keeps its original notices. The v1 Python release identifies Apache-2.0 in its source and metadata. The original notice is in the snapshot and a full copy of the license is alongside it. The rebuilding work has no public release tag yet.
+The first study covers v1 through v25 in order. Each snapshot keeps its original notices. Both Python releases identify Apache-2.0 in their source and metadata. The original notice is in each snapshot and a full copy of the license is alongside it. The rebuilding work has no public release tag yet.
 
 Run the current stage checks with Python 3.10+ and Rust/Cargo on PATH. Python 3.12.14 and Rust 1.91.1 were used for the recorded run.
 
 ```sh
 sh study/v01/check.sh
+sh study/v02/check.sh
 ```
