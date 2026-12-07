@@ -1,5 +1,7 @@
 //! A single delegation along a module tree. The limits are upper bounds.
 
+pub mod role;
+
 #[derive(Debug, PartialEq, Eq, Clone, Copy)]
 pub struct Budget {
     pub depth: u32,
@@ -70,6 +72,7 @@ pub trait Module<I, O> {
 pub enum Failure {
     BudgetExhausted,
     NoVerifiedCandidate,
+    BackendUnavailable,
 }
 
 pub struct Specialist<F>(pub F);
