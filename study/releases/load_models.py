@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "resonance.reader":
+        from neuromod2.resonator import ResonatorReader
+
+        return ResonatorReader(data).eval()
     if role == "patterns.lantern":
         from neuromod2.lantern import LanternReader
 

@@ -52,3 +52,7 @@ The [synthesis study](study/neuromod2-v13/README.md) concludes the v11–v13 The
 ## NeuroMod2 v14.0.0
 
 The [v14 study](study/neuromod2-v14/README.md) tests what a dial reading can tell you about a lamp with memory. Its SQLite audit identifies the inherited states, original exports, fitted coefficients and new trials. [Full offline model](packages/NeuroMod2-v14.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v14.0.0-colab.zip) · [Original ZIP](packages/NeuroMod-v14.0.0.zip) · [Frozen original files](reference/python/v14.0.0)
+
+## NeuroMod2 v15.0.0
+
+The [resonance study](study/neuromod2-v15/README.md) compares two resonators that play the same note and asks where a listener could tell them apart. The full package includes an audio example, fitted readers and the recorded trials. [Full offline model](packages/NeuroMod2-v15.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v15.0.0-colab.zip) · [Original ZIP](packages/NeuroMod-v15.0.0.zip) · [Frozen original files](reference/python/v15.0.0)
