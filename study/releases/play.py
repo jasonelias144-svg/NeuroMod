@@ -42,6 +42,20 @@ def evaluate(db, seed):
             for row in senses["centroids"]["AUDITORY"]
         ]
         results["six_cycle_tone"] = senses["labels"][best(cosines)]
+    if "embodiment" in roles:
+        body = state("embodiment")
+        phase = 2 * math.pi * body["cadence"] * 0.125
+        obs = [
+            1.0,
+            math.sin(phase),
+            max(0, math.cos(phase)),
+            max(0, -math.cos(phase)),
+            0.0,
+        ]
+        results["joint_targets_at_one_eighth_second"] = [
+            sum(w * x for w, x in zip(row, obs))
+            for row in body["weights"]["motor.weight"]
+        ]
     return results
 
 

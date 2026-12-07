@@ -9,3 +9,5 @@ NeuroMod2 v1.0.0 is a new Python/PyTorch implementation on the original v1 revie
 December 7, 2026. NeuroMod2 v2.0.0 adds seven independently tested challenge topics on top of native v1. The original ZIP and 58 frozen files are preserved. The [v2 report](study/neuromod2-v2/README.md) records five seeds, task-specific baselines, the failed radio recovery case, and SQLite compatibility. P4 review is pending.
 
 December 7, 2026. NeuroMod2 v3 is ready for review on the native v2 branch line. All six new challenge topics are exercised. Native versions 1, 2 and 3 now also have full offline packages with explicit, directly readable SQLite weights and a local player. See the [download options and study](study/neuromod2-v3/README.md).
+
+December 7, 2026. NeuroMod2 v4.0.0 preserves the 69-file original, adds four bodies with a SQLite handoff, and ships the full offline SQLite edition. The paired native study completed 20 campaigns under each condition. Carrying adversity between bodies yielded 84 vs 82 ocean finds and the same 15/20 walking passes. [Study and reproduction](study/neuromod2-v4/README.md). P4 review is pending.

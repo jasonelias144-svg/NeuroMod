@@ -1,6 +1,8 @@
-# NeuroMod2 v3.0.0
+# NeuroMod2 v4.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v3/study/neuromod2-v3/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v4/study/neuromod2-v4/README.md)
+
+Version 4 adds a quadruped, graph navigator, multimodal sphere and sonar-guided manta. The full ZIP ships the trained heads and lets you replay a complete expedition locally using `python3 mission.py --mission 1 --seed 7`.
 
 Version 3 adds five sensor channels, checked creative actions, a progress-driven course, a verse editor, a design search and a planner that can consult memory. Use the packaged sensor weights to hear the same instrument before and after its tuning changes.
 

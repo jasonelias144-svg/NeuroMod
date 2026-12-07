@@ -23,6 +23,6 @@ The [v2 quickstart](neuromod2/README.md) lets two learned policies exchange a me
 
 ## Download ready-to-use weights
 
-[Full NeuroMod2 v3.0.0](packages/NeuroMod2-v3.0.0-full.zip) · [Full v2.0.0](packages/NeuroMod2-v2.0.0-full.zip) · [Full v1.0.0](packages/NeuroMod2-v1.0.0-full.zip)
+[Full NeuroMod2 v4.0.0](packages/NeuroMod2-v4.0.0-full.zip) · [Full v3.0.0](packages/NeuroMod2-v3.0.0-full.zip) · [Full v2.0.0](packages/NeuroMod2-v2.0.0-full.zip) · [Full v1.0.0](packages/NeuroMod2-v1.0.0-full.zip)
 
-Each full edition opens directly on your computer with a populated SQLite database. Unzip and run `python3 play.py` for offline inference. Use `python3 play.py --list` to inspect the available roles. The [v3 release guide](study/neuromod2-v3/README.md) also links the small Colab kit, native source and original package.
+Each full edition opens directly on your computer with a populated SQLite database. Unzip and run `python3 play.py` for offline inference. Use `python3 play.py --list` to inspect the available roles. The [v4 study](study/neuromod2-v4/README.md) includes a full four-body replay and a [separate Colab kit](packages/NeuroMod2-v4.0.0-colab.zip). The [v3 release guide](study/neuromod2-v3/README.md) also links the small Colab kit, native source and original package.

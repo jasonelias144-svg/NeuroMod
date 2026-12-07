@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "embodiment":
+        from neuromod2.embodiment import BodyPolicy
+
+        return BodyPolicy.restore(data)
     if role == "sign":
         module = BinaryNeuron(len(data["weights"]))
     elif role in ("cue", "decoy"):
