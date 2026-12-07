@@ -134,7 +134,20 @@ def lens_trial(seed, loaded=None):
     return (
         scores,
         [m.snapshot() for m in lenses],
-        {"raw_and_interpretations": archive, "calibration": calibration},
+        {
+            "raw_and_interpretations": archive,
+            "calibration": calibration,
+            "past_answer_key": {r.data_id: r.true_label for r in past},
+            "forward_evaluation": [
+                {
+                    "id": r.data_id,
+                    "x": r.features,
+                    "context": r.context_tag,
+                    "target": r.true_label,
+                }
+                for r in future
+            ],
+        },
     )
 
 

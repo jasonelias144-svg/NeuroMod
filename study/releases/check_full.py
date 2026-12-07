@@ -115,8 +115,33 @@ def check(level, root):
             if level >= 5:
                 from neuromod2.inquiry import Perspective
 
-                records = models["perspective.archive"]["raw_and_interpretations"]
+                archive = models["perspective.archive"]
+                records = archive["raw_and_interpretations"]
                 lenses = [Perspective.restore(s) for s in models["perspective.stages"]]
+                study = next(
+                    r["result"]
+                    for r in map(
+                        json.loads,
+                        (d / "evidence/v5-results.jsonl").read_text().splitlines(),
+                    )
+                    if r["seed"] == seed and r["rung"] == "spiral"
+                )
+                assert (
+                    sum(
+                        lenses[-1].predict(r["x"], r["context"]) == r["target"]
+                        for r in archive["forward_evaluation"]
+                    )
+                    == study["forward"]
+                )
+                for stage, field in ((0, "first"), (-1, "revisited")):
+                    assert (
+                        sum(
+                            r["predictions"][stage]
+                            == archive["past_answer_key"][r["id"]]
+                            for r in records
+                        )
+                        == study[field]
+                    )
                 for r in records:
                     assert [m.predict(r["x"], r["context"]) for m in lenses] == r[
                         "predictions"

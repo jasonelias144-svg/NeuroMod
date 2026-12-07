@@ -57,7 +57,8 @@ def evaluate(db, seed, record=0):
             for row in body["weights"]["motor.weight"]
         ]
     if "perspective.stages" in roles:
-        observation = state("perspective.archive")["raw_and_interpretations"][record]
+        archive = state("perspective.archive")
+        observation = archive["raw_and_interpretations"][record]
         x = observation["x"]
         direction = 2 * observation["context"] - 1
         predictions = []
@@ -80,6 +81,7 @@ def evaluate(db, seed, record=0):
             )
         results["observation"] = observation["id"]
         results["successive_interpretations"] = predictions
+        results["reference_label"] = archive["past_answer_key"][observation["id"]]
     return results
 
 
