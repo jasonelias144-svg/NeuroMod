@@ -56,13 +56,23 @@ def start(stack, directory, server, weights, name):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for flag in ("server", "small-weights", "large-weights"):
-        parser.add_argument("--" + flag, required=True, type=Path)
+    parser.add_argument("--server", required=True, type=Path)
+    parser.add_argument("--small-weights", type=Path)
+    parser.add_argument("--large-weights", type=Path)
+    parser.add_argument("--mode", choices=["small", "large", "matrix"], default="small")
     args = parser.parse_args()
-    env = dict(os.environ)
+    selected = {"small": [0], "large": [1], "matrix": [0, 1]}[args.mode]
+    phases = {"small": [0], "large": [3], "matrix": range(5)}[args.mode]
+    weights_by_model = [args.small_weights, args.large_weights]
+    for index in selected:
+        if weights_by_model[index] is None:
+            parser.error(f"Missing weights for {MODELS[index][1]}")
+    env = dict(os.environ, NEUROMOD_MODE=args.mode)
     with ExitStack() as stack:
         directory = Path(stack.enter_context(tempfile.TemporaryDirectory()))
-        for (prefix, name, digest), weights in zip(MODELS, (args.small_weights, args.large_weights)):
+        for index in selected:
+            prefix, name, digest = MODELS[index]
+            weights = weights_by_model[index]
             with weights.open("rb") as f:
                 h = hashlib.sha256()
                 for chunk in iter(lambda: f.read(1024 * 1024), b""):
@@ -79,7 +89,7 @@ def main():
     cases = {r["case"] for r in rows}
     if len(cases) < 2:
         raise ValueError("Missing stage decisions")
-    expected_keys = {(str(p), c, str(n)) for c in cases for p in range(5) for n in (1, 2, 3)}
+    expected_keys = {(str(p), c, str(n)) for c in cases for p in phases for n in (1, 2, 3)}
     if len(rows) != len(expected_keys) or {(r["phase"], r["case"], r["order"]) for r in rows} != expected_keys:
         raise ValueError("Missing or duplicate inference")
     for r in rows:

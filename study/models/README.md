@@ -9,9 +9,12 @@ The lightweight default is [SmolLM2-135M-Instruct Q4_K_M](https://huggingface.co
 Run from the root with Python and Cargo on PATH, llama.cpp (tested CPU build 12780, 09c141064) and the two GGUF files:
 
 ```sh
-python3 study/models/run.py --server /path/to/llama-server \
+python3 study/models/run.py --mode matrix --server /path/to/llama-server \
   --small-weights /path/to/SmolLM2-135M-Instruct-Q4_K_M.gguf \
   --large-weights /path/to/qwen2.5-3b-instruct-q4_k_m.gguf
 ```
 
 Rust owns the graph and the role replacement. A small standard-library Python bridge serializes each request to the local inference server. The interchange API accepts any compatible module; the live fixture constrains generation to a two-choice decision and treats protocol failures separately from incorrect choices. The output is TSV, one row per inference. Phase 0 is the original all-default configuration and phase 4 is its restoration.
+
+
+The default invocation loads only SmolLM2. Supply `--server` and `--small-weights` to run the two cases once with all three roles occupied by the lightweight model. For a larger-only run, supply `--mode large`, `--server` and `--large-weights`. The switch-and-restore experiment above uses `--mode matrix`.
