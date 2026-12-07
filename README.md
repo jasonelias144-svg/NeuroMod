@@ -44,3 +44,7 @@ The [Theory of Opposites study](study/neuromod2-v11/README.md) compares four fin
 ## NeuroMod2 v12.0.0
 
 The [dynamics study](study/neuromod2-v12/README.md) follows the Theory of Opposites into feedback, handover, logic and scaling. Its five-seed rehearsal compares immediate and one-beat-late corrections. [Full offline model](packages/NeuroMod2-v12.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v12.0.0-colab.zip) · [Gemini’s original ZIP](packages/NeuroMod-v12.0.0.zip) · [Frozen original files](reference/python/v12.0.0)
+
+## NeuroMod2 v13.0.0
+
+The [synthesis study](study/neuromod2-v13/README.md) concludes the v11–v13 Theory of Opposites sequence and tests whether a model can identify synth wiring from measured waveforms. The offline ZIP includes an audible A/B example. [Full offline model](packages/NeuroMod2-v13.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v13.0.0-colab.zip) · [Gemini’s original ZIP](packages/NeuroMod-v13.0.0.zip) · [Frozen original](reference/python/v13.0.0)

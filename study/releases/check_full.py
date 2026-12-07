@@ -316,6 +316,33 @@ def check(level, root):
                     == rooms[-1]["decisions"]["noisy"]["phrase"]["gain"]
                 )
                 assert all(len(v) <= 16 for v in models["dynamics.ledgers"].values())
+            if level >= 13:
+                from play import patch_decision
+                from neuromod2.patch import audio_example
+
+                head = models["synthesis.patch"]
+                assert (d / "synth-demo.wav").read_bytes() == audio_example()
+                for name, rows in models["synthesis.patches"].items():
+                    assert len(rows) == (32 if name == "bypass" else 256)
+                    for row in rows:
+                        native = head.listen(row["narrow"], lambda: row["wide"])
+                        portable = patch_decision(
+                            head.snapshot(), row["narrow"], row["wide"]
+                        )
+                        assert native == row["decision"]
+                        for field in ("after", "asked"):
+                            assert native[field] == portable[field]
+                        for field in ("first_score", "final_score"):
+                            assert math.isclose(
+                                native[field], portable[field], abs_tol=1e-12
+                            )
+                assert (
+                    play("--seed", str(seed), "--patch-case", "1", "--bypass")["patch"][
+                        "condition"
+                    ]
+                    == "bypass"
+                )
+                assert all(len(v) <= 16 for v in models["synthesis.ledgers"].values())
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -350,5 +377,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 13):
+        for edition in range(1, 14):
             check(edition, Path(tmp))
