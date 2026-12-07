@@ -109,6 +109,13 @@ ROLES = (
         "opposites.ledgers",
         "opposites.combined",
     ),
+    (
+        "dynamics.feedback",
+        "dynamics.calibration",
+        "dynamics.rehearsals",
+        "dynamics.ledgers",
+        "dynamics.combined",
+    ),
 )
 
 
@@ -195,6 +202,12 @@ Run `python3 play.py --seed 19 --alert-case 195` to see how verifying a syntheti
 
 Run `python3 play.py --bridge-case 0` and `python3 play.py --bridge-case 1` to compare two worlds with identical public room connections. The player reads the stored model weights and shows which door each route uses. With native dependencies, `python3 opposites_study.py --replay 7` replays five studies. See STUDY.md for the matched simulations and the exhaustive finite counts.
 """
+    if level >= 12:
+        readme += """
+## The v12 dynamics study
+
+Run `python3 play.py --rehearsal 1 --noise noisy` to compare two fitted timing decisions and the resulting trajectories. Switch to `--noise quiet` to revisit the same room. With the native dependencies installed, `python3 dynamics_study.py --replay 7` reproduces all five v12 studies. The full database includes the calibration readings and both possible outcomes for every rehearsal.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -247,6 +260,11 @@ Run `python3 play.py --bridge-case 0` and `python3 play.py --bridge-case 1` to c
         contents["mind-study.md"] = contents["STUDY.md"]
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["opposites_study.py"] = (study / "bench.py").read_bytes()
+    if level >= 12:
+        study = ROOT / "study/neuromod2-v12"
+        contents["opposites-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["dynamics_study.py"] = (study / "bench.py").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -294,6 +312,7 @@ Run `python3 play.py --bridge-case 0` and `python3 play.py --bridge-case 1` to c
                 ("camera.json", "way.evidence"),
                 ("alert.json", "mind.alert"),
                 ("bridge.json", "opposites.bridge"),
+                ("feedback.json", "dynamics.feedback"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -357,6 +376,8 @@ Run `python3 play.py --bridge-case 0` and `python3 play.py --bridge-case 1` to c
                 mem.put("mind", "phase_ledgers", selected[7, "mind.ledgers"])
             if level >= 11:
                 mem.put("opposites", "phase_ledgers", selected[7, "opposites.ledgers"])
+            if level >= 12:
+                mem.put("dynamics", "phase_ledgers", selected[7, "dynamics.ledgers"])
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")
