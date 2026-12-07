@@ -28,6 +28,11 @@ if (HERE / "NeuroMod-v8.0.0.zip").is_file():
     original = HERE / "NeuroMod-v8.0.0.zip"
 if (HERE / "NeuroMod-v9.0.0.zip").is_file():
     original = HERE / "NeuroMod-v9.0.0.zip"
+manifest_path = HERE / "manifest.json"
+if manifest_path.is_file():
+    edition = json.loads(manifest_path.read_bytes())["version"]
+    archive_path = HERE / f"NeuroMod-v{edition}.zip"
+    original = archive_path
 sys.path.insert(
     0,
     str(

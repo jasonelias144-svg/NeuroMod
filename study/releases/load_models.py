@@ -27,6 +27,18 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "mind.alert":
+        from neuromod2.sovereignty import AlertReader
+
+        return AlertReader(data).eval()
+    if role == "mind.frames":
+        from neuromod2.sovereignty import FrameReader
+
+        return FrameReader(data)
+    if role == "mind.shield":
+        from neuromod2.sovereignty import ScaleKeeper
+
+        return ScaleKeeper(data["alarm_weight"])
     if role == "way.evidence":
         from neuromod2.formless import CameraModel
 

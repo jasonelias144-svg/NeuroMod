@@ -246,6 +246,22 @@ def check(level, root):
                     ]
                     == cases[-1]["choice"]
                 )
+            if level >= 10:
+                from play import alert_probability
+
+                model = models["mind.alert"]
+                cases = models["mind.alert_cases"]
+                assert len(cases) == 400
+                for item in cases:
+                    for field, ref in (("noisy", "p_first"), ("clear", "p_clear")):
+                        a = model.probability(item[field])
+                        b = alert_probability(model.snapshot(), item[field])
+                        assert math.isclose(a, b, abs_tol=1e-12) and math.isclose(
+                            a, item[ref], abs_tol=1e-12
+                        )
+                final = play("--seed", str(seed), "--alert-case", "399")["alert_case"]
+                assert (final["decision"] == "QUARANTINE") == cases[-1]["decision"]
+                assert all(len(v) <= 16 for v in models["mind.ledgers"].values())
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -280,5 +296,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 10):
+        for edition in range(1, 11):
             check(edition, Path(tmp))
