@@ -1,4 +1,4 @@
-"""Public interfaces for the NeuroMod2 v1 Python edition."""
+"""Public interfaces for the NeuroMod2 Python editions."""
 
 from importlib.metadata import version
 

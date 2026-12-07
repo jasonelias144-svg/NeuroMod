@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from . import BinaryNeuron, Memory, __version__
+from . import radio_cli
 from .sequence import AdaptiveTable, ContextMemory
 
 
@@ -31,7 +32,11 @@ def main(argv=None):
     )
     sequence.add_argument("symbols", nargs="+", choices=list("12ABCXYZ"))
     sequence.add_argument("--checkpoint", type=Path)
+    radio_cli.add_commands(sub)
     args = parser.parse_args(argv)
+    if args.action in ("signal", "tune"):
+        print(json.dumps(radio_cli.run(args)))
+        return
     if args.action == "sequence":
         source = args.checkpoint or files("neuromod2").joinpath("executive.json")
         executive = AdaptiveTable.restore(

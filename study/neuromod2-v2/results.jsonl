@@ -1,0 +1,35 @@
+{"probe": "society", "result": {"changed": 4, "final": 12, "initial": 12, "revoked": 4, "rules": 12, "trust_scout_echo": [0.8, 0.2]}, "seed": 7}
+{"probe": "radio", "result": {"blind_of_200": 26, "clean_misses_after_shift": [], "clean_of_2": 2, "frozen_noisy_of_200": 0, "noisy_of_200": 184, "recalibrated": true, "recovered_noisy_of_200": 177, "recovered_of_2": 2, "seen_of_6": 6, "shock_of_2": 0}, "seed": 7}
+{"probe": "colony", "result": {"adaptive": {"discovered_of_9": 9, "mixed_ticks": 109, "roles": {"explore": 251, "forage": 140, "sleep": 64, "verify": 25}, "starvations": 0, "traces_consolidated": 191}, "explore_only": {"discovered_of_9": 9, "mixed_ticks": 0, "roles": {"explore": 480}, "starvations": 59, "traces_consolidated": 0}}, "seed": 7}
+{"probe": "theater", "result": {"cold": 0, "idle_forecasts": 320, "online_forecasts": 4, "solved": 4, "total": 4}, "seed": 7}
+{"probe": "association", "result": {"blend_matches": 3, "blend_missing": 0, "blend_sources": 3, "direct": 0, "indirect": 4, "retained": 20, "total": 4}, "seed": 7}
+{"probe": "intuition", "result": {"abstained": 14, "episodes": 40, "first_hazards": 14, "hazards": 0, "red": 14, "treasure": 26, "veto": 14}, "seed": 7}
+{"probe": "purpose", "result": {"fixed_purpose_hits": 8, "hazards": 0, "hits": 30, "total": 30, "turns_per_goal": {"DISCOVER_RELIC": 8, "FORGE_ALLIANCE": 14, "GATHER_ENERGY": 8}, "veto": 13}, "seed": 7}
+{"probe": "society", "result": {"changed": 4, "final": 12, "initial": 12, "revoked": 4, "rules": 12, "trust_scout_echo": [0.8, 0.2]}, "seed": 19}
+{"probe": "radio", "result": {"blind_of_200": 22, "clean_misses_after_shift": [], "clean_of_2": 2, "frozen_noisy_of_200": 1, "noisy_of_200": 183, "recalibrated": true, "recovered_noisy_of_200": 183, "recovered_of_2": 2, "seen_of_6": 6, "shock_of_2": 0}, "seed": 19}
+{"probe": "colony", "result": {"adaptive": {"discovered_of_9": 9, "mixed_ticks": 105, "roles": {"explore": 237, "forage": 144, "sleep": 63, "verify": 36}, "starvations": 0, "traces_consolidated": 186}, "explore_only": {"discovered_of_9": 9, "mixed_ticks": 0, "roles": {"explore": 480}, "starvations": 64, "traces_consolidated": 0}}, "seed": 19}
+{"probe": "theater", "result": {"cold": 0, "idle_forecasts": 320, "online_forecasts": 4, "solved": 4, "total": 4}, "seed": 19}
+{"probe": "association", "result": {"blend_matches": 3, "blend_missing": 0, "blend_sources": 3, "direct": 0, "indirect": 4, "retained": 20, "total": 4}, "seed": 19}
+{"probe": "intuition", "result": {"abstained": 12, "episodes": 40, "first_hazards": 12, "hazards": 0, "red": 12, "treasure": 28, "veto": 12}, "seed": 19}
+{"probe": "purpose", "result": {"fixed_purpose_hits": 8, "hazards": 0, "hits": 30, "total": 30, "turns_per_goal": {"DISCOVER_RELIC": 8, "FORGE_ALLIANCE": 14, "GATHER_ENERGY": 8}, "veto": 10}, "seed": 19}
+{"probe": "society", "result": {"changed": 4, "final": 12, "initial": 12, "revoked": 4, "rules": 12, "trust_scout_echo": [0.8, 0.2]}, "seed": 36}
+{"probe": "radio", "result": {"blind_of_200": 21, "clean_misses_after_shift": [], "clean_of_2": 2, "frozen_noisy_of_200": 0, "noisy_of_200": 187, "recalibrated": true, "recovered_noisy_of_200": 180, "recovered_of_2": 2, "seen_of_6": 6, "shock_of_2": 0}, "seed": 36}
+{"probe": "colony", "result": {"adaptive": {"discovered_of_9": 9, "mixed_ticks": 106, "roles": {"explore": 254, "forage": 142, "sleep": 64, "verify": 20}, "starvations": 0, "traces_consolidated": 198}, "explore_only": {"discovered_of_9": 9, "mixed_ticks": 0, "roles": {"explore": 480}, "starvations": 62, "traces_consolidated": 0}}, "seed": 36}
+{"probe": "theater", "result": {"cold": 0, "idle_forecasts": 320, "online_forecasts": 4, "solved": 4, "total": 4}, "seed": 36}
+{"probe": "association", "result": {"blend_matches": 3, "blend_missing": 0, "blend_sources": 3, "direct": 0, "indirect": 4, "retained": 20, "total": 4}, "seed": 36}
+{"probe": "intuition", "result": {"abstained": 10, "episodes": 40, "first_hazards": 10, "hazards": 0, "red": 10, "treasure": 30, "veto": 10}, "seed": 36}
+{"probe": "purpose", "result": {"fixed_purpose_hits": 8, "hazards": 0, "hits": 30, "total": 30, "turns_per_goal": {"DISCOVER_RELIC": 8, "FORGE_ALLIANCE": 14, "GATHER_ENERGY": 8}, "veto": 6}, "seed": 36}
+{"probe": "society", "result": {"changed": 4, "final": 12, "initial": 12, "revoked": 4, "rules": 12, "trust_scout_echo": [0.8, 0.2]}, "seed": 42}
+{"probe": "radio", "result": {"blind_of_200": 21, "clean_misses_after_shift": [{"decoded": [2, 0], "intended": [3, 0], "sent": [2, 5]}], "clean_of_2": 2, "frozen_noisy_of_200": 0, "noisy_of_200": 181, "recalibrated": true, "recovered_noisy_of_200": 97, "recovered_of_2": 1, "seen_of_6": 6, "shock_of_2": 0}, "seed": 42}
+{"probe": "colony", "result": {"adaptive": {"discovered_of_9": 9, "mixed_ticks": 109, "roles": {"explore": 251, "forage": 139, "sleep": 64, "verify": 26}, "starvations": 0, "traces_consolidated": 178}, "explore_only": {"discovered_of_9": 9, "mixed_ticks": 0, "roles": {"explore": 480}, "starvations": 60, "traces_consolidated": 0}}, "seed": 42}
+{"probe": "theater", "result": {"cold": 0, "idle_forecasts": 320, "online_forecasts": 4, "solved": 4, "total": 4}, "seed": 42}
+{"probe": "association", "result": {"blend_matches": 3, "blend_missing": 0, "blend_sources": 3, "direct": 0, "indirect": 4, "retained": 20, "total": 4}, "seed": 42}
+{"probe": "intuition", "result": {"abstained": 18, "episodes": 40, "first_hazards": 18, "hazards": 0, "red": 18, "treasure": 22, "veto": 18}, "seed": 42}
+{"probe": "purpose", "result": {"fixed_purpose_hits": 8, "hazards": 0, "hits": 30, "total": 30, "turns_per_goal": {"DISCOVER_RELIC": 8, "FORGE_ALLIANCE": 14, "GATHER_ENERGY": 8}, "veto": 10}, "seed": 42}
+{"probe": "society", "result": {"changed": 4, "final": 12, "initial": 12, "revoked": 4, "rules": 12, "trust_scout_echo": [0.8, 0.2]}, "seed": 99}
+{"probe": "radio", "result": {"blind_of_200": 24, "clean_misses_after_shift": [], "clean_of_2": 2, "frozen_noisy_of_200": 0, "noisy_of_200": 179, "recalibrated": true, "recovered_noisy_of_200": 176, "recovered_of_2": 2, "seen_of_6": 6, "shock_of_2": 0}, "seed": 99}
+{"probe": "colony", "result": {"adaptive": {"discovered_of_9": 9, "mixed_ticks": 106, "roles": {"explore": 249, "forage": 141, "sleep": 64, "verify": 26}, "starvations": 0, "traces_consolidated": 191}, "explore_only": {"discovered_of_9": 9, "mixed_ticks": 0, "roles": {"explore": 480}, "starvations": 62, "traces_consolidated": 0}}, "seed": 99}
+{"probe": "theater", "result": {"cold": 0, "idle_forecasts": 320, "online_forecasts": 4, "solved": 4, "total": 4}, "seed": 99}
+{"probe": "association", "result": {"blend_matches": 3, "blend_missing": 0, "blend_sources": 3, "direct": 0, "indirect": 4, "retained": 20, "total": 4}, "seed": 99}
+{"probe": "intuition", "result": {"abstained": 13, "episodes": 40, "first_hazards": 13, "hazards": 0, "red": 13, "treasure": 27, "veto": 13}, "seed": 99}
+{"probe": "purpose", "result": {"fixed_purpose_hits": 8, "hazards": 0, "hits": 30, "total": 30, "turns_per_goal": {"DISCOVER_RELIC": 8, "FORGE_ALLIANCE": 14, "GATHER_ENERGY": 8}, "veto": 12}, "seed": 99}

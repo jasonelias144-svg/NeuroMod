@@ -1,12 +1,29 @@
-# NeuroMod2 v1.0.0
+# NeuroMod2 v2.0.0
 
-A from-scratch, CPU-first Python edition of the original v1 design. The installable package contains the learners, recursive offices, local memory and planners. Python's SQLite must include FTS5. Install a CPU PyTorch wheel for your platform if needed, then install this directory with `python -m pip install ./neuromod2` from the repository root.
+A CPU-first Python and PyTorch implementation of the NeuroMod design. Version 2 adds learned two-party communication, verified peer advice, worker roles, rehearsal, associative recall and purpose-directed attention. The installable package contains the learners, recursive offices, local memory and planners. Python's SQLite must include FTS5. Install a CPU PyTorch wheel for your platform if needed, then install this directory with `python -m pip install ./neuromod2` from the repository root.
 
 ```sh
 neuromod2 train resident.sqlite --seed 7
 neuromod2 predict resident.sqlite 1 0 0
 neuromod2 recall resident.sqlite training
 ```
+
+## Try the learned radio
+
+The sender has a category and a mode. It sends two tokens through a six-symbol channel. The receiver sees only the arriving tokens. Both learned from the same one-bit success feedback on six combinations. The two commands below try an unpracticed combination before and after a rotation of the channel alphabet.
+
+```sh
+neuromod2 signal 2 1
+neuromod2 signal 2 1 --dialect 123450
+neuromod2 tune resident.sqlite --dialect 123450 --seed 7
+neuromod2 signal 2 1 --dialect 123450 --database resident.sqlite
+```
+
+The first two calls use the packaged convention. Tuning practices only the six training combinations and saves the updated weights to the named SQLite file. Open a new process with the same database to use that convention again. [v2 comparison and five-seed results](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v2/study/neuromod2-v2/README.md)
+
+For a world simulation, give each resident a separate `Memory` and connect it through `neuromod2.world.WorldPort`. A host can send signals between residents or deliver a peer’s claim. On a later tick it can test that claim in its world and record the outcome with `port.advice.record_probe`. A resident can then query the verified action.
+
+## Earlier resident and executive
 
 Each command runs in its own process. The four-parameter binary classifier learns a sign rule in PyTorch. SQLite retains its parameters and one verified observation after held-out evaluation. See the [source comparison, benchmark protocol and coverage](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v1/study/neuromod2-v1/README.md) for the larger modules and tests.
 

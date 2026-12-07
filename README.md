@@ -1,10 +1,11 @@
 # NeuroMod
 
-Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex is rebuilding the design in Rust from the original questions and comparing observable behavior at each stage.
+Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex first explored the design in Rust. The active NeuroMod2 line rebuilds it in Python and PyTorch, comparing observed behavior against each historical release.
 
 | Version | Original | Reproduction and reconstruction |
 | --- | --- | --- |
-| 1.0.0 | [Frozen Python tree](reference/python/v1.0.0) | [Benchmarks, new probes and Rust progress](study/v01/README.md) |
+| 1.0.0 | [Frozen Python tree](reference/python/v1.0.0) | [Original and Rust](study/v01/README.md) · [NeuroMod2 v1 study](study/neuromod2-v1/README.md) |
+| 2.0.0 | [Original ZIP](packages/NeuroMod-v2.0.0.zip) · [Frozen tree](reference/python/v2.0.0) | [NeuroMod2 v2 study](study/neuromod2-v2/README.md) · [Installable v2 ZIP](packages/NeuroMod2-v2.0.0.zip) |
 
 The first study covers v1 through v25 in order. Each snapshot keeps its original notices. The v1 Python release identifies Apache-2.0 in its source and metadata. The original notice is in the snapshot and a full copy of the license is alongside it. The rebuilding work has no public release tag yet.
 
@@ -16,4 +17,6 @@ sh study/v01/check.sh
 
 ## NeuroMod2
 
-[NeuroMod2 v1.0.0](neuromod2/README.md) begins a separate Python/PyTorch line using the original v1 package as its reference. The [five-seed study](study/neuromod2-v1/README.md) covers the ten historical challenge topics, numerical and SQLite compatibility, and the reversed-rule executive included in the [installable source ZIP](packages/NeuroMod2-v1.0.0.zip).
+[NeuroMod2 v1.0.0](study/neuromod2-v1/README.md) began a separate Python/PyTorch line using the original v1 package as its reference. The [five-seed study](study/neuromod2-v1/README.md) covers the ten historical challenge topics, numerical and SQLite compatibility, and the reversed-rule executive included in the [installable source ZIP](packages/NeuroMod2-v1.0.0.zip).
+
+The [v2 quickstart](neuromod2/README.md) lets two learned policies exchange a message, encounter a channel change, and persist their new convention in SQLite.
