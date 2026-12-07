@@ -1,6 +1,8 @@
-# NeuroMod2 v16.0.0
+# NeuroMod2 v17.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v16/study/neuromod2-v16/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v17/study/neuromod2-v17/README.md)
+
+Version 17 ships both the first-round listener and its adapted Commons weights. Try `python3 duet_replay.py --seed 7 --trial 143` from the full edition.
 
 Version 16 selects the width of a piecewise-linear amplifier using validation observations. The full edition includes per-seed architecture counts and an offline prediction tool.
 

@@ -69,7 +69,11 @@ def census(path):
                     ),
                     "buffer_scalars": sum(b.numel() for b in buffers.values()),
                 }
-                if role == "systems.amplifier":
+                if role in (
+                    "systems.amplifier",
+                    "poetics.foundation",
+                    "commons.reader",
+                ):
                     counted[role]["graph"] = resident.architecture()
             by_seed[str(seed)] = {
                 "roles": len(roles),

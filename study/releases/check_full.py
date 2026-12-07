@@ -421,6 +421,19 @@ def check(level, root):
                     )
                 )
                 assert abs(portable["output"] - head(0.37).item()) < 1e-12
+            if level >= 17:
+                model = models["commons.reader"]
+                for trial in models["commons.trials"]:
+                    if trial["phase"] == "return":
+                        assert (
+                            model.choice(
+                                trial["call"]["notes"],
+                                trial["candidates"],
+                                trial["call"]["instrument"],
+                            )
+                            == trial["choice"]
+                        )
+                assert models["commons.results"]["return"]["answered"] == 64
         if level >= 16:
             from architecture import compare
 
@@ -473,5 +486,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 17):
+        for edition in range(1, 18):
             check(edition, Path(tmp))

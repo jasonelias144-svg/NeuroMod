@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role in ("poetics.foundation", "commons.reader"):
+        from neuromod2.duet import DuetReader
+
+        return DuetReader(data).eval()
     if role == "systems.amplifier":
         from neuromod2.amplifier import Amplifier
 

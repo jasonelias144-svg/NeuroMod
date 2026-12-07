@@ -38,6 +38,7 @@ manifest_path = HERE / "manifest.json"
 if manifest_path.is_file():
     edition = json.loads(manifest_path.read_bytes())["version"]
     archive_path = HERE / f"NeuroMod-v{edition}.zip"
+    sys.path.append(str(archive_path))  # Flat historical releases are importable at the ZIP root.
     worlds = archive_path if edition == "5.0.0" else archive_path / archive_path.stem
 sys.path.insert(0, str(worlds))
 import physics_locomotion_sim as physics
