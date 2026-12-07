@@ -40,3 +40,7 @@ sh study/v02/check.sh
 ```
 
 The v2 command checks both ZIPs and expanded trees, runs the v2 Python and Rust suites, regenerates the 17-rung export in a temporary folder, and compares fresh five-seed results with both saved tables. All runs are local. The reconstruction has nine new Rust tests alongside seven earlier tests.
+
+### Two model occupants
+
+The same specialist, reviewer and coordinator took turns running SmolLM2-135M and Qwen2.5-3B, with a final return to the default. The two v2 decisions used one fixed scene and the Rust resident's actual change of purpose after eight energy outcomes. All 30 calls returned the selected model. Of six answers per configuration, 3, 4, 4, 4 and 3 matched the resident's intended sector in order. Qwen as specialist picked correctly on both cases. On the energy case its reviewer changed that correct answer. See the [individual inference receipts](model-switch.tsv) and [runner](../models/README.md).
