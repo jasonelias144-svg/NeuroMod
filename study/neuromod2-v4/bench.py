@@ -19,6 +19,9 @@ worlds = (
     if bundled_worlds.is_file()
     else HERE.parent.parent / "reference/python/v4.0.0"
 )
+# The v5 distribution retains the same four simulators in a root-level ZIP.
+if not bundled_worlds.is_file() and (HERE / "NeuroMod-v5.0.0.zip").is_file():
+    worlds = HERE / "NeuroMod-v5.0.0.zip"
 sys.path.insert(0, str(worlds))
 import physics_locomotion_sim as physics
 import sphere_avatar_world as sphere

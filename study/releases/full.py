@@ -40,6 +40,13 @@ ROLES = (
         "practice.senses",
     ),
     ("embodiment", "embodiment.samples", "embodiment.visits"),
+    (
+        "perspective",
+        "perspective.stages",
+        "perspective.archive",
+        "oak.years",
+        "inquiry.journals",
+    ),
 )
 
 
@@ -78,6 +85,14 @@ For a first look use `python3 play.py`. The eight joint targets come directly fr
 
 With the included native source ZIP installed locally and its PyTorch and NumPy dependencies available, run `python3 mission.py --mission 1 --seed 7` from this directory for a full four-world mission. Add `--zero-prior` to compare it with the same starting conditions and the prior disabled. It loads the chosen stored model and uses the original worlds from the included Gemini ZIP. Working memory is a fresh temporary SQLite database. The release database stays read-only. Missions 1–4 and all five study seeds are available. See STUDY.md for the complete results.
 """
+    if level == 5:
+        readme += """
+## The v5 inquiry study
+
+Run `python3 play.py --record 0` to read one observation through four saved perspectives. Use any index from 0 to 47 with any of the five seeds. The portable player performs inference from the actual weights. For a complete local run install the included native source ZIP with CPU PyTorch and NumPy and run `python3 inquiry.py --replay 7`. See STUDY.md for the seven experiments.
+
+The oak/ directory holds five sealed example-memory shards, a catalog and verified backups for seed 7. The SQLite model contains the exact exemplars for all five seeds under oak.years. The seed-7 resident tables also contain the initial observations and their successive interpretations.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -85,10 +100,21 @@ With the included native source ZIP installed locally and its PyTorch and NumPy 
         source.name: source.read_bytes(),
         original.name: original.read_bytes(),
     }
-    if level == 4:
+    if level >= 4:
         study = ROOT / "study/neuromod2-v4"
         contents["mission.py"] = (study / "bench.py").read_bytes()
         contents["STUDY.md"] = (study / "README.md").read_bytes()
+    if level == 5:
+        study = ROOT / "study/neuromod2-v5"
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["inquiry.py"] = (study / "bench.py").read_bytes()
+        from neuromod2.oak import OakArchive
+
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            OakArchive.restore(folder, selected[7, "oak.years"])
+            for file in sorted(folder.iterdir()):
+                contents["oak/" + file.name] = file.read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -112,7 +138,7 @@ With the included native source ZIP installed locally and its PyTorch and NumPy 
                 docs = {
                     Path(k).name: z.read(k)
                     for k in z.namelist()
-                    if "/dist/" in k and k.endswith(".json")
+                    if "dist" in Path(k).parts and k.endswith(".json")
                 }
             with zipfile.ZipFile(source) as z:
                 native = {
@@ -129,6 +155,7 @@ With the included native source ZIP installed locally and its PyTorch and NumPy 
                 ("radio.json", "radio.before"),
                 ("senses.json", "senses"),
                 ("embodiment.json", "embodiment"),
+                ("perspective.json", "perspective"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -165,6 +192,16 @@ With the included native source ZIP installed locally and its PyTorch and NumPy 
                     "visits",
                     selected[7, "embodiment.visits"][0]["visits"],
                 )
+            if level >= 5:
+                from neuromod2.inquiry import Perspective, PerspectiveLedger
+
+                ledger = PerspectiveLedger(db)
+                archive = selected[7, "perspective.archive"]["raw_and_interpretations"]
+                for record in archive:
+                    ledger.observe(record["id"], record["context"], record["x"])
+                for stage in selected[7, "perspective.stages"]:
+                    ledger.revisit(Perspective.restore(stage))
+                assert list(ledger.records()) == archive
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

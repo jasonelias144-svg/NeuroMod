@@ -112,6 +112,21 @@ def check(level, root):
                         strict=True,
                     )
                 )
+            if level >= 5:
+                from neuromod2.inquiry import Perspective
+
+                records = models["perspective.archive"]["raw_and_interpretations"]
+                lenses = [Perspective.restore(s) for s in models["perspective.stages"]]
+                for r in records:
+                    assert [m.predict(r["x"], r["context"]) for m in lenses] == r[
+                        "predictions"
+                    ]
+                assert (
+                    play("--seed", str(seed), "--record", "47")[
+                        "successive_interpretations"
+                    ]
+                    == records[-1]["predictions"]
+                )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -146,5 +161,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in (1, 2, 3, 4):
+        for edition in (1, 2, 3, 4, 5):
             check(edition, Path(tmp))

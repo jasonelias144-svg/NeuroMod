@@ -13,7 +13,7 @@ def best(row):
     return max(range(len(row)), key=row.__getitem__)
 
 
-def evaluate(db, seed):
+def evaluate(db, seed, record=0):
     def state(name):
         row = db.execute(
             "SELECT data FROM states WHERE seed=? AND role=?", (seed, name)
@@ -56,6 +56,30 @@ def evaluate(db, seed):
             sum(w * x for w, x in zip(row, obs))
             for row in body["weights"]["motor.weight"]
         ]
+    if "perspective.stages" in roles:
+        observation = state("perspective.archive")["raw_and_interpretations"][record]
+        x = observation["x"]
+        direction = 2 * observation["context"] - 1
+        predictions = []
+        for model in state("perspective.stages"):
+            stage = model["stage"]
+            inputs = [
+                1.0,
+                *x[:4],
+                *(v * (stage >= 2) for v in x[4:6]),
+                (x[6] * x[8] + x[7] * x[9]) * (stage >= 3),
+                *(v * direction * (stage >= 4) for v in x[10:12]),
+            ]
+            predictions.append(
+                best(
+                    [
+                        sum(v * w for v, w in zip(inputs, row))
+                        for row in model["weights"]
+                    ]
+                )
+            )
+        results["observation"] = observation["id"]
+        results["successive_interpretations"] = predictions
     return results
 
 
@@ -65,6 +89,13 @@ def main():
         "--database", type=Path, default=Path(__file__).with_name("model.sqlite")
     )
     p.add_argument("--seed", type=int, default=7)
+    p.add_argument(
+        "--record",
+        type=int,
+        choices=range(48),
+        default=0,
+        help="archived v5 observation to revisit",
+    )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
         "--list",
@@ -106,7 +137,7 @@ def main():
                 raise ValueError("stored weight digest mismatch")
             result = json.loads(row[0])
         else:
-            result = evaluate(db, args.seed)
+            result = evaluate(db, args.seed, args.record)
         print(json.dumps(result, indent=2, ensure_ascii=False))
 
 
