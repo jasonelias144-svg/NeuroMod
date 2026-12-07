@@ -3,3 +3,5 @@
 December 7, 2026. The v1.0.0 Python archive has been imported and reproduced. The first Rust stage covers delegation, recursive composition, verified fallback and budget exhaustion. A Rust learner with a swappable cue-memory module also completed a controlled test inside the original T-maze. [Results and commands](study/v01/README.md) · [Run the checks](study/v01/check.sh)
 
 The next v1 extension is to let the Rust learner choose every movement while retaining the controlled memory comparison as a regression. Keep later Python releases in chronological order. The original Python notice remains attached to its source. The founder retains the licensing decision for new work.
+
+NeuroMod2 v1.0.0 is a new Python/PyTorch implementation on the original v1 review branch. It includes the four-parameter order-one occupant, swappable recursive offices, native SQLite memory, developmental learners, and a trained executive. The [comparison and reproducible checks](study/neuromod2-v1/README.md) distinguish matched contracts from independent approaches to the ten original challenge topics.
