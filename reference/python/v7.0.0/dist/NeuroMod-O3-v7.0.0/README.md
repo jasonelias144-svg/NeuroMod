@@ -1,0 +1,225 @@
+---
+license: apache-2.0
+library_name: neuromod
+tags:
+  - neuromod
+  - fractal-ai
+  - neurogenic
+  - working-memory
+  - continual-learning
+  - intrinsic-motivation
+  - open-ended-learning
+  - zero-dependency
+model-index:
+  - name: NeuroMod-O3 (v7.0.0)
+    results:
+      - task:
+          type: reinforcement-learning
+          name: NeuroMod 46-Rung Cognitive, Control & Open-Ended Benchmark Ladder
+        dataset:
+          type: synthetic-benchmark-suite
+          name: NeuroModLadder-v7.0.0
+        metrics:
+          - type: accuracy
+            name: "Rung 1 - Sparse Key-Door Maze + World Shift"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 2 - Blind POMDP T-Maze (L=8)"
+            value: 0.975
+          - type: accuracy
+            name: "Rung 3 - Distractor-Poisoned POMDP T-Maze"
+            value: 0.967
+          - type: accuracy
+            name: "Rung 4 - Canonical 1-2-AX Hierarchical WM"
+            value: 0.956
+          - type: accuracy
+            name: "Rung 5 - Non-Stationary 1-2-AX Rule Reversal"
+            value: 0.992
+          - type: accuracy
+            name: "Rung 6 - Continuous POMDP Cart-Pole (Velocities Hidden)"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 7 - Continuous Regime Shift (Actuator Inversion A->B->A)"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 8 - Reward-Free Open-Ended Sandbox (Noisy TV Trap)"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 9 - Causal World-Model Dreaming + Mid-Life Shift"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 10 - Open-Ended Self-Designing Challenge Architect"
+            value: 0.8
+          - type: accuracy
+            name: "Rung 11 - Multi-Agent Heterogeneous Society (44 Agents, 11 Archs)"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 12 - Emergent Compositional Language & Dialect Shift"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 13 - Homeostatic Division of Labor & Sleep-Wake"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 14 - Interior Cognitive Theater & DMN Tapestry"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 15 - Subconscious Memory Lake & Chimera Synthesis"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 16 - Spontaneous Intuition & Non-Compelling Veto"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 17 - Purpose-Aligned Intuition & Goal Re-Tuning"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 18 - 5-Cortex Multimodal Sensory System & Jammed Fusion"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 19 - 5-Cortex Creative Output & Efference-Copy Self-Check"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 20 - Continuous Evolution Loop (Learning Through Creation)"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 21 - Theory-Practice Dialectic & Constrained Creation"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 22 - Expansion-Contraction & Fictional Sandbox"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 23 - Multi-Horizon Hierarchical Action Planning"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 24 - Rigid-Body 8-DoF Quadruped Sim-to-Real Locomotion"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 25 - Substrate-Agnostic Fractal & Logical Graph Navigation"
+            value: 0.7
+          - type: accuracy
+            name: "Rung 26 - 3D Kinematic Rolling-Sphere & Stained-Glass Tetrahedron World"
+            value: 0.963
+          - type: accuracy
+            name: "Rung 27 - Abyssal Manta Avatar & Jigsaw Worldview Engine"
+            value: 0.608
+          - type: accuracy
+            name: "Rung 28 - Worldview-Linked Cross-Substrate Mission Switcher"
+            value: 0.684
+          - type: accuracy
+            name: "Rung 29 - Acorn-to-Oak Growth & Multi-Year Sharded SQLite3"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 30 - Data/Interpretation/Perspective Spiral Learning"
+            value: 0.962
+          - type: accuracy
+            name: "Rung 31 - Inside/Outside Dialectical Inquiry Engine"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 32 - Metaphysical Contemplation World (The Grundfrage)"
+            value: 0.953
+          - type: accuracy
+            name: "Rung 33 - Practical Philosophy & Interdependent Commons Ethics"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 34 - Identity & Becoming (Self-Criticism + Self-Encouragement)"
+            value: 0.999
+          - type: accuracy
+            name: "Rung 35 - Subject-of-Study Knowledge Taxonomy & Zoom Navigation"
+            value: 0.967
+          - type: accuracy
+            name: "Rung 36 - Epistemic Humility & Unknown-Unknown Detection"
+            value: 0.945
+          - type: accuracy
+            name: "Rung 37 - Active Causal Experimentation & Mirage Falsification"
+            value: 0.851
+          - type: accuracy
+            name: "Rung 38 - Theory of Mind & Asymmetric Perspective Modeling"
+            value: 0.933
+          - type: accuracy
+            name: "Rung 39 - Socratic Pedagogy & Acorn Scaffolding"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 40 - Multi-Scale Temporal Foresight & Tipping-Point Avoidance"
+            value: 0.939
+          - type: accuracy
+            name: "Rung 41 - Unified Autonomous Inquiry & Co-Discovery Capstone"
+            value: 0.936
+          - type: accuracy
+            name: "Rung 42 - Living Codex Multi-Value Constellation & Opposites Engine"
+            value: 0.999
+          - type: accuracy
+            name: "Rung 43 - Artificial Council, Five Corruptions & Sixth Empty Chair"
+            value: 1.0
+          - type: accuracy
+            name: "Rung 44 - Cognitive Exoskeleton, Apprenticeship & Dependency Test"
+            value: 0.91
+          - type: accuracy
+            name: "Rung 45 - In-the-Moment Latency-Bounded Emergency Kernel"
+            value: 0.987
+          - type: accuracy
+            name: "Rung 46 - Living Codex Unified 4-Phase Capstone"
+            value: 0.969
+---
+
+# NeuroMod-O3 (`v7.0.0`)
+
+**NeuroMod-O3** is the official frozen `v7.0.0` release of **NeuroMod** (Neuro-Modular / Neuromodulatory), a zero-dependency, multi-order Fractal AI architecture built on the UMMI v2 protocol. It combines neurogenic growth and apoptosis pruning, RL-gated working memory, Order-3 executive control with synaptic consolidation, continual motor-colony reuse, intrinsic motivation with Noisy TV immunity, causal world-model dreaming, and open-ended self-designing curricula.
+
+## 46-Rung Benchmark Scorecard (`NeuroModLadder-v7.0.0`)
+
+| Rung | Benchmark | Lower-Order Baseline | NeuroMod Fractal Stack | Gain | Status |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| 1 | Sparse Key-Door Maze + World Shift | `0.0%` (Naive Random Order-1) | **`100.0%`** (Order-2 Adaptive Meta + CLS Replay) | `+100.0%` | PASS |
+| 2 | Blind POMDP T-Maze (L=8) | `15.0%` (Stateless Order-1) | **`97.5%`** (Order-2 Working Memory) | `+82.5%` | PASS |
+| 3 | Distractor-Poisoned POMDP T-Maze | `21.7%` (Naive Always-Latch Order-2) | **`96.7%`** (RL-Gated Order-2 (Causal Credit)) | `+75.0%` | PASS |
+| 4 | Canonical 1-2-AX Hierarchical WM | `70.5%` (Flat Single-Slot Order-2) | **`95.6%`** (Order-3 Executive + Order-2 WM + Order-1) | `+25.1%` | PASS |
+| 5 | Non-Stationary 1-2-AX Rule Reversal | `33.3%` (Pre-Shift Shock Accuracy) | **`99.2%`** (Synaptic Consolidation + O1 Set-Shift) | `+65.9%` | PASS |
+| 6 | Continuous POMDP Cart-Pole (Velocities Hidden) | `16.5%` (Stateless RBF Order-1) | **`100.0%`** (Order-2 Temporal WM + RBF O1) | `+83.5%` | PASS |
+| 7 | Continuous Regime Shift (Actuator Inversion A->B->A) | `4.5%` (Single Colony O2+O1 Retention) | **`100.0%`** (Order-3 Motor Colony Pool (Reuse)) | `+95.5%` | PASS |
+| 8 | Reward-Free Open-Ended Sandbox (Noisy TV Trap) | `0.0%` (Naive Novelty Curiosity) | **`100.0%`** (Order-3 Intrinsic Executive + HER) | `+100.0%` | PASS |
+| 9 | Causal World-Model Dreaming + Mid-Life Shift | `0.0%` (Habit-Only (No World Model)) | **`100.0%`** (Order-3 World-Model Dreamer) | `+100.0%` | PASS |
+| 10 | Open-Ended Self-Designing Challenge Architect | `0.0%` (Direct-to-Hard (18 eps)) | **`80.0%`** (Order-3 Architect (0 eps Zero-Shot)) | `+80.0%` | PASS |
+| 11 | Multi-Agent Heterogeneous Society (44 Agents, 11 Archs) | `0.0%` (Gullible Social Absorption) | **`100.0%`** (Social Order-3 + Quarantine + Apoptosis) | `+100.0%` | PASS |
+| 12 | Emergent Compositional Language & Dialect Shift | `50.0%` (Holistic Signaling (Zero-Shot)) | **`100.0%`** (Compositional Lexicon + Lateral Inhibition) | `+50.0%` | PASS |
+| 13 | Homeostatic Division of Labor & Sleep-Wake | `0.0%` (Survival-Only Discovery Mastery) | **`100.0%`** (4-Hormone Homeostatic Cohort + Sleep) | `+100.0%` | PASS |
+| 14 | Interior Cognitive Theater & DMN Tapestry | `25.0%` (Shallow Thinker (Unseen Crisis)) | **`100.0%`** (ProjectionCanvas + Monologue + DMN) | `+75.0%` | PASS |
+| 15 | Subconscious Memory Lake & Chimera Synthesis | `37.5%` (Flat Top-1 Retriever (Chimera)) | **`100.0%`** (Subconscious Lake (Multi-Hop + Chimera)) | `+62.5%` | PASS |
+| 16 | Spontaneous Intuition & Non-Compelling Veto | `20.0%` (Conscious-Only Treasure Rate) | **`100.0%`** (Default-ON IntuitionDaemon + Veto) | `+80.0%` | PASS |
+| 17 | Purpose-Aligned Intuition & Goal Re-Tuning | `23.3%` (Goal-Blind Intuition Alignment) | **`100.0%`** (PrimaryPurpose-Gated Intuition Engine) | `+76.7%` | PASS |
+| 18 | 5-Cortex Multimodal Sensory System & Jammed Fusion | `55.0%` (Flat Monolithic Raw Encoder) | **`100.0%`** (5 Cortices + Thalamus + Sensory Apoptosis) | `+45.0%` | PASS |
+| 19 | 5-Cortex Creative Output & Efference-Copy Self-Check | `20.0%` (Open-Loop Blind Motor Baseline) | **`100.0%`** (5 Output Cortices + Efference-Copy + Apoptosis) | `+80.0%` | PASS |
+| 20 | Continuous Evolution Loop (Learning Through Creation) | `0.0%` (Passive Perceive-Only (Creative Mastery)) | **`100.0%`** (Continuous Evolution + Trap Quarantine) | `+100.0%` | PASS |
+| 21 | Theory-Practice Dialectic & Constrained Creation | `0.0%` (Theory One-Shot (No Rewrite Loop)) | **`100.0%`** (Theory-Practice Dialectic + Craft Apoptosis) | `+100.0%` | PASS |
+| 22 | Expansion-Contraction & Fictional Sandbox | `0.0%` (Contraction-Only (Rigid Defaults)) | **`100.0%`** (Fictional Sandbox + Reality Judge + Apoptosis) | `+100.0%` | PASS |
+| 23 | Multi-Horizon Hierarchical Action Planning | `0.0%` (Rigid Static Planner (No Replan)) | **`100.0%`** (Multi-Horizon Sim + REVIEW_MEMORY + Plan Apoptosis) | `+100.0%` | PASS |
+| 24 | Rigid-Body 8-DoF Quadruped Sim-to-Real Locomotion | `25.0%` (Open-Loop CPG Gait (No DR/RMA)) | **`100.0%`** (2-Stage DR + Vestibular Reflex + Learnable RMA) | `+75.0%` | PASS |
+| 25 | Substrate-Agnostic Fractal & Logical Graph Navigation | `45.0%` (BoundedDFS (No Somatic Credit/RMA)) | **`70.0%`** (Somatic Branch Credit + Macro-Retreat + Topo RMA) | `+25.0%` | PASS |
+| 26 | 3D Kinematic Rolling-Sphere & Stained-Glass Tetrahedron World | `5.0%` (RuleBased Room Avatar (No Dialect RMA)) | **`96.3%`** (Stained-Glass Projection + Online Multimodal RMA) | `+91.2%` | PASS |
+| 27 | Abyssal Manta Avatar & Jigsaw Worldview Engine | `33.6%` (Blind Grid Scanner (No Worldview)) | **`60.8%`** (JigsawWorldview + Motif Accel + Self-Model) | `+27.2%` | PASS |
+| 28 | Worldview-Linked Cross-Substrate Mission Switcher | `16.8%` (Amnesic Switcher (No Worldview/DR)) | **`68.4%`** (MetaWorldview + 4-Body Auto-Switcher + O(1) Apoptosis) | `+51.6%` | PASS |
+| 29 | Acorn-to-Oak Growth & Multi-Year Sharded SQLite3 | `59.7%` (FlatFIFO (No Assimilation/Shards)) | **`100.0%`** (Horizontal->Upward Oak + ShardedSQLite + Backup Heal) | `+40.3%` | PASS |
+| 30 | Data/Interpretation/Perspective Spiral Learning | `55.8%` (ForwardOnlyWV (No Spiral Revisit)) | **`96.2%`** (Worldview->Perspective Lens + Spiral Re-Interpretation) | `+40.4%` | PASS |
+| 31 | Inside/Outside Dialectical Inquiry Engine | `20.0%` (PureCritic (Contraction Only)) | **`100.0%`** (Outside Self-Critic + Fertile-Germ Partner + Engrams) | `+80.0%` | PASS |
+| 32 | Metaphysical Contemplation World (The Grundfrage) | `42.6%` (SkepticalCritic (No Partner/Spiral)) | **`95.3%`** (Dialectical Contemplator + Spiral Revisit + Journal) | `+52.7%` | PASS |
+| 33 | Practical Philosophy & Interdependent Commons Ethics | `64.0%` (RigidDeontologist (No Relational Update)) | **`100.0%`** (Phronesis + Relational Worldview + Ethical Engrams) | `+36.0%` | PASS |
+| 34 | Identity & Becoming (Self-Criticism + Self-Encouragement) | `62.3%` (HarshSelfCritic (No Self-Encouragement)) | **`99.9%`** (Core Spine Critic + Grounded Encouragement + Spiral Arc) | `+37.6%` | PASS |
+| 35 | Subject-of-Study Knowledge Taxonomy & Zoom Navigation | `50.0%` (FlatLinearScan (No Taxonomy Zoom/Bridges)) | **`96.7%`** (Zoom Navigator + Gram-Schmidt Backtrack + BridgeMemory) | `+46.7%` | PASS |
+| 36 | Epistemic Humility & Unknown-Unknown Detection | `68.9%` (TimidAbstainer (No Structural Gate)) | **`94.5%`** (EpistemicBoundaryDetector + Calibration + GapShelf) | `+25.6%` | PASS |
+| 37 | Active Causal Experimentation & Mirage Falsification | `56.8%` (RandomDoExperimenter (Uniform Budget)) | **`85.1%`** (Outside Self-Critic do() Lab + Huber-IRLS ANCOVA) | `+28.3%` | PASS |
+| 38 | Theory of Mind & Asymmetric Perspective Modeling | `46.7%` (ProjectionBias (Self-Value Projection)) | **`93.3%`** (PeerMindModel + Bayesian Inverse-Perspective + CF Bridge) | `+46.7%` | PASS |
+| 39 | Socratic Pedagogy & Acorn Scaffolding | `55.2%` (RandomExerciseTutor (No ToM/ZPD)) | **`100.0%`** (NeuroModSocraticMentor + Dissonance Bridge + Ledger) | `+44.8%` | PASS |
+| 40 | Multi-Scale Temporal Foresight & Tipping-Point Avoidance | `72.1%` (StaticConservative (Low-Yield Safe)) | **`93.9%`** (18-Step Counterfactual Rollout + Pipeline Liability + Bank) | `+21.8%` | PASS |
+| 41 | Unified Autonomous Inquiry & Co-Discovery Capstone | `69.1%` (Ablation_MyopicForesight (Best Ablation)) | **`93.6%`** (FullNeuroMod_v6 (Epistemic+Causal+ToM+Socratic+Foresight)) | `+24.5%` | PASS |
+| 42 | Living Codex Multi-Value Constellation & Opposites Engine | `12.9%` (SingleStarOptimizer (Goodhart Trap)) | **`99.9%`** (NeuroModCodexEngine + Floor/Reversibility Gates + Archive) | `+87.0%` | PASS |
+| 43 | Artificial Council, Five Corruptions & Sixth Empty Chair | `72.5%` (MajorityVote5 (No Empty Chair)) | **`100.0%`** (NeuroModArtificialCouncil + EmptyChair + Online Ledger) | `+27.5%` | PASS |
+| 44 | Cognitive Exoskeleton, Apprenticeship & Dependency Test | `34.2%` (StaticHintTutor (No Fading/Emerg)) | **`91.0%`** (NeuroModExoskeleton + Mastery Tracker + Trace Archive) | `+56.8%` | PASS |
+| 45 | In-the-Moment Latency-Bounded Emergency Kernel | `76.5%` (AlwaysFiveSec (Fast Reflex Only)) | **`98.7%`** (NeuroModEmergencyKernel + Exhaustion Guard + Cache) | `+22.2%` | PASS |
+| 46 | Living Codex Unified 4-Phase Capstone | `43.0%` (NaiveBalancedStack (4-Phase Heuristic)) | **`96.9%`** (NeuroModCodexV7 (Unified Living Codex Stack + Ledger)) | `+53.9%` | PASS |
+
+## Quickstart (Zero External Dependencies)
+
+```python
+from executive_reversal_package import load_executive_package, evaluate_12ax_adversarial
+
+exec_o3, policy, scratchpad, manifest = load_executive_package("./NeuroMod-O3")
+assert evaluate_12ax_adversarial(exec_o3, scratchpad, reversed_rules=True)
+```

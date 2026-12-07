@@ -65,3 +65,7 @@ When installing from the ZIP, unzip it and run `python -m pip install .` inside 
 ## Discovery in v6
 
 `from neuromod2.triage import Triage` loads the specialist class. Call `Triage.shipped().decide(observation)` with a feature vector. A missing measurement prompts a request for more information. A structural anomaly can trigger a flag, while a recognized pattern produces a label and confidence. The full edition contains 120 examples for each of five seeds. From its extracted directory run `python3 play.py --case 0` for a working example and `python3 discovery.py --replay 7` for the linked investigation, teaching and planning experiments.
+
+## The Living Codex in v7
+
+The `neuromod2.governance` module supplies a learned constellation of values, a PyTorch council with an optional empty-chair audit, a tutor that adjusts assistance, and a decision-time budget. The full edition includes a recorded meeting you can replay with `python3 play.py --seed 7 --council-turn 11`. With the native runtime installed, run `python3 codex_study.py --replay 7` to reproduce all five Living Codex experiments from the shipped weights.

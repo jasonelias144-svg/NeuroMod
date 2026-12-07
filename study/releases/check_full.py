@@ -176,6 +176,27 @@ def check(level, root):
                     last["id"] == samples[-1]["id"]
                     and last["decision"]["action"] == samples[-1]["decision"]["action"]
                 )
+            if level >= 7:
+                from neuromod2.governance import Council
+                from play import council_choice
+
+                model = models["council"].snapshot()
+                for key in ("five", "six", "six_no_floor"):
+                    audited = key != "five"
+                    guarded = key != "six_no_floor"
+                    native = Council(model, audited, enforce_floors=guarded)
+                    for item in models["council.decisions"]:
+                        assert (
+                            council_choice(model, item["features"], audited, guarded)
+                            == native.decide(item["features"])
+                            == item[key]
+                        )
+                assert (
+                    play("--seed", str(seed), "--council-turn", "179")["council"][
+                        "turn"
+                    ]
+                    == 179
+                )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -210,5 +231,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 7):
+        for edition in range(1, 8):
             check(edition, Path(tmp))
