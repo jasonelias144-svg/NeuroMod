@@ -65,17 +65,24 @@ impl Module<String, Vec<Reply>> for Level {
 
 /// Build the hierarchy once. Replace each occupant separately, then restore all defaults.
 pub fn run(cases: &[Case]) {
+    let mode = env::var("NEUROMOD_MODE").unwrap_or_else(|_| "small".to_owned());
+    let phases: &[usize] = match mode.as_str() {
+        "small" => &[0],
+        "large" => &[3],
+        "matrix" => &[0, 1, 2, 3, 4],
+        _ => panic!("unknown model configuration"),
+    };
     let mut tree = None;
     let mut seats = Vec::new();
     for (n, id) in ["specialist", "reviewer", "coordinator"].iter().enumerate() {
-        let seat = Role::new(id, ((n + 1) as u8).try_into().unwrap(), load(false));
+        let seat = Role::new(id, ((n + 1) as u8).try_into().unwrap(), load(mode == "large"));
         seats.push(seat.clone());
         tree = Some(Box::new(Level { seat, child: tree }));
     }
     let mut root = tree.unwrap();
     let mut saved = Vec::new();
-    for phase in 0..5 {
-        if (1..=3).contains(&phase) {
+    for &phase in phases {
+        if mode == "matrix" && (1..=3).contains(&phase) {
             saved.push(seats[phase - 1].replace(load(true)).ok().expect("role busy"));
         } else if phase == 4 {
             for (seat, default) in seats.iter().zip(saved.drain(..)) {
