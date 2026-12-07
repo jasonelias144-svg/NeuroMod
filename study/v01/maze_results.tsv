@@ -1,0 +1,6 @@
+seed	stateless_late	memory_late	memory_greedy_left	memory_greedy_right
+7	0.0	1.0	True	True
+19	0.175	0.975	True	True
+36	0.1	1.0	True	True
+42	0.15	0.975	True	True
+99	0.275	1.0	True	True

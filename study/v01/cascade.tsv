@@ -1,0 +1,5 @@
+case	input	target	depth	ms	tokens	python_status	python_value	rust_status	rust_value
+primary	4	5	4	1000	500	ok	5	ok	5
+fallback	4	8	4	1000	500	ok	8	ok	8
+neither	4	7	4	1000	500	ok	5	unverified	-
+no_depth	4	5	0	20	10	ok	5	exhausted	-
