@@ -23,6 +23,8 @@ from neuromod2.stewardship import (
 
 HERE = Path(__file__).resolve().parent
 archive = HERE / "NeuroMod-v8.0.0.zip"
+if (HERE / "NeuroMod-v9.0.0.zip").is_file():
+    archive = HERE / "NeuroMod-v9.0.0.zip"
 sys.path.insert(
     0,
     str(

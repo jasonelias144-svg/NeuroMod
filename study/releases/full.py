@@ -79,6 +79,18 @@ ROLES = (
         "strategy.missions",
         "strategy.memory",
     ),
+    (
+        "way.evidence",
+        "way.geometry",
+        "way.calibration",
+        "way.cases",
+        "way.ranks",
+        "way.threshold_memory",
+        "way.geometry_memory",
+        "way.revision_memory",
+        "way.mastery_memory",
+        "way.capstone",
+    ),
 )
 
 
@@ -147,6 +159,12 @@ Run `python3 play.py --handoff 0` to see the same simulated handoff with and wit
 
 With the native CPU dependencies installed, `python3 strategy_study.py --replay 7` replays all five v8 studies. The evidence and assumptions are in STUDY.md. The optional Colab kit can rebuild this full download.
 """
+    if level >= 9:
+        readme += """
+## The v9 Formless Way study
+
+Run `python3 play.py --camera-case 7` to replay a judgment from its story, camera readings, and earlier feedback. The portable player calculates the branch probabilities from the supplied weights. With the native dependencies installed, run `python3 way_study.py --replay 7` to replay all five studies. STUDY.md includes the paired comparison of one, two and selectively requested observations.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -184,6 +202,11 @@ With the native CPU dependencies installed, `python3 strategy_study.py --replay 
         contents["codex-study.md"] = contents["STUDY.md"]
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["strategy_study.py"] = (study / "bench.py").read_bytes()
+    if level >= 9:
+        study = ROOT / "study/neuromod2-v9"
+        contents["strategy-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["way_study.py"] = (study / "bench.py").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -228,6 +251,7 @@ With the native CPU dependencies installed, `python3 strategy_study.py --replay 
                 ("triage.json", "triage"),
                 ("council.json", "council"),
                 ("release.json", "release"),
+                ("camera.json", "way.evidence"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -285,6 +309,8 @@ With the native CPU dependencies installed, `python3 strategy_study.py --replay 
                 mem.put("codex", "lessons", selected[7, "codex.missions"]["salient"])
             if level >= 8:
                 mem.put("strategy", "phase_ledgers", selected[7, "strategy.memory"])
+            if level >= 9:
+                mem.put("way", "phase_digest", selected[7, "way.capstone"]["digest"])
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

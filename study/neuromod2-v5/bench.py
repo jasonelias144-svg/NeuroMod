@@ -37,6 +37,9 @@ if edition7.is_file():
 edition8 = HERE / "NeuroMod-v8.0.0.zip"
 if edition8.is_file():
     worlds = edition8 / edition8.stem
+edition9 = HERE / "NeuroMod-v9.0.0.zip"
+if edition9.is_file():
+    worlds = edition9 / edition9.stem
 sys.path.insert(0, str(worlds))
 import acorn_oak_growth_sim as acorn
 import dialectical_inquiry_sim as debate
