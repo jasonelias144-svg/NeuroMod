@@ -1,0 +1,631 @@
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import random
+import tempfile
+import time
+import unittest
+from dataclasses import asdict, dataclass
+from pathlib import Path
+from typing import Any, Dict, List, Tuple
+
+from continuous_pomdp_cartpole import (
+    ContinuousRBFNeurogenicBackend,
+    TemporalWorkingMemoryOrder2,
+    run_cartpole_pomdp,
+)
+from continuous_regime_shift import (
+    run_order3_continual_control,
+    run_single_colony_forgetting_baseline,
+)
+from executive_reversal_package import (
+    ReversalReport,
+    evaluate_12ax_adversarial,
+    export_executive_package,
+    load_executive_package,
+    run_12ax_rule_reversal,
+)
+from fractal_hardened import ThreadSafeScratchpad
+from gated_memory_challenge import GatedWorkingMemoryOrder2, run_distractor_benchmark
+from hard_challenges import (
+    AdaptiveMetaControllerOrder2,
+    KeyDoorMazeEnv,
+    TraceNeurogenicPolicyBackend,
+    run_key_door_episodes,
+)
+from hierarchical_12ax_challenge import (
+    BinaryActionNeurogenicPolicy,
+    ExecutiveContextOrder3,
+    FlatSingleSlotOrder2,
+    InnerWorkingMemoryOrder2,
+    run_12ax_benchmark,
+)
+from intrinsic_motivation_sandbox import (
+    run_naive_novelty_curiosity_baseline,
+    run_order3_intrinsic_executive,
+)
+from neuromod_version import BENCHMARK_SUITE_VERSION, RELEASE_TAG, __version__
+from open_ended_curriculum import (
+    run_direct_to_hard_baseline,
+    run_open_ended_architect_benchmark,
+)
+from order1_substrate import BackendProfile, BackendResult, CallableBackend, SwappableOrder1Module
+from pomdp_memory_challenge import WorkingMemoryOrder2Module, run_pomdp_experiment
+from world_model_imagination import (
+    run_habit_only_baseline,
+    run_world_model_imagination_executive,
+)
+
+
+# =============================================================================
+# 1. UNIFIED 10-RUNG NEUROMOD BENCHMARK LADDER (v1.0.0)
+# =============================================================================
+
+@dataclass(frozen=True)
+class BenchmarkRungResult:
+    rung: int
+    name: str
+    challenge_type: str
+    baseline_label: str
+    baseline_score: float
+    fractal_label: str
+    fractal_score: float
+    delta: float
+    passed: bool
+    details: Dict[str, Any]
+
+
+@dataclass(frozen=True)
+class BenchmarkLadderReport:
+    model_id: str
+    version: str
+    elapsed_sec: float
+    rungs: List[BenchmarkRungResult]
+    all_passed: bool
+
+
+def run_full_benchmark_ladder(
+    model_id: str = "NeuroMod-O3",
+    seed: int = 7,
+    include_extended: bool = True,
+) -> Tuple[BenchmarkLadderReport, ExecutiveContextOrder3, BinaryActionNeurogenicPolicy, ReversalReport]:
+    """
+    Executes the NeuroMod Benchmark Ladder (5 core discrete rungs, or all 10 rungs when
+    `include_extended=True`):
+      Rung  1: Sparse-Reward Delayed Credit + Non-Stationary Wall Shift (Key-Door Maze)
+      Rung  2: Blind POMDP Working Memory (8-step corridor)
+      Rung  3: Distractor-Poisoned POMDP (RL-Gated Working Memory)
+      Rung  4: Canonical 1-2-AX Hierarchical Working Memory (O3 + O2 + O1)
+      Rung  5: Non-Stationary 1-2-AX Rule Reversal (Prefrontal Set-Shifting & Fast Transfer)
+      Rung  6: Continuous-State POMDP Cart-Pole (Hidden Velocities + RBF Apoptosis)
+      Rung  7: Continuous Physics Shift A->B->A (Order-3 Motor Colony Reuse, 0% Forgetting)
+      Rung  8: Reward-Free Open-Ended Sandbox (Learning Progress, Noisy TV Immunity & Imagination)
+      Rung  9: Causal World-Model Dreaming + Tier-2 Escalation + Mid-Life Shift Belief Revision
+      Rung 10: Open-Ended Self-Designing Challenge Architect + Zero-Shot 9x9 Holdout Transfer
+    """
+    t0 = time.perf_counter()
+    rungs: List[BenchmarkRungResult] = []
+
+    # ---- Rung 1: Sparse-Reward Key-Door Maze + Non-Stationary Drift ----
+    sb1_base = ThreadSafeScratchpad()
+    env1_base = KeyDoorMazeEnv()
+    rng1 = random.Random(42)
+    rand_backend = CallableBackend(
+        BackendProfile("baseline", "random-o1", "deterministic", 1, 0.0),
+        lambda _req, _sb: BackendResult({"action_idx": rng1.randint(0, 3)}, 0.25, 1),
+    )
+    base_o1 = SwappableOrder1Module("random-o1", ["maze"], sb1_base, rand_backend)
+    rep1_base = run_key_door_episodes(base_o1, None, env1_base, sb1_base, episodes=120)
+
+    sb1 = ThreadSafeScratchpad()
+    env1 = KeyDoorMazeEnv()
+    p1 = TraceNeurogenicPolicyBackend(seed=42)
+    meta_o2 = AdaptiveMetaControllerOrder2("meta-o2", SwappableOrder1Module("o1", ["maze"], sb1, p1), sb1)
+    rep1_a = run_key_door_episodes(meta_o2, p1, env1, sb1, episodes=220)
+    env1.shift_world()
+    rep1_b = run_key_door_episodes(meta_o2, p1, env1, sb1, episodes=180, start_eps=0.35, end_eps=0.03)
+    rungs.append(
+        BenchmarkRungResult(
+            rung=1,
+            name="Sparse Key-Door Maze + World Shift",
+            challenge_type="Delayed Credit & Non-Stationarity",
+            baseline_label="Naive Random Order-1",
+            baseline_score=round(rep1_base.late_success_rate, 3),
+            fractal_label="Order-2 Adaptive Meta + CLS Replay",
+            fractal_score=round(min(rep1_a.late_success_rate, rep1_b.late_success_rate), 3),
+            delta=round(min(rep1_a.late_success_rate, rep1_b.late_success_rate) - rep1_base.late_success_rate, 3),
+            passed=(rep1_a.greedy_solved and rep1_b.greedy_solved and rep1_b.late_success_rate >= 0.85),
+            details={
+                "phase_a_late": round(rep1_a.late_success_rate, 3),
+                "phase_b_late": round(rep1_b.late_success_rate, 3),
+                "neurons_grown": rep1_b.neurons_grown,
+            },
+        )
+    )
+
+    # ---- Rung 2: Blind POMDP Working Memory ----
+    sb2_base = ThreadSafeScratchpad()
+    p2_base = TraceNeurogenicPolicyBackend(seed=42)
+    rep2_base = run_pomdp_experiment(
+        "Stateless Order-1", SwappableOrder1Module("o1", ["pomdp"], sb2_base, p2_base), p2_base, sb2_base, corridor_len=8, episodes=160
+    )
+
+    sb2 = ThreadSafeScratchpad()
+    p2 = TraceNeurogenicPolicyBackend(seed=42)
+    wm_o2 = WorkingMemoryOrder2Module("wm-o2", SwappableOrder1Module("o1", ["pomdp"], sb2, p2), sb2)
+    rep2 = run_pomdp_experiment("Order-2 Working Memory", wm_o2, p2, sb2, corridor_len=8, episodes=160)
+    rungs.append(
+        BenchmarkRungResult(
+            rung=2,
+            name="Blind POMDP T-Maze (L=8)",
+            challenge_type="Partial Observability",
+            baseline_label="Stateless Order-1",
+            baseline_score=round(rep2_base.late_accuracy, 3),
+            fractal_label="Order-2 Working Memory",
+            fractal_score=round(rep2.late_accuracy, 3),
+            delta=round(rep2.late_accuracy - rep2_base.late_accuracy, 3),
+            passed=(rep2.greedy_left_solved and rep2.greedy_right_solved and rep2.late_accuracy >= 0.90),
+            details={
+                "greedy_left": rep2.greedy_left_solved,
+                "greedy_right": rep2.greedy_right_solved,
+                "neurons_grown": rep2.neurons_grown,
+            },
+        )
+    )
+
+    # ---- Rung 3: Distractor-Poisoned POMDP T-Maze ----
+    sb3_base = ThreadSafeScratchpad()
+    p3_base = TraceNeurogenicPolicyBackend(seed=42, alpha=0.40, replay_sweeps=2)
+    naive_o2 = WorkingMemoryOrder2Module("naive-wm", SwappableOrder1Module("o1", ["pomdp"], sb3_base, p3_base), sb3_base)
+    rep3_base = run_distractor_benchmark("Naive Order-2 WM", naive_o2, p3_base, sb3_base, episodes=300)
+
+    sb3 = ThreadSafeScratchpad()
+    p3 = TraceNeurogenicPolicyBackend(seed=42, alpha=0.40, replay_sweeps=2, max_neurons=128)
+    gated_o2 = GatedWorkingMemoryOrder2("gated-wm", SwappableOrder1Module("o1", ["pomdp"], sb3, p3), sb3, seed=42)
+    rep3 = run_distractor_benchmark("RL-Gated Order-2 WM", gated_o2, p3, sb3, episodes=450)
+    rungs.append(
+        BenchmarkRungResult(
+            rung=3,
+            name="Distractor-Poisoned POMDP T-Maze",
+            challenge_type="Selective Attention & Causal Gating",
+            baseline_label="Naive Always-Latch Order-2",
+            baseline_score=round(rep3_base.late_accuracy, 3),
+            fractal_label="RL-Gated Order-2 (Causal Credit)",
+            fractal_score=round(rep3.late_accuracy, 3),
+            delta=round(rep3.late_accuracy - rep3_base.late_accuracy, 3),
+            passed=(rep3.adversarial_lr_solved and rep3.adversarial_rl_solved and rep3.late_accuracy >= 0.90),
+            details={"gate_policy": rep3.gate_policy},
+        )
+    )
+
+    # ---- Rung 4: Canonical 1-2-AX Hierarchical Working Memory ----
+    sb4_base = ThreadSafeScratchpad()
+    p4_base = BinaryActionNeurogenicPolicy(seed=42, alpha=0.40, replay_sweeps=0, max_neurons=128)
+    flat_o2 = FlatSingleSlotOrder2("flat-o2", SwappableOrder1Module("o1", ["12ax"], sb4_base, p4_base), sb4_base, seed=42)
+    rep4_base = run_12ax_benchmark("Flat Single-Slot O2", flat_o2, p4_base, sb4_base, episodes=500)
+
+    sb4 = ThreadSafeScratchpad()
+    p4 = BinaryActionNeurogenicPolicy(seed=seed, alpha=0.40, replay_sweeps=0, max_neurons=512)
+    o3_12ax = ExecutiveContextOrder3(
+        "exec-o3", InnerWorkingMemoryOrder2("inner-o2", SwappableOrder1Module("o1", ["12ax"], sb4, p4), sb4, seed=seed), sb4, seed=seed
+    )
+    rep4 = run_12ax_benchmark("Hierarchical O3+O2+O1", o3_12ax, p4, sb4, episodes=900, seed=seed)
+    rungs.append(
+        BenchmarkRungResult(
+            rung=4,
+            name="Canonical 1-2-AX Hierarchical WM",
+            challenge_type="Nested Multi-Timescale Executive Control",
+            baseline_label="Flat Single-Slot Order-2",
+            baseline_score=round(rep4_base.probe_accuracy, 3),
+            fractal_label="Order-3 Executive + Order-2 WM + Order-1",
+            fractal_score=round(rep4.probe_accuracy, 3),
+            delta=round(rep4.probe_accuracy - rep4_base.probe_accuracy, 3),
+            passed=(rep4.adversarial_suite_passed and rep4.probe_accuracy >= 0.90),
+            details={
+                "target_hit_rate": rep4.target_hit_rate,
+                "lure_rejection_rate": rep4.lure_rejection_rate,
+                "outer_gate": rep4.outer_gate,
+                "neurons_active": rep4.neurons_grown,
+                "neurons_pruned": rep4.neurons_pruned,
+            },
+        )
+    )
+
+    # ---- Rung 5: Non-Stationary 1-2-AX Rule Reversal (Set-Shifting) ----
+    rev_rep, exec_o3, rev_policy, _ = run_12ax_rule_reversal(phase_a_episodes=900, phase_b_episodes=220, seed=seed)
+    rungs.append(
+        BenchmarkRungResult(
+            rung=5,
+            name="Non-Stationary 1-2-AX Rule Reversal",
+            challenge_type="Prefrontal Set-Shifting & Transfer",
+            baseline_label="Pre-Shift Shock Accuracy",
+            baseline_score=round(rev_rep.reversal_shock_accuracy, 3),
+            fractal_label="Synaptic Consolidation + O1 Set-Shift",
+            fractal_score=round(rev_rep.phase_b_recovery_accuracy, 3),
+            delta=round(rev_rep.phase_b_recovery_accuracy - rev_rep.reversal_shock_accuracy, 3),
+            passed=(
+                rev_rep.phase_b_adv_passed
+                and rev_rep.gates_preserved_across_shift
+                and rev_rep.phase_b_recovery_accuracy >= 0.90
+            ),
+            details={
+                "phase_a_accuracy": rev_rep.phase_a_accuracy,
+                "set_shift_detected_ep": rev_rep.set_shift_detected_at_ep,
+                "gates_preserved": rev_rep.gates_preserved_across_shift,
+                "neurons_active": rev_rep.neurons_active,
+                "neurons_pruned": rev_rep.neurons_pruned,
+            },
+        )
+    )
+
+    if include_extended:
+        # ---- Rung 6: Continuous-State POMDP Cart-Pole (Hidden Velocities) ----
+        sb6_base = ThreadSafeScratchpad()
+        p6_base = ContinuousRBFNeurogenicBackend(
+            scales=(1.5, 0.10), sigma=0.55, spawn_threshold=0.58, alpha=0.25, lam=0.80, max_neurons=100, seed=19
+        )
+        rep6_base = run_cartpole_pomdp(
+            "Stateless RBF O1", SwappableOrder1Module("o1", ["cartpole"], sb6_base, p6_base), p6_base, sb6_base, episodes=240, seed=19
+        )
+
+        sb6 = ThreadSafeScratchpad()
+        p6 = ContinuousRBFNeurogenicBackend(
+            scales=(1.5, 1.5, 0.10, 1.0), sigma=0.55, spawn_threshold=0.58, alpha=0.25, lam=0.80, max_neurons=100, seed=19
+        )
+        o2_cp = TemporalWorkingMemoryOrder2("temporal-wm-o2", SwappableOrder1Module("o1", ["cartpole"], sb6, p6), sb6)
+        rep6 = run_cartpole_pomdp("Order-2 Temporal WM + RBF O1", o2_cp, p6, sb6, episodes=240, seed=19)
+        base6_norm = round(rep6_base.late_mean_steps / 200.0, 3)
+        frac6_norm = round(rep6.post_prune_greedy_steps / 200.0, 3)
+        rungs.append(
+            BenchmarkRungResult(
+                rung=6,
+                name="Continuous POMDP Cart-Pole (Velocities Hidden)",
+                challenge_type="Continuous Control & RBF Apoptosis",
+                baseline_label="Stateless RBF Order-1",
+                baseline_score=base6_norm,
+                fractal_label="Order-2 Temporal WM + RBF O1",
+                fractal_score=frac6_norm,
+                delta=round(frac6_norm - base6_norm, 3),
+                passed=(rep6.post_prune_greedy_steps >= 180 and rep6.neurons_pruned > 0),
+                details={
+                    "late_mean_steps": rep6.late_mean_steps,
+                    "post_prune_greedy_steps": rep6.post_prune_greedy_steps,
+                    "neurons_active": rep6.neurons_grown - rep6.neurons_pruned,
+                    "neurons_pruned": rep6.neurons_pruned,
+                },
+            )
+        )
+
+        # ---- Rung 7: Continuous Physics Shift (A -> Inverted B -> Return to A) ----
+        rep7_base = run_single_colony_forgetting_baseline(episodes_per_phase=240, seed=19)
+        rep7 = run_order3_continual_control(episodes_per_phase=240, seed=19)
+        base7_norm = round(rep7_base.regime_a_retention_after_b / 200.0, 3)
+        frac7_norm = round(rep7.regime_a_retention_after_b / 200.0, 3)
+        rungs.append(
+            BenchmarkRungResult(
+                rung=7,
+                name="Continuous Regime Shift (Actuator Inversion A->B->A)",
+                challenge_type="Continual Control & Zero Forgetting",
+                baseline_label="Single Colony O2+O1 Retention",
+                baseline_score=base7_norm,
+                fractal_label="Order-3 Motor Colony Pool (Reuse)",
+                fractal_score=frac7_norm,
+                delta=round(frac7_norm - base7_norm, 3),
+                passed=(
+                    rep7.regime_a_retention_after_b == rep7.regime_a_mastery
+                    and rep7.regime_b_recovery >= 150
+                    and rep7.colonies_total == 2
+                    and rep7.reuse_events == 1
+                ),
+                details={
+                    "regime_a_mastery": rep7.regime_a_mastery,
+                    "regime_b_recovery": rep7.regime_b_recovery,
+                    "regime_a_retention": rep7.regime_a_retention_after_b,
+                    "colonies_total": rep7.colonies_total,
+                    "reuse_events": rep7.reuse_events,
+                    "neurons_pruned": rep7.total_neurons_pruned,
+                },
+            )
+        )
+
+        # ---- Rung 8: Reward-Free Open-Ended Sandbox (Noisy TV Immunity & Imagination) ----
+        rep8_base = run_naive_novelty_curiosity_baseline(free_play_episodes=200, seed=19)
+        rep8 = run_order3_intrinsic_executive(free_play_episodes=200, seed=19)
+        rungs.append(
+            BenchmarkRungResult(
+                rung=8,
+                name="Reward-Free Open-Ended Sandbox (Noisy TV Trap)",
+                challenge_type="Intrinsic Motivation & Learning Progress",
+                baseline_label="Naive Novelty Curiosity",
+                baseline_score=rep8_base.downstream_craft_transfer_rate,
+                fractal_label="Order-3 Intrinsic Executive + HER",
+                fractal_score=rep8.downstream_craft_transfer_rate,
+                delta=round(rep8.downstream_craft_transfer_rate - rep8_base.downstream_craft_transfer_rate, 3),
+                passed=(
+                    rep8.milestones_discovered == 3
+                    and rep8.noisy_tv_interactions < 60
+                    and rep8.downstream_craft_transfer_rate >= 0.85
+                ),
+                details={
+                    "milestones": rep8.milestones_discovered,
+                    "noisy_tv_baseline": rep8_base.noisy_tv_interactions,
+                    "noisy_tv_neuromod": rep8.noisy_tv_interactions,
+                    "imagined_goals": rep8.imagined_goals,
+                    "neurons_pruned": rep8.neurons_pruned,
+                },
+            )
+        )
+
+        # ---- Rung 9: Internal Causal World Model + Dreaming + Mid-Life Shift ----
+        rep9_base = run_habit_only_baseline(episodes_per_phase=80, seed=19)
+        rep9 = run_world_model_imagination_executive(episodes_per_phase=80, seed=19)
+        rungs.append(
+            BenchmarkRungResult(
+                rung=9,
+                name="Causal World-Model Dreaming + Mid-Life Shift",
+                challenge_type="Mental Simulation & Belief Revision",
+                baseline_label="Habit-Only (No World Model)",
+                baseline_score=rep9_base.phase2_tier2_recovery_transfer,
+                fractal_label="Order-3 World-Model Dreamer",
+                fractal_score=rep9.phase2_tier2_recovery_transfer,
+                delta=round(rep9.phase2_tier2_recovery_transfer - rep9_base.phase2_tier2_recovery_transfer, 3),
+                passed=(
+                    rep9.phase1_tier2_transfer == 1.0
+                    and rep9.phase2_tier2_recovery_transfer == 1.0
+                    and rep9.phase2_surprise_detected > 0
+                ),
+                details={
+                    "phase1_tier2_transfer": rep9.phase1_tier2_transfer,
+                    "phase2_surprises": rep9.phase2_surprise_detected,
+                    "mental_rollouts": rep9.mental_rollouts,
+                    "tier2_escalations": rep9.tier2_escalations,
+                    "rules_pruned": rep9.rules_pruned,
+                },
+            )
+        )
+
+        # ---- Rung 10: Open-Ended Self-Designing Challenge Architect ----
+        rep10_base = run_direct_to_hard_baseline(holdout_episodes=18, seed=19)
+        rep10, _ = run_open_ended_architect_benchmark(num_generations=6, holdout_episodes=18, seed=19)
+        rungs.append(
+            BenchmarkRungResult(
+                rung=10,
+                name="Open-Ended Self-Designing Challenge Architect",
+                challenge_type="Co-Evolutionary Curriculum & Zero-Shot Transfer",
+                baseline_label="Direct-to-Hard (18 eps)",
+                baseline_score=rep10_base.holdout_solve_rate,
+                fractal_label="Order-3 Architect (0 eps Zero-Shot)",
+                fractal_score=rep10.holdout_solve_rate,
+                delta=round(rep10.holdout_solve_rate - rep10_base.holdout_solve_rate, 3),
+                passed=(
+                    rep10.generations_mastered >= 5
+                    and rep10.holdout_solve_rate >= 0.80
+                    and rep10.local_neurons_pruned > 0
+                ),
+                details={
+                    "generations_mastered": f"{rep10.generations_mastered}/{rep10.generations_designed}",
+                    "complexity_climb": f"{rep10.complexity_start}->{rep10.complexity_end}",
+                    "relational_neurons": rep10.relational_neurons,
+                    "local_neurons_pruned": rep10.local_neurons_pruned,
+                },
+            )
+        )
+
+    elapsed = round(time.perf_counter() - t0, 2)
+    ladder = BenchmarkLadderReport(
+        model_id=model_id,
+        version=__version__,
+        elapsed_sec=elapsed,
+        rungs=rungs,
+        all_passed=all(r.passed for r in rungs),
+    )
+    return ladder, exec_o3, rev_policy, rev_rep
+
+
+# =============================================================================
+# 2. HUGGING FACE OPEN-SOURCE RELEASE GENERATOR & CHECKSUM VERIFIER (v1.0.0)
+# =============================================================================
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def format_markdown_scorecard(ladder: BenchmarkLadderReport) -> str:
+    lines = [
+        "| Rung | Benchmark | Lower-Order Baseline | NeuroMod Fractal Stack | Gain | Status |",
+        "| :---: | :--- | :---: | :---: | :---: | :---: |",
+    ]
+    for r in ladder.rungs:
+        status = "PASS" if r.passed else "FAIL"
+        lines.append(
+            f"| {r.rung} | {r.name} | `{r.baseline_score:.1%}` ({r.baseline_label}) | "
+            f"**`{r.fractal_score:.1%}`** ({r.fractal_label}) | `+{r.delta:.1%}` | {status} |"
+        )
+    return "\n".join(lines)
+
+
+def export_neuromod_release(
+    output_dir: str | Path,
+    ladder: BenchmarkLadderReport,
+    exec_o3: ExecutiveContextOrder3,
+    policy: BinaryActionNeurogenicPolicy,
+    rev_rep: ReversalReport,
+) -> Path:
+    """
+    Exports a complete, versioned Hugging Face model repository directory
+    containing weights, blueprint, reproducible `benchmarks.json`, full YAML Model Card
+    (`README.md`), and SHA-256 verified `fractal_model.json`.
+    """
+    out = export_executive_package(output_dir, ladder.model_id, exec_o3, policy, rev_rep)
+
+    bench_path = out / "benchmarks.json"
+    bench_payload = {
+        "model_id": ladder.model_id,
+        "version": ladder.version,
+        "suite_version": BENCHMARK_SUITE_VERSION,
+        "elapsed_sec": ladder.elapsed_sec,
+        "all_passed": ladder.all_passed,
+        "rungs": [asdict(r) for r in ladder.rungs],
+    }
+    bench_path.write_text(json.dumps(bench_payload, indent=2, sort_keys=True), encoding="utf-8")
+
+    yaml_metrics = "\n".join(
+        f"          - type: accuracy\n            name: \"Rung {r.rung} - {r.name}\"\n            value: {r.fractal_score}"
+        for r in ladder.rungs
+    )
+    scorecard_md = format_markdown_scorecard(ladder)
+    n_rungs = len(ladder.rungs)
+    readme = f"""---
+license: apache-2.0
+library_name: neuromod
+tags:
+  - neuromod
+  - fractal-ai
+  - neurogenic
+  - working-memory
+  - continual-learning
+  - intrinsic-motivation
+  - open-ended-learning
+  - zero-dependency
+model-index:
+  - name: {ladder.model_id} ({RELEASE_TAG})
+    results:
+      - task:
+          type: reinforcement-learning
+          name: NeuroMod {n_rungs}-Rung Cognitive, Control & Open-Ended Benchmark Ladder
+        dataset:
+          type: synthetic-benchmark-suite
+          name: {BENCHMARK_SUITE_VERSION}
+        metrics:
+{yaml_metrics}
+---
+
+# {ladder.model_id} (`{RELEASE_TAG}`)
+
+**{ladder.model_id}** is the official frozen `{RELEASE_TAG}` release of **NeuroMod** (Neuro-Modular / Neuromodulatory), a zero-dependency, multi-order Fractal AI architecture built on the UMMI v2 protocol. It combines neurogenic growth and apoptosis pruning, RL-gated working memory, Order-3 executive control with synaptic consolidation, continual motor-colony reuse, intrinsic motivation with Noisy TV immunity, causal world-model dreaming, and open-ended self-designing curricula.
+
+## {n_rungs}-Rung Benchmark Scorecard (`{BENCHMARK_SUITE_VERSION}`)
+
+{scorecard_md}
+
+## Quickstart (Zero External Dependencies)
+
+```python
+from executive_reversal_package import load_executive_package, evaluate_12ax_adversarial
+
+exec_o3, policy, scratchpad, manifest = load_executive_package("./{ladder.model_id}")
+assert evaluate_12ax_adversarial(exec_o3, scratchpad, reversed_rules=True)
+```
+"""
+    card_path = out / "README.md"
+    card_path.write_text(readme, encoding="utf-8")
+
+    manifest_path = out / "fractal_model.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest["version"] = ladder.version
+    manifest["suite_version"] = BENCHMARK_SUITE_VERSION
+    manifest["checksums"] = {
+        "blueprint.json": _sha256_file(out / "blueprint.json"),
+        "executive_weights.json": _sha256_file(out / "executive_weights.json"),
+        "benchmarks.json": _sha256_file(bench_path),
+        "README.md": _sha256_file(card_path),
+    }
+    manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True), encoding="utf-8")
+    return out
+
+
+def verify_neuromod_release(release_dir: str | Path) -> Dict[str, Any]:
+    """
+    End-to-end verification of a published NeuroMod release directory:
+      1. Verifies SHA-256 checksums for every file (including benchmarks.json & README.md).
+      2. Hydrates the 3-order executive model from disk.
+      3. Runs zero-shot adversarial 1-2-AX verification.
+    """
+    exec_o3, policy, sb, manifest = load_executive_package(release_dir)
+    benchmarks = json.loads((Path(release_dir) / "benchmarks.json").read_text(encoding="utf-8"))
+    zs_ok = evaluate_12ax_adversarial(exec_o3, sb, reversed_rules=True)
+    if not zs_ok:
+        raise ValueError("Zero-shot adversarial 1-2-AX verification failed on reloaded release.")
+    return {
+        "model_id": manifest["model_id"],
+        "version": manifest.get("version", __version__),
+        "order": manifest["order"],
+        "files_verified": len(manifest["checksums"]),
+        "neurons_loaded": len(policy.neurons),
+        "rungs_total": len(benchmarks["rungs"]),
+        "rungs_passed": sum(1 for r in benchmarks["rungs"] if r["passed"]),
+        "zero_shot_verified": zs_ok,
+    }
+
+
+# =============================================================================
+# 3. UNIT TESTS
+# =============================================================================
+
+class TestUnifiedBenchmarkSuite(unittest.TestCase):
+    def test_full_5_rung_ladder_shows_monotonic_order_emergence(self) -> None:
+        ladder, _, _, _ = run_full_benchmark_ladder(model_id="NeuroMod-O3", seed=7, include_extended=False)
+        self.assertTrue(ladder.all_passed)
+        self.assertEqual(ladder.version, __version__)
+        self.assertEqual(len(ladder.rungs), 5)
+        for rung in ladder.rungs:
+            self.assertGreater(rung.fractal_score, rung.baseline_score)
+            self.assertTrue(rung.passed)
+
+    def test_export_and_verify_neuromod_hf_release(self) -> None:
+        ladder, exec_o3, policy, rev_rep = run_full_benchmark_ladder(
+            model_id="NeuroMod-O3", seed=7, include_extended=False
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            rel_dir = export_neuromod_release(
+                os.path.join(tmpdir, "NeuroMod-O3"), ladder, exec_o3, policy, rev_rep
+            )
+            readme = (rel_dir / "README.md").read_text(encoding="utf-8")
+            self.assertIn("NeuroMod-O3", readme)
+            self.assertIn(BENCHMARK_SUITE_VERSION, readme)
+            self.assertIn("Rung 5 - Non-Stationary 1-2-AX Rule Reversal", readme)
+
+            summary = verify_neuromod_release(rel_dir)
+            self.assertEqual(summary["model_id"], "NeuroMod-O3")
+            self.assertEqual(summary["version"], __version__)
+            self.assertEqual(summary["files_verified"], 4)
+            self.assertEqual(summary["rungs_passed"], 5)
+            self.assertTrue(summary["zero_shot_verified"])
+
+    def test_tampered_benchmark_report_fails_release_verification(self) -> None:
+        ladder, exec_o3, policy, rev_rep = run_full_benchmark_ladder(
+            model_id="NeuroMod-O3", seed=7, include_extended=False
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            rel_dir = export_neuromod_release(tmpdir, ladder, exec_o3, policy, rev_rep)
+            bench_file = rel_dir / "benchmarks.json"
+            bench_file.write_text(bench_file.read_text(encoding="utf-8") + " ", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                verify_neuromod_release(rel_dir)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="NeuroMod 10-Rung Benchmark Suite & HF Release Generator")
+    parser.add_argument("--model-id", default="NeuroMod-O3", help="Model identifier for the Hugging Face release")
+    parser.add_argument("--rungs", type=int, choices=(5, 10), default=10, help="Run 5 core rungs or all 10 rungs")
+    parser.add_argument("--export-dir", default="", help="Optional directory to write the HF-ready release package")
+    args = parser.parse_args()
+
+    ladder, exec_o3, policy, rev_rep = run_full_benchmark_ladder(
+        model_id=args.model_id, seed=7, include_extended=(args.rungs == 10)
+    )
+    print(f"=== {ladder.model_id} ({RELEASE_TAG}) — {len(ladder.rungs)}-Rung Benchmark Ladder ({ladder.elapsed_sec:.2f}s) ===")
+    print(format_markdown_scorecard(ladder))
+
+    if args.export_dir:
+        out = export_neuromod_release(args.export_dir, ladder, exec_o3, policy, rev_rep)
+        summary = verify_neuromod_release(out)
+        print(f"\nExported & verified HF release at: {out}")
+        print(json.dumps(summary, indent=2))
