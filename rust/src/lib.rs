@@ -121,3 +121,4 @@ impl<I, O, V: Fn(&I, &O) -> bool> Module<I, O> for Cascade<I, O, V> {
 
 pub mod v2;
 pub mod v3;
+pub mod v4;
