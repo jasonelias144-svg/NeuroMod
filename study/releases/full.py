@@ -162,6 +162,16 @@ ROLES = (
         "errand.walks",
         "errand.results",
     ),
+    (
+        "presence.entry",
+        "presence.calibration",
+        "presence.bench",
+        "greeting.coarse",
+        "greeting.return",
+        "greeting.trials",
+        "greeting.probes",
+        "greeting.results",
+    ),
 )
 
 
@@ -289,6 +299,12 @@ Read STUDY.md for the two simulation rounds. Run `python3 duet_replay.py --seed 
 ## V18 Wayfarer errands
 
 Run `python3 walk_replay.py` to choose a path from the SQLite weights, or add `--entry` to use the same head at the end of the Gemini course. STUDY.md describes both rounds. The source archive and recorded walk receipts support a local replay with PyTorch and NumPy.
+"""
+    if level >= 19:
+        readme += """
+## V19 · A greeting within earshot
+
+Run `python3 greeting_replay.py` for an offline decision, or choose the entry or coarse checkpoint with `--stage`. STUDY.md describes the two rounds and the remaining error at the acoustic boundary.
 """
     contents = {
         "README.md": readme.encode(),
@@ -435,6 +451,25 @@ Run `python3 walk_replay.py` to choose a path from the SQLite weights, or add `-
             "v17-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 19:
+        study = ROOT / "study/neuromod2-v19"
+        contents["errand-study.md"] = contents["STUDY.md"]
+        contents["errand-world-audit.json"] = contents["world-audit.json"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["hierarchy_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "greeting_replay.py",
+            "greeting_study.py",
+            "mirror.mjs",
+            "check_mirrors.py",
+            "mirror-receipts.jsonl",
+            "greeting-results.jsonl",
+            "world-audit.json",
+            "sqlite_audit.py",
+            "compare_scratchpads.py",
+            "v18-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -461,6 +496,14 @@ Run `python3 walk_replay.py` to choose a path from the SQLite weights, or add `-
                     for role in roles
                 }
                 provenance = {
+                    "presence.entry": "expiry_threshold_from_gemini_home_presence",
+                    "presence.calibration": "original_eligible_home_presence_examples",
+                    "presence.bench": "native_multiverse_rule_scores",
+                    "greeting.coarse": "same_head_after_practice",
+                    "greeting.return": "same_head_after_active_sound_checks",
+                    "greeting.trials": "actual_actions_and_world_observations",
+                    "greeting.probes": "adaptive_positions_and_chime_observations",
+                    "greeting.results": "matched_held_out_three_stage_scores",
                     "plaza.entry": "route_cost_fitted_to_gemini_crossings",
                     "plaza.calibration": "reachable_routes_from_gemini_generator",
                     "plaza.bench": "finite_rule_reconstruction_scores",
@@ -542,6 +585,7 @@ Run `python3 walk_replay.py` to choose a path from the SQLite weights, or add `-
                 ("amplifier.json", "systems.amplifier"),
                 ("duet.json", "commons.reader"),
                 ("errand.json", "errand.return"),
+                ("greeting.json", "greeting.return"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)

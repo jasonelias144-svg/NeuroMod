@@ -13,7 +13,8 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(
     0,
     str(
-        HERE / "NeuroMod-v18.0.0.zip"
+        HERE
+        / f"NeuroMod-v{json.loads((HERE / 'manifest.json').read_bytes())['version']}.zip"
         if (HERE / "manifest.json").exists()
         else HERE.parents[1] / "reference/python/v18.0.0"
     ),
