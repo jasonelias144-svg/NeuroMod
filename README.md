@@ -76,3 +76,7 @@ A resident carries an expiry rule learned from Gemini's HomeRoom into Wayfarer C
 ## NeuroMod2 v20.0.0
 
 A clock reader trained on Gemini’s TriNet delay examples learns separate bicycle and walking times in Wayfarer Commons. Four matched conditions test which timing lessons survive clearing temporary memory. [Study and scope](study/neuromod2-v20/README.md) · [Full offline model](packages/NeuroMod2-v20.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v20.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v20.0.0-colab.zip)
+
+## NeuroMod2 v21.0.0
+
+A resident uses a metric learned from Gemini’s chemistry exercises to read rotated Wayfarer maps, calibrate its movement and arrive on time along unfamiliar paths. [Study and results](study/neuromod2-v21/README.md) · [Full offline model](packages/NeuroMod2-v21.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v21.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v21.0.0-colab.zip)

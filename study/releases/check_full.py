@@ -480,6 +480,17 @@ def check(level, root):
                             )
                             == q["wait"]
                         )
+            if level >= 21:
+                for trial in models["survey.trials"]:
+                    if trial["phase"] == "return":
+                        role = {
+                            "entry": "metric.entry",
+                            "paced": "survey.paced",
+                            "mapped": "survey.mapped",
+                        }[trial["stage"]]
+                        q = trial["request"]
+                        travel = models[role].duration(trial["segments"], q["form"])
+                        assert max(0, q["beat"] - q["now"] - travel) == q["wait"]
         if level >= 16:
             from architecture import compare
 
@@ -532,5 +543,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 21):
+        for edition in range(1, 22):
             check(edition, Path(tmp))

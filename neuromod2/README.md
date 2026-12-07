@@ -1,6 +1,8 @@
-# NeuroMod2 v20.0.0
+# NeuroMod2 v21.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v20/study/neuromod2-v20/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v21/study/neuromod2-v21/README.md)
+
+Version 21 uses a learned quadratic metric, calibrated paces and a shared bend coefficient to time journeys on new paths. Try `python3 survey_replay.py` offline.
 
 Version 20 adds a signed clock and two context-specific memory banks for timing arrivals. Try `python3 rendezvous_replay.py` in the full edition.
 

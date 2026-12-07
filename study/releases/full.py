@@ -182,6 +182,16 @@ ROLES = (
         "rendezvous.trials",
         "rendezvous.scores",
     ),
+    (
+        "metric.entry",
+        "metric.samples",
+        "metric.holdout",
+        "metric.bench",
+        "survey.paced",
+        "survey.mapped",
+        "survey.trials",
+        "survey.scores",
+    ),
 )
 
 
@@ -321,6 +331,12 @@ Run `python3 greeting_replay.py` for an offline decision, or choose the entry or
 ## V20 · Keeping an appointment
 
 Run `python3 rendezvous_replay.py` to restore a departure from the SQLite weights offline. Compare four memory conditions using `--stage`. STUDY.md describes what survived a cold return.
+"""
+    if level >= 21:
+        readme += """
+## V21 · Reading a rotated map
+
+Run `python3 survey_replay.py` to replay a trip from SQLite. Compare entry, pace calibration, and the fitted bend correction with `--stage`. STUDY.md describes the chemistry and Commons rounds.
 """
     contents = {
         "README.md": readme.encode(),
@@ -505,6 +521,25 @@ Run `python3 rendezvous_replay.py` to restore a departure from the SQLite weight
             "v19-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 21:
+        study = ROOT / "study/neuromod2-v21"
+        contents["rendezvous-study.md"] = contents["STUDY.md"]
+        contents["rendezvous-world-audit.json"] = contents["world-audit.json"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["quantum_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "survey_replay.py",
+            "survey_study.py",
+            "survey.mjs",
+            "check_survey.py",
+            "survey-receipts.jsonl",
+            "survey-results.jsonl",
+            "world-audit.json",
+            "sqlite_audit.py",
+            "compare_scratchpads.py",
+            "v20-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -531,6 +566,14 @@ Run `python3 rendezvous_replay.py` to restore a departure from the SQLite weight
                     for role in roles
                 }
                 provenance = {
+                    "metric.entry": "quadratic_metric_from_verified_rotated_gemini_vectors",
+                    "metric.samples": "original_rotated_training_vectors",
+                    "metric.holdout": "disjoint_seed_rotated_evaluation_vectors",
+                    "metric.bench": "native_compilation_rule_scores",
+                    "survey.paced": "same_metric_after_three_straight_trials",
+                    "survey.mapped": "shared_bend_fit_on_one_walker_trial",
+                    "survey.trials": "actual_wayfarer_actions_and_map_observations",
+                    "survey.scores": "three_executed_conditions_and_metric_retention",
                     "timing.entry": "signed_clock_fitted_on_verified_delay_examples",
                     "timing.samples": "original_delay_calibration_examples",
                     "timing.bench": "native_finite_rule_course_scores",
@@ -630,6 +673,7 @@ Run `python3 rendezvous_replay.py` to restore a departure from the SQLite weight
                 ("errand.json", "errand.return"),
                 ("greeting.json", "greeting.return"),
                 ("rendezvous.json", "rendezvous.consolidated"),
+                ("survey.json", "survey.mapped"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
