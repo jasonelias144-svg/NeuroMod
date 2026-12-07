@@ -398,6 +398,35 @@ def check(level, root):
                     check=True,
                     stdout=subprocess.DEVNULL,
                 )
+            if level >= 16:
+                head = models["systems.amplifier"]
+                assert len(models["systems.trials"]) == 128
+                for trial in models["systems.trials"]:
+                    assert (
+                        round(head(trial["x"]).item(), 10)
+                        == trial["clipped"]["prediction"]
+                    )
+                portable = json.loads(
+                    subprocess.check_output(
+                        [
+                            sys.executable,
+                            "-I",
+                            "-S",
+                            str(d / "amplifier_replay.py"),
+                            "--seed",
+                            str(seed),
+                            "--x",
+                            "0.37",
+                        ]
+                    )
+                )
+                assert abs(portable["output"] - head(0.37).item()) < 1e-12
+        if level >= 16:
+            from architecture import compare
+
+            assert compare(
+                archives / f"NeuroMod2-v{level - 1}.0.0-full.zip", sql
+            ) == json.loads((d / "architecture-comparison.json").read_bytes())
         if level >= 14:
             subprocess.run(
                 [
@@ -444,5 +473,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 16):
+        for edition in range(1, 17):
             check(edition, Path(tmp))
