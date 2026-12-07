@@ -197,6 +197,29 @@ def check(level, root):
                     ]
                     == 179
                 )
+            if level >= 8:
+                import math
+                from play import release_readout
+
+                head = models["release"]
+                for probe in models["release.probes"]:
+                    answer = release_readout(head.snapshot(), probe["values"])
+                    assert math.isclose(
+                        answer["estimated_probability"],
+                        probe["probability"],
+                        abs_tol=1e-12,
+                    )
+                    assert (
+                        answer["ready"] == head.ready(probe["values"]) == probe["ready"]
+                    )
+                paired = play("--seed", str(seed), "--handoff", "11")["handoff"]
+                assert (
+                    paired["equipped"]["completed"]
+                    and not paired["withdraw_means"]["completed"]
+                )
+                assert all(
+                    len(ledger) == 16 for ledger in models["strategy.memory"].values()
+                )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -231,5 +254,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 8):
+        for edition in range(1, 9):
             check(edition, Path(tmp))

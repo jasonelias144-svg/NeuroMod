@@ -27,6 +27,14 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "release":
+        from neuromod2.stewardship import ReleaseHead
+
+        return ReleaseHead(data).eval()
+    if role == "peace.table":
+        from neuromod2.stewardship import PeacePolicy
+
+        return PeacePolicy(data)
     if role == "council":
         from neuromod2.governance import Council
 

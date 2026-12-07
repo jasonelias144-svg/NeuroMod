@@ -28,6 +28,9 @@ if edition6.is_file() and not bundled_worlds.is_file():
 edition7 = HERE / "NeuroMod-v7.0.0.zip"
 if edition7.is_file():
     worlds = edition7 / edition7.stem
+edition8 = HERE / "NeuroMod-v8.0.0.zip"
+if edition8.is_file():
+    worlds = edition8 / edition8.stem
 sys.path.insert(0, str(worlds))
 import physics_locomotion_sim as physics
 import sphere_avatar_world as sphere
