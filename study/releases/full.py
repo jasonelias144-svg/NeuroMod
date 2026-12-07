@@ -101,6 +101,14 @@ ROLES = (
         "mind.ledgers",
         "mind.combined",
     ),
+    (
+        "opposites.bridge",
+        "opposites.calibration",
+        "opposites.routes",
+        "opposites.census",
+        "opposites.ledgers",
+        "opposites.combined",
+    ),
 )
 
 
@@ -181,6 +189,12 @@ Run `python3 play.py --camera-case 7` to replay a judgment from its story, camer
 
 Run `python3 play.py --seed 19 --alert-case 195` to see how verifying a synthetic urgent notice changed its disposition. The local player computes the decision from the stored coefficients. Use `python3 mind_study.py --replay 7` with the native dependencies for all five studies, including the paired cross-room memory experiment. See STUDY.md for details.
 """
+    if level >= 11:
+        readme += """
+## The v11 Theory of Opposites study
+
+Run `python3 play.py --bridge-case 0` and `python3 play.py --bridge-case 1` to compare two worlds with identical public room connections. The player reads the stored model weights and shows which door each route uses. With native dependencies, `python3 opposites_study.py --replay 7` replays five studies. See STUDY.md for the matched simulations and the exhaustive finite counts.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -228,6 +242,11 @@ Run `python3 play.py --seed 19 --alert-case 195` to see how verifying a syntheti
         contents["way-study.md"] = contents["STUDY.md"]
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["mind_study.py"] = (study / "bench.py").read_bytes()
+    if level >= 11:
+        study = ROOT / "study/neuromod2-v11"
+        contents["mind-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["opposites_study.py"] = (study / "bench.py").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -274,6 +293,7 @@ Run `python3 play.py --seed 19 --alert-case 195` to see how verifying a syntheti
                 ("release.json", "release"),
                 ("camera.json", "way.evidence"),
                 ("alert.json", "mind.alert"),
+                ("bridge.json", "opposites.bridge"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -335,6 +355,8 @@ Run `python3 play.py --seed 19 --alert-case 195` to see how verifying a syntheti
                 mem.put("way", "phase_digest", selected[7, "way.capstone"]["digest"])
             if level >= 10:
                 mem.put("mind", "phase_ledgers", selected[7, "mind.ledgers"])
+            if level >= 11:
+                mem.put("opposites", "phase_ledgers", selected[7, "opposites.ledgers"])
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

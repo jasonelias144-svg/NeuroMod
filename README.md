@@ -36,3 +36,7 @@ The [v8 stewardship study](study/neuromod2-v8/README.md) asks what a successor n
 The [v9 Formless Way study](study/neuromod2-v9/README.md) measures when to pause, change forms, take another observation, or revisit foundations. The comparison on 720 identical cases records both accuracy and the price of another look. [Original ZIP](packages/NeuroMod-v9.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v9.0.0-colab.zip)
 
 The [v10 Sovereign Mind study](study/neuromod2-v10/README.md) tests the cost of checking an urgent notice and follows a resident into rooms where familiar signals can change meaning. [Original ZIP](packages/NeuroMod-v10.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v10.0.0-colab.zip)
+
+## NeuroMod2 v11.0.0
+
+The [Theory of Opposites study](study/neuromod2-v11/README.md) compares four finite solvers and tests whether a resident can traverse two doors that meet on a public map. [Full offline model](packages/NeuroMod2-v11.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v11.0.0-colab.zip) · [Gemini’s original ZIP](packages/NeuroMod-v11.0.0.zip) · [Frozen original files](reference/python/v11.0.0)

@@ -1,6 +1,6 @@
-# NeuroMod2 v10.0.0
+# NeuroMod2 v11.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v5/study/neuromod2-v5/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v11/study/neuromod2-v11/README.md)
 
 Version 5 ships sharded SQLite memory, the trained perspective models, and agents for five inquiry worlds. Run `python3 play.py --record 12` from the full ZIP to see how four successive models interpret one observation. With the native runtime installed, use `python3 inquiry.py --replay 7` for the seven-world study.
 
@@ -81,3 +81,7 @@ Run `python3 play.py --seed 7 --camera-case 7` inside the full download. The sta
 ## The Sovereign Mind in v10
 
 Unzip the full release and run `python3 play.py --seed 19 --alert-case 195` to recompute how a resident judged a legitimate urgent notice. Use `python3 play.py --seed 7 --room-pair 0` to compare recorded visits under stable and reshuffled conventions. The portable player reads the shipped SQLite database with standard Python. With the native dependencies installed, `python3 mind_study.py --replay 7` reruns all five studies locally.
+
+## The Theory of Opposites in v11
+
+Compare `python3 play.py --bridge-case 0` with `python3 play.py --bridge-case 1` in the extracted full edition. Both room maps show A → B → C. Check the arrival and departure ports to see who can finish. The package contains five fitted PyTorch decision tables and 1,280 recorded trials, along with the finite predicate, transformation, joint constraint and trajectory solvers. With native dependencies installed, `python3 opposites_study.py --replay 7` uses the archived weights to reproduce that seed’s results.
