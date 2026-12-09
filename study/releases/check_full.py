@@ -1,0 +1,138 @@
+"""Validate direct downloads, all roles and all five seeds in each offline edition."""
+
+import hashlib
+import importlib.util
+import json
+import sqlite3
+import subprocess
+import sys
+import tempfile
+import zipfile
+from contextlib import closing
+from pathlib import Path
+
+from neuromod2 import Memory
+
+ROOT = Path(__file__).resolve().parents[2]
+# The isolated interpreter has stdlib only. Audit any accidental network use.
+OFFLINE = """import runpy,sys
+def offline(event,args):
+    if event.startswith('socket.'):
+        raise AssertionError('unexpected network use: '+event)
+sys.addaudithook(offline)
+sys.argv=sys.argv[1:]
+runpy.run_path(sys.argv[0],run_name='__main__')
+"""
+
+
+def digest(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def check(level, root):
+    name = f"NeuroMod2-v{level}.0.0-full"
+    archives = ROOT / "packages"
+    with zipfile.ZipFile(archives / (name + ".zip")) as z:
+        z.extractall(root)
+    d = root / name
+    manifest = json.loads((d / "manifest.json").read_bytes())
+    for filename, receipt in manifest["files"].items():
+        raw = (d / filename).read_bytes()
+        assert digest(raw) == receipt["sha256"] and len(raw) == receipt["bytes"]
+    sql = d / "model.sqlite"
+    before = digest(sql.read_bytes())
+
+    def play(*params):
+        return json.loads(
+            subprocess.check_output(
+                [
+                    sys.executable,
+                    "-I",
+                    "-S",
+                    "-c",
+                    OFFLINE,
+                    str(d / "play.py"),
+                    *params,
+                ],
+                cwd=root,
+            )
+        )
+
+    orig = f"NeuroMod-v{level}.0.0.zip"
+    source = f"NeuroMod2-v{level}.0.0.zip"
+    assert (d / orig).read_bytes() == (archives / orig).read_bytes() and (
+        d / source
+    ).read_bytes() == (archives / source).read_bytes()
+    spec = importlib.util.spec_from_file_location(
+        "offline_loaders", d / "load_models.py"
+    )
+    loader = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(loader)
+    with closing(
+        sqlite3.connect(sql.as_uri() + "?immutable=1&mode=ro", uri=True)
+    ) as conn:
+        assert conn.execute("PRAGMA integrity_check").fetchone() == ("ok",)
+        roles = manifest["roles_per_seed"]
+        assert conn.execute("SELECT count(*) FROM states").fetchone() == (
+            len(roles) * 5,
+        )
+        for table in ("states", "documents"):
+            for blob, sha in conn.execute(f"SELECT data,sha256 FROM {table}"):
+                assert digest(blob) == sha
+        for seed in manifest["study_seeds"]:
+            models = {k: loader.load(k, seed, sql) for k in roles}
+            results = play("--seed", str(seed))
+            assert (
+                results["sign_on_positive_x"] == models["sign"].predict([1, 0, 0]) == 1
+            )
+            for c in results["reversed_rule_targets"]:
+                assert models["executive.after"].predict(tuple(c)) == 1
+            if level >= 2:
+                pair = models["radio.before"]
+                assert (
+                    results["decoded"] == list(pair.hear(pair.send((2, 1)))) == [2, 1]
+                )
+            if level >= 3:
+                from neuromod2.studio import tone
+
+                assert (
+                    results["six_cycle_tone"]
+                    == models["senses"].read(tone(6)).label
+                    == "RESOURCE_SIGNAL"
+                )
+        for name, expected in manifest["documents"].items():
+            assert (
+                digest(
+                    conn.execute(
+                        "SELECT data FROM documents WHERE name=?", (name,)
+                    ).fetchone()[0]
+                )
+                == expected
+            )
+    with zipfile.ZipFile(d / orig) as upstream:
+        original_weights = upstream.read(
+            next(
+                k for k in upstream.namelist() if k.endswith("/executive_weights.json")
+            )
+        )
+        assert play("--original") == json.loads(original_weights)
+    assert digest(sql.read_bytes()) == before
+    # Native v1..v3 resident APIs share the same physical database on a writable copy.
+    copy = root / f"scratch-{level}.sqlite"
+    copy.write_bytes(sql.read_bytes())
+    with Memory(copy) as mem:
+        assert mem.load("sign").predict([-1, 0, 0]) == 0
+        if level >= 2:
+            from neuromod2.radio import RadioPair
+
+            pair = RadioPair.restore(mem.get("radio", "pair"))
+            assert pair.hear(pair.send((3, 0))) == (3, 0)
+    print(
+        f"v{level} full: {5 * len(roles)} role/data records loaded, all stored hashes and original weights checked; stdlib offline inference passed."
+    )
+
+
+if __name__ == "__main__":
+    with tempfile.TemporaryDirectory() as tmp:
+        for edition in (1, 2, 3):
+            check(edition, Path(tmp))

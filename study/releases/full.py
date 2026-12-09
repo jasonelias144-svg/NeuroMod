@@ -1,0 +1,185 @@
+"""Freeze a full local edition. Only the release builder needs PyTorch."""
+
+import argparse
+import hashlib
+import json
+import tempfile
+import zipfile
+from pathlib import Path
+
+import torch
+
+from neuromod2 import BinaryNeuron, Memory
+
+ROOT = Path(__file__).resolve().parents[2]
+PACKAGES = ROOT / "packages"
+SEEDS = (7, 19, 36, 42, 99)
+ROLES = (
+    (
+        "sign",
+        "sign.samples",
+        "cue",
+        "decoy",
+        "cue.samples",
+        "decoy.samples",
+        "balance",
+        "flat_control",
+        "executive.before",
+        "executive.after",
+    ),
+    ("radio.before", "radio.after", "radio.permutation"),
+    (
+        "senses",
+        "senses.samples",
+        "studio.clean",
+        "studio.detuned",
+        "studio.vocabulary",
+        "studio.tone",
+        "practice.course",
+        "practice.settings",
+        "practice.senses",
+    ),
+)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def build(level, records):
+    version = f"{level}.0.0"
+    original = PACKAGES / f"NeuroMod-v{version}.zip"
+    source = PACKAGES / f"NeuroMod2-v{version}.zip"
+    title = f"NeuroMod2-v{version}-full"
+    selected = {
+        (seed, role): data for stage, seed, role, data in records if stage <= level
+    }
+    expected = {
+        (seed, role) for seed in SEEDS for roles in ROLES[:level] for role in roles
+    }
+    if expected != selected.keys():
+        raise ValueError("incomplete release state")
+    readme = f"""# NeuroMod2 v{version} full offline edition
+
+Unzip the entire directory. Run `python3 play.py`. Python 3 with its standard SQLite module is all this demonstration needs. No downloads, cloud account, training, or package installation are involved. The database is opened read-only.
+
+Use `python3 play.py --list` for the roles, `python3 play.py --weights sign` for the exact values, and `python3 play.py --original` for the full historical executive. With the native dependencies installed, use the included `load_models.load(role, seed=7)` to restore a PyTorch module directly. For example, `load("cue")` restores a trained attention specialist. Choose a study seed with `--seed 19`. For example, SQL clients can directly query `SELECT role, seed, CAST(data AS TEXT) FROM states`. Each payload is ordinary lossless JSON, including every released parameter, centroid and learned counter in its role. The five seeds are separate checkpoints.
+
+`model.sqlite` is also a ready-to-open native resident database. Its sign checkpoint and any radio convention and studio settings use the release's SQLite interfaces. For new experiments first make a writable copy. The source ZIP provides the full Python/PyTorch implementation, its other supplied checkpoints and tests. The historical ZIP preserves the complete original release, notices, simulators, supplied model data and original verification program. Run its `neuromod_cli.py verify dist/NeuroMod-O3-v{version}` from the extracted historical source directory using local Python. The native package requires PyTorch, NumPy and SQLite FTS5 to train and run its full research suite. Third-party runtimes are separate installations. Colab is optional.
+
+The published native checkpoints are preserved as distributed. Additional study states were frozen from deterministic replays with seeds 7, 19, 36, 42 and 99. Synthetic sign and cue inputs and the current edition's sensory calibration examples are included where applicable. Exact package resources and upstream JSON files are also stored in the documents table. These are inference snapshots. Optimizer transient state and every intermediate training step are outside this edition. The model families in the original and native release are distinct. See manifest.json for hashes, provenance and contents.
+"""
+    contents = {
+        "README.md": readme.encode(),
+        "play.py": Path(__file__).with_name("play.py").read_bytes(),
+        "load_models.py": Path(__file__).with_name("load_models.py").read_bytes(),
+        source.name: source.read_bytes(),
+        original.name: original.read_bytes(),
+    }
+    for i in range(1, level + 1):
+        path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
+        contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
+    with tempfile.TemporaryDirectory() as tmp:
+        dbpath = Path(tmp) / "model.sqlite"
+        with Memory(dbpath) as mem:
+            db = mem.db
+            db.executescript("""
+                CREATE TABLE states(seed INTEGER NOT NULL,role TEXT NOT NULL,data BLOB NOT NULL,sha256 TEXT NOT NULL,PRIMARY KEY(seed,role));
+                CREATE TABLE documents(name TEXT PRIMARY KEY,data BLOB NOT NULL,sha256 TEXT NOT NULL);
+            """)
+            for (seed, role), obj in sorted(selected.items()):
+                data = json.dumps(
+                    obj, sort_keys=True, separators=(",", ":"), allow_nan=False
+                ).encode()
+                db.execute(
+                    "INSERT INTO states VALUES(?,?,?,?)",
+                    (seed, role, data, digest(data)),
+                )
+            with zipfile.ZipFile(original) as z:
+                docs = {
+                    Path(k).name: z.read(k)
+                    for k in z.namelist()
+                    if "/dist/" in k and k.endswith(".json")
+                }
+            with zipfile.ZipFile(source) as z:
+                native = {
+                    Path(k).name: z.read(k)
+                    for k in z.namelist()
+                    if "/src/neuromod2/" in k and k.endswith(".json")
+                }
+            for name, data in {**docs, **native}.items():
+                db.execute(
+                    "INSERT INTO documents VALUES(?,?,?)", (name, data, digest(data))
+                )
+            checks = [
+                ("executive.json", "executive.after"),
+                ("radio.json", "radio.before"),
+                ("senses.json", "senses"),
+            ]
+            for name, role in checks[:level]:
+                assert json.loads(native[name]) == selected[7, role], (level, role)
+            db.commit()
+            sign = BinaryNeuron()
+            sign.load_state_dict(
+                {
+                    k: torch.tensor(v, dtype=torch.float64)
+                    for k, v in selected[7, "sign"].items()
+                }
+            )
+            mem.save("sign", sign)
+            if level >= 2:
+                mem.put("radio", "pair", selected[7, "radio.before"])
+            if level >= 3:
+                from neuromod2.studio import Studio
+
+                Studio(mem)
+                settings = [
+                    *selected[7, "studio.clean"],
+                    *(
+                        ("tone", label, cmd)
+                        for label, cmd in selected[7, "studio.tone"].items()
+                    ),
+                ]
+                with db:
+                    db.executemany(
+                        "INSERT INTO n3_settings(instrument,intent,command) VALUES(?,?,?)",
+                        [(m, e, json.dumps(p)) for m, e, p in settings],
+                    )
+            db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+            db.execute("PRAGMA journal_mode=DELETE")
+            db.execute("VACUUM")
+            assert db.execute("PRAGMA integrity_check").fetchone() == ("ok",)
+        contents["model.sqlite"] = dbpath.read_bytes()
+    manifest = {
+        "version": version,
+        "study_seeds": SEEDS,
+        "native_seed_in_resident_tables": 7,
+        "roles_per_seed": sorted({name for _, name in selected}),
+        "documents": {name: digest(v) for name, v in {**docs, **native}.items()},
+        "files": {
+            k: {"bytes": len(v), "sha256": digest(v)} for k, v in contents.items()
+        },
+    }
+    contents["manifest.json"] = (
+        json.dumps(manifest, sort_keys=True, indent=2) + "\n"
+    ).encode()
+    output = PACKAGES / (title + ".zip")
+    with zipfile.ZipFile(output, "w") as z:
+        for name, data in sorted(contents.items()):
+            member = zipfile.ZipInfo(title + "/" + name)
+            member.create_system = 3
+            member.external_attr = 0o100644 << 16
+            z.writestr(
+                member, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9
+            )
+    return output
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("records", type=Path, help="JSONL from freeze_samples.py")
+    args = parser.parse_args()
+    records = [json.loads(line) for line in args.records.read_text().splitlines()]
+    for level in (1, 2, 3):
+        file = build(level, records)
+        print(file.name, len(file.read_bytes()), digest(file.read_bytes()))

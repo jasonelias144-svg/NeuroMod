@@ -158,7 +158,7 @@ def ax(seed):
     }
 
 
-def cart(seed):
+def cart(seed, *, snapshot=None):
     rng = np.random.default_rng(seed)
     bank = MotorBank()
     rounds = []
@@ -181,6 +181,14 @@ def cart(seed):
     stateless = [
         balance(make(seed + 1000 + s), instant, temporal=False) for s in range(10)
     ]
+    if snapshot is not None:
+        snapshot.update(
+            {
+                "active": bank.active,
+                "motors": [m.weight.tolist() for m in bank.motors],
+                "stateless": instant.weight.tolist(),
+            }
+        )
     return {"regimes": rounds, "stateless_mean": float(np.mean(stateless))}
 
 

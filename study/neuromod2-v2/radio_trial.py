@@ -34,7 +34,7 @@ def score(pair, world, pairs, noisy, repeats):
     )
 
 
-def radio(seed, export=None):
+def radio(seed, export=None, *, snapshot=None):
     torch.set_num_threads(1)
     world = JointSignalCoordinationWorld(seed)
     pair = RadioPair(seed)
@@ -67,6 +67,11 @@ def radio(seed, export=None):
         decoded = pair.hear(world.transmit(sent, noisy=False))
         if decoded != meaning:
             misses.append({"intended": meaning, "sent": sent, "decoded": decoded})
+    if snapshot is not None:
+        snapshot.update({"before": frozen.export(), "after": pair.export()})
+        snapshot["channel_after"] = [
+            world.transmit((i, i), noisy=False)[0] for i in range(6)
+        ]
     if export:
         export.write_text(json.dumps(frozen.export(), sort_keys=True, indent=2) + "\n")
     return {

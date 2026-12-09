@@ -7,3 +7,5 @@ The next v1 extension is to let the Rust learner choose every movement while ret
 NeuroMod2 v1.0.0 is a new Python/PyTorch implementation on the original v1 review branch. It includes the four-parameter order-one occupant, swappable recursive offices, native SQLite memory, developmental learners, and a trained executive. The [comparison and reproducible checks](study/neuromod2-v1/README.md) distinguish matched contracts from independent approaches to the ten original challenge topics.
 
 December 7, 2026. NeuroMod2 v2.0.0 adds seven independently tested challenge topics on top of native v1. The original ZIP and 58 frozen files are preserved. The [v2 report](study/neuromod2-v2/README.md) records five seeds, task-specific baselines, the failed radio recovery case, and SQLite compatibility. P4 review is pending.
+
+December 7, 2026. NeuroMod2 v3 is ready for review on the native v2 branch line. All six new challenge topics are exercised. Native versions 1, 2 and 3 now also have full offline packages with explicit, directly readable SQLite weights and a local player. See the [download options and study](study/neuromod2-v3/README.md).
