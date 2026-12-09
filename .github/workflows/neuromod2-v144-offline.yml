@@ -1,0 +1,39 @@
+name: Package the v144 milestone
+on:
+  push:
+    branches: [codex/neuromod2-v144]
+    paths:
+      - .github/workflows/neuromod2-v144-offline.yml
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: github.repository == 'jasonelias144-svg/NeuroMod'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Check out release inputs
+        run: |
+          set -eu
+          git init -q .
+          git remote add origin "https://github.com/$REPO.git"
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone '/study/neuromod2-v144/' '/packages/*-v144*.zip'
+          git fetch -q --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+      - name: Assemble both complete offline editions
+        run: |
+          set -eu
+          for variant in full with-Qwen-full; do
+            parent="NeuroMod2-v33.0.0-$variant.zip"
+            target="NeuroMod2-v144.0.0-$variant.zip"
+            gh release download neuromod2-v33.0.0-study --repo "$REPO" --pattern "$parent"
+            python3 study/neuromod2-v144/bundle.py "$parent" "$target"
+            unzip -tq "$target"
+            sha256sum "$target"
+          done
+      - name: Attach both files to the draft release
+        run: gh release upload neuromod2-v144.0.0-study NeuroMod2-v144.0.0-full.zip NeuroMod2-v144.0.0-with-Qwen-full.zip --repo "$REPO"
