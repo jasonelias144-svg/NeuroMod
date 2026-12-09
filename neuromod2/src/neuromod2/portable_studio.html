@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NeuroMod coding studio</title>
+<style>
+*{box-sizing:border-box}body{background:#122521;color:#f1f4ea;font:1rem/1.6 "Atkinson Hyperlegible Next",system-ui,sans-serif;margin:0}main{max-width:44rem;margin:auto;padding:clamp(1.25rem,6vw,4rem)}h1{font:500 clamp(2.4rem,7vw,4rem)/1.05 Georgia,serif}label{display:block;margin:1.1rem 0 .3rem}select,textarea,button{font:inherit;border:1px solid #879d91;border-radius:.3rem;padding:.55rem}textarea{width:100%;background:#f1f4ea;color:#15251e;font-family:monospace}button{background:#ffcf86;color:#22190f;cursor:pointer;margin-top:.8rem}ol{padding-left:2rem}li{border-bottom:1px solid #50665c;padding:.35rem}small{float:right}</style>
+<main><h1>Coding studio</h1><form><label for="seed">Resident</label><select id="seed"></select><label for="code">Code prefix</label><textarea id="code" rows="4">def pulse(n):</textarea><button>Suggest next token</button></form><p role="status" id="status"></p><ol id="tokens"></ol></main>
+<script>
+const get=id=>document.getElementById(id);
+async function start(){const r=await fetch('/api/status');const s=await r.json();for(const id of s.seeds)get('seed').add(new Option(String(id),id));}
+start().catch(()=>get('status').textContent='Could not load residents.');
+document.querySelector('form').onsubmit=async e=>{e.preventDefault();get('tokens').replaceChildren();get('status').textContent='Reading checkpoint…';try{const r=await fetch('/api/complete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({seed:Number(get('seed').value),prompt:get('code').value})});const data=await r.json();if(!r.ok)throw Error(data.error);for(const [token,p] of data.tokens){const li=document.createElement('li'),code=document.createElement('code'),percent=document.createElement('small');code.textContent=JSON.stringify(token);percent.textContent=(100*p).toFixed(2)+'%';li.append(code,percent);get('tokens').append(li);}get('status').textContent='Next-token probabilities';}catch(err){get('status').textContent=err.message;}};
+</script></html>

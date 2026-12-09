@@ -1,0 +1,84 @@
+{
+  "release": "NeuroMod v33.0.0",
+  "layer": "Portable ONNX Neural Export & Local Web Coding Studio (Rungs 178\u2013182)",
+  "certified": true,
+  "suites": {
+    "rung_178": {
+      "script": "onnx_neural_exporter_sim.py",
+      "sha256": "ee4d7301db15c3fc888c94eb264481b0960b7cda3681ea02e2cc85a5bae2fc44",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_179": {
+      "script": "local_studio_web_server.py",
+      "sha256": "cb7bff370dfb3f50b5cd8d29d96ac54de67791fe476fd112183f36b3cfe6802e",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_180": {
+      "script": "onnx_inference_bench_sim.py",
+      "sha256": "1b1eb059054e37134ac99bc277c1428216b66c2a7eab3a864427d25a67db51ec",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_181": {
+      "script": "studio_session_export_sim.py",
+      "sha256": "eea631859002dd3eaee49e016feb73854668d01ad4fe3a842e01be9780c15220",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_182": {
+      "script": "v33_onnx_web_studio_capstone_sim.py",
+      "sha256": "bee65cdcf7d81e2c08f0e21b6dd572cb2a0d8946e57b638e163fda9db5f86be4",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "models/neuromod-coder-neurogenic/weights_judan_10dan.npz": {
+      "exists": true,
+      "bytes": 13089428,
+      "sha256": "3107e3d086d54b2c932ccea3be53362860c271a04c7bd917e206a0ecd5d16439"
+    },
+    "models/neuromod-coder-neurogenic/neuromod_coder_judan.onnx": {
+      "exists": true,
+      "bytes": 13088447,
+      "sha256": "a035ee5e15aa7145cf6ade40612f8c21899df6e405d423b0033ea484762ebc65"
+    },
+    "models/neuromod-coder-neurogenic/model_config.json": {
+      "exists": true,
+      "bytes": 2986,
+      "sha256": "4a3be2710d5709c610caf2d1c58b819ee6ca69675dfee6a24078ef9f0439cdb6"
+    },
+    "sandbox_env/v33_onnx_web_studio_report.json": {
+      "exists": true,
+      "bytes": 622,
+      "sha256": "829ab11f45ea165dd59a2a7fd2a30ba94e5a02fed37d01804c1cc4221713a5b0"
+    },
+    "sandbox_env/studio_session_snapshot.json": {
+      "exists": true,
+      "bytes": 1770,
+      "sha256": "d26c8efc382f386dbd07904196658d898b68400aed88484bc140e5b53f3e74c7"
+    },
+    "db_network/order1_substrate.db": {
+      "exists": true,
+      "bytes": 364544,
+      "sha256": "62f1791b6476f6e49d614d6c93c6f704ce0124a871660e50d01825b6821e5ccc"
+    },
+    "db_network/order2_cascade.db": {
+      "exists": true,
+      "bytes": 708608,
+      "sha256": "cbe03f472c367eca59b5aa788dc250c750f424e87cd76e45293eb94c7eab8250"
+    },
+    "db_network/order3_meta.db": {
+      "exists": true,
+      "bytes": 188416,
+      "sha256": "c656ca522c04da504034bfb95253ca3bfcff4def3e757ffee522ec839532375c"
+    },
+    "db_network/apex_command.db": {
+      "exists": true,
+      "bytes": 106496,
+      "sha256": "a7ac33763be1bcebf079c847a597014eaf109042660e7ba7bae680097c2ca115"
+    }
+  }
+}

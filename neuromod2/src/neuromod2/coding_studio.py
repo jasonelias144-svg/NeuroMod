@@ -13,6 +13,7 @@ import torch
 
 from .bridge_coder import DESKS
 from .growing_coder import state
+from .portable_coder import load_portable
 from .studio_coder import load_studio
 
 
@@ -74,6 +75,7 @@ def command(prompt, db, model, seed, checkpoint):
         return {
             "seed": seed,
             "widths_v30_to_v32": widths,
+            "current_coder_width": model.coder.input.out_features,
             "nondecreasing": all(a <= b for a, b in itertools.pairwise(widths)),
             "notes": db.execute(
                 "SELECT count(*) FROM studio_notes WHERE seed=?", (seed,)
@@ -133,13 +135,18 @@ def main():
     dbpath = a.directory / "model.sqlite"
     if a.memory.resolve() == dbpath.resolve():
         p.error("Choose a separate file for studio notes")
-    model = load_studio(dbpath, a.seed)
     with (
         closing(sqlite3.connect(a.memory)) as db,
         closing(
             sqlite3.connect(dbpath.resolve().as_uri() + "?mode=ro", uri=True)
         ) as base,
     ):
+        has_export = base.execute(
+            "SELECT 1 FROM states WHERE seed=? AND role='portable.coder'", (a.seed,)
+        ).fetchone()
+        model = (
+            load_portable(dbpath, a.seed) if has_export else load_studio(dbpath, a.seed)
+        )
         initialize(db)
         if a.resume_commons:
             notes = state(base, a.seed, "bench.memory.course")["last_filed"]

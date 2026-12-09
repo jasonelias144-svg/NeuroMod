@@ -2,7 +2,6 @@
 
 import hashlib
 import json
-import re
 import sqlite3
 from pathlib import Path
 
@@ -10,9 +9,8 @@ import numpy as np
 import torch
 from torch import nn
 
-LEX = re.compile(
-    r"[A-Za-z_][A-Za-z0-9_]*|[0-9]+(?:\.[0-9]+)?|==|!=|<=|>=|->|\*\*|//|\n|[ \t]+|."
-)
+from .code_tokens import LEX
+
 GATES = ("AND", "OR", "XOR")
 SYMBOLS = ("&", "|", "^")
 WIDTHS = (192, 224, 256, 320, 384, 448, 512, 576, 640, 768)

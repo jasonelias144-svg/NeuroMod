@@ -1,0 +1,327 @@
+{
+  "native": {
+    "active_per_seed": [
+      3029401,
+      3275493
+    ],
+    "dense_connections": [
+      2924544,
+      3170304
+    ],
+    "embedding": 98304,
+    "inherited_buffers_per_seed": 1918,
+    "inherited_frozen_scalars_by_seed": {
+      "19": 16,
+      "36": 16,
+      "42": 20,
+      "7": 16,
+      "99": 20
+    },
+    "states_all_seeds": [
+      1010,
+      1030
+    ],
+    "tensor_blobs_all_seeds": [
+      268,
+      312
+    ],
+    "tensor_bytes_all_seeds": [
+      295428652,
+      360936684
+    ],
+    "tier_nodes_all_seeds": [
+      705,
+      735
+    ]
+  },
+  "optional_shared_frozen_qwen": 494032768,
+  "original": {
+    "coder_params": [
+      3026048,
+      3271936
+    ],
+    "layers": [
+      2,
+      2
+    ],
+    "step": [
+      676,
+      724
+    ],
+    "tier_rows": [
+      3008,
+      3008
+    ],
+    "width": [
+      1088,
+      1152
+    ]
+  },
+  "seeds": {
+    "7": {
+      "active_including_director": 3275493,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 1152,
+        "coder.input.weight": 663552,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 1179648,
+        "coder.residual.bias": 1152,
+        "coder.residual.weight": 1327104,
+        "decoders.gallery.weight": 16,
+        "decoders.garden.weight": 16,
+        "decoders.observatory.weight": 16,
+        "memory_gate.bias": 1,
+        "memory_gate.weight": 3,
+        "polarity.weight": 2,
+        "priority.weight": 12,
+        "readout.bias": 3,
+        "readout.weight": 3456,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 78,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 435,
+        "loss": 3.051836,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true,
+      "v30_release_weights_retained": true,
+      "v31_desk_decoders_retained": true,
+      "v32_memory_gate_retained": true
+    },
+    "19": {
+      "active_including_director": 3275493,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 1152,
+        "coder.input.weight": 663552,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 1179648,
+        "coder.residual.bias": 1152,
+        "coder.residual.weight": 1327104,
+        "decoders.gallery.weight": 16,
+        "decoders.garden.weight": 16,
+        "decoders.observatory.weight": 16,
+        "memory_gate.bias": 1,
+        "memory_gate.weight": 3,
+        "polarity.weight": 2,
+        "priority.weight": 12,
+        "readout.bias": 3,
+        "readout.weight": 3456,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 78,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 422,
+        "loss": 3.115679,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true,
+      "v30_release_weights_retained": true,
+      "v31_desk_decoders_retained": true,
+      "v32_memory_gate_retained": true
+    },
+    "36": {
+      "active_including_director": 3275493,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 1152,
+        "coder.input.weight": 663552,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 1179648,
+        "coder.residual.bias": 1152,
+        "coder.residual.weight": 1327104,
+        "decoders.gallery.weight": 16,
+        "decoders.garden.weight": 16,
+        "decoders.observatory.weight": 16,
+        "memory_gate.bias": 1,
+        "memory_gate.weight": 3,
+        "polarity.weight": 2,
+        "priority.weight": 12,
+        "readout.bias": 3,
+        "readout.weight": 3456,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 78,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 413,
+        "loss": 3.105333,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true,
+      "v30_release_weights_retained": true,
+      "v31_desk_decoders_retained": true,
+      "v32_memory_gate_retained": true
+    },
+    "42": {
+      "active_including_director": 3275493,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 1152,
+        "coder.input.weight": 663552,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 1179648,
+        "coder.residual.bias": 1152,
+        "coder.residual.weight": 1327104,
+        "decoders.gallery.weight": 16,
+        "decoders.garden.weight": 16,
+        "decoders.observatory.weight": 16,
+        "memory_gate.bias": 1,
+        "memory_gate.weight": 3,
+        "polarity.weight": 2,
+        "priority.weight": 12,
+        "readout.bias": 3,
+        "readout.weight": 3456,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 78,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 428,
+        "loss": 3.13114,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true,
+      "v30_release_weights_retained": true,
+      "v31_desk_decoders_retained": true,
+      "v32_memory_gate_retained": true
+    },
+    "99": {
+      "active_including_director": 3275493,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 1152,
+        "coder.input.weight": 663552,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 1179648,
+        "coder.residual.bias": 1152,
+        "coder.residual.weight": 1327104,
+        "decoders.gallery.weight": 16,
+        "decoders.garden.weight": 16,
+        "decoders.observatory.weight": 16,
+        "memory_gate.bias": 1,
+        "memory_gate.weight": 3,
+        "polarity.weight": 2,
+        "priority.weight": 12,
+        "readout.bias": 3,
+        "readout.weight": 3456,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 78,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 426,
+        "loss": 3.120282,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true,
+      "v30_release_weights_retained": true,
+      "v31_desk_decoders_retained": true,
+      "v32_memory_gate_retained": true
+    }
+  }
+}

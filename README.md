@@ -1,5 +1,7 @@
 # NeuroMod
 
+[NeuroMod2 v33 study and downloads](study/neuromod2-v33/README.md) · December 9, 2026. All five coders run in a local ONNX studio. The Wayfarer experiment measures when a learned test order saves time and when it costs time.
+
 [NeuroMod2 v32 study and downloads](study/neuromod2-v32/README.md) · December 9, 2026. The coder passes three million parameters. Five residents compare a new circuit report with the request and desk history before filing it.
 
 [NeuroMod2 v31 study and downloads](study/neuromod2-v31/README.md) · December 9, 2026. Gemini’s checkpoint reproduces exactly. Five native residents learn to interpret differently ordered readings at three Wayfarer workbenches.
