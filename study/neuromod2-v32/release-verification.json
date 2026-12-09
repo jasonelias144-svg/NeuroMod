@@ -1,0 +1,60 @@
+{
+  "cold_native_states_and_tensor_bytes_reproduced": true,
+  "complete_download": {
+    "bytes": 1096915697,
+    "name": "NeuroMod2-v32.0.0-with-Qwen-full.zip",
+    "sha256": "fef5860f2ae6eb849a7608dd6efe38394f6b9529a1394ab26a9c0786a3407e1c",
+    "unauthenticated_download": true,
+    "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v32.0.0-study/NeuroMod2-v32.0.0-with-Qwen-full.zip"
+  },
+  "github_actions_run": "https://github.com/jasonelias144-svg/NeuroMod/actions/runs/48250488422",
+  "historical_discovery_tests": 366,
+  "historical_import_errors": 2,
+  "historical_tests_passing_with_metadata_adapter": 368,
+  "hosted_colab_executed": false,
+  "independent_builds_match_both_asset_hashes": true,
+  "independently_matching_wayfarer_runs": 2,
+  "matched_filing_trials_per_condition": 450,
+  "native_only_download": {
+    "bytes": 308620449,
+    "name": "NeuroMod2-v32.0.0-full.zip",
+    "sha256": "9cdaead821524d3c31c61e953c782d34434672dcb4608a0921768b45ba12bdfc",
+    "unauthenticated_download": true,
+    "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v32.0.0-study/NeuroMod2-v32.0.0-full.zip"
+  },
+  "native_tests_passing": 133,
+  "notebook_replay_and_optional_training_executed_locally": true,
+  "notes_resume_revisions_tested_offline": [
+    43,
+    1,
+    50
+  ],
+  "offline_restoration": {
+    "audit": {
+      "inherited": 990,
+      "qwen_files_verified": true,
+      "states": 1010,
+      "tensor_blobs": 268,
+      "tier_files": 20
+    },
+    "qwen": {
+      "accepted": false,
+      "attempt": 1,
+      "basis_inputs": 4,
+      "response": "[[\"X\", 0]]",
+      "route": [],
+      "well_formed": true
+    },
+    "world_choices_matched": true
+  },
+  "original_arrays_matching": 7,
+  "original_files": 248,
+  "original_sha256": "11b14c381ebe61b81af89561eafaa8d7537ade1a3b18e093653f474f6cf5d3af",
+  "original_suites_passed": 5,
+  "original_training_steps": [
+    628,
+    676
+  ],
+  "v1_and_rust_regressions_passed": true,
+  "world_requests_and_responses_per_run": 1880
+}
