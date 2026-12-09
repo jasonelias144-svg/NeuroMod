@@ -9,3 +9,5 @@ Every native release includes a direct full ZIP with explicit weights in a popul
 For each NeuroMod2 release, include a previous-to-current architecture comparison in the study, in the full download, and at the bottom of the handoff immediately before its single direct full-package link. Count original and native architectures separately. Report width, layers, connections and parameter counts where measured, distinguish buffers from trainable parameters and database rows, label control snapshots and keep the five seeds separate. Record unchanged geometry and identify any unavailable counts.
 
 From v17 onward, follow [the two-round release workflow](study/RELEASE-WORKFLOW.md). Run the original and rebuilt course first, then exercise the saved model on different tasks inside Wayfarer Commons. Archive both checkpoints, the world's receipts and the held-out comparison.
+
+State how the Commons exercise relates to the first round, preserve the identity of the model across both rounds, and measure retention alongside the new skill.

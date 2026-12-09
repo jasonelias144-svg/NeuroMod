@@ -64,3 +64,7 @@ The [resonance study](study/neuromod2-v15/README.md) compares two resonators tha
 ### NeuroMod2 v17.0.0
 
 [Original package](packages/NeuroMod-v17.0.0.zip) · [Full model with both rounds](packages/NeuroMod2-v17.0.0-full.zip) · [Wayfarer duet study](study/neuromod2-v17/README.md) · [Optional Colab kit](packages/NeuroMod2-v17.0.0-colab.zip). The [two-round workflow](study/RELEASE-WORKFLOW.md) carries the rebuilt model into an independently designed Commons exercise.
+
+## NeuroMod2 v18.0.0
+
+The same route-cost model learns from Gemini's plaza exercises and then takes errands through Wayfarer Commons. The release includes the entry and adapted weights for all five seeds, the actual movement receipts, and an offline replay. [Study](study/neuromod2-v18/README.md) · [Full model](packages/NeuroMod2-v18.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v18.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v18.0.0-colab.zip)

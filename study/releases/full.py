@@ -154,6 +154,14 @@ ROLES = (
         "commons.trials",
         "commons.results",
     ),
+    (
+        "plaza.entry",
+        "plaza.calibration",
+        "plaza.bench",
+        "errand.return",
+        "errand.walks",
+        "errand.results",
+    ),
 )
 
 
@@ -275,6 +283,12 @@ Run `python3 amplifier_replay.py --x 0.5` for inference directly from the SQLite
 ## V17 Wayfarer Commons
 
 Read STUDY.md for the two simulation rounds. Run `python3 duet_replay.py --seed 7 --trial 143` to recall a duet from SQLite and predict its answer with standard Python. With the included native runtime installed, `python3 poetics_study.py --replay 7` reruns the first round and `python3 commons.py --database model.sqlite --states replay.jsonl` replays the second from the recorded world responses. The actual local rehearsal used the pinned Wayfarer service described in WORKFLOW.md. The full model and all receipts are already present.
+"""
+    if level >= 18:
+        readme += """
+## V18 Wayfarer errands
+
+Run `python3 walk_replay.py` to choose a path from the SQLite weights, or add `--entry` to use the same head at the end of the Gemini course. STUDY.md describes both rounds. The source archive and recorded walk receipts support a local replay with PyTorch and NumPy.
 """
     contents = {
         "README.md": readme.encode(),
@@ -402,6 +416,25 @@ Read STUDY.md for the two simulation rounds. Run `python3 duet_replay.py --seed 
             "v16-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 18:
+        study = ROOT / "study/neuromod2-v18"
+        contents["poetics-study.md"] = contents["STUDY.md"]
+        contents["duet-world-audit.json"] = contents["world-audit.json"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["plaza_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "walk_replay.py",
+            "errand_study.py",
+            "walk.mjs",
+            "check_walks.py",
+            "walk-receipts.jsonl",
+            "errand-results.jsonl",
+            "world-audit.json",
+            "sqlite_audit.py",
+            "compare_scratchpads.py",
+            "v17-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -428,6 +461,12 @@ Read STUDY.md for the two simulation rounds. Run `python3 duet_replay.py --seed 
                     for role in roles
                 }
                 provenance = {
+                    "plaza.entry": "route_cost_fitted_to_gemini_crossings",
+                    "plaza.calibration": "reachable_routes_from_gemini_generator",
+                    "plaza.bench": "finite_rule_reconstruction_scores",
+                    "errand.return": "same_route_head_after_wayfarer_practice",
+                    "errand.walks": "wayfarer_moves_and_paired_model_choices",
+                    "errand.results": "practice_and_frozen_return_by_detour",
                     "poetics.foundation": "gemini_listener_calibration_weights",
                     "poetics.practice": "gemini_generated_listener_pairs",
                     "poetics.ledgers": "bounded_native_rung_decisions",
@@ -502,6 +541,7 @@ Read STUDY.md for the two simulation rounds. Run `python3 duet_replay.py --seed 
                 ("resonator.json", "resonance.reader"),
                 ("amplifier.json", "systems.amplifier"),
                 ("duet.json", "commons.reader"),
+                ("errand.json", "errand.return"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
