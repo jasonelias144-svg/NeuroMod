@@ -1,0 +1,408 @@
+{
+  "seeds": [
+    {
+      "entry": {
+        "historical": {
+          "correct": 431,
+          "loss": 3.078989,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 553,
+          "loss": 2.868457,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.708202,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 149,
+          "loss": 2.521261,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 188,
+          "loss": 2.641758,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 875,
+          "loss": 2.814633,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 380,
+          "loss": 2.462896,
+          "windows": 789
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 435,
+          "loss": 3.051836,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 670,
+          "loss": 2.129695,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.723203,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 144,
+          "loss": 2.534827,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 189,
+          "loss": 2.638102,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 888,
+          "loss": 2.753939,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 381,
+          "loss": 2.422518,
+          "windows": 789
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 7,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 424,
+          "loss": 3.105442,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 577,
+          "loss": 2.802917,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 66,
+          "loss": 2.70688,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 160,
+          "loss": 2.443057,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 196,
+          "loss": 2.696598,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 880,
+          "loss": 2.781157,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 398,
+          "loss": 2.411471,
+          "windows": 789
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 422,
+          "loss": 3.115679,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 693,
+          "loss": 2.070002,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.700227,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 156,
+          "loss": 2.473326,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 196,
+          "loss": 2.643352,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 880,
+          "loss": 2.747116,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 411,
+          "loss": 2.362633,
+          "windows": 789
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 19,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 425,
+          "loss": 3.119017,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 555,
+          "loss": 2.818513,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 62,
+          "loss": 2.737717,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 137,
+          "loss": 2.556027,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 183,
+          "loss": 2.686717,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 882,
+          "loss": 2.812488,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 375,
+          "loss": 2.47462,
+          "windows": 789
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 413,
+          "loss": 3.105333,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 683,
+          "loss": 2.085459,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 64,
+          "loss": 2.759771,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 142,
+          "loss": 2.54212,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 191,
+          "loss": 2.638937,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 891,
+          "loss": 2.755073,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 383,
+          "loss": 2.392677,
+          "windows": 789
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 36,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 421,
+          "loss": 3.145108,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 571,
+          "loss": 2.799156,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.89408,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 145,
+          "loss": 2.547565,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 196,
+          "loss": 2.662976,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 916,
+          "loss": 2.785556,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 390,
+          "loss": 2.39104,
+          "windows": 789
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 428,
+          "loss": 3.13114,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 702,
+          "loss": 2.047944,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 71,
+          "loss": 2.919096,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 146,
+          "loss": 2.561177,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 203,
+          "loss": 2.632157,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 928,
+          "loss": 2.73046,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 406,
+          "loss": 2.332939,
+          "windows": 789
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 42,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 427,
+          "loss": 3.115127,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 562,
+          "loss": 2.768676,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 68,
+          "loss": 2.786101,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 146,
+          "loss": 2.647056,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 192,
+          "loss": 2.678326,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 905,
+          "loss": 2.742065,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 370,
+          "loss": 2.45175,
+          "windows": 789
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 426,
+          "loss": 3.120282,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 691,
+          "loss": 2.035759,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 69,
+          "loss": 2.859827,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 145,
+          "loss": 2.619262,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 195,
+          "loss": 2.648004,
+          "windows": 419
+        },
+        "v32": {
+          "correct": 904,
+          "loss": 2.696208,
+          "windows": 1977
+        },
+        "withheld_portable": {
+          "correct": 390,
+          "loss": 2.393921,
+          "windows": 789
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 99,
+      "steps": 20
+    }
+  ],
+  "training_files": [
+    "onnx_neural_exporter_sim.py",
+    "local_studio_web_server.py",
+    "v33_onnx_web_studio_capstone_sim.py"
+  ],
+  "withheld_files": [
+    "onnx_inference_bench_sim.py",
+    "studio_session_export_sim.py"
+  ]
+}

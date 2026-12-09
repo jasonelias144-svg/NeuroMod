@@ -1,4 +1,8 @@
-# NeuroMod2 v31.0.0
+# NeuroMod2 v33.0.0
+
+Install the portable extra, then run `neuromod2-web-studio --exports /path/to/exports` to use any of the five already-trained coders in a local browser. The full edition supplies the graphs, vocabulary and SQLite checkpoints. [Study and instructions](https://github.com/jasonelias144-svg/NeuroMod/tree/codex/neuromod2-v33/study/neuromod2-v33)
+
+## NeuroMod2 v32.0.0
 
 The v32 coding studio continues the five v31 residents, runs local token completions, inspects Python syntax, and records confirmed circuit commissions in private SQLite notes. Run `neuromod2-studio --directory PATH` for the interactive prompt. See the v32 study for the measured coding and Wayfarer results.
 

@@ -1,0 +1,19 @@
+{
+  "release": "NeuroMod v33.0.0",
+  "rung": 182,
+  "elapsed_seconds": 4.17,
+  "neural_hidden_dim": 1152,
+  "neural_param_count": 3271936,
+  "npz_bytes": 13089428,
+  "onnx_bytes": 13088447,
+  "onnx_sha256": "a035ee5e15aa7145cf6ade40612f8c21899df6e405d423b0033ea484762ebc65",
+  "ort_version": "1.31.1",
+  "ort_max_abs_diff": 2.1e-05,
+  "ort_argmax_agreement_pct": 100.0,
+  "ort_parity_passed": true,
+  "web_studio_all_endpoints_passed": true,
+  "v33_loss_before": 6.5958,
+  "v33_loss_after": 0.464,
+  "master_bundle_sha256": "4a027f22f3c7a49b1c1bd89af842bf72a74b26028e9af346679264d70fec1e42",
+  "sqlite_total_nodes": 3008
+}

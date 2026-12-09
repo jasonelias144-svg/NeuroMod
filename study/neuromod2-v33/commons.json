@@ -1,0 +1,277 @@
+[
+  {
+    "after": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 21,
+        "paired_measurements": 132
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 3,
+        "paired_measurements": 168
+      }
+    },
+    "before": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 15,
+        "paired_measurements": 152
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 9,
+        "paired_measurements": 164
+      }
+    },
+    "orders": {
+      "gallery": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "garden": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observatory": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "seed": 7
+  },
+  {
+    "after": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 21,
+        "paired_measurements": 132
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 3,
+        "paired_measurements": 168
+      }
+    },
+    "before": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 15,
+        "paired_measurements": 152
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 9,
+        "paired_measurements": 164
+      }
+    },
+    "orders": {
+      "gallery": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "garden": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observatory": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "seed": 19
+  },
+  {
+    "after": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 21,
+        "paired_measurements": 132
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 3,
+        "paired_measurements": 168
+      }
+    },
+    "before": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 13,
+        "paired_measurements": 152
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 11,
+        "paired_measurements": 156
+      }
+    },
+    "orders": {
+      "gallery": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "garden": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "observatory": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "seed": 36
+  },
+  {
+    "after": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 21,
+        "paired_measurements": 132
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 3,
+        "paired_measurements": 168
+      }
+    },
+    "before": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 11,
+        "paired_measurements": 156
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 13,
+        "paired_measurements": 152
+      }
+    },
+    "orders": {
+      "gallery": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "garden": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "observatory": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "seed": 42
+  },
+  {
+    "after": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 21,
+        "paired_measurements": 132
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 3,
+        "paired_measurements": 168
+      }
+    },
+    "before": {
+      "familiar": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 15,
+        "paired_measurements": 152
+      },
+      "shifted": {
+        "cases": 48,
+        "equivalent": 24,
+        "faults": 24,
+        "faults_exposed_in_two": 9,
+        "paired_measurements": 164
+      }
+    },
+    "orders": {
+      "gallery": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "garden": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observatory": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "seed": 99
+  }
+]
