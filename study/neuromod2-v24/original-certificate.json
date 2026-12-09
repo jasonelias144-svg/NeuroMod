@@ -1,0 +1,55 @@
+{
+  "certified": true,
+  "genesis_assets": {
+    "genesis/013-17-17-GMNI-Quantum_AI.txt": {
+      "bytes": 4128052,
+      "exists": true,
+      "sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6"
+    },
+    "genesis/genesis_manifest.json": {
+      "bytes": 13086,
+      "exists": true,
+      "sha256": "7d7c17c2ded2ac37ee06d8e75ba19ad5d68d1f86dc6d9f3dfe167da206eac32f"
+    }
+  },
+  "release": "NeuroMod v24.0.0",
+  "rungs_covered": [
+    134,
+    135,
+    136,
+    137,
+    138
+  ],
+  "suites": {
+    "rung_134": {
+      "passed": true,
+      "returncode": 0,
+      "script": "creation_record_genesis_sim.py",
+      "sha256": "5a26ef735449ae21aeb375f076e6591c5dcd9181fce3b358c14c291355dbbe45"
+    },
+    "rung_135": {
+      "passed": true,
+      "returncode": 0,
+      "script": "adversarial_dialectic_escalator_sim.py",
+      "sha256": "517e44883deac71e9d3188972feb0c098dde5551ab9bda268ce4dcc83469ce8e"
+    },
+    "rung_136": {
+      "passed": true,
+      "returncode": 0,
+      "script": "constitutional_invariant_audit_sim.py",
+      "sha256": "93ab81d36b1b657c0583452d2699313eff60c366c4579dd742a5031a34547ed7"
+    },
+    "rung_137": {
+      "passed": true,
+      "returncode": 0,
+      "script": "genesis_canary_evolution_sim.py",
+      "sha256": "5611302340c7232dc4f0919a7ea74a903f40162bf5410b5d3ca356740ae87a50"
+    },
+    "rung_138": {
+      "passed": true,
+      "returncode": 0,
+      "script": "reflexive_self_evolution_capstone_sim.py",
+      "sha256": "ae6500ddd99c6d4a413ee81b4a5f5c5ff10363a8c93a4d4c3daec52c0815cc60"
+    }
+  }
+}

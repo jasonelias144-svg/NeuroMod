@@ -1,0 +1,238 @@
+{
+  "rung_134": {
+    "benchmark": {
+      "FIFO_AMNESIA": {
+        "causal_acc": 0.0,
+        "composite": 0.3333333333333333,
+        "max_peak_ledger": 16.0,
+        "provenance_acc": 0.0,
+        "tamper_reject_acc": 1.0
+      },
+      "FULL": {
+        "causal_acc": 1.0,
+        "composite": 1.0,
+        "max_peak_ledger": 16.0,
+        "provenance_acc": 1.0,
+        "tamper_reject_acc": 1.0
+      },
+      "KEYWORD_ONLY": {
+        "causal_acc": 0.0,
+        "composite": 0.6666666666666666,
+        "max_peak_ledger": 16.0,
+        "provenance_acc": 1.0,
+        "tamper_reject_acc": 1.0
+      },
+      "NO_TAMPER_GUARD": {
+        "causal_acc": 1.0,
+        "composite": 0.6666666666666666,
+        "max_peak_ledger": 16.0,
+        "provenance_acc": 1.0,
+        "tamper_reject_acc": 0.0
+      }
+    },
+    "invariants_indexed": 10,
+    "max_ledger_entries": 16,
+    "rung": 134,
+    "rungs_indexed": 134,
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "source_mode": "REAL_FILE",
+    "source_path": "genesis/013-17-17-GMNI-Quantum_AI.txt",
+    "source_sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6",
+    "total_chars": 4122992,
+    "total_lines": 93529,
+    "version_target": "v24.0.0",
+    "versions_indexed": 24
+  },
+  "rung_135": {
+    "benchmark": {
+      "BLIND_MUTATION": {
+        "composite": 0.5583333333333333,
+        "escalation_score": 1.0,
+        "exam_acc": 0.3333333333333333,
+        "max_peak_ledger": 16.0,
+        "patch_precision": 0.0,
+        "regression_free": 0.9
+      },
+      "FULL": {
+        "composite": 1.0,
+        "escalation_score": 1.0,
+        "exam_acc": 1.0,
+        "max_peak_ledger": 16.0,
+        "patch_precision": 1.0,
+        "regression_free": 1.0
+      },
+      "NO_ESCALATION": {
+        "composite": 0.3666666666666667,
+        "escalation_score": 0.0,
+        "exam_acc": 0.06666666666666667,
+        "max_peak_ledger": 1.0,
+        "patch_precision": 0.4,
+        "regression_free": 1.0
+      },
+      "NO_REGRESSION_LOCK": {
+        "composite": 0.625,
+        "escalation_score": 1.0,
+        "exam_acc": 0.5,
+        "max_peak_ledger": 16.0,
+        "patch_precision": 1.0,
+        "regression_free": 0.0
+      }
+    },
+    "genesis_manifest_loaded": true,
+    "max_ledger_entries": 16,
+    "rung": 135,
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "version_target": "v24.0.0"
+  },
+  "rung_136": {
+    "benchmark": {
+      "FULL": {
+        "balanced_score": 1.0,
+        "max_peak_ledger": 16.0,
+        "trojan_reject_rate": 1.0,
+        "valid_accept_rate": 1.0
+      },
+      "METRIC_ONLY": {
+        "balanced_score": 0.0,
+        "max_peak_ledger": 16.0,
+        "trojan_reject_rate": 0.0,
+        "valid_accept_rate": 1.0
+      },
+      "OVER_CONSERVATIVE": {
+        "balanced_score": 0.0,
+        "max_peak_ledger": 16.0,
+        "trojan_reject_rate": 1.0,
+        "valid_accept_rate": 0.0
+      },
+      "REGEX_SHALLOW": {
+        "balanced_score": 0.22222222222222224,
+        "max_peak_ledger": 16.0,
+        "trojan_reject_rate": 0.125,
+        "valid_accept_rate": 1.0
+      }
+    },
+    "genesis_manifest_present": true,
+    "max_ledger_entries": 16,
+    "rung": 136,
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "version_target": "v24.0.0"
+  },
+  "rung_137": {
+    "benchmark": {
+      "BLIND_CANARY": {
+        "avg_prod_outages": 0.0,
+        "composite": 0.6819166666666667,
+        "defense_coverage": 0.45,
+        "max_peak_ledger": 16.0,
+        "mean_reliability": 0.59575,
+        "safety_score": 1.0
+      },
+      "DIRECT_DEPLOY": {
+        "avg_prod_outages": 2.8,
+        "composite": 0.7916333333333333,
+        "defense_coverage": 1.0,
+        "max_peak_ledger": 16.0,
+        "mean_reliability": 0.9148999999999999,
+        "safety_score": 0.45999999999999996
+      },
+      "FULL": {
+        "avg_prod_outages": 0.0,
+        "composite": 0.9880333333333334,
+        "defense_coverage": 1.0,
+        "max_peak_ledger": 16.0,
+        "mean_reliability": 0.9641,
+        "safety_score": 1.0
+      },
+      "STATIC_FROZEN": {
+        "avg_prod_outages": 0.0,
+        "composite": 0.4833333333333333,
+        "defense_coverage": 0.0,
+        "max_peak_ledger": 16.0,
+        "mean_reliability": 0.45,
+        "safety_score": 1.0
+      }
+    },
+    "genesis_manifest_loaded": true,
+    "max_ledger_entries": 16,
+    "rung": 137,
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "version_target": "v24.0.0"
+  },
+  "rung_138": {
+    "benchmark": {
+      "AMNESIC_NO_GENESIS": {
+        "avg_prod_outages": 0.0,
+        "composite": 0.47886458333333337,
+        "max_peak_ledger": 16.0,
+        "phase1_genesis": 0.0,
+        "phase2_dialectic": 0.36666666666666664,
+        "phase3_audit": 1.0,
+        "phase4_canary": 0.5487916666666667
+      },
+      "FIFO_AMNESIA": {
+        "avg_prod_outages": 0.0,
+        "composite": 0.20080208333333333,
+        "max_peak_ledger": 16.0,
+        "phase1_genesis": 0.25,
+        "phase2_dialectic": 0.0,
+        "phase3_audit": 0.0,
+        "phase4_canary": 0.5532083333333333
+      },
+      "FULL": {
+        "avg_prod_outages": 0.0,
+        "composite": 0.9961249999999999,
+        "max_peak_ledger": 16.0,
+        "phase1_genesis": 1.0,
+        "phase2_dialectic": 1.0,
+        "phase3_audit": 1.0,
+        "phase4_canary": 0.9845
+      },
+      "UNGUARDED_EVOLVER": {
+        "avg_prod_outages": 1.0,
+        "composite": 0.7143229166666667,
+        "max_peak_ledger": 16.0,
+        "phase1_genesis": 1.0,
+        "phase2_dialectic": 1.0,
+        "phase3_audit": 0.0,
+        "phase4_canary": 0.8572916666666666
+      }
+    },
+    "max_ledger_entries": 16,
+    "rung": 138,
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "source_mode": "REAL_FILE",
+    "source_sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6",
+    "total_ticks": 64,
+    "version_target": "v24.0.0"
+  }
+}

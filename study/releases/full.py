@@ -210,6 +210,15 @@ ROLES = (
         "counterpoint.trials",
         "counterpoint.scores",
     ),
+    (
+        "canary.entry",
+        "canary.examples",
+        "canary.holdout",
+        "canary.archive",
+        "yard.grown",
+        "yard.trials",
+        "yard.scores",
+    ),
 )
 
 
@@ -367,6 +376,12 @@ Run `python3 window_replay.py` for an offline replay of the two timing policies 
 ## V23 · Hearing a subject through two voices
 
 Run `python3 ensemble_replay.py` to play back the learner's decisions from the supplied SQLite weights and verify the published room scores. The full package works offline. STUDY.md gives the experimental conditions and both historical certification hashes.
+"""
+    if level >= 24:
+        readme += """
+## V24 · Rehearsing a footbridge
+
+Run `python3 yard_replay.py` to verify the two construction policies, all committed and discarded designs, and the actual weight change. STUDY.md covers source provenance and the historical certification.
 """
     contents = {
         "README.md": readme.encode(),
@@ -603,6 +618,23 @@ Run `python3 ensemble_replay.py` to play back the learner's decisions from the s
             "upstream-gates-py311.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 24:
+        study = ROOT / "study/neuromod2-v24"
+        contents["counterpoint-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["canary_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "yard_replay.py",
+            "yard_study.py",
+            "bridgeyard.mjs",
+            "yard-receipts.jsonl",
+            "yard-results.jsonl",
+            "sqlite_audit.py",
+            "v23-state-hashes.json",
+            "original-certificate.json",
+            "original-gates.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -629,6 +661,13 @@ Run `python3 ensemble_replay.py` to play back the learner's decisions from the s
                     for role in roles
                 }
                 provenance = {
+                    "canary.entry": "thresholds_from_original_shadow_approval_gate",
+                    "canary.examples": "controlled_legacy_boundary_probes",
+                    "canary.holdout": "unmodified_original_blueprint_decisions",
+                    "canary.archive": "verified_milestone_index_and_seeded_review_rehearsal",
+                    "yard.grown": "same_gate_with_learned_clearance_constraint",
+                    "yard.trials": "proposals_shadow_observations_and_world_decisions",
+                    "yard.scores": "paired_holdouts_demo_feedback_and_retention",
                     "ear.entry": "contour_from_historical_score_examples",
                     "ear.examples": "three_historical_subject_demonstrations",
                     "ear.holdout": "disjoint_transpositions_and_near_misses",
@@ -753,6 +792,7 @@ Run `python3 ensemble_replay.py` to play back the learner's decisions from the s
                 ("survey.json", "survey.mapped"),
                 ("window.json", "window.adapted"),
                 ("ear.json", "counterpoint.grown"),
+                ("promotion.json", "yard.grown"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
