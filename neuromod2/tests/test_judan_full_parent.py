@@ -91,7 +91,6 @@ class HistoricalWeightsTest(unittest.TestCase):
         self.assertEqual(tuple(out.shape), (2, 1024))
         self.assertTrue(torch.isfinite(out).all())
 
-
     @unittest.skipUnless(os.environ.get("JUDAN_NUMPY_SOURCE"), "Requires archived NumPy forward")
     def test_archived_transformer_parity(self):
         # Reuse the earlier port's reference adapter and the actual historical
@@ -121,48 +120,79 @@ class HistoricalWeightsTest(unittest.TestCase):
         del ref
 
         model = fp.load_transformer(self.parent, self.patches, stage=stage)
-        maximum = 0.0
+        heads = ("main", "auxiliary_1", "auxiliary_2")
+        maximum = dict.fromkeys(heads, 0.0)
         disagreements = []
         with torch.inference_mode():
-            for ids, reference in zip(probes, expected):
+            for ids, reference in zip(probes, expected, strict=True):
                 main, auxiliary = model(torch.tensor(ids, dtype=torch.long))
-                for head, (original, tensor) in enumerate(zip(reference, [main, *auxiliary], strict=True)):
+                for head, original, tensor in zip(heads, reference, [main, *auxiliary], strict=True):
                     actual = tensor.numpy()
-                    error = np.max(np.abs(actual - original), axis=1)
-                    maximum = max(maximum, float(error.max()))
-                    np.testing.assert_allclose(actual, original, atol=2e-4, rtol=2e-4)
+                    row_error = np.max(np.abs(actual - original), axis=1)
+                    maximum[head] = max(maximum[head], float(row_error.max()))
+                    np.testing.assert_allclose(actual, original, atol=2e-4, rtol=2e-4, equal_nan=False)
                     other = actual.argmax(axis=1)
                     best = original.argmax(axis=1)
+                    if stage is None or (stage == 6 and head != "auxiliary_1"):
+                        np.testing.assert_array_equal(other, best, err_msg=f"{stage_env} {head} {ids}")
                     for pos in np.flatnonzero(best != other):
                         gap = float(original[pos, best[pos]] - original[pos, other[pos]])
-                        self.assertLessEqual(gap, 2 * error[pos])
-                        disagreements.append({"ids": ids, "head": head, "position": int(pos),
+                        if stage == 6:
+                            # On a different CPU the two libraries may agree on these
+                            # rows. Any actual disagreement must be this same near-tie.
+                            self.assertEqual((head, int(pos)), ("auxiliary_1", 0))
+                            self.assertIn(ids, ([48], [48, 49]))
+                            self.assertEqual({int(best[pos]), int(other[pos])}, {42, 427})
+                            self.assertLessEqual(gap, 2e-5)
+                        self.assertLessEqual(gap, 2 * row_error[pos])
+                        disagreements.append({"input_ids": ids, "head": head, "position_zero_based": int(pos),
                                               "numpy": int(best[pos]), "torch": int(other[pos]),
-                                              "numpy_logit_gap": gap})
+                                              "numpy_logit_gap": gap, "maximum_row_absolute_error": float(row_error[pos])})
         print(json.dumps({"transformer": stage_env, "probes": len(probes), "positions": sum(map(len, probes)),
+                          "vocabulary_size": len(model.W_tok),
                           "parameters": sum(p.numel() for p in model.parameters()),
-                          "maximum_absolute_logit_difference": maximum, "greedy_disagreements": disagreements}))
+                          "maximum_absolute_logit_difference_by_head": maximum,
+                          "greedy_disagreements": disagreements}))
 
-    @unittest.skipUnless(os.environ.get("JUDAN_CODER_REFERENCE"), "Requires archived R6 NumPy coder source")
     def test_archived_coder_parity(self):
-        # Put reconstruct_judan_coder_r06.py and its original highway kernel
-        # on the import path. The exact preserved delta is also checked by load_coder.
-        with patch.object(sys, "path", [os.environ["JUDAN_CODER_REFERENCE"], *sys.path]):
-            from reconstruct_judan_coder_r06 import load_and_forward
+        stage_env = os.environ.get("JUDAN_TEST_STAGE", "6")
         ids = np.random.default_rng(1975).integers(0, 1024, (8, 6), dtype=np.int64)
         ids[0] = 0
         ids[1] = 1023
-        with fp._patch(self.patches, 6, fp._CODER_DELTA) as checkpoint:
-            packed = io.BytesIO()
-            np.savez(packed, **{name: checkpoint[name] for name in checkpoint.files})
-        packed.seek(0)
-        expected = load_and_forward(self.coder, packed, ids)
-        model = fp.load_coder(self.coder, self.patches, stage=6)
+        if stage_env == "v144":
+            source = os.environ.get("JUDAN_NUMPY_SOURCE")
+            if not source:
+                self.skipTest("Requires archived NumPy coder source")
+            with patch.object(sys, "path", [source, *sys.path]):
+                from neurogenic_coder_weights import NeurogenicCoderNet
+            # The original loader also allocates optimizer moments. Its actual
+            # forward only needs the seven published parameters and input width.
+            native_model = NeurogenicCoderNet.__new__(NeurogenicCoderNet)
+            with fp._verified_npz(self.coder, fp.CODER_SHA256) as parent:
+                for name in parent.files:
+                    setattr(native_model, name, parent[name])
+            native_model.in_dim = native_model.W1.shape[0]
+            expected, _ = native_model.forward(ids)
+            del native_model
+            stage = None
+        else:
+            source = os.environ.get("JUDAN_CODER_REFERENCE")
+            if stage_env != "6" or not source:
+                self.skipTest("Requires stage 6 and its archived NumPy coder source")
+            with patch.object(sys, "path", [source, *sys.path]):
+                from reconstruct_judan_coder_r06 import load_and_forward
+            with fp._patch(self.patches, 6, fp._CODER_DELTA) as checkpoint:
+                packed = io.BytesIO()
+                np.savez(packed, **{name: checkpoint[name] for name in checkpoint.files})
+            packed.seek(0)
+            expected = load_and_forward(self.coder, packed, ids)
+            stage = 6
+        model = fp.load_coder(self.coder, self.patches, stage=stage)
         with torch.inference_mode():
             actual = model(torch.from_numpy(ids)).numpy()
-        np.testing.assert_allclose(actual, expected, atol=2e-3, rtol=2e-4)
+        np.testing.assert_allclose(actual, expected, atol=2e-3, rtol=2e-4, equal_nan=False)
         np.testing.assert_array_equal(actual.argmax(1), expected.argmax(1))
-        print(json.dumps({"coder": "6", "contexts": len(ids), "output_width": actual.shape[1],
+        print(json.dumps({"coder": stage_env, "contexts": len(ids), "output_width": actual.shape[1],
                           "parameters": sum(p.numel() for p in model.parameters()),
                           "maximum_absolute_logit_difference": float(np.abs(actual - expected).max()),
                           "greedy_ids": actual.argmax(1).tolist()}))

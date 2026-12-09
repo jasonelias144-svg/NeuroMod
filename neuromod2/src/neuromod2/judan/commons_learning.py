@@ -157,7 +157,7 @@ class Course:
     def probe_logits(self):
         return torch.stack([self.model(torch.tensor(tokens))[0][-1] for tokens in PROBES])
 
-    def learn(self, raw, *, permitted):
+    def learn(self, raw, *, commit_guard):
         """Commit one lesson, its memory, and its trained readout atomically."""
         event = score_event(self.edition, raw)
         event_id, notes = event["id"], event["notes"]
@@ -241,13 +241,16 @@ class Course:
                 UPDATE checkpoint SET cursor=?,weights=?,weight_sha=?,transformer_sha=?,chain=?
                 WHERE singleton=1
             """, (event_id, blob, sha(blob), receipt["transformer_sha_after"], sha(encoded.encode())))
-            # Check the live monotonic cutoff/consent view again after inference.
-            if not permitted():
-                self.db.rollback()
-                self.restore()
-                return None
-            self.db.commit()
-            return receipt
+            # Hold the source edition's writer lock from the final consent read
+            # through our checkpoint commit. Source writers never acquire this
+            # checkpoint's lock. No model computation occurs under both locks.
+            with commit_guard() as permitted:
+                if permitted():
+                    self.db.commit()
+                    return receipt
+            self.db.rollback()
+            self.restore()
+            return None
         except BaseException:
             self.db.rollback()
             self.restore()
@@ -376,12 +379,10 @@ def attend(course, adapter, world):
         view = snapshot(adapter, world, course.edition, cursor)
     if live(view):
         for event in view["events"]:
-            def permitted():
-                current = snapshot(adapter, world, course.edition, event["id"]-1)
-                return (live(current) and view["slot"] == current["slot"] and
-                        any(score_event(course.edition, e) == score_event(course.edition, event)
-                            for e in current["events"] if e["id"] == event["id"]))
-            if course.learn(event, permitted=permitted) is None:
+            def guard():
+                return adapter.course_commit_guard(world, learner=LEARNER, source_event=event,
+                                                   expected_slot=view["slot"])
+            if course.learn(event, commit_guard=guard) is None:
                 break
     return view["state"]
 

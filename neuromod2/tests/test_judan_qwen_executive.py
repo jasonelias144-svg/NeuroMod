@@ -43,6 +43,13 @@ def test_action_scores_and_executive_are_separate():
         ]
 
 
+def test_equal_scores_keep_all_tied_choices():
+    # Substitute's first-letter bias cancels over all rotations.
+    result = decide(Substitute(), "Pick one", ["red", "blue"], [1, -1])
+    assert result["max_indices"] == [0, 1]
+    assert result["selected_index"] == 0 and result["tie_break"]
+
+
 def test_invalid_receipts_fail_closed(tmp_path):
     with pytest.raises(FileNotFoundError):
         FrozenQwen(tmp_path)

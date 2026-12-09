@@ -1,5 +1,6 @@
 """Small fixed fixtures exercise the same persistence path as the full-weight course."""
 import copy
+from contextlib import contextmanager, nullcontext
 import sqlite3
 from types import SimpleNamespace
 
@@ -48,7 +49,7 @@ def test_checkpoint_replay_holdout_semantic_recall_and_rollback(tmp_path):
     initial = learner.report()
     assert initial["observations"] == 0
     for i in range(1, 6):
-        r = learner.learn(event(i, root=60+i), permitted=lambda: True)
+        r = learner.learn(event(i, root=60+i), commit_guard=lambda: nullcontext(lambda: True))
         assert r["coder_correct"] == (r["coder_fourth_pitch"] == 62+i)
         assert r["motif_forecast_correct"] == (i > 1)
         assert (r["pitch_sha_before"] == r["pitch_sha_after"]) == (i == 5)
@@ -61,19 +62,19 @@ def test_checkpoint_replay_holdout_semantic_recall_and_rollback(tmp_path):
     torch.testing.assert_close(learner.model.W_lm[:,128:], model.W_lm[:,128:], rtol=0, atol=0)
     for actual, original in zip(learner.coder.parameters(), coder.parameters()):
         torch.testing.assert_close(actual, original, rtol=0, atol=0)
-    assert learner.learn(event(5, 65), permitted=lambda: True) is None
-    assert learner.learn(event(6), permitted=lambda: False) is None
+    assert learner.learn(event(5, 65), commit_guard=lambda: nullcontext(lambda: True)) is None
+    assert learner.learn(event(6), commit_guard=lambda: nullcontext(lambda: False)) is None
     assert learner.report() == final
     db.close()
     db = sqlite3.connect(tmp_path / "memory.sqlite")
     restored = Course(db, "fixture", model, coder)
     assert restored.report() == final
     with pytest.raises(ValueError, match="changed or appeared"):
-        restored.learn(event(5, 9), permitted=lambda: True)
+        restored.learn(event(5, 9), commit_guard=lambda: nullcontext(lambda: True))
     with pytest.raises(ValueError, match="teach-score"):
-        restored.learn({**event(6), "consent": False}, permitted=lambda: True)
+        restored.learn({**event(6), "consent": False}, commit_guard=lambda: nullcontext(lambda: True))
     with pytest.raises(ValueError, match="teach-score"):
-        restored.learn({**event(6), "edition": "other"}, permitted=lambda: True)
+        restored.learn({**event(6), "edition": "other"}, commit_guard=lambda: nullcontext(lambda: True))
     with db:
         db.execute("UPDATE motifs SET encounters=100")
     with pytest.raises(ValueError, match="Semantic memory"):
@@ -92,7 +93,8 @@ def test_scheduled_pause_and_cutoff_do_not_create_training_or_attendance():
     def visit(world, choice, slot, digest, learner):
         calls.append((choice, slot, learner))
         current.update(participant=True, invitation=False)
-    adapter = SimpleNamespace(course_feed=get_feed, course_visit=visit)
+    adapter = SimpleNamespace(course_feed=get_feed, course_visit=visit,
+                              course_commit_guard=lambda *a, **kw: nullcontext(lambda: True))
     for state in ("scheduled", "paused", "closed"):
         current.update(state=state)
         assert attend(learner, adapter, None) == state
@@ -112,16 +114,16 @@ def test_reloaded_worker_continues_identically_after_crash(tmp_path):
     control = Course(uninterrupted_db, "fixture", copy.deepcopy(original_model), copy.deepcopy(original_coder))
     restarting = Course(db, "fixture", copy.deepcopy(original_model), copy.deepcopy(original_coder))
     for i in range(1, 7):
-        control.learn(event(i), permitted=lambda: True)
+        control.learn(event(i), commit_guard=lambda: nullcontext(lambda: True))
         if i == 3:
             def interrupted():
                 raise RuntimeError("interrupted before committing")
             with pytest.raises(RuntimeError):
-                restarting.learn(event(i), permitted=interrupted)
+                restarting.learn(event(i), commit_guard=lambda: nullcontext(interrupted))
             db.close()
             db = sqlite3.connect(tmp_path / "restart.sqlite")
             restarting = Course(db, "fixture", original_model, original_coder)
-        restarting.learn(event(i), permitted=lambda: True)
+        restarting.learn(event(i), commit_guard=lambda: nullcontext(lambda: True))
     a, b = control.report(), restarting.report()
     for key in ["transformer_sha_after", "pitch_sha_after", "sqlite_rows", "semantic_memory_encounters",
                 "holdout_mean_parent_pitch_loss", "holdout_mean_trained_pitch_loss", "changed_from_parent"]:
@@ -137,7 +139,7 @@ def test_finite_zero_gradient_does_not_block_later_receipts():
     db = sqlite3.connect(":memory:")
     learner = Course(db, "fixture", model, coder)
     for key in (1, 2):
-        receipt = learner.learn(event(key), permitted=lambda: True)
+        receipt = learner.learn(event(key), commit_guard=lambda: nullcontext(lambda: True))
         assert receipt["changed_scalars"] == 0
     assert learner.report()["last_source_id"] == 2
     assert learner.report()["zero_change_training_steps"] == 2
@@ -148,7 +150,7 @@ def test_closed_course_reconciles_source_grants(tmp_path):
     path = tmp_path / "readback.sqlite"
     db = sqlite3.connect(path)
     course = Course(db, "fixture", *course_models())
-    course.learn(event(1), permitted=lambda: True)
+    course.learn(event(1), commit_guard=lambda: nullcontext(lambda: True))
     db.close()
     feed = {"edition": "fixture", "events": [event(1), event(2)]}
     assert source_readback(path, feed) == {
@@ -159,61 +161,41 @@ def test_closed_course_reconciles_source_grants(tmp_path):
         source_readback(path, feed)
 
 
-def rehearse_authenticated_parents(weights, checkpoint):
-    """Run only on an empty, disposable database, with operator-written calibration notes."""
-    from datetime import datetime, timezone
-    import hashlib
-    from neuromod2.judan.commons_learning import fingerprint, packed
-    from neuromod2.judan.full_parent import load_coder, load_transformer
+def test_source_write_lock_is_held_through_checkpoint_commit(tmp_path):
+    source_path = tmp_path / "world.sqlite"
+    source = sqlite3.connect(source_path)
+    contender = sqlite3.connect(source_path, timeout=0)
+    source.execute("CREATE TABLE desk(eligible INTEGER NOT NULL)")
+    with source:
+        source.execute("INSERT INTO desk VALUES(1)")
+    course_db = sqlite3.connect(tmp_path / "course.sqlite")
+    course = Course(course_db, "fixture", *course_models())
 
-    if checkpoint.exists():
-        raise ValueError("Supply a new disposable rehearsal database")
-    model = load_transformer(weights / "golden_414m_v144_weights.npz", stage=None)
-    coder = load_coder(weights / "weights_judan_10dan.npz", stage=None)
-    rehearsal = "operator-calibration-full-v144"
-    probes = [[60,62,65,62], [62,64,67,64], [65,64,60,64], [63,65,68,65], [64,66,69,66]]
-    db = sqlite3.connect(checkpoint)
-    course = Course(db, rehearsal, model, coder)
-    original_readout = course.original_readout.clone()
-    for i, notes in enumerate(probes, 1):
-        sample = {"edition": rehearsal, "id": i, "observed_at": datetime.now(timezone.utc).isoformat(),
-                  "notes": notes, "consent": "teach-score"}
-        if i == 3:
-            boundary = course.report()
-            db.close()
-            with torch.no_grad():
-                model.W_lm.copy_(original_readout)
-            db = sqlite3.connect(checkpoint)
-            course = Course(db, rehearsal, model, coder)
-            assert course.report() == boundary
-        receipt = course.learn(sample, permitted=lambda: True)
-        assert course.learn(sample, permitted=lambda: True) is None
-        assert (receipt["kind"] == "holdout") == (i == 5)
-    result = course.report()
-    assert result["training_steps"] == 4 and result["held_out_observations"] == 1
-    assert 0 < result["changed_from_parent"] <= result["trainable_scalars"]
-    frozen = fingerprint(model)
-    assert all(frozen[k] == v for k, v in course.transformer_hashes.items() if k != "W_lm")
-    torch.testing.assert_close(model.W_lm[:,128:], original_readout[:,128:], rtol=0, atol=0)
-    assert hashlib.sha256(packed(fingerprint(coder)).encode()).hexdigest() == result["coder_parent"]
-    db.close()
-    return {"evidence": "Separate operator-written calibration, no resident or live attendance",
-            "model": "original full v144 transformer and original full six-token coder",
-            "reloaded_after_observations": 2, "every_duplicate_skipped": True,
-            "frozen_parameters_independently_rehashed": True, **result}
+    @contextmanager
+    def guard():
+        source.execute("BEGIN IMMEDIATE")
+        try:
+            yield lambda: source.execute("SELECT eligible FROM desk").fetchone() == (1,)
+        finally:
+            source.rollback()
 
-
-if __name__ == "__main__":
-    import argparse
-    import json
-    import os
-    from pathlib import Path
-
-    parser = argparse.ArgumentParser(description="Offline original v144 course rehearsal on operator-created scores.")
-    parser.add_argument("weights", type=Path)
-    parser.add_argument("new_rehearsal_checkpoint", type=Path)
-    args = parser.parse_args()
-    os.umask(0o077)
-    torch.set_num_threads(1)
-    print(json.dumps(rehearse_authenticated_parents(args.weights, args.new_rehearsal_checkpoint),
-                     indent=2, allow_nan=False))
+    competing_writes = []
+    def on_commit(sql):
+        if sql == "COMMIT":
+            try:
+                with contender:
+                    contender.execute("UPDATE desk SET eligible=0")
+            except sqlite3.OperationalError as exc:
+                competing_writes.append(str(exc))
+            else:
+                competing_writes.append("committed")
+    course_db.set_trace_callback(on_commit)
+    assert course.learn(event(1), commit_guard=guard)
+    assert competing_writes == ["database is locked"]
+    with contender:
+        contender.execute("UPDATE desk SET eligible=0")
+    assert course.learn(event(2), commit_guard=guard) is None
+    assert course.report()["last_source_id"] == 1
+    course_db.close()
+    source.close()
+    contender.close()

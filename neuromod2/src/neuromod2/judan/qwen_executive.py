@@ -151,6 +151,12 @@ def decide(
                 by_choice[i].append(score)
         scores = [math.fsum(row) / len(choices) for row in by_choice]
         index = max(range(len(choices)), key=scores.__getitem__)
+    effective_scores = native if scores is None else scores
+    maxima = [
+        i
+        for i, value in enumerate(effective_scores)
+        if value == effective_scores[index]
+    ]
     return {
         "schema": "judan-menu-v1",
         "executive": executive.identity if executive is not None else "native",
@@ -162,6 +168,8 @@ def decide(
         "native_coder_scores": coder,
         "rotations": rotations,
         "executive_scores": scores,
+        "max_indices": maxima,
+        "tie_break": "first offered among tied choices" if len(maxima) > 1 else None,
         "selected_index": index,
         "selected_choice": choices[index],
     }

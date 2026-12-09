@@ -1,0 +1,135 @@
+{
+  "date_utc": "2026-12-09",
+  "checkpoint_sha256": {
+    "v144_transformer": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+    "r6_reconstructed_transformer": "3ca452eb9bb2cb2ce03dbe701f595ec2c4b93367fd612792a8933cd2df829bf9",
+    "v144_coder": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733",
+    "r6_observed_coder_delta": "7ab3663674c9c3f38c01bd4427b5a29c75af31a4bea257dddeebad48ef8e6594"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pytorch": "2.8.0+cpu",
+    "architecture": "x86_64",
+    "device": "cpu",
+    "threads": 1
+  },
+  "inputs": {
+    "transformer": "All 512 single IDs, plus [0,1,2,511], [48,49], [17] repeated 16 times, and IDs 0 through 18 in order.",
+    "coder": "Eight six-token contexts from NumPy default_rng(1975), high=1024. The first and second rows are all 0 and all 1023."
+  },
+  "assertions": {
+    "transformer": {
+      "atol": 0.0002,
+      "rtol": 0.0002,
+      "argmax": "All v144 heads and the R6 main and second auxiliary heads must agree at every position. The first R6 auxiliary head may agree or pick the other of IDs 42 and 427 at position zero of [48] and [48,49]. Any disagreement must have a NumPy logit gap at most 0.00002 and at most twice the measured maximum absolute logit error at that position."
+    },
+    "coder": {
+      "atol": 0.002,
+      "rtol": 0.0002,
+      "argmax": "All eight choices must agree in each edition."
+    }
+  },
+  "results": [
+    {
+      "transformer": "v144",
+      "probes": 516,
+      "positions": 553,
+      "vocabulary_size": 512,
+      "parameters": 171803124,
+      "maximum_absolute_logit_difference_by_head": {
+        "main": 1.0967254638671875e-05,
+        "auxiliary_1": 1.0460615158081055e-05,
+        "auxiliary_2": 1.2993812561035156e-05
+      },
+      "greedy_disagreements": []
+    },
+    {
+      "coder": "v144",
+      "contexts": 8,
+      "output_width": 1024,
+      "parameters": 242349952,
+      "maximum_absolute_logit_difference": 0.0003662109375,
+      "greedy_ids": [
+        4,
+        5,
+        36,
+        4,
+        14,
+        4,
+        156,
+        4
+      ]
+    },
+    {
+      "transformer": "6",
+      "probes": 516,
+      "positions": 553,
+      "vocabulary_size": 512,
+      "parameters": 182433852,
+      "maximum_absolute_logit_difference_by_head": {
+        "main": 9.5367431640625e-06,
+        "auxiliary_1": 1.1801719665527344e-05,
+        "auxiliary_2": 1.6689300537109375e-05
+      },
+      "greedy_disagreements": [
+        {
+          "input_ids": [
+            48
+          ],
+          "head": "auxiliary_1",
+          "position_zero_based": 0,
+          "numpy": 42,
+          "torch": 427,
+          "numpy_logit_gap": 7.152557373046875e-07,
+          "maximum_row_absolute_error": 8.58306884765625e-06
+        },
+        {
+          "input_ids": [
+            48,
+            49
+          ],
+          "head": "auxiliary_1",
+          "position_zero_based": 0,
+          "numpy": 42,
+          "torch": 427,
+          "numpy_logit_gap": 2.86102294921875e-06,
+          "maximum_row_absolute_error": 7.3909759521484375e-06
+        }
+      ]
+    },
+    {
+      "coder": "6",
+      "contexts": 8,
+      "output_width": 1024,
+      "parameters": 245914816,
+      "maximum_absolute_logit_difference": 0.0003662109375,
+      "greedy_ids": [
+        4,
+        5,
+        36,
+        4,
+        14,
+        4,
+        156,
+        4
+      ]
+    }
+  ],
+  "reproduce": {
+    "cwd": "Repository root, with the original reference/python source tree and neuromod2 installed in the chosen Python environment.",
+    "required_environment": {
+      "JUDAN_FULL_WEIGHTS": "Directory containing golden_414m_v144_weights.npz and weights_judan_10dan.npz.",
+      "JUDAN_PATCHES": "Directory containing the original numbered NPZ patches and coder delta, or the unpacked Judan PyTorch suite root."
+    },
+    "shell_commands": [
+      "set -eu",
+      ": \"${JUDAN_FULL_WEIGHTS:?set original weight directory}\"",
+      ": \"${JUDAN_PATCHES:?set Judan patch directory}\"",
+      "export JUDAN_FULL_WEIGHTS JUDAN_PATCHES JUDAN_ALL_IDS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1",
+      "export JUDAN_NUMPY_SOURCE=\"$PWD/reference/python/v144.0.0\" JUDAN_CODER_REFERENCE=\"$PWD/reference/python/judan/r06/experiments/judan_developmental\"",
+      "export PYTHONPATH=\"$PWD/neuromod2/src:$PWD/neuromod2/tests:$PWD/reference/python/judan/r06\"",
+      "for JUDAN_TEST_STAGE in v144 6; do export JUDAN_TEST_STAGE; python -m unittest -v test_judan_full_parent.HistoricalWeightsTest.test_archived_transformer_parity test_judan_full_parent.HistoricalWeightsTest.test_archived_coder_parity; done"
+    ]
+  }
+}

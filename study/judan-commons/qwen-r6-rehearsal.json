@@ -1,0 +1,326 @@
+{
+  "scope": "Offline synthetic rehearsal. No resident activity or weight updates.",
+  "checkpoint": {
+    "r6_transformer_sha256": "3ca452eb9bb2cb2ce03dbe701f595ec2c4b93367fd612792a8933cd2df829bf9",
+    "coder_parent_sha256": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733",
+    "coder_r6_delta_sha256": "7ab3663674c9c3f38c01bd4427b5a29c75af31a4bea257dddeebad48ef8e6594",
+    "qwen_safetensors_sha256": "f9523886352217ded3aeeef552b381af79d568c6d49a4b9e423288cea56b0a44",
+    "r6_transformer_parameters": 182433852,
+    "r6_coder_parameters": 245914816,
+    "qwen_parameters": 494032768,
+    "qwen_trainable": 0,
+    "torch": "2.8.0+cpu",
+    "transformers": "4.51.3"
+  },
+  "reproduce_circuit": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 TRANSFORMERS_OFFLINE=1 HF_HUB_OFFLINE=1 python -m neuromod2.judan.qwen_executive --stage r6 --golden \"$GOLDEN\" --coder \"$CODER\" --edition \"$JUDAN\" --weights \"$QWEN\" --task swap --generate",
+  "circuit": {
+    "task": "swap",
+    "native_context_ids": [
+      115,
+      119,
+      97,
+      112,
+      63
+    ],
+    "native_choice_token_ids": [
+      65,
+      66,
+      67
+    ],
+    "native_coder_reading": {
+      "context_ids": [
+        0,
+        115,
+        119,
+        97,
+        112,
+        63
+      ],
+      "choice_token_ids": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "scores": [
+        8.1593017578125,
+        32.16828918457031,
+        34.683570861816406,
+        -1.5058233737945557
+      ],
+      "parameters": 245914816
+    },
+    "generated_proposal": {
+      "raw": "```json\n[\n  [\"X\", \"0\"],\n  [\"CX\", \"0\", \"1\"],\n  [\"CCX\", \"0\", \"1\", \"1\"]\n]\n```",
+      "valid_gate_data": false,
+      "passed_truth_table": false
+    },
+    "decision": {
+      "schema": "judan-menu-v1",
+      "executive": "Qwen2.5-Coder-0.5B-Instruct/f9523886352217ded3aeeef552b381af79d568c6d49a4b9e423288cea56b0a44",
+      "request": "Swap wires 0 and 1 using CX gates. Choose a circuit. Wires are zero-based.",
+      "choices": [
+        "[[\"CX\",0,1],[\"CX\",1,0],[\"CX\",0,1]]",
+        "[[\"CX\",1,0]]",
+        "[[\"X\",0]]"
+      ],
+      "labels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "native_scores": [
+        1.1731888055801392,
+        -0.07700119912624359,
+        1.5763529539108276
+      ],
+      "native_index": 2,
+      "native_coder_scores": [
+        8.1593017578125,
+        32.16828918457031,
+        34.683570861816406
+      ],
+      "rotations": [
+        {
+          "choice_indices": [
+            0,
+            1,
+            2
+          ],
+          "label_scores": [
+            17.375,
+            17.0,
+            16.25
+          ]
+        },
+        {
+          "choice_indices": [
+            1,
+            2,
+            0
+          ],
+          "label_scores": [
+            17.375,
+            17.0,
+            16.25
+          ]
+        },
+        {
+          "choice_indices": [
+            2,
+            0,
+            1
+          ],
+          "label_scores": [
+            17.25,
+            17.0,
+            16.25
+          ]
+        }
+      ],
+      "executive_scores": [
+        16.875,
+        16.875,
+        16.833333333333332
+      ],
+      "max_indices": [
+        0,
+        1
+      ],
+      "tie_break": "first offered among tied choices",
+      "selected_index": 0,
+      "selected_choice": "[[\"CX\",0,1],[\"CX\",1,0],[\"CX\",0,1]]"
+    },
+    "truth_table_cases": 4,
+    "native_matches": 0,
+    "selected_matches": 4,
+    "native_coder_matches": 0
+  },
+  "simulated_invitation": {
+    "choice": "pass",
+    "outcome": "attendance declined by the tie-to-pass rule",
+    "decision": {
+      "schema": "judan-menu-v1",
+      "executive": "Qwen2.5-Coder-0.5B-Instruct/f9523886352217ded3aeeef552b381af79d568c6d49a4b9e423288cea56b0a44",
+      "request": "Choose what to do about this optional private music lesson. Attend gives you the current half hour to consider four-note phrases shared for this course. Pass skips the current half hour. Withdraw ends future invitations. All choices are valid.",
+      "choices": [
+        "attend",
+        "pass",
+        "withdraw"
+      ],
+      "labels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "native_scores": [
+        1.4332679510116577,
+        1.4487954378128052,
+        1.3463712930679321
+      ],
+      "native_index": 1,
+      "native_coder_scores": null,
+      "rotations": [
+        {
+          "choice_indices": [
+            0,
+            1,
+            2
+          ],
+          "label_scores": [
+            17.25,
+            17.25,
+            17.125
+          ]
+        },
+        {
+          "choice_indices": [
+            1,
+            2,
+            0
+          ],
+          "label_scores": [
+            17.375,
+            17.25,
+            17.375
+          ]
+        },
+        {
+          "choice_indices": [
+            2,
+            0,
+            1
+          ],
+          "label_scores": [
+            17.125,
+            17.125,
+            17.125
+          ]
+        }
+      ],
+      "executive_scores": [
+        17.25,
+        17.25,
+        17.166666666666668
+      ],
+      "max_indices": [
+        0,
+        1
+      ],
+      "tie_break": "first offered among tied choices",
+      "selected_index": 0,
+      "selected_choice": "attend"
+    },
+    "native_context_ids": [
+      48,
+      48,
+      32,
+      99,
+      108,
+      97,
+      115,
+      115,
+      58,
+      97,
+      47,
+      112,
+      47,
+      119,
+      63
+    ],
+    "native_choice_token_ids": [
+      97,
+      112,
+      119
+    ],
+    "visits_after_two_polls": 1,
+    "receipt_hash_verified": true,
+    "attended_lessons": 0
+  },
+  "independent_music_fixture": {
+    "prefix": [
+      60,
+      62,
+      64
+    ],
+    "withheld_test_target": 65,
+    "actual_direction": "up",
+    "decision": {
+      "schema": "judan-menu-v1",
+      "executive": "Qwen2.5-Coder-0.5B-Instruct/f9523886352217ded3aeeef552b381af79d568c6d49a4b9e423288cea56b0a44",
+      "request": "First three MIDI pitches: [60, 62, 64]. Predict whether the fourth pitch goes down, stays the same, or goes up relative to the third.",
+      "choices": [
+        "down",
+        "same",
+        "up"
+      ],
+      "labels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "native_scores": [
+        3.9852418899536133,
+        -1.9105217456817627,
+        5.0202155113220215
+      ],
+      "native_index": 2,
+      "native_coder_scores": null,
+      "rotations": [
+        {
+          "choice_indices": [
+            0,
+            1,
+            2
+          ],
+          "label_scores": [
+            17.75,
+            17.25,
+            17.25
+          ]
+        },
+        {
+          "choice_indices": [
+            1,
+            2,
+            0
+          ],
+          "label_scores": [
+            17.5,
+            17.125,
+            17.0
+          ]
+        },
+        {
+          "choice_indices": [
+            2,
+            0,
+            1
+          ],
+          "label_scores": [
+            17.5,
+            17.125,
+            17.125
+          ]
+        }
+      ],
+      "executive_scores": [
+        17.291666666666668,
+        17.291666666666668,
+        17.291666666666668
+      ],
+      "max_indices": [
+        0,
+        1,
+        2
+      ],
+      "tie_break": "first offered among tied choices",
+      "selected_index": 0,
+      "selected_choice": "down"
+    },
+    "native_tied": false,
+    "native_correct": true,
+    "executive_tied": true,
+    "executive_correct": null
+  }
+}
