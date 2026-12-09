@@ -1,0 +1,55 @@
+{
+  "bytes": 984417304,
+  "cold_retrain_matched_state_and_tensor_bytes": true,
+  "external_colab_service_tested": false,
+  "github_asset_digests_matched_local_builds": true,
+  "historical_tests_with_metadata_adapter": 368,
+  "historical_unmodified_discovery_entries": 366,
+  "historical_unmodified_discovery_errors": 2,
+  "name": "NeuroMod2-v30.0.0-with-Qwen-full.zip",
+  "native_only_download": {
+    "bytes": 196122056,
+    "name": "NeuroMod2-v30.0.0-full.zip",
+    "sha256": "ef94c562798c15fff4183261e898c8b272982ffb9a9965c2c1f87b6afc16cb05",
+    "unauthenticated_download": true,
+    "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v30.0.0-study/NeuroMod2-v30.0.0-full.zip"
+  },
+  "native_source_tests_passed": 129,
+  "notebook_default_and_retrain_cells_executed_locally": true,
+  "offline_restoration": {
+    "audit": {
+      "inherited": 950,
+      "qwen_files_verified": true,
+      "states": 970,
+      "tensor_blobs": 176,
+      "tier_files": 20
+    },
+    "qwen": {
+      "accepted": false,
+      "attempt": 1,
+      "basis_inputs": 4,
+      "response": "[[\"X\", 0]]",
+      "route": [],
+      "well_formed": true
+    },
+    "world_choices_matched": true
+  },
+  "original_capstone_replay_steps": [
+    436,
+    484,
+    532,
+    580
+  ],
+  "original_unmodified_files": 230,
+  "original_version_suites_passed": 5,
+  "original_weight_arrays_compared": 7,
+  "original_weight_arrays_reproduced_at_step_580": 0,
+  "original_zip_sha256": "4c8b6732b9dd62d6fe9247084eef3b2db993fae3d9c34e749ee4fcbad9d07b17",
+  "runner_url": "https://github.com/jasonelias144-svg/NeuroMod/actions/runs/48245657012",
+  "sha256": "06edab44038a981fdfe2a51c88f272c8786605abe872e722a3f791ad7140df53",
+  "unauthenticated_download": true,
+  "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v30.0.0-study/NeuroMod2-v30.0.0-with-Qwen-full.zip",
+  "v1_regression_and_rust_reference_passed": true,
+  "wayfarer_request_response_pairs_per_run": 2180,
+  "wayfarer_runs_with_byte_identical_receipts": 2
+}
