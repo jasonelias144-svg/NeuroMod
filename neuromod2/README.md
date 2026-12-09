@@ -1,5 +1,7 @@
 # NeuroMod2 v31.0.0
 
+The v32 coding studio continues the five v31 residents, runs local token completions, inspects Python syntax, and records confirmed circuit commissions in private SQLite notes. Run `neuromod2-studio --directory PATH` for the interactive prompt. See the v32 study for the measured coding and Wayfarer results.
+
 Run `python use_coder.py decode garden/0101` in the complete trained edition to ask how its garden desk translates four wire readings. [Study and offline instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v31/study/neuromod2-v31/README.md)
 
 ## NeuroMod2 v28.0.0

@@ -1,0 +1,18 @@
+{
+  "release": "NeuroMod v30.0.0",
+  "rung": 167,
+  "elapsed_seconds": 2.44,
+  "refactor_all_succeeded": true,
+  "synthesized_pkg_committed": true,
+  "synthesized_pkg_acyclic": true,
+  "synthesized_pkg_files": 4,
+  "neural_hidden_dim": 960,
+  "neural_param_count": 2558848,
+  "neural_weights_bytes": 10237076,
+  "neural_weights_sha256": "2d9cf93ec029c0552e1e0dd3a352d86bc5d86422d19d00b37b42130c5acb92bc",
+  "repo_loss_before": 0.4595,
+  "repo_loss_after": 0.1088,
+  "sqlite_total_bytes": 1368064,
+  "sqlite_total_nodes": 2997,
+  "sqlite_total_sync_edges": 330
+}
