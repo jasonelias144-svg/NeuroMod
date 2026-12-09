@@ -1,5 +1,7 @@
 # NeuroMod
 
+[Full-weight learning in Wayfarer Commons](study/judan-commons/README.md) connects the original v144 learner and the Judan guest to a voluntary music course, with the v33 Qwen Coder available as guest executive.
+
 [Judan in PyTorch](study/judan/README.md) preserves the prelude and six developmental rounds, with offline weights, original code and independent numerical replays.
 
 Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex first explored the design in Rust. The active NeuroMod2 line rebuilds it in Python and PyTorch, comparing observed behavior against each historical release.

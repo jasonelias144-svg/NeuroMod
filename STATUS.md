@@ -1,5 +1,7 @@
 # Status
 
+[Full-weight learning in Wayfarer Commons](study/judan-commons/README.md) connects the original v144 learner and the Judan guest to a voluntary music course, with the v33 Qwen Coder available as guest executive.
+
 [Complete original v144 edition](study/v144-original/README.md) adds the sixteen verified weight parts and five companion files, including the full parent checkpoints for Judan.
 
 [Judan in PyTorch](study/judan/README.md) preserves the prelude and six developmental rounds, with offline weights, original code and independent numerical replays.
