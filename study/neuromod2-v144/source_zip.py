@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PROJECT = ROOT / "neuromod2"
-VERSION = "144.0.0"
+VERSION = "144.0.1"
 NAME = f"NeuroMod2-v{VERSION}"
 OUT = ROOT / "packages" / (NAME + ".zip")
 

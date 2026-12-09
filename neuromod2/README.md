@@ -1,4 +1,4 @@
-# NeuroMod2 v144.0.0
+# NeuroMod2 v144.0.1 (source maintenance)
 
 Use Python 3.11 or newer with SQLite serialization enabled. The v33 portable ONNX extra also requires Python 3.11 or newer. From a current checkout, `python -m pip install ./neuromod2` installs the maintained session correction. The recorded edition ZIPs preserve the source and weights used for the original experiments.
 
