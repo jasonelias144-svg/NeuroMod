@@ -112,6 +112,11 @@ def alert_probability(head, view):
     return (1.0 if logit >= 0 else small) / (1.0 + small)
 
 
+def bridge_probability(logits, ports):
+    strongest = max(logits[a][b] for a, b in ports)
+    return 1.0 / (1.0 + math.exp(-strongest))
+
+
 def evaluate(
     db,
     seed,
@@ -122,6 +127,7 @@ def evaluate(
     camera_case=0,
     alert_case=0,
     room_pair=0,
+    bridge_case=0,
 ):
     def state(name):
         row = db.execute(
@@ -278,6 +284,19 @@ def evaluate(
             name: {arm: run["counts"] for arm, run in pair[name].items()}
             for name in ("stable", "reshuffled")
         }
+    if "opposites.bridge" in roles:
+        item = state("opposites.routes")[bridge_case]
+        ports = item["ports"]
+        prob = bridge_probability(state("opposites.bridge"), ports)
+        results["route"] = {
+            "index": bridge_case,
+            "public_path": ["A", "B", "C"],
+            "arrival_ports": [i for i, (a, _) in enumerate(ports) if a],
+            "departure_ports": [i for i, (_, b) in enumerate(ports) if b],
+            "predicted": prob >= 0.5,
+            "score": prob,
+            "traversal": item["witness"],
+        }
     return results
 
 
@@ -335,6 +354,13 @@ def main():
         choices=range(8),
         default=0,
         help="v10 paired destination to inspect",
+    )
+    p.add_argument(
+        "--bridge-case",
+        type=int,
+        choices=range(256),
+        default=0,
+        help="v11 two-door world to replay",
     )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
@@ -407,6 +433,7 @@ def main():
                 args.camera_case,
                 args.alert_case,
                 args.room_pair,
+                args.bridge_case,
             )
         print(json.dumps(result, indent=2, ensure_ascii=False))
 

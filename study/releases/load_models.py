@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "opposites.bridge":
+        from neuromod2.opposites import BridgeHead
+
+        return BridgeHead(data).eval()
     if role == "mind.alert":
         from neuromod2.sovereignty import AlertReader
 

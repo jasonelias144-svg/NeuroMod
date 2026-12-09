@@ -262,6 +262,25 @@ def check(level, root):
                 final = play("--seed", str(seed), "--alert-case", "399")["alert_case"]
                 assert (final["decision"] == "QUARANTINE") == cases[-1]["decision"]
                 assert all(len(v) <= 16 for v in models["mind.ledgers"].values())
+            if level >= 11:
+                from play import bridge_probability
+
+                head = models["opposites.bridge"]
+                cases = models["opposites.routes"]
+                assert len(cases) == 256
+                assert all(len(v) <= 16 for v in models["opposites.ledgers"].values())
+                for item in cases:
+                    native = head(item["ports"]).item()
+                    portable = bridge_probability(head.snapshot(), item["ports"])
+                    assert math.isclose(native, portable, abs_tol=1e-12)
+                    assert math.isclose(native, item["probability"], abs_tol=1e-12)
+                    assert (portable >= 0.5) == item["predicted"] == item["witness"]
+                assert (
+                    play("--seed", str(seed), "--bridge-case", "255")["route"][
+                        "predicted"
+                    ]
+                    == cases[-1]["witness"]
+                )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -296,5 +315,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 11):
+        for edition in range(1, 12):
             check(edition, Path(tmp))
