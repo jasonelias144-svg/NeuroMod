@@ -23,6 +23,8 @@ Jason’s first question was whether a group of small, local specialists could w
 
 **Reading the v144 numbers.** Gemini reports 414,720,579 parameters and a 74/74 certificate for the original. Our first replay passed 72/74. One timing check passed on three standalone retries. The capstone requires a predecessor checkpoint absent from the supplied source ZIP. Gemini’s page 498 instructions assume the reader already has all 16 weight parts. NeuroMod2 took its five v33 residents directly to the v144 exercise, adding an 833-parameter router to each. The study links the downloadable trained models and records where the router still accepted stale evidence.
 
+The maintained source requires Python 3.11 or newer with SQLite serialization enabled. It checks each session’s current allowed purposes before acting on a choice saved by another resident. A [portable correction for the historical v25 source](study/neuromod2-v25/maintenance/director-session.patch) is available for replay with the original weights.
+
 ## Release studies
 
 [NeuroMod2 v144 milestone study](study/neuromod2-v144/README.md) · Five v33 residents learn when to ask for fresh evidence. Includes checked offline packages and the separate Gemini and Judan evidence.

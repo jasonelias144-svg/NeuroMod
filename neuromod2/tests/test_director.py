@@ -73,3 +73,21 @@ def test_session_persists_purpose_and_source_after_noise(tmp_path):
         assert s.act([Offer("loom", "weaving", 2)])[0] == "loom"
         with pytest.raises(ValueError):
             DirectorSession(model, mem, "source-two", ("writing", "weaving"))
+
+
+def test_shared_purpose_must_be_allowed_by_acting_session(tmp_path):
+    model = resident()
+    db = tmp_path / "director.sqlite"
+    with Memory(db) as first, Memory(db) as second:
+        broad = DirectorSession(model, first, "one", ("writing", "weaving"))
+        assert broad.direct("one", "weaving")
+        narrow = DirectorSession(model, second, "one", ("writing",))
+        loom = [Offer("loom", "weaving", 2)]
+        key, reply = narrow.act(loom)
+        assert key is None and reply.status == "abstained"
+        assert broad.act(loom)[0] == "loom"
+        assert narrow.direct("one", "writing")
+        assert narrow.act([Offer("pen", "writing", 2)])[0] == "pen"
+        assert broad.direct("one", "weaving")
+        key, reply = narrow.act(loom)
+        assert key is None and reply.status == "abstained"

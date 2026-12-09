@@ -138,6 +138,8 @@ class DirectorSession:
 
     def act(self, offers, seats=1, limits=DEFAULT_LIMITS):
         purpose = self.history.recall("purpose")
+        if purpose not in self.purposes:
+            return None, Reply("abstained")
         key, reply = self.model.choose(offers, purpose, seats, self.office, limits)
         if key is not None:
             self.history.record("chose/" + key, purpose, 1)
