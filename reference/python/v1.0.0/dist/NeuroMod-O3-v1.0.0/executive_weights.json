@@ -1,0 +1,5450 @@
+{
+  "order1_policy": {
+    "alpha": 0.4,
+    "curiosity_beta": 0.35,
+    "gamma": 0.95,
+    "max_neurons": 512,
+    "name": "cls-neurogenic-rl",
+    "neurons": [
+      {
+        "activations": 557,
+        "center": [
+          -1
+        ],
+        "is_stem": true,
+        "neuron_id": "stem-0",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 566,
+        "center": [
+          "2",
+          "NONE",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-1",
+        "q_weights": [
+          0.09999999999999999,
+          -0.32,
+          -0.392,
+          -0.32
+        ],
+        "visit_counts": [
+          105,
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "activations": 19,
+        "center": [
+          "B",
+          "NONE",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-3",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 29,
+        "center": [
+          "A",
+          "NONE",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-6",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 27,
+        "center": [
+          "Y",
+          "A",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-7",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 33,
+        "center": [
+          "A",
+          "A",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-8",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 102,
+        "center": [
+          "X",
+          "A",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-9",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "X",
+          "A",
+          "1"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-12",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 59,
+        "center": [
+          "B",
+          "A",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-13",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 91,
+        "center": [
+          "Y",
+          "B",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-14",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 27,
+        "center": [
+          "A",
+          "B",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-15",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 31,
+        "center": [
+          "X",
+          "B",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-16",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 21,
+        "center": [
+          "B",
+          "NONE",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-17",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 59,
+        "center": [
+          "Y",
+          "B",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-18",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 25,
+        "center": [
+          "A",
+          "Y",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-19",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 43,
+        "center": [
+          "X",
+          "A",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-20",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 21,
+        "center": [
+          "B",
+          "X",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-25",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "B",
+          "Y",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-26",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 54,
+        "center": [
+          "X",
+          "C",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-30",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "Y",
+          "NONE",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-31",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 68,
+        "center": [
+          "Y",
+          "B",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-33",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 88,
+        "center": [
+          "B",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-34",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 70,
+        "center": [
+          "A",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-35",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 46,
+        "center": [
+          "Y",
+          "A",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-36",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 41,
+        "center": [
+          "X",
+          "C",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-39",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 51,
+        "center": [
+          "A",
+          "X",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-40",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 27,
+        "center": [
+          "B",
+          "A",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-41",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 556,
+        "center": [
+          "1",
+          "NONE",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-42",
+        "q_weights": [
+          0.09999999999999999,
+          -0.392,
+          -0.2,
+          -0.2
+        ],
+        "visit_counts": [
+          101,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 244,
+        "center": [
+          "B",
+          "1",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-43",
+        "q_weights": [
+          0.09999999997112621,
+          -0.32,
+          -0.32,
+          0.0
+        ],
+        "visit_counts": [
+          43,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "activations": 874,
+        "center": [
+          "Y",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-44",
+        "q_weights": [
+          -1.484883456,
+          1.4999999999999998,
+          -1.3833600000000001,
+          -1.3833600000000001
+        ],
+        "visit_counts": [
+          9,
+          269,
+          5,
+          5
+        ]
+      },
+      {
+        "activations": 117,
+        "center": [
+          "Y",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-45",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 28,
+        "center": [
+          "C",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-46",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 36,
+        "center": [
+          "B",
+          "Y",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-48",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 19,
+        "center": [
+          "2",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-49",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 252,
+        "center": [
+          "A",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-50",
+        "q_weights": [
+          0.09999999999999999,
+          -0.43520000000000003,
+          -0.32,
+          -0.392
+        ],
+        "visit_counts": [
+          119,
+          4,
+          2,
+          3
+        ]
+      },
+      {
+        "activations": 823,
+        "center": [
+          "X",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-51",
+        "q_weights": [
+          -1.1760000000000002,
+          1.4999999999999998,
+          -1.3833600000000001,
+          -1.4580096
+        ],
+        "visit_counts": [
+          3,
+          218,
+          5,
+          7
+        ]
+      },
+      {
+        "activations": 194,
+        "center": [
+          "B",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-52",
+        "q_weights": [
+          0.09999999999999999,
+          -0.32,
+          -0.32,
+          -0.4860032
+        ],
+        "visit_counts": [
+          103,
+          2,
+          2,
+          7
+        ]
+      },
+      {
+        "activations": 73,
+        "center": [
+          "Y",
+          "B",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-53",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 30,
+        "center": [
+          "B",
+          "Y",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-54",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 72,
+        "center": [
+          "A",
+          "B",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-55",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 94,
+        "center": [
+          "Y",
+          "B",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-56",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 40,
+        "center": [
+          "A",
+          "NONE",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-57",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "X",
+          "NONE",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-58",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 26,
+        "center": [
+          "C",
+          "X",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-59",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 198,
+        "center": [
+          "B",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-64",
+        "q_weights": [
+          0.09999999999999999,
+          0.0,
+          -0.32,
+          -0.32
+        ],
+        "visit_counts": [
+          78,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "activations": 79,
+        "center": [
+          "X",
+          "A",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-66",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "A",
+          "X",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-71",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 106,
+        "center": [
+          "X",
+          "X",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-72",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 71,
+        "center": [
+          "A",
+          "X",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-73",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 218,
+        "center": [
+          "B",
+          "1",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-75",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 88,
+        "center": [
+          "C",
+          "2",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-81",
+        "q_weights": [
+          0.09998984400433317,
+          -0.2,
+          -0.32,
+          0.0
+        ],
+        "visit_counts": [
+          18,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "activations": 42,
+        "center": [
+          "Y",
+          "C",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-82",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 28,
+        "center": [
+          "B",
+          "C",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-83",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 46,
+        "center": [
+          "X",
+          "B",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-84",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 52,
+        "center": [
+          "B",
+          "X",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-85",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 15,
+        "center": [
+          "B",
+          "X",
+          "1"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-88",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 97,
+        "center": [
+          "Y",
+          "X",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-89",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 42,
+        "center": [
+          "A",
+          "X",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-90",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 45,
+        "center": [
+          "X",
+          "X",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-91",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 31,
+        "center": [
+          "X",
+          "C",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-93",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 203,
+        "center": [
+          "B",
+          "2",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-94",
+        "q_weights": [
+          0.09999999986632506,
+          -0.2,
+          -0.2,
+          -0.2
+        ],
+        "visit_counts": [
+          40,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 61,
+        "center": [
+          "B",
+          "X",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-96",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 139,
+        "center": [
+          "Y",
+          "B",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-97",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 65,
+        "center": [
+          "B",
+          "B",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-98",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 67,
+        "center": [
+          "C",
+          "1",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-100",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 403,
+        "center": [
+          "X",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-101",
+        "q_weights": [
+          0.7999999999999999,
+          -1.1760000000000002,
+          -1.3056,
+          -0.9600000000000001
+        ],
+        "visit_counts": [
+          120,
+          3,
+          4,
+          2
+        ]
+      },
+      {
+        "activations": 32,
+        "center": [
+          "A",
+          "C",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-104",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 114,
+        "center": [
+          "X",
+          "A",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-105",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1024,
+        "center": [
+          "Y",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-110",
+        "q_weights": [
+          0.7999999999999999,
+          -1.4300160000000002,
+          -1.47480576,
+          -1.3056
+        ],
+        "visit_counts": [
+          256,
+          6,
+          8,
+          4
+        ]
+      },
+      {
+        "activations": 32,
+        "center": [
+          "X",
+          "B",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-111",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 48,
+        "center": [
+          "X",
+          "B",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-112",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 43,
+        "center": [
+          "Y",
+          "C",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-118",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 352,
+        "center": [
+          "A",
+          "2",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-120",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 25,
+        "center": [
+          "X",
+          "2",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-121",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 219,
+        "center": [
+          "B",
+          "2",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-122",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 43,
+        "center": [
+          "Y",
+          "A",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-124",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 69,
+        "center": [
+          "X",
+          "Y",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-125",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 79,
+        "center": [
+          "B",
+          "X",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-126",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "A",
+          "Y",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-127",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 44,
+        "center": [
+          "X",
+          "A",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-128",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 437,
+        "center": [
+          "B",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-130",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 28,
+        "center": [
+          "A",
+          "X",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-134",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 22,
+        "center": [
+          "B",
+          "B",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-136",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 62,
+        "center": [
+          "A",
+          "A",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-137",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "B",
+          "B",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-138",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 212,
+        "center": [
+          "A",
+          "1",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-139",
+        "q_weights": [
+          0.09999999977720843,
+          0.0,
+          -0.392,
+          0.0
+        ],
+        "visit_counts": [
+          39,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "activations": 35,
+        "center": [
+          "X",
+          "1",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-140",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 46,
+        "center": [
+          "A",
+          "Y",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-142",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 16,
+        "center": [
+          "X",
+          "Y",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-143",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 35,
+        "center": [
+          "X",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-144",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 22,
+        "center": [
+          "1",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-145",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 29,
+        "center": [
+          "B",
+          "X",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-147",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 58,
+        "center": [
+          "X",
+          "C",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-149",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 21,
+        "center": [
+          "Y",
+          "2",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-166",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 27,
+        "center": [
+          "Y",
+          "X",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-168",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 31,
+        "center": [
+          "Y",
+          "Y",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-169",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 203,
+        "center": [
+          "A",
+          "2",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-170",
+        "q_weights": [
+          0.09999999999625796,
+          0.0,
+          0.0,
+          -0.2
+        ],
+        "visit_counts": [
+          47,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "activations": 53,
+        "center": [
+          "B",
+          "Y",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-171",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 16,
+        "center": [
+          "Y",
+          "B",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-173",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 98,
+        "center": [
+          "X",
+          "A",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-176",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 42,
+        "center": [
+          "B",
+          "X",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-177",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 17,
+        "center": [
+          "X",
+          "A",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-184",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 43,
+        "center": [
+          "A",
+          "Y",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-185",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 234,
+        "center": [
+          "B",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-188",
+        "q_weights": [
+          0.09999999999999999,
+          -0.392,
+          -0.32,
+          0.0
+        ],
+        "visit_counts": [
+          151,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "C",
+          "B",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-190",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 22,
+        "center": [
+          "B",
+          "Y",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-192",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 32,
+        "center": [
+          "C",
+          "X",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-193",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 83,
+        "center": [
+          "C",
+          "1",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-200",
+        "q_weights": [
+          0.09997178890092544,
+          0.0,
+          -0.2,
+          0.0
+        ],
+        "visit_counts": [
+          16,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "activations": 17,
+        "center": [
+          "2",
+          "A",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-206",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "Y",
+          "A",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-207",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 388,
+        "center": [
+          "A",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-208",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 126,
+        "center": [
+          "C",
+          "2",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-210",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 44,
+        "center": [
+          "Y",
+          "C",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-211",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 295,
+        "center": [
+          "B",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-212",
+        "q_weights": [
+          0.09999999999999999,
+          -0.43520000000000003,
+          -0.2,
+          -0.32
+        ],
+        "visit_counts": [
+          159,
+          4,
+          1,
+          2
+        ]
+      },
+      {
+        "activations": 31,
+        "center": [
+          "C",
+          "A",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-213",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 21,
+        "center": [
+          "B",
+          "C",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-214",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 240,
+        "center": [
+          "A",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-215",
+        "q_weights": [
+          0.09999999999999999,
+          -0.32,
+          -0.32,
+          -0.32
+        ],
+        "visit_counts": [
+          132,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "activations": 298,
+        "center": [
+          "B",
+          "2",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-216",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 31,
+        "center": [
+          "Y",
+          "2",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-217",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 29,
+        "center": [
+          "A",
+          "Y",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-218",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 15,
+        "center": [
+          "B",
+          "A",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-221",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 16,
+        "center": [
+          "C",
+          "Y",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-222",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 52,
+        "center": [
+          "X",
+          "C",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-223",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 56,
+        "center": [
+          "A",
+          "X",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-225",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 29,
+        "center": [
+          "Y",
+          "C",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-226",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 16,
+        "center": [
+          "C",
+          "X",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-228",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 15,
+        "center": [
+          "Y",
+          "X",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-229",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 21,
+        "center": [
+          "Y",
+          "A",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-236",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 36,
+        "center": [
+          "A",
+          "C",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-241",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 17,
+        "center": [
+          "2",
+          "X",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-243",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 34,
+        "center": [
+          "X",
+          "B",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-244",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "X",
+          "X",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-245",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 22,
+        "center": [
+          "C",
+          "X",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-246",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 42,
+        "center": [
+          "X",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-247",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1054,
+        "center": [
+          "X",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-251",
+        "q_weights": [
+          0.7999999999999999,
+          -1.484883456,
+          -1.4580096,
+          -1.4300160000000002
+        ],
+        "visit_counts": [
+          321,
+          9,
+          7,
+          6
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "Y",
+          "C",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-263",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 171,
+        "center": [
+          "C",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-267",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 224,
+        "center": [
+          "A",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-271",
+        "q_weights": [
+          0.09999999999999999,
+          -0.32,
+          -0.32,
+          -0.392
+        ],
+        "visit_counts": [
+          124,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "activations": 246,
+        "center": [
+          "A",
+          "2",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-273",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 405,
+        "center": [
+          "Y",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-275",
+        "q_weights": [
+          0.7999999999999999,
+          -1.3056,
+          -1.3833600000000001,
+          -0.6000000000000001
+        ],
+        "visit_counts": [
+          114,
+          4,
+          5,
+          1
+        ]
+      },
+      {
+        "activations": 190,
+        "center": [
+          "A",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-277",
+        "q_weights": [
+          0.09999999999999999,
+          -0.392,
+          0.0,
+          -0.2
+        ],
+        "visit_counts": [
+          124,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "activations": 42,
+        "center": [
+          "Y",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-278",
+        "q_weights": [
+          0.7919378432,
+          -0.6000000000000001,
+          -0.9600000000000001,
+          0.0
+        ],
+        "visit_counts": [
+          9,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "activations": 157,
+        "center": [
+          "A",
+          "1",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-282",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "Y",
+          "C",
+          "2"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-288",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 98,
+        "center": [
+          "C",
+          "2",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-291",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 107,
+        "center": [
+          "C",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-307",
+        "q_weights": [
+          0.09999999999999708,
+          -0.32,
+          -0.2,
+          -0.2
+        ],
+        "visit_counts": [
+          61,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 448,
+        "center": [
+          "X",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-308",
+        "q_weights": [
+          0.7999999999999999,
+          -0.9600000000000001,
+          -1.4580096,
+          -1.3833600000000001
+        ],
+        "visit_counts": [
+          117,
+          2,
+          7,
+          5
+        ]
+      },
+      {
+        "activations": 415,
+        "center": [
+          "Y",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-347",
+        "q_weights": [
+          0.7999999999999999,
+          -0.9600000000000001,
+          -0.6000000000000001,
+          -1.3056
+        ],
+        "visit_counts": [
+          129,
+          2,
+          1,
+          4
+        ]
+      },
+      {
+        "activations": 22,
+        "center": [
+          "Y",
+          "Y",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-366",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "C",
+          "Y",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-373",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 15,
+        "center": [
+          "2",
+          "X",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-375",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 64,
+        "center": [
+          "2",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-420",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 107,
+        "center": [
+          "A",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-441",
+        "q_weights": [
+          0.09999999999993715,
+          -0.2,
+          -0.2,
+          -0.2
+        ],
+        "visit_counts": [
+          55,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 51,
+        "center": [
+          "1",
+          "2",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-446",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 48,
+        "center": [
+          "2",
+          "2",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-457",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 59,
+        "center": [
+          "1",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-463",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "TERM"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-472",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "X",
+          "2",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-473",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "2",
+          "2",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-474",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 19,
+        "center": [
+          "Z",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-475",
+        "q_weights": [
+          0.77760512,
+          0.0,
+          0.0,
+          -0.6000000000000001
+        ],
+        "visit_counts": [
+          7,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "activations": 14,
+        "center": [
+          "1",
+          "2",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-476",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 24,
+        "center": [
+          "X",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-477",
+        "q_weights": [
+          0.737792,
+          -0.6000000000000001,
+          -0.6000000000000001,
+          -0.6000000000000001
+        ],
+        "visit_counts": [
+          5,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 2,
+        "center": [
+          "Y",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-478",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 12,
+        "center": [
+          "2",
+          "1",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-479",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 22,
+        "center": [
+          "X",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-480",
+        "q_weights": [
+          0.77760512,
+          -0.6000000000000001,
+          0.0,
+          -0.6000000000000001
+        ],
+        "visit_counts": [
+          7,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "activations": 13,
+        "center": [
+          "Y",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-481",
+        "q_weights": [
+          0.7626752,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          6,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 3,
+        "center": [
+          "Y",
+          "2",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-482",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 9,
+        "center": [
+          "1",
+          "1",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-483",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "X",
+          "1",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-484",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 27,
+        "center": [
+          "Z",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-485",
+        "q_weights": [
+          0.7626752,
+          -0.6000000000000001,
+          -0.6000000000000001,
+          0.0
+        ],
+        "visit_counts": [
+          6,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "X",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-486",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 4,
+        "center": [
+          "Y",
+          "A",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-487",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "C",
+          "A",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-488",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 24,
+        "center": [
+          "Z",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-489",
+        "q_weights": [
+          0.7919378432,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          9,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "C",
+          "B",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-490",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "X",
+          "B",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-491",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 13,
+        "center": [
+          "Z",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-492",
+        "q_weights": [
+          0.0,
+          -0.6000000000000001,
+          -0.6000000000000001,
+          -0.6000000000000001
+        ],
+        "visit_counts": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 73,
+        "center": [
+          "B",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-493",
+        "q_weights": [
+          0.09999999999376326,
+          -0.32,
+          -0.32,
+          -0.392
+        ],
+        "visit_counts": [
+          46,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "1",
+          "B",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-494",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 30,
+        "center": [
+          "Z",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-495",
+        "q_weights": [
+          0.7989551444787201,
+          0.0,
+          -0.6000000000000001,
+          0.0
+        ],
+        "visit_counts": [
+          13,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "B",
+          "X",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-496",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 2,
+        "center": [
+          "X",
+          "X",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-497",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "X",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-498",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 33,
+        "center": [
+          "1",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-499",
+        "q_weights": [
+          0.09999971569711971,
+          -0.2,
+          0.0,
+          -0.2
+        ],
+        "visit_counts": [
+          25,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "activations": 84,
+        "center": [
+          "B",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-500",
+        "q_weights": [
+          0.09999999999999708,
+          -0.32,
+          -0.2,
+          0.0
+        ],
+        "visit_counts": [
+          61,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "activations": 22,
+        "center": [
+          "Z",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-501",
+        "q_weights": [
+          0.7865630720000001,
+          -0.6000000000000001,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          8,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 17,
+        "center": [
+          "2",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-502",
+        "q_weights": [
+          0.0989922304,
+          -0.2,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          9,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 33,
+        "center": [
+          "C",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-503",
+        "q_weights": [
+          0.09998984400433317,
+          0.0,
+          0.0,
+          -0.32
+        ],
+        "visit_counts": [
+          18,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "activations": 42,
+        "center": [
+          "1",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-504",
+        "q_weights": [
+          0.09999996315434671,
+          -0.2,
+          -0.32,
+          0.0
+        ],
+        "visit_counts": [
+          29,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "activations": 67,
+        "center": [
+          "A",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-505",
+        "q_weights": [
+          0.09999999999970902,
+          -0.2,
+          0.0,
+          -0.32
+        ],
+        "visit_counts": [
+          52,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "activations": 24,
+        "center": [
+          "2",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-506",
+        "q_weights": [
+          0.09986939305984001,
+          0.0,
+          0.0,
+          -0.32
+        ],
+        "visit_counts": [
+          13,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "activations": 86,
+        "center": [
+          "C",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-507",
+        "q_weights": [
+          0.09999999999999512,
+          -0.32,
+          -0.32,
+          -0.2
+        ],
+        "visit_counts": [
+          60,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "activations": 23,
+        "center": [
+          "2",
+          "2",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-508",
+        "q_weights": [
+          0.09997178890092544,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          16,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "Z",
+          "Y",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-509",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "2",
+          "Y",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-510",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "B",
+          "Y",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-511",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "2",
+          "Y",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-512",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "Z",
+          "X",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-513",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "X",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-514",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "Y",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-515",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "2",
+          "C",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-516",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 56,
+        "center": [
+          "C",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-517",
+        "q_weights": [
+          0.09999999991979504,
+          -0.392,
+          -0.2,
+          -0.32
+        ],
+        "visit_counts": [
+          41,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "activations": 32,
+        "center": [
+          "2",
+          "1",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-518",
+        "q_weights": [
+          0.09999634384155995,
+          -0.2,
+          0.0,
+          -0.2
+        ],
+        "visit_counts": [
+          20,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "activations": 62,
+        "center": [
+          "C",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-519",
+        "q_weights": [
+          0.09999999896855752,
+          -0.2,
+          -0.32,
+          -0.32
+        ],
+        "visit_counts": [
+          36,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "Z",
+          "C",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-520",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 43,
+        "center": [
+          "1",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-521",
+        "q_weights": [
+          0.09999952616186618,
+          -0.2,
+          -0.2,
+          -0.2
+        ],
+        "visit_counts": [
+          24,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "2",
+          "B",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-522",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "Z",
+          "A",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-523",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "B",
+          "A",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-524",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "1",
+          "A",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-525",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 2,
+        "center": [
+          "B",
+          "NONE",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-526",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "2",
+          "NONE",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-527",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "A",
+          "1",
+          "1"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-528",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 28,
+        "center": [
+          "1",
+          "1",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-529",
+        "q_weights": [
+          0.09999868378296159,
+          0.0,
+          -0.32,
+          -0.2
+        ],
+        "visit_counts": [
+          22,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "B",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-530",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 18,
+        "center": [
+          "1",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-531",
+        "q_weights": [
+          0.09832038400000001,
+          -0.2,
+          -0.32,
+          0.0
+        ],
+        "visit_counts": [
+          8,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "2",
+          "Z",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-532",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "Z",
+          "1",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-533",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "A",
+          "X",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-534",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "C",
+          "X",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-535",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "2",
+          "Y",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-536",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "A",
+          "Y",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-537",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 30,
+        "center": [
+          "2",
+          "2",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-538",
+        "q_weights": [
+          0.09998307334055527,
+          0.0,
+          -0.2,
+          -0.2
+        ],
+        "visit_counts": [
+          17,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "2",
+          "Y",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-539",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 21,
+        "center": [
+          "C",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-540",
+        "q_weights": [
+          0.09992163583590401,
+          0.0,
+          -0.2,
+          0.0
+        ],
+        "visit_counts": [
+          14,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "Z",
+          "C",
+          "Y"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-541",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "C",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-542",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "C",
+          "X",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-543",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "Z",
+          "X",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-544",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "A",
+          "B",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-545",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 9,
+        "center": [
+          "2",
+          "2",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-546",
+        "q_weights": [
+          0.09720064,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          7,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "Y",
+          "X",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-547",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "B",
+          "B"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-548",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 1,
+        "center": [
+          "A",
+          "B",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-549",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 8,
+        "center": [
+          "1",
+          "1",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-550",
+        "q_weights": [
+          0.092224,
+          -0.2,
+          0.0,
+          -0.2
+        ],
+        "visit_counts": [
+          5,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "2",
+          "X",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-551",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "X",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-552",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "C",
+          "A",
+          "NONE"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-553",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "A",
+          "A",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-554",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "C",
+          "A",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-555",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "A",
+          "C"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-556",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "C",
+          "Y",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-557",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "A",
+          "A",
+          "A"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-558",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "activations": 0,
+        "center": [
+          "1",
+          "A",
+          "X"
+        ],
+        "is_stem": false,
+        "neuron_id": "n-559",
+        "q_weights": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "visit_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "order2_inner_gate": {
+    "gate_alpha": 0.12,
+    "gate_q": {
+      "1": [
+        0.09171056056579226,
+        0.5229404263710682
+      ],
+      "2": [
+        -0.9579499888787759,
+        0.09587299374059347
+      ],
+      "A": [
+        -0.6464811051425728,
+        1.193152580366702
+      ],
+      "B": [
+        0.5026081742864652,
+        1.0980950771365041
+      ],
+      "C": [
+        -0.7445106960180996,
+        0.7723483898811273
+      ],
+      "X": [
+        -0.5591374679554264,
+        -0.6414990156537967
+      ],
+      "Y": [
+        0.46144033543225826,
+        -0.49084386460308066
+      ],
+      "Z": [
+        0.17813035658339527,
+        -0.8106127116810543
+      ]
+    }
+  },
+  "order3_outer_gate": {
+    "early_churn_penalty": 0.75,
+    "gate_alpha": 0.12,
+    "gate_q": {
+      "1": [
+        0.052306675488191706,
+        1.2698316113316577
+      ],
+      "2": [
+        0.06422982678173819,
+        1.5283262408683629
+      ],
+      "A": [
+        1.102439084917941,
+        -0.5410758400023967
+      ],
+      "B": [
+        1.1032857626449308,
+        0.3386099589931194
+      ],
+      "C": [
+        1.0516552178401068,
+        -0.5240006072974317
+      ],
+      "X": [
+        1.1016313942693423,
+        -0.10804002166636117
+      ],
+      "Y": [
+        1.2216035612908795,
+        -0.07750904638173525
+      ],
+      "Z": [
+        0.8773294705972843,
+        -0.3271209489588699
+      ]
+    }
+  }
+}

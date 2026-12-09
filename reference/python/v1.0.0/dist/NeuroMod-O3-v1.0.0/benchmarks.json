@@ -1,0 +1,193 @@
+{
+  "all_passed": true,
+  "elapsed_sec": 42.8,
+  "model_id": "NeuroMod-O3",
+  "rungs": [
+    {
+      "baseline_label": "Naive Random Order-1",
+      "baseline_score": 0.0,
+      "challenge_type": "Delayed Credit & Non-Stationarity",
+      "delta": 1.0,
+      "details": {
+        "neurons_grown": 43,
+        "phase_a_late": 1.0,
+        "phase_b_late": 1.0
+      },
+      "fractal_label": "Order-2 Adaptive Meta + CLS Replay",
+      "fractal_score": 1.0,
+      "name": "Sparse Key-Door Maze + World Shift",
+      "passed": true,
+      "rung": 1
+    },
+    {
+      "baseline_label": "Stateless Order-1",
+      "baseline_score": 0.15,
+      "challenge_type": "Partial Observability",
+      "delta": 0.825,
+      "details": {
+        "greedy_left": true,
+        "greedy_right": true,
+        "neurons_grown": 22
+      },
+      "fractal_label": "Order-2 Working Memory",
+      "fractal_score": 0.975,
+      "name": "Blind POMDP T-Maze (L=8)",
+      "passed": true,
+      "rung": 2
+    },
+    {
+      "baseline_label": "Naive Always-Latch Order-2",
+      "baseline_score": 0.217,
+      "challenge_type": "Selective Attention & Causal Gating",
+      "delta": 0.75,
+      "details": {
+        "gate_policy": {
+          "0": "LATCH",
+          "2": "IGNORE",
+          "4": "IGNORE"
+        }
+      },
+      "fractal_label": "RL-Gated Order-2 (Causal Credit)",
+      "fractal_score": 0.967,
+      "name": "Distractor-Poisoned POMDP T-Maze",
+      "passed": true,
+      "rung": 3
+    },
+    {
+      "baseline_label": "Flat Single-Slot Order-2",
+      "baseline_score": 0.705,
+      "challenge_type": "Nested Multi-Timescale Executive Control",
+      "delta": 0.251,
+      "details": {
+        "lure_rejection_rate": 0.954,
+        "neurons_active": 242,
+        "neurons_pruned": 316,
+        "outer_gate": {
+          "1": "LATCH",
+          "2": "LATCH",
+          "A": "IGNORE",
+          "B": "IGNORE",
+          "C": "IGNORE",
+          "X": "IGNORE",
+          "Y": "IGNORE",
+          "Z": "IGNORE"
+        },
+        "target_hit_rate": 0.963
+      },
+      "fractal_label": "Order-3 Executive + Order-2 WM + Order-1",
+      "fractal_score": 0.956,
+      "name": "Canonical 1-2-AX Hierarchical WM",
+      "passed": true,
+      "rung": 4
+    },
+    {
+      "baseline_label": "Pre-Shift Shock Accuracy",
+      "baseline_score": 0.333,
+      "challenge_type": "Prefrontal Set-Shifting & Transfer",
+      "delta": 0.659,
+      "details": {
+        "gates_preserved": true,
+        "neurons_active": 244,
+        "neurons_pruned": 316,
+        "phase_a_accuracy": 0.992,
+        "set_shift_detected_ep": 1
+      },
+      "fractal_label": "Synaptic Consolidation + O1 Set-Shift",
+      "fractal_score": 0.992,
+      "name": "Non-Stationary 1-2-AX Rule Reversal",
+      "passed": true,
+      "rung": 5
+    },
+    {
+      "baseline_label": "Stateless RBF Order-1",
+      "baseline_score": 0.165,
+      "challenge_type": "Continuous Control & RBF Apoptosis",
+      "delta": 0.835,
+      "details": {
+        "late_mean_steps": 200.0,
+        "neurons_active": 88,
+        "neurons_pruned": 12,
+        "post_prune_greedy_steps": 200
+      },
+      "fractal_label": "Order-2 Temporal WM + RBF O1",
+      "fractal_score": 1.0,
+      "name": "Continuous POMDP Cart-Pole (Velocities Hidden)",
+      "passed": true,
+      "rung": 6
+    },
+    {
+      "baseline_label": "Single Colony O2+O1 Retention",
+      "baseline_score": 0.045,
+      "challenge_type": "Continual Control & Zero Forgetting",
+      "delta": 0.955,
+      "details": {
+        "colonies_total": 2,
+        "neurons_pruned": 28,
+        "regime_a_mastery": 200,
+        "regime_a_retention": 200,
+        "regime_b_recovery": 159,
+        "reuse_events": 1
+      },
+      "fractal_label": "Order-3 Motor Colony Pool (Reuse)",
+      "fractal_score": 1.0,
+      "name": "Continuous Regime Shift (Actuator Inversion A->B->A)",
+      "passed": true,
+      "rung": 7
+    },
+    {
+      "baseline_label": "Naive Novelty Curiosity",
+      "baseline_score": 0.0,
+      "challenge_type": "Intrinsic Motivation & Learning Progress",
+      "delta": 1.0,
+      "details": {
+        "imagined_goals": 3,
+        "milestones": 3,
+        "neurons_pruned": 127,
+        "noisy_tv_baseline": 1430,
+        "noisy_tv_neuromod": 6
+      },
+      "fractal_label": "Order-3 Intrinsic Executive + HER",
+      "fractal_score": 1.0,
+      "name": "Reward-Free Open-Ended Sandbox (Noisy TV Trap)",
+      "passed": true,
+      "rung": 8
+    },
+    {
+      "baseline_label": "Habit-Only (No World Model)",
+      "baseline_score": 0.0,
+      "challenge_type": "Mental Simulation & Belief Revision",
+      "delta": 1.0,
+      "details": {
+        "mental_rollouts": 180,
+        "phase1_tier2_transfer": 1.0,
+        "phase2_surprises": 2,
+        "rules_pruned": 2,
+        "tier2_escalations": 5
+      },
+      "fractal_label": "Order-3 World-Model Dreamer",
+      "fractal_score": 1.0,
+      "name": "Causal World-Model Dreaming + Mid-Life Shift",
+      "passed": true,
+      "rung": 9
+    },
+    {
+      "baseline_label": "Direct-to-Hard (18 eps)",
+      "baseline_score": 0.0,
+      "challenge_type": "Co-Evolutionary Curriculum & Zero-Shot Transfer",
+      "delta": 0.8,
+      "details": {
+        "complexity_climb": "9.6->34.9",
+        "generations_mastered": "6/6",
+        "local_neurons_pruned": 230,
+        "relational_neurons": 78
+      },
+      "fractal_label": "Order-3 Architect (0 eps Zero-Shot)",
+      "fractal_score": 0.8,
+      "name": "Open-Ended Self-Designing Challenge Architect",
+      "passed": true,
+      "rung": 10
+    }
+  ],
+  "suite_version": "NeuroModLadder-v1.0.0",
+  "version": "1.0.0"
+}

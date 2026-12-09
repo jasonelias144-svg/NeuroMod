@@ -1,0 +1,55 @@
+from __future__ import annotations
+
+import sys
+import unittest
+
+TEST_MODULES = [
+    "test_fractal_suite",
+    "fractal_hardened",
+    "sqlite_memory",
+    "cls_module_memory",
+    "bounded_memory",
+    "domain_classifier",
+    "parallel_ensemble",
+    "fractal_registry",
+    "order_promotion",
+    "subsumption_kernel",
+    "fractal_blueprint",
+    "architecture_mutator",
+    "architecture_canary",
+    "self_evolving_runtime",
+    "fractal_package",
+    "neurogenic_kernel",
+    "neurogenic_colony",
+    "substrate_resolvers",
+    "fractal_serve",
+    "simulation_gym",
+    "interactive_gym",
+    "hard_challenges",
+    "pomdp_memory_challenge",
+    "gated_memory_challenge",
+    "hierarchical_12ax_challenge",
+    "executive_reversal_package",
+    "fractal_benchmark_suite",
+    "continuous_pomdp_cartpole",
+    "continuous_regime_shift",
+    "intrinsic_motivation_sandbox",
+    "world_model_imagination",
+    "open_ended_curriculum",
+    "neuromod_cli",
+]
+
+
+def main() -> int:
+    loader = unittest.TestLoader()
+    suite = unittest.TestSuite()
+    for mod_name in TEST_MODULES:
+        suite.addTests(loader.loadTestsFromName(mod_name))
+
+    runner = unittest.TextTestRunner(verbosity=2)
+    result = runner.run(suite)
+    return 0 if result.wasSuccessful() else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
