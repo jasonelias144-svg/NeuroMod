@@ -370,6 +370,34 @@ def check(level, root):
                     check=True,
                     stdout=subprocess.DEVNULL,
                 )
+            if level >= 15:
+                from neuromod2.resonator import audio_example as resonator_example
+
+                assert (d / "resonators-demo.wav").read_bytes() == resonator_example()
+                assert len(models["resonance.calibration"]) == 160
+                assert len(models["resonance.trials"]) == 128
+                head = models["resonance.reader"]
+                for row in models["resonance.trials"]:
+                    for name, band in row["bands"].items():
+                        assert [head.predict(value) for value in band] == row[
+                            "decisions"
+                        ][name]
+                    for name in ("center", "repeat_center", "odd_only_moved"):
+                        assert row["bands"][name][0] == row["bands"][name][1]
+                subprocess.run(
+                    [
+                        sys.executable,
+                        "-I",
+                        "-S",
+                        str(d / "resonator_replay.py"),
+                        "--seed",
+                        str(seed),
+                        "--pair",
+                        "127",
+                    ],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                )
         if level >= 14:
             subprocess.run(
                 [
@@ -378,7 +406,7 @@ def check(level, root):
                     "-S",
                     str(d / "sqlite_audit.py"),
                     "--previous",
-                    str(archives / "NeuroMod2-v13.0.0-full.zip"),
+                    str(archives / f"NeuroMod2-v{level - 1}.0.0-full.zip"),
                 ],
                 check=True,
             )
@@ -416,5 +444,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 15):
+        for edition in range(1, 16):
             check(edition, Path(tmp))
