@@ -1,8 +1,5 @@
 # NeuroMod2 v33.0.0
 
-**Python requirement.** Use Python 3.11 or newer for portable ONNX inference with either full v33 download. The pinned ONNX Runtime wheel requires 3.11. The v33 base package specifies 3.10 for core operations. Rebuilding v30–v33 from the training scripts also requires 3.11 or newer.
-
-
 Five continuing Wayfarer residents can now run their native code predictor in ONNX Runtime. In the browser studio you can submit the same prompt to different residents and compare their next five token suggestions. The complete download includes their trained weights, five portable graphs, tokenizer vocabulary, SQLite memories, source, Gemini's untouched v33 package and the shared frozen Qwen checkpoint.
 
 [Complete offline ZIP](https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v33.0.0-study/NeuroMod2-v33.0.0-with-Qwen-full.zip) · [Native-only trained ZIP](https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v33.0.0-study/NeuroMod2-v33.0.0-full.zip) · [Optional Colab notebook](NeuroMod2_v33_Colab.ipynb)
