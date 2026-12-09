@@ -47,6 +47,16 @@ ROLES = (
         "oak.years",
         "inquiry.journals",
     ),
+    (
+        "triage",
+        "triage.cases",
+        "field",
+        "field.missions",
+        "science.trials",
+        "peer.beliefs",
+        "teaching.lessons",
+        "foresight.episodes",
+    ),
 )
 
 
@@ -85,13 +95,21 @@ For a first look use `python3 play.py`. The eight joint targets come directly fr
 
 With the included native source ZIP installed locally and its PyTorch and NumPy dependencies available, run `python3 mission.py --mission 1 --seed 7` from this directory for a full four-world mission. Add `--zero-prior` to compare it with the same starting conditions and the prior disabled. It loads the chosen stored model and uses the original worlds from the included Gemini ZIP. Working memory is a fresh temporary SQLite database. The release database stays read-only. Missions 1–4 and all five study seeds are available. See STUDY.md for the complete results.
 """
-    if level == 5:
+    if level >= 5:
         readme += """
 ## The v5 inquiry study
 
 Run `python3 play.py --record 0` to read one observation through four saved perspectives. Use any index from 0 to 47 with any of the five seeds. The portable player performs inference from the actual weights. For a complete local run install the included native source ZIP with CPU PyTorch and NumPy and run `python3 inquiry.py --replay 7`. See STUDY.md for the seven experiments.
 
 The oak/ directory holds five sealed example-memory shards, a catalog and verified backups for seed 7. The SQLite model contains the exact exemplars for all five seeds under oak.years. The seed-7 resident tables also contain the initial observations and their successive interpretations.
+"""
+    if level >= 6:
+        readme += """
+## The v6 discovery study
+
+Run `python3 play.py --case 0` for a decision from the frozen triage model. Select any of 120 observations per seed. Compare the first action and final decision when additional measurements are available. The references in the output are scored after inference.
+
+Use `python3 discovery.py --replay 7` to replay all six v6 experiments with the local native dependencies. The model database includes both new classifiers, all five seeds, every original v5 state, calibration observations and decision records. See STUDY.md for outcomes and limits.
 """
     contents = {
         "README.md": readme.encode(),
@@ -104,7 +122,7 @@ The oak/ directory holds five sealed example-memory shards, a catalog and verifi
         study = ROOT / "study/neuromod2-v4"
         contents["mission.py"] = (study / "bench.py").read_bytes()
         contents["STUDY.md"] = (study / "README.md").read_bytes()
-    if level == 5:
+    if level >= 5:
         study = ROOT / "study/neuromod2-v5"
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["inquiry.py"] = (study / "bench.py").read_bytes()
@@ -115,6 +133,11 @@ The oak/ directory holds five sealed example-memory shards, a catalog and verifi
             OakArchive.restore(folder, selected[7, "oak.years"])
             for file in sorted(folder.iterdir()):
                 contents["oak/" + file.name] = file.read_bytes()
+    if level >= 6:
+        study = ROOT / "study/neuromod2-v6"
+        contents["inquiry-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["discovery.py"] = (study / "bench.py").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -156,6 +179,7 @@ The oak/ directory holds five sealed example-memory shards, a catalog and verifi
                 ("senses.json", "senses"),
                 ("embodiment.json", "embodiment"),
                 ("perspective.json", "perspective"),
+                ("triage.json", "triage"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -202,6 +226,13 @@ The oak/ directory holds five sealed example-memory shards, a catalog and verifi
                 for stage in selected[7, "perspective.stages"]:
                     ledger.revisit(Perspective.restore(stage))
                 assert list(ledger.records()) == archive
+            if level >= 6:
+                cases = selected[7, "triage.cases"]["cases"]
+                gaps = [c["id"] for c in cases if c["decision"]["action"] == "flag"]
+                mem.put("discovery", "recent_gaps", gaps[-16:])
+                mem.put(
+                    "discovery", "lessons", selected[7, "field.missions"]["lessons"]
+                )
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

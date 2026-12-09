@@ -22,6 +22,9 @@ worlds = (
 # The v5 distribution retains the same four simulators in a root-level ZIP.
 if not bundled_worlds.is_file() and (HERE / "NeuroMod-v5.0.0.zip").is_file():
     worlds = HERE / "NeuroMod-v5.0.0.zip"
+edition6 = HERE / "NeuroMod-v6.0.0.zip"
+if edition6.is_file() and not bundled_worlds.is_file():
+    worlds = edition6 / edition6.stem
 sys.path.insert(0, str(worlds))
 import physics_locomotion_sim as physics
 import sphere_avatar_world as sphere

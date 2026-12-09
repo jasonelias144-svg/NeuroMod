@@ -152,6 +152,30 @@ def check(level, root):
                     ]
                     == records[-1]["predictions"]
                 )
+            if level >= 6:
+                import math
+                from play import triage_decision
+
+                trained = models["triage"]
+                samples = models["triage.cases"]["cases"]
+                assert len(samples) == 120
+                for sample in samples:
+                    for visible in (sample["visible"], sample["full"]):
+                        a = trained.decide(visible)
+                        b = triage_decision(trained.snapshot(), visible)
+                        assert a.keys() == b.keys()
+                        assert all(
+                            math.isclose(a[k], b[k], abs_tol=1e-12)
+                            if k == "confidence"
+                            else a[k] == b[k]
+                            for k in a
+                        )
+                    assert trained.decide(sample["full"]) == sample["decision"]
+                last = play("--seed", str(seed), "--case", "119")["triage_case"]
+                assert (
+                    last["id"] == samples[-1]["id"]
+                    and last["decision"]["action"] == samples[-1]["decision"]["action"]
+                )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -186,5 +210,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in (1, 2, 3, 4, 5):
+        for edition in range(1, 7):
             check(edition, Path(tmp))
