@@ -1,0 +1,27 @@
+{
+  "bytes": 889428121,
+  "cold_retrain_matched_state_and_tensor_bytes": true,
+  "external_colab_service_tested": false,
+  "full_bundle_native_states": 930,
+  "full_bundle_tensor_blobs": 88,
+  "historical_tests_with_metadata_adapter": 368,
+  "historical_unmodified_discovery_entries": 366,
+  "historical_unmodified_discovery_errors": 2,
+  "incoming_documentation_payloads_verified": 103,
+  "native_source_tests_passed": 125,
+  "notebook_default_and_retrain_cells_executed_locally": true,
+  "original_unmodified_files": 209,
+  "original_version_suites_passed": 5,
+  "qwen_model_files_verified": true,
+  "qwen_offline_inference": {
+    "accepted": false,
+    "basis_inputs": 4,
+    "mode": "select",
+    "task": "swap"
+  },
+  "runner_url": "https://github.com/jasonelias144-svg/NeuroMod/actions/runs/48240956960",
+  "sha256": "84a7b34cb1a6cb0523248bebaf611750f757c90d4abbf221bb725054e150de3f",
+  "unauthenticated_download": true,
+  "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v28.0.0-study/NeuroMod2-v28.0.0-with-Qwen-full.zip",
+  "wayfarer_runs_with_byte_identical_receipts": 2
+}

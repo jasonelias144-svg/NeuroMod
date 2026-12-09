@@ -1,0 +1,52 @@
+{
+  "rung": 155,
+  "phase": "blind_first_run_ground_truth",
+  "proposed_count": 3,
+  "first_try_pass_count": 3,
+  "first_try_pass_rate": 100.0,
+  "all_first_try_passed": true,
+  "results": [
+    {
+      "rung": 156,
+      "file": "rung_156_symbolic_trace_sim.py",
+      "title": "Static Symbolic Path-Condition Tracer",
+      "sha256_verified_before_run": true,
+      "first_try_returncode": 0,
+      "first_try_passed": true,
+      "benchmark_scores": {
+        "SymbolicPathTracer": 100.0,
+        "LineCountHeuristic": 100.0,
+        "AlwaysComplete": 66.67,
+        "AlwaysIncomplete": 33.33
+      }
+    },
+    {
+      "rung": 157,
+      "file": "rung_157_contract_proof_gate_sim.py",
+      "title": "Pre/Post-Condition & Bounded-Memory Static Proof Gate",
+      "sha256_verified_before_run": true,
+      "first_try_returncode": 0,
+      "first_try_passed": true,
+      "benchmark_scores": {
+        "ContractProofGate": 100.0,
+        "DocstringOnlyGate": 66.67,
+        "AlwaysPassGate": 33.33,
+        "AlwaysFailGate": 66.67
+      }
+    },
+    {
+      "rung": 158,
+      "file": "rung_158_sandbox_bridge_spec_sim.py",
+      "title": "Container / VM Sandbox Readiness & Dry-Run Manifesto",
+      "sha256_verified_before_run": true,
+      "first_try_returncode": 0,
+      "first_try_passed": true,
+      "benchmark_scores": {
+        "SandboxReadinessAuditor": 100.0,
+        "NetworkOnlyCheck": 50.0,
+        "AlwaysApprove": 25.0,
+        "AlwaysReject": 75.0
+      }
+    }
+  ]
+}

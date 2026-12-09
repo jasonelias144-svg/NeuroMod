@@ -1,0 +1,235 @@
+{
+  "chapter_checks": [
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ]
+  ],
+  "held_program": "rung_158_sandbox_bridge_spec_sim.py",
+  "seeds": [
+    {
+      "after": {
+        "study": {
+          "correct": 1233,
+          "loss": 1.535724,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 206,
+          "loss": 2.726152,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 415,
+          "loss": 3.34668,
+          "windows": 1024
+        }
+      },
+      "before": {
+        "study": {
+          "correct": 802,
+          "loss": 3.639034,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 177,
+          "loss": 3.354957,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 411,
+          "loss": 3.536103,
+          "windows": 1024
+        }
+      },
+      "seed": 7,
+      "steps": 48,
+      "widen_max_abs": 0.0
+    },
+    {
+      "after": {
+        "study": {
+          "correct": 1230,
+          "loss": 1.55115,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 209,
+          "loss": 2.788626,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 404,
+          "loss": 3.327781,
+          "windows": 1024
+        }
+      },
+      "before": {
+        "study": {
+          "correct": 817,
+          "loss": 3.71314,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 172,
+          "loss": 3.488582,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 384,
+          "loss": 3.578786,
+          "windows": 1024
+        }
+      },
+      "seed": 19,
+      "steps": 48,
+      "widen_max_abs": 0.0
+    },
+    {
+      "after": {
+        "study": {
+          "correct": 1257,
+          "loss": 1.550005,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 196,
+          "loss": 2.819699,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 406,
+          "loss": 3.414961,
+          "windows": 1024
+        }
+      },
+      "before": {
+        "study": {
+          "correct": 831,
+          "loss": 3.717062,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 172,
+          "loss": 3.40268,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 404,
+          "loss": 3.657643,
+          "windows": 1024
+        }
+      },
+      "seed": 36,
+      "steps": 48,
+      "widen_max_abs": 0.0
+    },
+    {
+      "after": {
+        "study": {
+          "correct": 1244,
+          "loss": 1.546243,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 203,
+          "loss": 2.809674,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 414,
+          "loss": 3.415773,
+          "windows": 1024
+        }
+      },
+      "before": {
+        "study": {
+          "correct": 788,
+          "loss": 3.838784,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 197,
+          "loss": 3.270382,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 402,
+          "loss": 3.666547,
+          "windows": 1024
+        }
+      },
+      "seed": 42,
+      "steps": 48,
+      "widen_max_abs": 0.0
+    },
+    {
+      "after": {
+        "study": {
+          "correct": 1203,
+          "loss": 1.530473,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 227,
+          "loss": 2.531204,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 410,
+          "loss": 3.390868,
+          "windows": 1024
+        }
+      },
+      "before": {
+        "study": {
+          "correct": 787,
+          "loss": 3.74929,
+          "windows": 2018
+        },
+        "third_program": {
+          "correct": 197,
+          "loss": 3.047603,
+          "windows": 445
+        },
+        "v27": {
+          "correct": 393,
+          "loss": 3.728445,
+          "windows": 1024
+        }
+      },
+      "seed": 99,
+      "steps": 48,
+      "widen_max_abs": 0.0
+    }
+  ],
+  "third_program_note": "Held out in the v28 update. Historical v27 data may contain related syntax."
+}
