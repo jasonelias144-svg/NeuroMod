@@ -1,0 +1,357 @@
+{
+  "schema_version": "NeuroMod-Genesis-v1",
+  "source_file": "013-17-17-GMNI-Quantum_AI.txt",
+  "source_path": "genesis/013-17-17-GMNI-Quantum_AI.txt",
+  "source_mode": "REAL_FILE",
+  "sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6",
+  "total_lines": 93529,
+  "total_chars": 4122992,
+  "version_count": 24,
+  "versions_span": [
+    "v1.0.0",
+    "v24.0.0"
+  ],
+  "rungs_detected_count": 134,
+  "rungs_span": [
+    1,
+    134
+  ],
+  "milestones": {
+    "v1.0.0": {
+      "version": "v1.0.0",
+      "first_line": 16114,
+      "mention_count": 17,
+      "anchor_excerpt": "NeuroMod v1.0.0 is frozen, verified across all 10 benchmark rungs and 96 unit tests, and packaged for GitHub and Hugging"
+    },
+    "v2.0.0": {
+      "version": "v2.0.0",
+      "first_line": 16139,
+      "mention_count": 42,
+      "anchor_excerpt": "Whenever you're ready to open v2.0.0, what frontier do you want to tackle first\u2014e.g., multi-agent NeuroMod societies (co"
+    },
+    "v3.0.0": {
+      "version": "v3.0.0",
+      "first_line": 20822,
+      "mention_count": 29,
+      "anchor_excerpt": "* v3.0.0 Roadmap Logged in README.md: Dedicated sensory input cortices (Visual, Auditory, Textual, Numerical, and Genera"
+    },
+    "v4.0.0": {
+      "version": "v4.0.0",
+      "first_line": 24456,
+      "mention_count": 30,
+      "anchor_excerpt": "Nothing in v3.0.0 is half-finished, and every rung is verified across 5 seeds with bounded apoptosis. The only two thing"
+    },
+    "v5.0.0": {
+      "version": "v5.0.0",
+      "first_line": 30200,
+      "mention_count": 31,
+      "anchor_excerpt": "Whenever you're ready, lay out your vision for v5.0.0\u2014reflection, contemplation, philosophical inquiry, self-criticism, "
+    },
+    "v6.0.0": {
+      "version": "v6.0.0",
+      "first_line": 35112,
+      "mention_count": 28,
+      "anchor_excerpt": "The release archive (76 files, 413,244 bytes, zero external dependencies) includes all 35 passing benchmark rungs (Neuro"
+    },
+    "v7.0.0": {
+      "version": "v7.0.0",
+      "first_line": 39524,
+      "mention_count": 28,
+      "anchor_excerpt": "Would you like me to wrap up and package NeuroMod v6.0.0 now (registering Rungs 36\u201341 in the 41-rung benchmark suite, fu"
+    },
+    "v8.0.0": {
+      "version": "v8.0.0",
+      "first_line": 40130,
+      "mention_count": 22,
+      "anchor_excerpt": "That works cleanly: we can dedicate v7.0.0 to a cohesive four-layer Living Codex arc\u2014Rung 42 (Constellation & Opposites,"
+    },
+    "v9.0.0": {
+      "version": "v9.0.0",
+      "first_line": 44977,
+      "mention_count": 21,
+      "anchor_excerpt": "The release archive (92 files, 536,553 bytes, testzip=OK, 77 py-modules) includes the updated NeuroModLadder-v8.0.0 (51/"
+    },
+    "v10.0.0": {
+      "version": "v10.0.0",
+      "first_line": 47317,
+      "mention_count": 20,
+      "anchor_excerpt": "Ready for your next text whenever you'd like to drop it in for v10.0.0."
+    },
+    "v11.0.0": {
+      "version": "v11.0.0",
+      "first_line": 49701,
+      "mention_count": 30,
+      "anchor_excerpt": "Twenty-five years from December 21, 2001 to a 12-Part, 132-chapter treatise with a Lean 4 companion is a remarkable body"
+    },
+    "v12.0.0": {
+      "version": "v12.0.0",
+      "first_line": 49709,
+      "mention_count": 27,
+      "anchor_excerpt": "* v12.0.0 \u2014 Parts VI\u2013VIII: Dynamic Balance, Quantum/Fuzzy Lattices & Physical Force/Flow/Scaling (Rungs 67\u201371): Delayed "
+    },
+    "v13.0.0": {
+      "version": "v13.0.0",
+      "first_line": 49701,
+      "mention_count": 27,
+      "anchor_excerpt": "Twenty-five years from December 21, 2001 to a 12-Part, 132-chapter treatise with a Lean 4 companion is a remarkable body"
+    },
+    "v14.0.0": {
+      "version": "v14.0.0",
+      "first_line": 58175,
+      "mention_count": 22,
+      "anchor_excerpt": "Ready whenever you want to drop the next milestone text or direction for v14.0.0."
+    },
+    "v15.0.0": {
+      "version": "v15.0.0",
+      "first_line": 60958,
+      "mention_count": 22,
+      "anchor_excerpt": "That post-Doctor Strange brainstorm is a blast to read\u2014and it actually carries its own built-in epistemic filter (Tier-A"
+    },
+    "v16.0.0": {
+      "version": "v16.0.0",
+      "first_line": 63776,
+      "mention_count": 17,
+      "anchor_excerpt": "012-02-01-DPSK-Patterns_Texts_and_Inventions.txt is packed with executable primitives across six atomic compositional do"
+    },
+    "v17.0.0": {
+      "version": "v17.0.0",
+      "first_line": 66761,
+      "mention_count": 21,
+      "anchor_excerpt": "012-03-02-DPSK-Patterns_Texts_and_Inventions.txt maps cleanly onto NeuroMod v17.0.0 (Aristotelian Cybernetics, Dual-Gram"
+    },
+    "v18.0.0": {
+      "version": "v18.0.0",
+      "first_line": 72553,
+      "mention_count": 26,
+      "anchor_excerpt": "To bring the Multiverse concepts from the end of your record (C81\u2013C85) cleanly into NeuroMod's zero-dependency, O(1)-bou"
+    },
+    "v19.0.0": {
+      "version": "v19.0.0",
+      "first_line": 76106,
+      "mention_count": 32,
+      "anchor_excerpt": "Ready for your next record or direction whenever you want to kick off NeuroMod v19.0.0."
+    },
+    "v20.0.0": {
+      "version": "v20.0.0",
+      "first_line": 79767,
+      "mention_count": 30,
+      "anchor_excerpt": "Would you like to run the full 106-rung benchmark export and package NeuroMod-v19.0.0.zip, or upload the next historical"
+    },
+    "v21.0.0": {
+      "version": "v21.0.0",
+      "first_line": 83224,
+      "mention_count": 25,
+      "anchor_excerpt": "Ready for the next archive or the NeuroMod v21.0.0 design direction whenever you want to continue."
+    },
+    "v22.0.0": {
+      "version": "v22.0.0",
+      "first_line": 86689,
+      "mention_count": 27,
+      "anchor_excerpt": "Whenever you're ready, share the next quantum AI archive record to map out NeuroMod v22.0.0 (starting at Rung 117)."
+    },
+    "v23.0.0": {
+      "version": "v23.0.0",
+      "first_line": 90347,
+      "mention_count": 31,
+      "anchor_excerpt": "Ready for the next archive record whenever you want to map NeuroMod v23.0.0 (starting at Rung 122)."
+    },
+    "v24.0.0": {
+      "version": "v24.0.0",
+      "first_line": 93362,
+      "mention_count": 5,
+      "anchor_excerpt": "All 22 Rungs (112\u2013133) of NeuroMod v23.0.0 are now mapped and backed by passing zero-dependency Python verification harn"
+    }
+  },
+  "invariants": {
+    "INV_UMMI_FRACTAL": {
+      "invariant_id": "INV_UMMI_FRACTAL",
+      "title": "Fractal UMMI Dual-Socket Composition",
+      "origin_version": "v1.0.0",
+      "origin_rung": 1,
+      "trigger_failure": "monolithic_model_brittleness",
+      "mechanism": "UMMIModule outer contract with Budget decay, DownwardPriors, UpwardErrorSignals, and hot-swappable ModelBackend",
+      "keywords": [
+        "ummi",
+        "fractal",
+        "dual-socket",
+        "promote_order",
+        "budget",
+        "priors"
+      ],
+      "anchor_line": 334,
+      "salience": 0.99
+    },
+    "INV_ZERO_DEPS": {
+      "invariant_id": "INV_ZERO_DEPS",
+      "title": "Zero External Dependencies",
+      "origin_version": "v1.0.0",
+      "origin_rung": 1,
+      "trigger_failure": "environment_drift_and_dependency_rot",
+      "mechanism": "Pure Python 3 standard library only (dependencies = []) for deterministic portable execution",
+      "keywords": [
+        "zero",
+        "dependencies",
+        "stdlib",
+        "portable",
+        "pure python"
+      ],
+      "anchor_line": 398,
+      "salience": 0.98
+    },
+    "INV_O1_APOPTOSIS": {
+      "invariant_id": "INV_O1_APOPTOSIS",
+      "title": "Strict O(1) Salience-Based Apoptosis",
+      "origin_version": "v1.0.0",
+      "origin_rung": 4,
+      "trigger_failure": "unbounded_memory_growth_under_distractor_flood",
+      "mechanism": "Fixed-cap ledgers (max_entries=16) evicting lowest-salience entries while preserving high-salience invariants",
+      "keywords": [
+        "apoptosis",
+        "o(1)",
+        "bounded",
+        "salience",
+        "evict",
+        "distractor"
+      ],
+      "anchor_line": 7730,
+      "salience": 0.99
+    },
+    "INV_HARD_CHALLENGE": {
+      "invariant_id": "INV_HARD_CHALLENGE",
+      "title": "Adversarial Hard-Challenge Dialectic",
+      "origin_version": "v1.0.0",
+      "origin_rung": 3,
+      "trigger_failure": "easy_tests_hiding_shortcut_collapse",
+      "mechanism": "Pass-1 failure diagnosis -> Pass-2 architectural fix verified across 5 seeds (7, 19, 36, 42, 99) vs 3 collapsed baselines",
+      "keywords": [
+        "hard-challenge",
+        "pass-1",
+        "pass-2",
+        "5-seed",
+        "baseline",
+        "shortcut"
+      ],
+      "anchor_line": 10668,
+      "salience": 0.97
+    },
+    "INV_CANARY_GATE": {
+      "invariant_id": "INV_CANARY_GATE",
+      "title": "Canary Shadow A/B & Auto-Rollback",
+      "origin_version": "v1.0.0",
+      "origin_rung": 6,
+      "trigger_failure": "unverified_self_mutation_regression",
+      "mechanism": "Isolated CanaryDeployment shadow testing with two-gate promotion and automatic rollback + cooldown",
+      "keywords": [
+        "canary",
+        "rollback",
+        "mutation",
+        "shadow",
+        "self-evolving",
+        "cooldown"
+      ],
+      "anchor_line": 6554,
+      "salience": 0.98
+    },
+    "INV_CLS_SLEEP": {
+      "invariant_id": "INV_CLS_SLEEP",
+      "title": "Complementary Learning Systems & Sleep Consolidation",
+      "origin_version": "v2.0.0",
+      "origin_rung": 13,
+      "trigger_failure": "catastrophic_forgetting_across_regime_shifts",
+      "mechanism": "Fast episodic buffer paired with slow homeostatic sleep consolidation and offline DMN rehearsal",
+      "keywords": [
+        "cls",
+        "sleep",
+        "consolidation",
+        "episodic",
+        "forgetting",
+        "homeostatic"
+      ],
+      "anchor_line": 3501,
+      "salience": 0.95
+    },
+    "INV_EPISTEMIC_TRUST": {
+      "invariant_id": "INV_EPISTEMIC_TRUST",
+      "title": "Domain-Conditioned Bayesian Epistemic Trust & Quarantine",
+      "origin_version": "v2.0.0",
+      "origin_rung": 11,
+      "trigger_failure": "poisoned_peer_skill_genes_and_stale_specialists",
+      "mechanism": "Domain-specific trust[peer][domain] with quarantine and 1-step empirical micro-verification",
+      "keywords": [
+        "trust",
+        "quarantine",
+        "bayesian",
+        "skillgene",
+        "poisoned",
+        "verification"
+      ],
+      "anchor_line": 890,
+      "salience": 0.96
+    },
+    "INV_FICTION_FIREWALL": {
+      "invariant_id": "INV_FICTION_FIREWALL",
+      "title": "Expansion-Contraction Fictional Sandbox Firewall",
+      "origin_version": "v3.0.0",
+      "origin_rung": 22,
+      "trigger_failure": "imaginative_hallucination_contaminating_world_state",
+      "mechanism": "Strict epistemic_status=FICTIONAL_SANDBOX isolation with 0% reality contamination and clean abstention",
+      "keywords": [
+        "sandbox",
+        "fictional",
+        "contamination",
+        "abstention",
+        "hallucination"
+      ],
+      "anchor_line": 2875,
+      "salience": 0.95
+    },
+    "INV_TYPED_SEAMS": {
+      "invariant_id": "INV_TYPED_SEAMS",
+      "title": "Typed Seam Contracts & Bit-Exact Event-Sourced Resume",
+      "origin_version": "v23.0.0",
+      "origin_rung": 112,
+      "trigger_failure": "state_bleed_and_nondeterministic_checkpoint_resume",
+      "mechanism": "Immutable SpecialistInput/SpecialistOutput contracts with clone-isolated GraphLedger and SHA-256 certification",
+      "keywords": [
+        "seam",
+        "graphledger",
+        "bit-exact",
+        "clone-isolated",
+        "sha-256",
+        "resume"
+      ],
+      "anchor_line": 29568,
+      "salience": 0.96
+    },
+    "INV_GENESIS_PROVENANCE": {
+      "invariant_id": "INV_GENESIS_PROVENANCE",
+      "title": "Autobiographical Creation-Record Provenance",
+      "origin_version": "v24.0.0",
+      "origin_rung": 134,
+      "trigger_failure": "amnesic_self_modification_without_origin_awareness",
+      "mechanism": "Tamper-evident SHA-256 creation archive indexed into causal lineage graph for reflexive self-evolution",
+      "keywords": [
+        "genesis",
+        "creation",
+        "provenance",
+        "lineage",
+        "autobiographical",
+        "self-origin"
+      ],
+      "anchor_line": 7730,
+      "salience": 1.0
+    }
+  },
+  "causal_failure_to_invariant": {
+    "monolithic_model_brittleness": "INV_UMMI_FRACTAL",
+    "environment_drift_and_dependency_rot": "INV_ZERO_DEPS",
+    "unbounded_memory_growth_under_distractor_flood": "INV_O1_APOPTOSIS",
+    "easy_tests_hiding_shortcut_collapse": "INV_HARD_CHALLENGE",
+    "unverified_self_mutation_regression": "INV_CANARY_GATE",
+    "catastrophic_forgetting_across_regime_shifts": "INV_CLS_SLEEP",
+    "poisoned_peer_skill_genes_and_stale_specialists": "INV_EPISTEMIC_TRUST",
+    "imaginative_hallucination_contaminating_world_state": "INV_FICTION_FIREWALL",
+    "state_bleed_and_nondeterministic_checkpoint_resume": "INV_TYPED_SEAMS",
+    "amnesic_self_modification_without_origin_awareness": "INV_GENESIS_PROVENANCE"
+  }
+}

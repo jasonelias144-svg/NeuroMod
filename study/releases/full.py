@@ -228,6 +228,15 @@ ROLES = (
         "exchange.trials",
         "exchange.scores",
     ),
+    (
+        "coder.entry",
+        "coder.lessons",
+        "coder.attempts",
+        "coder.scores",
+        "bench.grown",
+        "bench.trials",
+        "bench.scores",
+    ),
 )
 
 
@@ -397,6 +406,12 @@ Run `python3 yard_replay.py` to verify the two construction policies, all commit
 ## V25 · A director for the Makers’ Exchange
 
 Run `python3 exchange_replay.py` to load the SQLite checkpoints and follow both residents to their shelves. STUDY.md explains the original six gates and the two-round native course.
+"""
+    if level >= 26:
+        readme += """
+## V26 · A circuit command office
+
+Run `python3 workbench_replay.py` to check the recorded circuits from SQLite. STUDY.md explains the live Qwen test. The with-Qwen edition also includes the original frozen transformer weights under weights/.
 """
     contents = {
         "README.md": readme.encode(),
@@ -668,6 +683,29 @@ Run `python3 exchange_replay.py` to load the SQLite checkpoints and follow both 
             "closure-gates.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 26:
+        study = ROOT / "study/neuromod2-v26"
+        contents["exchange-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["command_course.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "workbench_study.py",
+            "workbench_replay.py",
+            "workbench.mjs",
+            "workbench-receipts.jsonl",
+            "workbench-results.jsonl",
+            "sqlite_audit.py",
+            "v25-state-hashes.json",
+            "cert.json",
+            "coder-report.json",
+            "qwen-live.json",
+            "qwen-ranked.json",
+            "qwen-files.json",
+            "live_coder.py",
+            "ranked_probe.py",
+            "run_command.py",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -694,6 +732,13 @@ Run `python3 exchange_replay.py` to load the SQLite checkpoints and follow both 
                     for role in roles
                 }
                 provenance = {
+                    "coder.entry": "prior_director_and_learned_canary_threshold",
+                    "coder.lessons": "single_input_sorting_observations",
+                    "coder.attempts": "fixed_source_attempts_and_verified_dispatch",
+                    "coder.scores": "sorting_and_frozen_qwen_decisions",
+                    "bench.grown": "command_policy_with_workshop_budget",
+                    "bench.trials": "observed_tables_routes_and_home_effects",
+                    "bench.scores": "matched_commissions_and_coding_retention",
                     "director.entry": "inherited_v24_gate_and_fitted_pairwise_rank",
                     "director.lessons": "pairwise_preferences_observed_from_original_director",
                     "director.holdout": "original_choices_and_native_dispatch_paths",
@@ -834,6 +879,7 @@ Run `python3 exchange_replay.py` to load the SQLite checkpoints and follow both 
                 ("ear.json", "counterpoint.grown"),
                 ("promotion.json", "yard.grown"),
                 ("director.json", "exchange.grown"),
+                ("command.json", "bench.grown"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)

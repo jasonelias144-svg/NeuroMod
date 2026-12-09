@@ -1,0 +1,138 @@
+{
+  "revision": "qwen-lm/qwen2.5-coder/transformers/0.5b-instruct/1",
+  "torch": "2.8.0+cpu",
+  "transformers": "4.51.3",
+  "parameters": 494032768,
+  "layers": 24,
+  "width": 896,
+  "tuned_parameters": 0,
+  "dtype": "torch.bfloat16",
+  "tasks": [
+    {
+      "name": "flip",
+      "attempts": [
+        {
+          "prompt": "Use 2 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Flip wire 1. Preserve wire 0. Return only the JSON list of gates.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 4
+        },
+        {
+          "prompt": "Use 2 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Flip wire 1. Preserve wire 0. Return only the JSON list of gates. The output did not parse as a circuit. Previous answer: ```json\n[\"CCX\", \"CX\", \"CCX\"]\n``` Revise it.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "name": "copy_xor",
+      "attempts": [
+        {
+          "prompt": "Use 2 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. XOR wire 0 into wire 1. Preserve wire 0. Return only the JSON list of gates.",
+          "response": "```json\n[\"CCX\", \"X\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 4
+        },
+        {
+          "prompt": "Use 2 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. XOR wire 0 into wire 1. Preserve wire 0. Return only the JSON list of gates. The output did not parse as a circuit. Previous answer: ```json\n[\"CCX\", \"X\", \"CCX\"]\n``` Revise it.",
+          "response": "```json\n[\"CCX\", \"X\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "name": "swap",
+      "attempts": [
+        {
+          "prompt": "Use 2 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Swap wires 0 and 1 using CX gates. Return only the JSON list of gates.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 4
+        },
+        {
+          "prompt": "Use 2 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Swap wires 0 and 1 using CX gates. Return only the JSON list of gates. The output did not parse as a circuit. Previous answer: ```json\n[\"CCX\", \"CX\", \"CCX\"]\n``` Revise it.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 4
+        }
+      ]
+    },
+    {
+      "name": "parity",
+      "attempts": [
+        {
+          "prompt": "Use 3 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. XOR the parity of wires 0 and 1 into wire 2. Preserve wires 0 and 1. Return only the JSON list of gates.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 8
+        },
+        {
+          "prompt": "Use 3 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. XOR the parity of wires 0 and 1 into wire 2. Preserve wires 0 and 1. Return only the JSON list of gates. The output did not parse as a circuit. Previous answer: ```json\n[\"CCX\", \"CX\", \"CCX\"]\n``` Revise it.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 8
+        }
+      ]
+    },
+    {
+      "name": "majority",
+      "attempts": [
+        {
+          "prompt": "Use 3 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Toggle wire 2 exactly when wires 0 and 1 both equal 1. Preserve the two controls. Return only the JSON list of gates.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 8
+        },
+        {
+          "prompt": "Use 3 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Toggle wire 2 exactly when wires 0 and 1 both equal 1. Preserve the two controls. Return only the JSON list of gates. The output did not parse as a circuit. Previous answer: ```json\n[\"CCX\", \"CX\", \"CCX\"]\n``` Revise it.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 8
+        }
+      ]
+    },
+    {
+      "name": "swap_ends",
+      "attempts": [
+        {
+          "prompt": "Use 3 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Swap wires 0 and 2. Restore wire 1 for every input. Return only the JSON list of gates.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 8
+        },
+        {
+          "prompt": "Use 3 wires numbered from 0. Gates apply left to right. Gate syntax: [\"X\",target], [\"CX\",control,target], [\"CCX\",control1,control2,target]. For example, a circuit flipping wire 0 is [[\"X\",0]]. Swap wires 0 and 2. Restore wire 1 for every input. Return only the JSON list of gates. The output did not parse as a circuit. Previous answer: ```json\n[\"CCX\", \"CX\", \"CCX\"]\n``` Revise it.",
+          "response": "```json\n[\"CCX\", \"CX\", \"CCX\"]\n```",
+          "formed": false,
+          "passed": false,
+          "matches": 0,
+          "cases": 8
+        }
+      ]
+    }
+  ]
+}
