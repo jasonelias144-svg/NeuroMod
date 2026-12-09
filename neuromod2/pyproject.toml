@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "neuromod2"
-version = "33.0.0"
+version = "144.0.0"
 description = "Small composable PyTorch learners with durable local memory"
 requires-python = ">=3.10"
 dependencies = ["torch>=2.6", "numpy>=1.24"]
@@ -15,6 +15,7 @@ portable = ["onnx==1.18.0", "onnxruntime==1.31.1"]
 qwen = ["transformers==4.51.3", "safetensors>=0.4.3"]
 
 [project.scripts]
+neuromod2-origin = "neuromod2.origin:main"
 neuromod2 = "neuromod2.cli:main"
 neuromod2-web-studio = "neuromod2.portable_studio:main"
 neuromod2-studio = "neuromod2.coding_studio:main"

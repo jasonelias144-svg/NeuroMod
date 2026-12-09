@@ -1,3 +1,7 @@
+# NeuroMod2 v144.0.0
+
+Use `python -m neuromod2.origin` in the trained edition to load a v33 resident with its new confidence-routing head. [Download and offline instructions](https://github.com/jasonelias144-svg/NeuroMod/tree/codex/neuromod2-v144/study/neuromod2-v144)
+
 # NeuroMod2 v33.0.0
 
 Install the portable extra, then run `neuromod2-web-studio --exports /path/to/exports` to use any of the five already-trained coders in a local browser. The full edition supplies the graphs, vocabulary and SQLite checkpoints. [Study and instructions](https://github.com/jasonelias144-svg/NeuroMod/tree/codex/neuromod2-v33/study/neuromod2-v33)

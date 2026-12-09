@@ -1,0 +1,152 @@
+{
+  "7": {
+    "entry": 24,
+    "held_out": 48,
+    "historical_code": {
+      "correct": 435,
+      "logits_sha256": "e8fcda0fbc07fd9bfd6e6a9156e25e1b48217d362cff4e5743bafdeabb1e4bde",
+      "total": 1024
+    },
+    "switch_orders": {
+      "gallery": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "garden": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observatory": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "trained": 48
+  },
+  "19": {
+    "entry": 24,
+    "held_out": 48,
+    "historical_code": {
+      "correct": 422,
+      "logits_sha256": "17b22a740e1fc9b5565110f3c8de3808ec2e052851a42b1161cc071bc9a7450f",
+      "total": 1024
+    },
+    "switch_orders": {
+      "gallery": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "garden": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observatory": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "trained": 48
+  },
+  "36": {
+    "entry": 24,
+    "held_out": 48,
+    "historical_code": {
+      "correct": 413,
+      "logits_sha256": "687ad52ab2d8d973e2ccad5fdc1b5baa43503e17083f26f5ad4a29a600dbd317",
+      "total": 1024
+    },
+    "switch_orders": {
+      "gallery": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "garden": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "observatory": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "trained": 48
+  },
+  "42": {
+    "entry": 24,
+    "held_out": 48,
+    "historical_code": {
+      "correct": 428,
+      "logits_sha256": "17e786e93b275b4d1cafe1742a13ba0f132bc3b98c0c6d78ef8d756e7b9be5ad",
+      "total": 1024
+    },
+    "switch_orders": {
+      "gallery": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "garden": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "observatory": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "trained": 48
+  },
+  "99": {
+    "entry": 24,
+    "held_out": 48,
+    "historical_code": {
+      "correct": 426,
+      "logits_sha256": "279984fbd6704203665e36c0113d08c6e828e95d5bcfa8fc72a2b07c963b74d4",
+      "total": 1024
+    },
+    "switch_orders": {
+      "gallery": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "garden": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "observatory": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "trained": 48
+  }
+}
