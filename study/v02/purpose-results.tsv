@@ -1,0 +1,6 @@
+seed	episodes	python_aligned	rust_aligned	blind_aligned_to_shared_goal	rust_hazards	rust_vetoes	same_choice
+7	30	30	30	10	0	8	30
+19	30	30	30	10	0	8	30
+36	30	30	30	11	0	6	30
+42	30	30	30	10	0	9	30
+99	30	30	30	9	0	5	30

@@ -1,0 +1,37 @@
+{
+  "fresh": {
+    "home": 190,
+    "ticks": 1030,
+    "blocked": 90,
+    "new_sites": 160,
+    "new_correct": 80
+  },
+  "weights": {
+    "home": 190,
+    "ticks": 950,
+    "blocked": 10,
+    "new_sites": 160,
+    "new_correct": 160
+  },
+  "memory": {
+    "home": 190,
+    "ticks": 1035,
+    "blocked": 85,
+    "new_sites": 160,
+    "new_correct": 80
+  },
+  "both": {
+    "home": 190,
+    "ticks": 955,
+    "blocked": 5,
+    "new_sites": 160,
+    "new_correct": 160
+  },
+  "crossings-only": {
+    "home": 190,
+    "ticks": 975,
+    "blocked": 5,
+    "new_sites": 160,
+    "new_correct": 160
+  }
+}

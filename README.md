@@ -1,5 +1,30 @@
 # NeuroMod
 
+Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex first explored the design in Rust. The active NeuroMod2 line rebuilds it in Python and PyTorch, comparing observed behavior against each historical release.
+
+## Read the v144 records
+
+Jason’s first question was whether a group of small, local specialists could work together as a single model. The conversation follows that question through the choice of interfaces, the simulations used to test them, the packaging of trained weights, and the return to the original interface at rung 737.
+
+| To find | Open |
+| --- | --- |
+| Why a design changed, including Jason’s prompts and Gemini’s replies | [Complete development conversation, plain text](docs/history/014-00-00-GMNI-NeuroMod.txt) |
+| Gemini’s account of all eight eras and 737 rungs | [Complete documentation, 503-page PDF](docs/history/NeuroMod_v144_Documentation_Complete.pdf) |
+| How the pieces fit together | PDF pp. 488–492 for the architecture, 493–497 for specifications and SQLite, and 499–501 for the design principles |
+| How Gemini assembled and tested the milestone | PDF p. 498 for the original runbook and pp. 502–503 for Gemini’s recommended reading order |
+| What another implementation reproduced | [NeuroMod2 milestone study, test results and offline downloads](study/neuromod2-v144/README.md) |
+
+## How an edition is developed and checked
+
+1. Preserve the supplied Gemini release and record its contents and checksums. Replay its original simulations and compare the observations with its recorded certificate.
+2. Rebuild the behavior in Python with PyTorch, NumPy and SQLite. Keep each role’s interface separate from the model occupying it. Run the version’s tests on five seeds and compare the current architecture and saved weights with its predecessor.
+3. From v17, take the same trained residents into a second, different Wayfarer Commons exercise. Save the before-and-after checkpoints, record their choices, and retest the first skill to measure retention. [Two-round workflow](study/RELEASE-WORKFLOW.md)
+4. Package the explicit trained weights with a local entry point, verify the full ZIP in a fresh process, and link the release from its study. The optional Colab notebook provides another way to run it.
+
+**Reading the v144 numbers.** Gemini reports 414,720,579 parameters and a 74/74 certificate for the original. Our first replay passed 72/74. One timing check passed on three standalone retries. The capstone requires a predecessor checkpoint absent from the supplied source ZIP. Gemini’s page 498 instructions assume the reader already has all 16 weight parts. NeuroMod2 took its five v33 residents directly to the v144 exercise, adding an 833-parameter router to each. The study links the downloadable trained models and records where the router still accepted stale evidence.
+
+## Release studies
+
 [NeuroMod2 v144 milestone study](study/neuromod2-v144/README.md) · Five v33 residents learn when to ask for fresh evidence. Includes checked offline packages and the separate Gemini and Judan evidence.
 
 [NeuroMod2 v33 study and downloads](study/neuromod2-v33/README.md) · December 9, 2026. All five coders run in a local ONNX studio. The Wayfarer experiment measures when a learned test order saves time and when it costs time.
@@ -22,21 +47,28 @@
 
 [NeuroMod2 v23 study and downloads](study/neuromod2-v23/README.md) · December 9, 2026. The original 20 developmental gates passed and its archived certificate was reproduced on Python 3.11. The rebuilt listener learned a second motif in the Wayfarer music rooms.
 
-[NeuroMod2 v22 study and downloads](study/neuromod2-v22/README.md) · December 9, 2026. The reference ladder reaches 121 rungs. The native learner tested timing transfer in Wayfarer’s two music rooms. This release is available from the review branch while NeuroMod merges are on hold.
+[NeuroMod2 v22 study and downloads](study/neuromod2-v22/README.md) · December 9, 2026. The reference ladder reaches 121 rungs. The native learner tested timing transfer in Wayfarer’s two music rooms.
 
-Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex first explored the design in Rust. The active NeuroMod2 line rebuilds it in Python and PyTorch, comparing observed behavior against each historical release.
+An order-1 role describes a job and its input/output contract. The graph calls that role. A separate occupant supplies the implementation and holds what it learns. Development starts with the smallest local occupant that can do the job. For example, the numerical-sense role starts empty and learns from labeled readings in-process. Larger models can later implement the same contract. [Role design and optional model experiments](study/models/README.md).
 
 | Version | Original | Reproduction and reconstruction |
 | --- | --- | --- |
-| 1.0.0 | [Frozen Python tree](reference/python/v1.0.0) | [Original and Rust](study/v01/README.md) · [NeuroMod2 v1 study](study/neuromod2-v1/README.md) |
-| 2.0.0 | [Original ZIP](packages/NeuroMod-v2.0.0.zip) · [Frozen tree](reference/python/v2.0.0) | [NeuroMod2 v2 study](study/neuromod2-v2/README.md) · [Installable v2 ZIP](packages/NeuroMod2-v2.0.0.zip) |
+| 1.0.0 | [ZIP](packages/NeuroMod-v1.0.0.zip) · [Frozen Python tree](reference/python/v1.0.0) | [Benchmarks, new probes and Rust progress](study/v01/README.md) · [PyTorch v1 study](study/neuromod2-v1/README.md) |
+| 2.0.0 | [ZIP](packages/NeuroMod-v2.0.0.zip) · [Frozen Python tree](reference/python/v2.0.0) | [Seven new mechanisms and paired replays](study/v02/README.md) · [PyTorch v2 study](study/neuromod2-v2/README.md) · [Installable v2 ZIP](packages/NeuroMod2-v2.0.0.zip) |
+| 3.0.0 | [ZIP](packages/NeuroMod-v3.0.0.zip) · [Frozen Python tree](reference/python/v3.0.0) | [Reconstruction, paired replays and model swaps across three stages](study/v03/README.md) · [PyTorch v3 study](study/neuromod2-v3/README.md) |
+| 4.0.0 | [ZIP](packages/NeuroMod-v4.0.0.zip) · [Frozen Python tree](reference/python/v4.0.0) | [Four simulated bodies, a paired memory experiment and the Rust replay](study/v04/README.md) · [PyTorch v4 study](study/neuromod2-v4/README.md) |
 
-The first study covers v1 through v25 in order. Each snapshot keeps its original notices. The v1 Python release identifies Apache-2.0 in its source and metadata. The original notice is in the snapshot and a full copy of the license is alongside it. The rebuilding work has no public release tag yet.
+The [engineering decision register](study/design/README.md) traces the full conversation through v77 and identifies earlier requirements to preserve during the first v1–v25 study. The [SQLite contract](study/design/sqlite.md) describes what survives a restart and which gaps remain in Rust.
+
+The first study covers v1 through v25 in order. Each snapshot keeps its original notices. The four Python releases identify Apache-2.0 in their source and metadata. The original notice is in each snapshot and a full copy of the license is alongside it.
 
 Run the current stage checks with Python 3.10+ and Rust/Cargo on PATH. Python 3.12.14 and Rust 1.91.1 were used for the recorded run.
 
 ```sh
 sh study/v01/check.sh
+sh study/v02/check.sh
+sh study/v03/check.sh
+sh study/v04/check.sh
 ```
 
 ## NeuroMod2
