@@ -1,0 +1,47 @@
+#!/bin/sh
+# Use an installed v10 CPU runtime with pytest. Check older studies against their receipts.
+set -eu
+cd "$(dirname "$0")/../.."
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+python study/neuromod2-v10/check_original.py
+python study/neuromod2-v10/source_zip.py --check
+python study/releases/check_full.py
+python study/neuromod2-v2/check_compat.py
+sh study/neuromod2-v1/check.sh
+python study/neuromod2-v2/radio_trial.py --seed 7 --export "$work/radio.json"
+cmp "$work/radio.json" neuromod2/src/neuromod2/radio.json
+python study/neuromod2-v2/bench.py > "$work/v2.jsonl"
+cmp "$work/v2.jsonl" study/neuromod2-v2/results.jsonl
+python study/neuromod2-v3/bench.py --export "$work/senses.json"
+cmp "$work/senses.json" neuromod2/src/neuromod2/senses.json
+python study/neuromod2-v3/bench.py > "$work/v3.jsonl"
+cmp "$work/v3.jsonl" study/neuromod2-v3/results.jsonl
+python study/neuromod2-v4/bench.py --default "$work/embodiment.json" --states "$work/v4.jsonl" > "$work/missions.jsonl"
+cmp "$work/missions.jsonl" study/neuromod2-v4/results.jsonl
+cmp "$work/embodiment.json" neuromod2/src/neuromod2/embodiment.json
+python study/neuromod2-v4/verify_states.py "$work/v4.jsonl"
+python study/neuromod2-v5/bench.py --default "$work/perspective.json" --states "$work/v5.jsonl" > "$work/inquiry.jsonl"
+cmp "$work/inquiry.jsonl" study/neuromod2-v5/results.jsonl
+cmp "$work/perspective.json" neuromod2/src/neuromod2/perspective.json
+python study/neuromod2-v5/verify_states.py "$work/v5.jsonl"
+python study/neuromod2-v6/bench.py --default "$work/triage.json" --states "$work/v6.jsonl" > "$work/discovery.jsonl"
+cmp "$work/discovery.jsonl" study/neuromod2-v6/results.jsonl
+cmp "$work/triage.json" neuromod2/src/neuromod2/triage.json
+python study/neuromod2-v6/verify_states.py "$work/v6.jsonl"
+python study/neuromod2-v7/bench.py --default "$work/council.json" --states "$work/v7.jsonl" > "$work/codex.jsonl"
+cmp "$work/codex.jsonl" study/neuromod2-v7/results.jsonl
+cmp "$work/council.json" neuromod2/src/neuromod2/council.json
+python study/neuromod2-v7/verify_states.py "$work/v7.jsonl"
+python study/neuromod2-v8/bench.py --default "$work/release.json" --states "$work/v8.jsonl" > "$work/strategy.jsonl"
+cmp "$work/strategy.jsonl" study/neuromod2-v8/results.jsonl
+cmp "$work/release.json" neuromod2/src/neuromod2/release.json
+python study/neuromod2-v8/verify_states.py "$work/v8.jsonl"
+python study/neuromod2-v9/bench.py --default "$work/camera.json" --states "$work/v9.jsonl" > "$work/way.jsonl"
+cmp "$work/way.jsonl" study/neuromod2-v9/results.jsonl
+cmp "$work/camera.json" neuromod2/src/neuromod2/camera.json
+python study/neuromod2-v9/verify_states.py "$work/v9.jsonl"
+python study/neuromod2-v10/bench.py --default "$work/alert.json" --states "$work/v10.jsonl" > "$work/mind.jsonl"
+cmp "$work/mind.jsonl" study/neuromod2-v10/results.jsonl
+cmp "$work/alert.json" neuromod2/src/neuromod2/alert.json
+python study/neuromod2-v10/verify_states.py "$work/v10.jsonl"

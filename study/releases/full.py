@@ -91,6 +91,16 @@ ROLES = (
         "way.mastery_memory",
         "way.capstone",
     ),
+    (
+        "mind.alert",
+        "mind.frames",
+        "mind.shield",
+        "mind.calibration",
+        "mind.alert_cases",
+        "mind.transfers",
+        "mind.ledgers",
+        "mind.combined",
+    ),
 )
 
 
@@ -165,6 +175,12 @@ With the native CPU dependencies installed, `python3 strategy_study.py --replay 
 
 Run `python3 play.py --camera-case 7` to replay a judgment from its story, camera readings, and earlier feedback. The portable player calculates the branch probabilities from the supplied weights. With the native dependencies installed, run `python3 way_study.py --replay 7` to replay all five studies. STUDY.md includes the paired comparison of one, two and selectively requested observations.
 """
+    if level >= 10:
+        readme += """
+## The v10 Sovereign Mind study
+
+Run `python3 play.py --seed 19 --alert-case 195` to see how verifying a synthetic urgent notice changed its disposition. The local player computes the decision from the stored coefficients. Use `python3 mind_study.py --replay 7` with the native dependencies for all five studies, including the paired cross-room memory experiment. See STUDY.md for details.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -207,6 +223,11 @@ Run `python3 play.py --camera-case 7` to replay a judgment from its story, camer
         contents["strategy-study.md"] = contents["STUDY.md"]
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["way_study.py"] = (study / "bench.py").read_bytes()
+    if level >= 10:
+        study = ROOT / "study/neuromod2-v10"
+        contents["way-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["mind_study.py"] = (study / "bench.py").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -252,6 +273,7 @@ Run `python3 play.py --camera-case 7` to replay a judgment from its story, camer
                 ("council.json", "council"),
                 ("release.json", "release"),
                 ("camera.json", "way.evidence"),
+                ("alert.json", "mind.alert"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -311,6 +333,8 @@ Run `python3 play.py --camera-case 7` to replay a judgment from its story, camer
                 mem.put("strategy", "phase_ledgers", selected[7, "strategy.memory"])
             if level >= 9:
                 mem.put("way", "phase_digest", selected[7, "way.capstone"]["digest"])
+            if level >= 10:
+                mem.put("mind", "phase_ledgers", selected[7, "mind.ledgers"])
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

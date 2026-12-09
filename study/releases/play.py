@@ -105,7 +105,24 @@ def camera_readout(head, story, readings, counts):
     return [term / sum(terms) for term in terms]
 
 
-def evaluate(db, seed, record=0, case=0, council_turn=0, handoff=0, camera_case=0):
+def alert_probability(head, view):
+    bias, *weights = head["weights"]
+    logit = bias + sum(w * (v - 0.5) for w, v in zip(weights, view, strict=True))
+    small = math.exp(-abs(logit))
+    return (1.0 if logit >= 0 else small) / (1.0 + small)
+
+
+def evaluate(
+    db,
+    seed,
+    record=0,
+    case=0,
+    council_turn=0,
+    handoff=0,
+    camera_case=0,
+    alert_case=0,
+    room_pair=0,
+):
     def state(name):
         row = db.execute(
             "SELECT data FROM states WHERE seed=? AND role=?", (seed, name)
@@ -239,6 +256,28 @@ def evaluate(db, seed, record=0, case=0, council_turn=0, handoff=0, camera_case=
             "choice": choice,
             "observed_outcome": item["truth"],
         }
+    if "mind.alert" in roles:
+        head = state("mind.alert")
+        item = state("mind.alert_cases")[alert_case]
+        first = alert_probability(head, item["noisy"])
+        checked = min(first, 1 - first) >= head["uncertainty"]
+        final = alert_probability(head, item["clear"]) if checked else first
+        if checked != item["checked"] or (final >= 0.5) != item["decision"]:
+            raise ValueError("alert replay differs from the recorded decision")
+        results["alert_case"] = {
+            "index": alert_case,
+            "estimated_risk_before": first,
+            "verified": checked,
+            "estimated_risk_at_decision": final,
+            "decision": "QUARANTINE" if final >= 0.5 else "ALLOW",
+            "observed_block_label": item["block"],
+            "legitimate_urgent": item["urgent"],
+        }
+        pair = state("mind.transfers")[room_pair]
+        results["recorded_room_comparison"] = {
+            name: {arm: run["counts"] for arm, run in pair[name].items()}
+            for name in ("stable", "reshuffled")
+        }
     return results
 
 
@@ -282,6 +321,20 @@ def main():
         choices=range(144),
         default=0,
         help="paired v9 decision to replay from the archived readings",
+    )
+    p.add_argument(
+        "--alert-case",
+        type=int,
+        choices=range(400),
+        default=0,
+        help="v10 synthetic notice to replay",
+    )
+    p.add_argument(
+        "--room-pair",
+        type=int,
+        choices=range(8),
+        default=0,
+        help="v10 paired destination to inspect",
     )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
@@ -352,6 +405,8 @@ def main():
                 args.council_turn,
                 args.handoff,
                 args.camera_case,
+                args.alert_case,
+                args.room_pair,
             )
         print(json.dumps(result, indent=2, ensure_ascii=False))
 

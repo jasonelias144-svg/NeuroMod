@@ -22,6 +22,11 @@ from neuromod2.discovery import LessonBank
 
 HERE = Path(__file__).resolve().parent
 upstream = HERE / "NeuroMod-v9.0.0.zip"
+manifest_path = HERE / "manifest.json"
+if manifest_path.is_file():
+    edition = json.loads(manifest_path.read_bytes())["version"]
+    archive_path = HERE / f"NeuroMod-v{edition}.zip"
+    upstream = archive_path
 sys.path.insert(
     0,
     str(
