@@ -1,5 +1,7 @@
 # NeuroMod
 
+[NeuroMod2 v31 study and downloads](study/neuromod2-v31/README.md) · December 9, 2026. Gemini’s checkpoint reproduces exactly. Five native residents learn to interpret differently ordered readings at three Wayfarer workbenches.
+
 [NeuroMod2 v30 study and downloads](study/neuromod2-v30/README.md) · December 9, 2026. Multi-file changes, checkpoint replay, and learning when dependent Wayfarer stations can open.
 
 [NeuroMod2 v29 study and full download](study/neuromod2-v29/README.md) · December 9, 2026. The original uses live fixtures. Five native residents learn to choose an output repair from measured circuit behavior in Wayfarer.
