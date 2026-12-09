@@ -1,0 +1,26 @@
+{
+  "architecture_version": "NeuroMod v144.0.0 (Active Neurogenic Growth Mode)",
+  "corpus_manifest": "project_history/corpus_100_manifest.json",
+  "rounds": [
+    {
+      "round": 0,
+      "model_name": "Judan-414720579",
+      "rungs": 737,
+      "inside_modules": 69,
+      "adapters": 86,
+      "moe": "12L x 95E",
+      "combined_params": 414720579
+    },
+    {
+      "round": 1,
+      "model_name": "Judan-416493459",
+      "record": 1,
+      "rungs": 743,
+      "inside_modules": 72,
+      "adapters": 87,
+      "moe": "12L x 96E",
+      "combined_params": 416493459,
+      "package": "artifacts/file_generation/ttl=63d/output/Judan-416493459.zip"
+    }
+  ]
+}

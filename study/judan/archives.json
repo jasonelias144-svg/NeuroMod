@@ -1,0 +1,37 @@
+{
+  "Judan-414720579-737.zip": {
+    "sha256": "0fda2ad3cafd056573817ce807d77a6f13cc24747dd25d8cd920900eb4204e1f",
+    "bytes": 66452781,
+    "members": 723
+  },
+  "Judan-416493459-743.zip": {
+    "sha256": "7de021ac584dd21170047a9113c1c67813cd2d69c628b6df2b228ec77ac42733",
+    "bytes": 66476969,
+    "members": 726
+  },
+  "Judan-418266725-751.zip": {
+    "sha256": "d80b1290a00237df90523f1eee29a6a4ee8424d5dfefaad5f1a9ce2cf2b0f0ef",
+    "bytes": 79122956,
+    "members": 735
+  },
+  "Judan-420040446-759.zip": {
+    "sha256": "3e37a306ed9bdae881be7195d365f84d685036bec44170da38e1f0e60d14d1f3",
+    "bytes": 88673014,
+    "members": 744
+  },
+  "Judan-421813583-767.zip": {
+    "sha256": "7443da6bfdb1a56a2609dcf4bb0f9322a17b510d85606a9b162f4c3cbc8bffc8",
+    "bytes": 97292472,
+    "members": 753
+  },
+  "Judan-423586654-776.zip": {
+    "sha256": "0d5bfd7ceef3968ed3ab0bb38ed80152ce3fe6a21051d4d028fafcd05a351e95",
+    "bytes": 110130904,
+    "members": 763
+  },
+  "Judan-428924589-786.zip": {
+    "sha256": "6f6429b67d9e26147fd049e50bccbe7e7ae505e0d4f7acb295c1538b358421b2",
+    "bytes": 126931625,
+    "members": 775
+  }
+}

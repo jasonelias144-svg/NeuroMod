@@ -1,0 +1,242 @@
+{
+  "model_name": "Judan-421813583-767",
+  "architecture_version": "NeuroMod v144.0.0 (Active Neurogenic Growth Mode)",
+  "training_round": 4,
+  "record_ingested": {
+    "index": 4,
+    "filename": "003-CGPT-LRL_1.txt",
+    "sha256": "0ee069ba370ebca74fe753551146e81fbbb596b96ff764853c691b9fdef79ed5"
+  },
+  "rungs": {
+    "previous_total": 759,
+    "added": [
+      760,
+      761,
+      762,
+      763,
+      764,
+      765,
+      766,
+      767
+    ],
+    "new_total": 767
+  },
+  "combined_trained_parameters": 421813583,
+  "parameter_growth_delta": 1773137,
+  "fleet_breakdown": {
+    "sparse_moe_12L_99E_total": 178890276,
+    "sparse_moe_12L_99E_active": 7251492,
+    "sparsity_x": 24.669,
+    "width_growth_drift_98_to_99": 0.0,
+    "active_expert_slots": "135/1188",
+    "new_expert_99_routing_share_pct": 1.28,
+    "new_expert_99_w_down_l2_mean": 0.00089,
+    "coder_mlp_H14784": 242349952,
+    "adapters_count": 90,
+    "adapters_total_params": 573355,
+    "adapter_90": {
+      "adapter_index": 90,
+      "path": "models/neuromod-coder-neurogenic/inside_r04_lrl_wrapper_classifier_r04.npz",
+      "param_count": 1349,
+      "bytes": 6362,
+      "val_accuracy": 1.0,
+      "sha256": "6b103a0e56d9859d9f2817c603ae31841271d6e2e40f22ff97c811767122fa1e"
+    }
+  },
+  "inside_modules": {
+    "total_inside_modules": 84,
+    "added_this_round": [
+      {
+        "index": 81,
+        "ast": {
+          "file": "inside_r04_wrapper_material_orientation_kernel_sim.py",
+          "lines": 97,
+          "bytes": 3459,
+          "functions": 3,
+          "symbols": [
+            "wrapper_morph_scalar_ref",
+            "wrapper_morph_vectorized",
+            "benchmark_wrapper_morph"
+          ],
+          "merge_ready": true,
+          "sha256": "5683f31590c0d24e2d2cac5c46f52475acaf83200dce3fafc0765162970b1fbe"
+        },
+        "bench": {
+          "module": "inside_r04_wrapper_material_orientation_kernel_sim.py",
+          "max_abs_diff": 1.2212453270876722e-15,
+          "min_lineage_cosine": 0.9774,
+          "mean_lineage_cosine": 0.9932,
+          "speedup_x": 19.6,
+          "scalar_ms": 53.487,
+          "vectorized_ms": 2.729
+        }
+      },
+      {
+        "index": 82,
+        "ast": {
+          "file": "inside_r04_reflexive_compression_lineage_kernel_sim.py",
+          "lines": 97,
+          "bytes": 3155,
+          "functions": 3,
+          "symbols": [
+            "reflexive_compress_scalar_ref",
+            "reflexive_compress_vectorized",
+            "benchmark_reflexive_compression"
+          ],
+          "merge_ready": true,
+          "sha256": "df0a69d6cd8b6cc6fe67102c73b6ca5f02ae15af4d01a59ce9a72e559a82bb91"
+        },
+        "bench": {
+          "module": "inside_r04_reflexive_compression_lineage_kernel_sim.py",
+          "max_abs_diff": 4.440892098500626e-16,
+          "compression_ratio_x": 4.0,
+          "mean_lineage_fidelity": 0.4919,
+          "speedup_x": 352.74,
+          "scalar_ms": 240.263,
+          "vectorized_ms": 0.6811
+        }
+      },
+      {
+        "index": 83,
+        "ast": {
+          "file": "inside_r04_gamma_phi_release_operator_kernel_sim.py",
+          "lines": 79,
+          "bytes": 2767,
+          "functions": 3,
+          "symbols": [
+            "gamma_phi_release_scalar_ref",
+            "gamma_phi_release_vectorized",
+            "benchmark_gamma_phi_release"
+          ],
+          "merge_ready": true,
+          "sha256": "317b8675c2caaca858f708229030f2754bd3ca6c5a9310dafb086b4b94989f7a"
+        },
+        "bench": {
+          "module": "inside_r04_gamma_phi_release_operator_kernel_sim.py",
+          "max_abs_diff": 4.440892098500626e-16,
+          "mean_post_energy": 1.021,
+          "speedup_x": 25.33,
+          "scalar_ms": 45.716,
+          "vectorized_ms": 1.805
+        }
+      },
+      {
+        "index": 84,
+        "ast": {
+          "file": "inside_r04_visibility_form_dual_axis_kernel_sim.py",
+          "lines": 99,
+          "bytes": 3998,
+          "functions": 3,
+          "symbols": [
+            "visibility_form_scalar_ref",
+            "visibility_form_vectorized",
+            "benchmark_visibility_form"
+          ],
+          "merge_ready": true,
+          "sha256": "5e52ed673134f6bca93b199449af38d4078b1dadb24ddc903321b1b40deab86b"
+        },
+        "bench": {
+          "module": "inside_r04_visibility_form_dual_axis_kernel_sim.py",
+          "max_abs_diff": 3.3306690738754696e-16,
+          "mean_vf_coherence": 0.7298,
+          "speedup_x": 6.84,
+          "scalar_ms": 0.3168,
+          "vectorized_ms": 0.0463
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "pre_round4_from_r03_98E": {
+      "val_r4_main_loss": 5.478,
+      "val_r4_ppl": 239.38,
+      "val_r4_mtp_loss": 5.6145,
+      "val_r3_retention_loss": 5.4585,
+      "val_r3_retention_ppl": 234.74,
+      "val_r2_retention_loss": 5.2343,
+      "val_r2_retention_ppl": 187.61,
+      "val_r1_retention_loss": 5.0748,
+      "val_r1_retention_ppl": 159.95,
+      "val_code_retention_loss": 6.0373,
+      "val_code_retention_ppl": 418.74,
+      "routing_aux_loss": 1.02505,
+      "routing_norm_entropy": 0.4938,
+      "active_experts_routed": 11
+    },
+    "post_round4_grown_99E": {
+      "val_r4_main_loss": 5.2248,
+      "val_r4_ppl": 185.83,
+      "val_r4_mtp_loss": 5.3528,
+      "val_r3_retention_loss": 5.2723,
+      "val_r3_retention_ppl": 194.86,
+      "val_r2_retention_loss": 5.0648,
+      "val_r2_retention_ppl": 158.34,
+      "val_r1_retention_loss": 4.9694,
+      "val_r1_retention_ppl": 143.95,
+      "val_code_retention_loss": 5.9392,
+      "val_code_retention_ppl": 379.65,
+      "routing_aux_loss": 0.834315,
+      "routing_norm_entropy": 0.5202,
+      "active_experts_routed": 13
+    },
+    "epoch_logs_99E": [
+      {
+        "epoch": 1,
+        "train_main_loss": 5.2959,
+        "train_mtp_loss": 4.9837,
+        "train_aux_loss": 0.9439,
+        "triadic_harmony": 0.6238,
+        "vf_coherence": 0.7169,
+        "membrane_permeability": 0.2523
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 4.9608,
+        "train_mtp_loss": 4.6929,
+        "train_aux_loss": 0.8832,
+        "triadic_harmony": 0.639,
+        "vf_coherence": 0.7066,
+        "membrane_permeability": 0.2523
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 4.6996,
+        "train_mtp_loss": 4.4957,
+        "train_aux_loss": 0.8454,
+        "triadic_harmony": 0.6409,
+        "vf_coherence": 0.68,
+        "membrane_permeability": 0.2523
+      }
+    ]
+  },
+  "verification": {
+    "bit_exact_reload_max_abs_diff": 0.0,
+    "kv_parity_max_abs_diff": 5.0067901611328125e-06,
+    "kv_compression_ratio": 8.0,
+    "ort_fp32": {
+      "main_max_abs_diff": 4.76837158203125e-06,
+      "mtp0_max_abs_diff": 6.67572021484375e-06,
+      "main_cosine_sim": 0.9999999999995824,
+      "mtp0_cosine_sim": 0.9999999999994231
+    },
+    "ort_int8": {
+      "main_max_abs_diff": 0.6642717123031616,
+      "mtp0_max_abs_diff": 0.7799022197723389,
+      "main_cosine_sim": 0.9973066984770199,
+      "mtp0_cosine_sim": 0.9967255480439919
+    },
+    "onnx_fp32_mb": 715.73,
+    "onnx_int8_mb": 180.74,
+    "onnx_int8_compression_x": 3.96,
+    "source_mirror": {
+      "total_files": 970,
+      "outside_files": 886,
+      "inside_files": 84,
+      "total_lines": 273481
+    },
+    "sparse_patch_bytes": 86691041,
+    "sparse_patch_sha256": "8a3c7df5412116d559f331eeba3df1597fa3cff009d1bd46fa3debe41a5f6ba6",
+    "full_weights_sha256": "fc923da09a114382155d7603037243c9a1f54dd3df620162613a7dafb62e106b"
+  },
+  "elapsed_sec": 342.05
+}

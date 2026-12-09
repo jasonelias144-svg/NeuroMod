@@ -1,5 +1,7 @@
 # NeuroMod
 
+[Judan in PyTorch](study/judan/README.md) preserves the prelude and six developmental rounds, with offline weights, original code and independent numerical replays.
+
 Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex first explored the design in Rust. The active NeuroMod2 line rebuilds it in Python and PyTorch, comparing observed behavior against each historical release.
 
 ## Read the v144 records

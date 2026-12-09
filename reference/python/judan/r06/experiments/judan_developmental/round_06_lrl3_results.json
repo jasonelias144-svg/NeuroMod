@@ -1,0 +1,316 @@
+{
+  "model_name": "Judan-428924589-786",
+  "architecture_version": "NeuroMod v144.0.0 (Active Neurogenic Growth Mode \u2014 Dual-Network Growth)",
+  "training_round": 6,
+  "record_ingested": {
+    "index": 6,
+    "filename": "003-CGPT-LRL_3.txt",
+    "sha256": "44d5400b1a78e1b5a45b70ddc49cf3f4956e95a99b2bb1f4cca89ff663699932"
+  },
+  "rungs": {
+    "previous_total": 776,
+    "added": [
+      777,
+      778,
+      779,
+      780,
+      781,
+      782,
+      783,
+      784,
+      785,
+      786
+    ],
+    "new_total": 786
+  },
+  "combined_trained_parameters": 428924589,
+  "parameter_growth_delta": 5337935,
+  "fleet_breakdown": {
+    "sparse_moe_12L_101E_total": 182433852,
+    "sparse_moe_12L_101E_active": 7256124,
+    "sparsity_x": 25.142,
+    "width_growth_drift_100_to_101": 0.0,
+    "active_expert_slots": "175/1212",
+    "new_expert_101_routing_share_pct": 0.16,
+    "new_expert_101_w_down_l2_mean": 4e-05,
+    "neurogenic_coder_v2": {
+      "architecture": "NeurogenicCoderNet v2 (H=14848 + SwiGLU Constitutional Residual Highway R=96)",
+      "old_hidden_dim": 14784,
+      "new_hidden_dim": 14848,
+      "added_neurons": 64,
+      "swiglu_highway_rank": 96,
+      "old_params": 242349952,
+      "width_growth_params": 1998976,
+      "swiglu_highway_params": 1565888,
+      "new_params": 245914816,
+      "total_param_delta": 3564864,
+      "birth_zero_drift": 0.0,
+      "bit_exact_reload_diff": 0.0,
+      "scheduler_sat_ratio": 0.99804,
+      "scheduler_recommended_add": 96,
+      "pre_r6_code_loss": 205.6422,
+      "pre_r6_code_ppl": 485165195.41,
+      "post_r6_code_loss": 189.7432,
+      "post_r6_code_ppl": 485165195.41,
+      "pre_retention_code_loss": 167.4372,
+      "post_retention_code_loss": 172.4897,
+      "swiglu_w_gate_out_l2": 13.64358,
+      "new_band_w_out_l2": 0.94677,
+      "epoch_logs": [
+        {
+          "epoch": 1,
+          "train_loss": 16.0457
+        },
+        {
+          "epoch": 2,
+          "train_loss": 12.4297
+        },
+        {
+          "epoch": 3,
+          "train_loss": 10.2232
+        },
+        {
+          "epoch": 4,
+          "train_loss": 8.6171
+        },
+        {
+          "epoch": 5,
+          "train_loss": 6.3224
+        },
+        {
+          "epoch": 6,
+          "train_loss": 6.3635
+        }
+      ],
+      "delta_patch_path": "models/neuromod-coder-neurogenic/judan_coder_r06_neurogenic_delta.npz",
+      "delta_patch_bytes": 9461901,
+      "delta_patch_sha256": "f3eb6db26aa706b827402faacf4b7ee4aa574f6389bbbc8c4e1a233a2da88509"
+    },
+    "adapters_count": 92,
+    "adapters_total_params": 575921,
+    "adapter_92": {
+      "adapter_index": 92,
+      "path": "models/neuromod-coder-neurogenic/inside_r06_lrl3_constitutional_nf_maturation_r06.npz",
+      "param_count": 1283,
+      "bytes": 5642,
+      "val_accuracy": 0.9042,
+      "sha256": "848c927e043b90c388c6cea66772dacae66eb5fe30efbacfc767046646fa725d"
+    }
+  },
+  "inside_modules": {
+    "total_inside_modules": 94,
+    "added_this_round": [
+      {
+        "index": 90,
+        "ast": {
+          "file": "inside_r06_constitutional_normal_form_equivalence_kernel_sim.py",
+          "lines": 104,
+          "bytes": 4129,
+          "functions": 3,
+          "symbols": [
+            "cnf_equivalence_scalar_ref",
+            "cnf_equivalence_vectorized",
+            "benchmark_cnf_equivalence"
+          ],
+          "merge_ready": true,
+          "sha256": "69d9f8e3a23d3534644c64a7ad181a15664d7395c0564e6725c77b4a16c3c878"
+        },
+        "bench": {
+          "module": "inside_r06_constitutional_normal_form_equivalence_kernel_sim.py",
+          "max_abs_diff": 6.418476861114186e-17,
+          "flag_exact_match": 1.0,
+          "equiv_pass_rate_pct": 99.95,
+          "mean_commutation_drift": 0.018705,
+          "speedup_x": 8.4,
+          "scalar_ms": 21.119,
+          "vectorized_ms": 2.5142
+        }
+      },
+      {
+        "index": 91,
+        "ast": {
+          "file": "inside_r06_temporal_phase_emergency_decay_kernel_sim.py",
+          "lines": 110,
+          "bytes": 4095,
+          "functions": 3,
+          "symbols": [
+            "emergency_decay_scalar_ref",
+            "emergency_decay_vectorized",
+            "benchmark_emergency_decay"
+          ],
+          "merge_ready": true,
+          "sha256": "772cde4bf31637ea4eb9198b9e44bc096b28c50d41296105d30464322802f8d9"
+        },
+        "bench": {
+          "module": "inside_r06_temporal_phase_emergency_decay_kernel_sim.py",
+          "max_abs_diff": 0.0,
+          "mean_recovery_ratio": 1.0,
+          "zero_permanent_lock_pct": 100.0,
+          "speedup_x": 6.27,
+          "scalar_ms": 9.898,
+          "vectorized_ms": 1.5781
+        }
+      },
+      {
+        "index": 92,
+        "ast": {
+          "file": "inside_r06_future_agency_maturation_guard_kernel_sim.py",
+          "lines": 93,
+          "bytes": 3989,
+          "functions": 3,
+          "symbols": [
+            "maturation_guard_scalar_ref",
+            "maturation_guard_vectorized",
+            "benchmark_maturation_guard"
+          ],
+          "merge_ready": true,
+          "sha256": "8839b6d4f904df988d8ac62a0c14093900a7e027d55f9e5f4db42b332abc240d"
+        },
+        "bench": {
+          "module": "inside_r06_future_agency_maturation_guard_kernel_sim.py",
+          "max_abs_diff": 4.163336342344337e-17,
+          "flag_exact_match": 1.0,
+          "maturation_saved_pct": 11.0,
+          "mean_protected_gate": 0.23098,
+          "speedup_x": 22.65,
+          "scalar_ms": 2.471,
+          "vectorized_ms": 0.1091
+        }
+      },
+      {
+        "index": 93,
+        "ast": {
+          "file": "inside_r06_coder_swiglu_constitutional_highway_kernel_sim.py",
+          "lines": 165,
+          "bytes": 5704,
+          "functions": 5,
+          "symbols": [
+            "_silu_scalar",
+            "swiglu_highway_scalar_ref",
+            "swiglu_highway_forward",
+            "swiglu_highway_backward",
+            "benchmark_swiglu_highway"
+          ],
+          "merge_ready": true,
+          "sha256": "88cc51bd2c48e4758ecaba0b6e0d9b3247cb47f11070db1866c1abf1bfcd6f4f"
+        },
+        "bench": {
+          "module": "inside_r06_coder_swiglu_constitutional_highway_kernel_sim.py",
+          "max_abs_diff": 3.3306690738754696e-16,
+          "zero_birth_drift": 0.0,
+          "speedup_x": 34.74,
+          "scalar_ms": 3.139,
+          "vectorized_ms": 0.0904
+        }
+      },
+      {
+        "index": 94,
+        "ast": {
+          "file": "inside_r06_coder_neurogenic_band_scheduler_kernel_sim.py",
+          "lines": 90,
+          "bytes": 3521,
+          "functions": 4,
+          "symbols": [
+            "band_scheduler_scalar_ref",
+            "band_scheduler_vectorized",
+            "recommend_growth_width",
+            "benchmark_band_scheduler"
+          ],
+          "merge_ready": true,
+          "sha256": "cde61e8d5791e6191de54e1e3de8b7526244b3f9d95265c4dfbc0f355631a820"
+        },
+        "bench": {
+          "module": "inside_r06_coder_neurogenic_band_scheduler_kernel_sim.py",
+          "max_abs_diff": 8.673617379884035e-19,
+          "saturation_ratio": 0.17188,
+          "recommended_add_neurons": 64,
+          "speedup_x": 25.94,
+          "scalar_ms": 3.11,
+          "vectorized_ms": 0.1199
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "pre_round6_from_r05_100E": {
+      "val_r6_main_loss": 5.3214,
+      "val_r6_ppl": 204.67,
+      "val_r6_mtp_loss": 5.4309,
+      "val_r5_retention_loss": 5.1174,
+      "val_r4_retention_loss": 4.7995,
+      "val_r3_retention_loss": 5.2454,
+      "val_r2_retention_loss": 5.0395,
+      "val_r1_retention_loss": 4.8489,
+      "val_code_retention_loss": 5.8711,
+      "val_code_retention_ppl": 354.66,
+      "routing_aux_loss": 0.743019,
+      "routing_norm_entropy": 0.5424,
+      "active_experts_routed": 15
+    },
+    "post_round6_grown_101E": {
+      "val_r6_main_loss": 5.2794,
+      "val_r6_ppl": 196.25,
+      "val_r6_mtp_loss": 5.3747,
+      "val_r5_retention_loss": 5.0743,
+      "val_r4_retention_loss": 4.7667,
+      "val_r3_retention_loss": 5.1957,
+      "val_r2_retention_loss": 4.989,
+      "val_r1_retention_loss": 4.8127,
+      "val_code_retention_loss": 5.84,
+      "val_code_retention_ppl": 343.77,
+      "routing_aux_loss": 0.653326,
+      "routing_norm_entropy": 0.5525,
+      "active_experts_routed": 15
+    },
+    "epoch_logs_101E": [
+      {
+        "epoch": 1,
+        "train_main_loss": 5.0652,
+        "active_entropy_ratio": 0.7513
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 5.0406,
+        "active_entropy_ratio": 0.7867
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 5.0158,
+        "active_entropy_ratio": 0.8027
+      }
+    ]
+  },
+  "verification": {
+    "moe_bit_exact_reload_max_abs_diff": 0.0,
+    "coder_bit_exact_reload_max_abs_diff": 0.0,
+    "kv_parity_max_abs_diff": 4.291534423828125e-06,
+    "kv_compression_ratio": 8.0,
+    "ort_fp32": {
+      "main_max_abs_diff": 4.649162292480469e-06,
+      "mtp0_max_abs_diff": 6.198883056640625e-06,
+      "main_cosine_sim": 0.9999999999994922,
+      "mtp0_cosine_sim": 0.9999999999993487
+    },
+    "ort_int8": {
+      "main_max_abs_diff": 0.5950196981430054,
+      "mtp0_max_abs_diff": 0.9399179220199585,
+      "main_cosine_sim": 0.9972664587311704,
+      "mtp0_cosine_sim": 0.9967374292259186
+    },
+    "onnx_fp32_mb": 729.92,
+    "onnx_int8_mb": 184.32,
+    "onnx_int8_compression_x": 3.96,
+    "source_mirror": {
+      "total_files": 980,
+      "outside_files": 886,
+      "inside_files": 94,
+      "total_lines": 274460
+    },
+    "moe_sparse_patch_bytes": 106658813,
+    "moe_sparse_patch_sha256": "ade15d933a5fc0e7b2affa8a4bff51a851804b91745d8f08076a876d1f8bc204",
+    "coder_delta_patch_bytes": 9461901,
+    "coder_delta_patch_sha256": "f3eb6db26aa706b827402faacf4b7ee4aa574f6389bbbc8c4e1a233a2da88509",
+    "full_moe_weights_sha256": "3ca452eb9bb2cb2ce03dbe701f595ec2c4b93367fd612792a8933cd2df829bf9"
+  },
+  "finalize_elapsed_sec": 122.76
+}

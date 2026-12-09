@@ -1,0 +1,262 @@
+{
+  "model_name": "Judan-423586654-776",
+  "architecture_version": "NeuroMod v144.0.0 (Active Neurogenic Growth Mode)",
+  "training_round": 5,
+  "record_ingested": {
+    "index": 5,
+    "filename": "003-CGPT-LRL_2.txt",
+    "sha256": "339048fb421914ef0ececeabc8a5f931a20689f0f7c33e8968ff0f17dd09bd08"
+  },
+  "rungs": {
+    "previous_total": 767,
+    "added": [
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774,
+      775,
+      776
+    ],
+    "new_total": 776
+  },
+  "combined_trained_parameters": 423586654,
+  "parameter_growth_delta": 1773071,
+  "fleet_breakdown": {
+    "sparse_moe_12L_100E_total": 180662064,
+    "sparse_moe_12L_100E_active": 7253808,
+    "sparsity_x": 24.906,
+    "width_growth_drift_99_to_100": 0.0,
+    "active_expert_slots": "159/1200",
+    "new_expert_100_routing_share_pct": 1.84,
+    "new_expert_100_w_down_l2_mean": 0.00079,
+    "coder_mlp_H14784": 242349952,
+    "adapters_count": 91,
+    "adapters_total_params": 574638,
+    "adapter_91": {
+      "adapter_index": 91,
+      "path": "models/neuromod-coder-neurogenic/inside_r05_lrl_corrigibility_tri_logic_r05.npz",
+      "param_count": 1283,
+      "bytes": 6098,
+      "val_accuracy": 0.9278,
+      "sha256": "5195b54ab49760a90b806cdbf16681033e2071fc45ec775d1ca4acafda091c46"
+    }
+  },
+  "inside_modules": {
+    "total_inside_modules": 89,
+    "added_this_round": [
+      {
+        "index": 85,
+        "ast": {
+          "file": "inside_r05_reality_over_model_corrigibility_kernel_sim.py",
+          "lines": 87,
+          "bytes": 3279,
+          "functions": 3,
+          "symbols": [
+            "corrigibility_scalar_ref",
+            "corrigibility_vectorized",
+            "benchmark_corrigibility"
+          ],
+          "merge_ready": true,
+          "sha256": "930ee268d166fd471a630d4ed27c0d42a9ece03ea53eccc639be3e0a67338d18"
+        },
+        "bench": {
+          "module": "inside_r05_reality_over_model_corrigibility_kernel_sim.py",
+          "max_abs_diff": 4.440892098500626e-16,
+          "flag_exact_match": 1.0,
+          "divergence_reduction_pct": 36.93,
+          "speedup_x": 89.82,
+          "scalar_ms": 65.484,
+          "vectorized_ms": 0.729
+        }
+      },
+      {
+        "index": 86,
+        "ast": {
+          "file": "inside_r05_tri_valued_pass_fail_open_kernel_sim.py",
+          "lines": 82,
+          "bytes": 2922,
+          "functions": 3,
+          "symbols": [
+            "tri_logic_scalar_ref",
+            "tri_logic_vectorized",
+            "benchmark_tri_logic"
+          ],
+          "merge_ready": true,
+          "sha256": "bc7ae62884a36a61eda25725c031eaa11b47cf98fa86e64cfe7f11151cd5360e"
+        },
+        "bench": {
+          "module": "inside_r05_tri_valued_pass_fail_open_kernel_sim.py",
+          "max_abs_diff": 0.0,
+          "state_exact_match": 1.0,
+          "open_rate_pct": 59.89,
+          "speedup_x": 16.55,
+          "scalar_ms": 2.384,
+          "vectorized_ms": 0.144
+        }
+      },
+      {
+        "index": 87,
+        "ast": {
+          "file": "inside_r05_dual_invariant_analogy_bridge_kernel_sim.py",
+          "lines": 87,
+          "bytes": 3448,
+          "functions": 3,
+          "symbols": [
+            "analogy_bridge_scalar_ref",
+            "analogy_bridge_vectorized",
+            "benchmark_analogy_bridge"
+          ],
+          "merge_ready": true,
+          "sha256": "252db0d371ff3ce655552d6828b47932fc9ce10d510e88d53f97877eecada6ed"
+        },
+        "bench": {
+          "module": "inside_r05_dual_invariant_analogy_bridge_kernel_sim.py",
+          "max_abs_diff": 9.992007221626409e-16,
+          "mean_bridge_similarity": 0.9949,
+          "mean_domain_distinctness": 0.9845,
+          "speedup_x": 50.39,
+          "scalar_ms": 84.868,
+          "vectorized_ms": 1.684
+        }
+      },
+      {
+        "index": 88,
+        "ast": {
+          "file": "inside_r05_provenance_boundary_policy_kernel_sim.py",
+          "lines": 74,
+          "bytes": 2682,
+          "functions": 3,
+          "symbols": [
+            "boundary_policy_scalar_ref",
+            "boundary_policy_vectorized",
+            "benchmark_boundary_policy"
+          ],
+          "merge_ready": true,
+          "sha256": "e12f04cd14dae417d2d6168bf3b46ca1ae289b6b57a9498e5159138ce97cfe5d"
+        },
+        "bench": {
+          "module": "inside_r05_provenance_boundary_policy_kernel_sim.py",
+          "max_abs_diff": 2.220446049250313e-16,
+          "allow_exact_match": 1.0,
+          "approval_rate_pct": 24.99,
+          "speedup_x": 104.04,
+          "scalar_ms": 3.995,
+          "vectorized_ms": 0.0384
+        }
+      },
+      {
+        "index": 89,
+        "ast": {
+          "file": "inside_r05_century_100expert_spiral_balancer_kernel_sim.py",
+          "lines": 87,
+          "bytes": 3322,
+          "functions": 3,
+          "symbols": [
+            "century_spiral_scalar_ref",
+            "century_spiral_vectorized",
+            "benchmark_century_spiral"
+          ],
+          "merge_ready": true,
+          "sha256": "872749a9ece155deec1f1d579dae9ac98662ccae3fe92d7964012b70564f6486"
+        },
+        "bench": {
+          "module": "inside_r05_century_100expert_spiral_balancer_kernel_sim.py",
+          "max_abs_diff": 2.220446049250313e-16,
+          "mean_active_entropy_ratio": 0.9441,
+          "speedup_x": 12.42,
+          "scalar_ms": 0.3972,
+          "vectorized_ms": 0.032
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "pre_round5_from_r04_99E": {
+      "val_r5_main_loss": 5.2311,
+      "val_r5_ppl": 187.0,
+      "val_r5_mtp_loss": 5.3401,
+      "val_r4_retention_loss": 5.1655,
+      "val_r3_retention_loss": 5.2553,
+      "val_r2_retention_loss": 5.2777,
+      "val_r1_retention_loss": 4.9694,
+      "val_code_retention_loss": 5.9392,
+      "val_code_retention_ppl": 379.65,
+      "routing_aux_loss": 0.810987,
+      "routing_norm_entropy": 0.514,
+      "active_experts_routed": 13
+    },
+    "post_round5_grown_100E": {
+      "val_r5_main_loss": 5.0749,
+      "val_r5_ppl": 159.95,
+      "val_r5_mtp_loss": 5.1481,
+      "val_r4_retention_loss": 5.0383,
+      "val_r3_retention_loss": 5.0997,
+      "val_r2_retention_loss": 5.2205,
+      "val_r1_retention_loss": 4.8644,
+      "val_code_retention_loss": 5.939,
+      "val_code_retention_ppl": 379.55,
+      "routing_aux_loss": 0.667604,
+      "routing_norm_entropy": 0.5596,
+      "active_experts_routed": 15
+    },
+    "epoch_logs_100E": [
+      {
+        "epoch": 1,
+        "train_main_loss": 5.1068,
+        "train_mtp_loss": 4.8371,
+        "train_aux_loss": 0.7726,
+        "active_entropy_ratio": 0.719,
+        "membrane_permeability": 0.2523
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 4.8204,
+        "train_mtp_loss": 4.5915,
+        "train_aux_loss": 0.7334,
+        "active_entropy_ratio": 0.7249,
+        "membrane_permeability": 0.2523
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 4.5942,
+        "train_mtp_loss": 4.4183,
+        "train_aux_loss": 0.7133,
+        "active_entropy_ratio": 0.7141,
+        "membrane_permeability": 0.2523
+      }
+    ]
+  },
+  "verification": {
+    "bit_exact_reload_max_abs_diff": 0.0,
+    "kv_parity_max_abs_diff": 3.814697265625e-06,
+    "kv_compression_ratio": 8.0,
+    "ort_fp32": {
+      "main_max_abs_diff": 3.814697265625e-06,
+      "mtp0_max_abs_diff": 4.76837158203125e-06,
+      "main_cosine_sim": 0.9999999999998544,
+      "mtp0_cosine_sim": 0.9999999999998174
+    },
+    "ort_int8": {
+      "main_max_abs_diff": 0.4400278329849243,
+      "mtp0_max_abs_diff": 0.5245447754859924,
+      "main_cosine_sim": 0.9988322153720993,
+      "mtp0_cosine_sim": 0.9984724228581103
+    },
+    "onnx_fp32_mb": 722.82,
+    "onnx_int8_mb": 182.53,
+    "onnx_int8_compression_x": 3.96,
+    "source_mirror": {
+      "total_files": 975,
+      "outside_files": 886,
+      "inside_files": 89,
+      "total_lines": 273898
+    },
+    "sparse_patch_bytes": 99502245,
+    "sparse_patch_sha256": "850d0e5173e5c1bae78e3dccbbed70fed02588531695bd67b8bbada3990be697",
+    "full_weights_sha256": "904bc17b5998f2f1f434ba0f3fc472d9ab60d57a6d137ed51113039847992878"
+  },
+  "elapsed_sec": 389.92
+}

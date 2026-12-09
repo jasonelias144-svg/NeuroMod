@@ -1,0 +1,31 @@
+{
+  "architecture_version": "NeuroMod v144.0.0",
+  "corpus_manifest": "project_history/corpus_100_manifest.json",
+  "stages": [
+    {
+      "stage": 0,
+      "name": "Frozen Acorn Baseline (Judan-414M)",
+      "records": [],
+      "checkpoint": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "checkpoint_sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+      "moe_params": 171803124,
+      "combined_params": 414720579,
+      "active_expert_slots": "53/1140"
+    },
+    {
+      "stage": 1,
+      "name": "Origin Seed + Living Codex",
+      "records": [
+        1,
+        2
+      ],
+      "selected_arm": "Arm_B_Dormant_Awakening",
+      "checkpoint": "models/judan_developmental/stage_01_judan_weights.npz",
+      "checkpoint_sha256": "b6e8297cbd1e8830ddb39eb5d615798f8cc4c0b50a75f383ebda71ded29d8c7b",
+      "moe_params": 171803124,
+      "combined_params": 414720579,
+      "results_file": "experiments/judan_developmental/stage_01_protocol_and_results.json",
+      "bit_exact_reload": true
+    }
+  ]
+}

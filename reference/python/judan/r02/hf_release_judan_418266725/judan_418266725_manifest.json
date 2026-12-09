@@ -1,0 +1,239 @@
+{
+  "model_name": "Judan-418266725",
+  "architecture_version": "NeuroMod v144.0.0 (Active Neurogenic Growth Mode)",
+  "training_round": 2,
+  "record_ingested": {
+    "index": 2,
+    "filename": "002-CGPT-Living_Codex.txt",
+    "sha256": "9a9549d24d4d618f4f595114f8184936cc37494c232ab820f15a1d0b895800af"
+  },
+  "rungs": {
+    "previous_total": 743,
+    "added": [
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751
+    ],
+    "new_total": 751
+  },
+  "combined_trained_parameters": 418266725,
+  "parameter_growth_delta": 1773266,
+  "fleet_breakdown": {
+    "sparse_moe_12L_97E_total": 175346700,
+    "sparse_moe_12L_97E_active": 7246860,
+    "sparsity_x": 24.196,
+    "width_growth_drift_96_to_97": 0.0,
+    "active_expert_slots": "100/1164",
+    "new_expert_97_routing_share_pct": 4.95,
+    "new_expert_97_w_down_l2_mean": 0.00209,
+    "coder_mlp_H14784": 242349952,
+    "adapters_count": 88,
+    "adapters_total_params": 570073,
+    "adapter_88": {
+      "adapter_index": 88,
+      "path": "models/neuromod-coder-neurogenic/inside_r02_living_codex_glyph_router_r02.npz",
+      "param_count": 1478,
+      "bytes": 6878,
+      "val_accuracy": 1.0,
+      "sha256": "d6761215c0c885906d2d0dc03093e33335e03d6a035bedf2569213833c5e5f82"
+    }
+  },
+  "inside_modules": {
+    "total_inside_modules": 76,
+    "added_this_round": [
+      {
+        "index": 73,
+        "ast": {
+          "file": "inside_r02_codex_recursive_loop_kernel_sim.py",
+          "lines": 103,
+          "bytes": 3716,
+          "functions": 3,
+          "symbols": [
+            "codex_recursive_loop_scalar_ref",
+            "codex_recursive_loop_vectorized",
+            "benchmark_codex_loop"
+          ],
+          "merge_ready": true,
+          "sha256": "63fcbbc00b0bd295513b1c930fbeb67269b94492819fd41df0a8b55b1ca3b897"
+        },
+        "bench": {
+          "module": "inside_r02_codex_recursive_loop_kernel_sim.py",
+          "max_abs_diff": 4.440892098500626e-16,
+          "mean_heart_coherence": 0.4991,
+          "speedup_x": 48.2,
+          "scalar_ms": 92.54,
+          "vectorized_ms": 1.92
+        }
+      },
+      {
+        "index": 74,
+        "ast": {
+          "file": "inside_r02_shield_cycle_homeostat_kernel_sim.py",
+          "lines": 107,
+          "bytes": 4165,
+          "functions": 3,
+          "symbols": [
+            "shield_cycle_scalar_ref",
+            "shield_cycle_vectorized",
+            "benchmark_shield_cycle"
+          ],
+          "merge_ready": true,
+          "sha256": "3ebb60d820f9d6c0e26675b5f6d542e067261cd619942290881a2d6ac67f8366"
+        },
+        "bench": {
+          "module": "inside_r02_shield_cycle_homeostat_kernel_sim.py",
+          "max_abs_diff": 5.828670879282072e-16,
+          "new_expert_cycle_plasticity": 0.8887,
+          "established_expert_shield": 0.6982,
+          "speedup_x": 19.38,
+          "scalar_ms": 0.6956,
+          "vectorized_ms": 0.0359
+        }
+      },
+      {
+        "index": 75,
+        "ast": {
+          "file": "inside_r02_compass_bolt_discernment_kernel_sim.py",
+          "lines": 105,
+          "bytes": 3699,
+          "functions": 3,
+          "symbols": [
+            "compass_bolt_scalar_ref",
+            "compass_bolt_vectorized",
+            "benchmark_compass_bolt"
+          ],
+          "merge_ready": true,
+          "sha256": "f819726f4212f826e9e17eaf5d4e6ec4fa21b9853f01ee6d532ca2ea780ff686"
+        },
+        "bench": {
+          "module": "inside_r02_compass_bolt_discernment_kernel_sim.py",
+          "max_abs_diff": 1.5543122344752192e-15,
+          "flag_exact_match": 1.0,
+          "mean_compass_clarity": 0.4077,
+          "speedup_x": 14.24,
+          "scalar_ms": 87.717,
+          "vectorized_ms": 6.159
+        }
+      },
+      {
+        "index": 76,
+        "ast": {
+          "file": "inside_r02_stewardship_repair_feedback_kernel_sim.py",
+          "lines": 95,
+          "bytes": 3308,
+          "functions": 3,
+          "symbols": [
+            "stewardship_repair_scalar_ref",
+            "stewardship_repair_vectorized",
+            "benchmark_stewardship_repair"
+          ],
+          "merge_ready": true,
+          "sha256": "2179c1d1928cbe3b21aaee11f12f86adcd45e355e95707a16235bd0bc20119bc"
+        },
+        "bench": {
+          "module": "inside_r02_stewardship_repair_feedback_kernel_sim.py",
+          "max_abs_diff": 4.440892098500626e-16,
+          "flag_exact_match": 1.0,
+          "repair_trigger_rate": 1.0,
+          "speedup_x": 114.21,
+          "scalar_ms": 58.728,
+          "vectorized_ms": 0.514
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "pre_round2_from_r01_96E": {
+      "val_r2_main_loss": 5.8441,
+      "val_r2_ppl": 345.19,
+      "val_r2_mtp_loss": 6.0589,
+      "val_r1_retention_loss": 5.5431,
+      "val_r1_retention_ppl": 255.48,
+      "val_code_retention_loss": 6.1498,
+      "val_code_retention_ppl": 468.64,
+      "routing_aux_loss": 1.840375,
+      "routing_norm_entropy": 0.3908,
+      "active_experts_routed": 7,
+      "compass_clarity_mean": 0.1013,
+      "bolt_agency_mean": 0.0064
+    },
+    "post_round2_grown_97E": {
+      "val_r2_main_loss": 5.4691,
+      "val_r2_ppl": 237.24,
+      "val_r2_mtp_loss": 5.6567,
+      "val_r1_retention_loss": 5.2394,
+      "val_r1_retention_ppl": 188.55,
+      "val_code_retention_loss": 6.0634,
+      "val_code_retention_ppl": 429.84,
+      "routing_aux_loss": 1.412134,
+      "routing_norm_entropy": 0.4293,
+      "active_experts_routed": 9,
+      "compass_clarity_mean": 0.0972,
+      "bolt_agency_mean": 0.0066
+    },
+    "epoch_logs_97E": [
+      {
+        "epoch": 1,
+        "train_main_loss": 5.645,
+        "train_mtp_loss": 5.3375,
+        "train_aux_loss": 1.4999,
+        "triadic_harmony": 0.4755,
+        "shield_cycle_balance": 0.118,
+        "new_expert_97_cycle_plasticity": 0.8814
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 5.1591,
+        "train_mtp_loss": 4.9435,
+        "train_aux_loss": 1.4229,
+        "triadic_harmony": 0.484,
+        "shield_cycle_balance": 0.1181,
+        "new_expert_97_cycle_plasticity": 0.8827
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 4.816,
+        "train_mtp_loss": 4.6784,
+        "train_aux_loss": 1.3498,
+        "triadic_harmony": 0.4929,
+        "shield_cycle_balance": 0.1182,
+        "new_expert_97_cycle_plasticity": 0.9115
+      }
+    ]
+  },
+  "verification": {
+    "bit_exact_reload_max_abs_diff": 0.0,
+    "kv_parity_max_abs_diff": 4.291534423828125e-06,
+    "kv_compression_ratio": 8.0,
+    "ort_fp32": {
+      "main_max_abs_diff": 4.410743713378906e-06,
+      "mtp0_max_abs_diff": 6.9141387939453125e-06,
+      "main_cosine_sim": 0.9999999999995113,
+      "mtp0_cosine_sim": 0.9999999999993398
+    },
+    "ort_int8": {
+      "main_max_abs_diff": 0.22050388157367706,
+      "mtp0_max_abs_diff": 0.3695003390312195,
+      "main_cosine_sim": 0.9987895152955166,
+      "mtp0_cosine_sim": 0.9984435025408951
+    },
+    "onnx_fp32_mb": 701.54,
+    "onnx_int8_mb": 177.16,
+    "onnx_int8_compression_x": 3.96,
+    "source_mirror": {
+      "total_files": 962,
+      "outside_files": 886,
+      "inside_files": 76,
+      "total_lines": 272756
+    },
+    "sparse_patch_bytes": 68575401,
+    "sparse_patch_sha256": "5b33f889283a57d02b3d815a2b414b27ee81680d11a6a5bde529bdea6897408d",
+    "full_weights_sha256": "d9b5431d1376d33340ffb505454100f239036f56d5f1fc4c255b2a40a295b850"
+  },
+  "elapsed_sec": 200.59
+}

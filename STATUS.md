@@ -1,5 +1,7 @@
 # Status
 
+[Judan in PyTorch](study/judan/README.md) preserves the prelude and six developmental rounds, with offline weights, original code and independent numerical replays.
+
 **December 9, 2026.** The [v144 reading guide and original records](README.md#read-the-v144-records) bring together Gemini’s development history and the independent NeuroMod2 studies. The entries below record the status at the time of each study.
 
 [NeuroMod2 v144 milestone study](study/neuromod2-v144/README.md) · Five v33 residents learn when to ask for fresh evidence. Includes checked offline packages and the separate Gemini and Judan evidence.

@@ -1,0 +1,74 @@
+{
+  "target_and_fixture_by": "Codex, following Jason\u2019s challenge method",
+  "reference_by": "original tri-valued analytic rule",
+  "training": "supervised Adam on new synthetic inputs, 1600 batches of 96, same parameter count",
+  "original_npz_sha256": "5195b54ab49760a90b806cdbf16681033e2071fc45ec775d1ca4acafda091c46",
+  "probe": {
+    "evidence": 0.67,
+    "uncertainty": 0.34,
+    "input_sha256": "e7207952375ff49569e82e0f9a936a1bc8142398e2839ba219ebe865751f8d3b",
+    "reference_label": "PASS"
+  },
+  "stages": {
+    "original Judan adapter 91": {
+      "weights_tensor_sha256": "c2280a7dc1af3e5775f5b1e921154a310a04d6d95c15cfa4281967dec033dd44",
+      "parameters": 1283,
+      "probe_class_id": 1,
+      "probe_label": "OPEN",
+      "probe_logits": [
+        -7.112277030944824,
+        3.7770392894744873,
+        2.3497214317321777
+      ],
+      "wording_by": "static class-name lookup",
+      "tests": {
+        "original_heldout": {
+          "correct": 167,
+          "total": 180
+        },
+        "fresh_uniform": {
+          "correct": 830,
+          "total": 900
+        },
+        "threshold_grid": {
+          "correct": 28,
+          "total": 40
+        },
+        "separate_mixed_sample": {
+          "correct": 2348,
+          "total": 3000
+        }
+      }
+    },
+    "Codex-trained derivative of Judan adapter 91": {
+      "weights_tensor_sha256": "ecd617797edf70263c14bb93b31845d4572ea39fc97d1ec7aa973981220c2e02",
+      "parameters": 1283,
+      "probe_class_id": 2,
+      "probe_label": "PASS",
+      "probe_logits": [
+        -21.146743774414062,
+        5.826601505279541,
+        6.462291240692139
+      ],
+      "wording_by": "static class-name lookup",
+      "tests": {
+        "original_heldout": {
+          "correct": 175,
+          "total": 180
+        },
+        "fresh_uniform": {
+          "correct": 884,
+          "total": 900
+        },
+        "threshold_grid": {
+          "correct": 35,
+          "total": 40
+        },
+        "separate_mixed_sample": {
+          "correct": 2882,
+          "total": 3000
+        }
+      }
+    }
+  }
+}

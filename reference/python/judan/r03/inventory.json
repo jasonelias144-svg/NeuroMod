@@ -1,0 +1,3717 @@
+{
+ "JUDAN_KERNEL_SPEC_v1.0.md": [
+  "7141d557967532104d6adbbd59e63782b85acdcc86d705e8555d7421190ad76f",
+  7924,
+  "judan/r00/JUDAN_KERNEL_SPEC_v1.0.md"
+ ],
+ "LICENSE": [
+  "49fcb0e41dac931b0a3b390661f553e901831919a508de2a38e54fe9f70facae",
+  636,
+  "v144.0.0/LICENSE"
+ ],
+ "NeuroMod_v144_Colab_Runner.ipynb": [
+  "dccf4767c8266be9ef45a11962c4906ee570d04556c69cf6bcc890cd5ef6676a",
+  5187,
+  "v144.0.0/NeuroMod_v144_Colab_Runner.ipynb"
+ ],
+ "README.md": [
+  "b892012be059ff7e309147fb6494cbfcf8d459da77139da0f4930eabd27f400e",
+  11474,
+  "v144.0.0/README.md"
+ ],
+ "STATUS.md": [
+  "e1b8d202ce47b61d0055dfdeec816ce6fa50c28363087694197896598d98feea",
+  2501,
+  "v144.0.0/STATUS.md"
+ ],
+ "acorn_oak_growth_sim.py": [
+  "807ef28de15e613e7e5ca373dd9a937758b5fe780200c6748fe773b27201fe5a",
+  48604,
+  "v144.0.0/acorn_oak_growth_sim.py"
+ ],
+ "adaptive_antibody_twin_sim.py": [
+  "2a4c6144432f2ed0110cb017c85de37e82801fd9345ef56c1082b5ab7cb6442a",
+  20891,
+  "v144.0.0/adaptive_antibody_twin_sim.py"
+ ],
+ "adversarial_dialectic_escalator_sim.py": [
+  "517e44883deac71e9d3188972feb0c098dde5551ab9bda268ce4dcc83469ce8e",
+  18697,
+  "v144.0.0/adversarial_dialectic_escalator_sim.py"
+ ],
+ "antipattern_rhythm_sim.py": [
+  "62fb0d6d1a2aa227cb9bdb6431e9f35dd52ad58bc8b120f382b8456182f3fa97",
+  21380,
+  "v144.0.0/antipattern_rhythm_sim.py"
+ ],
+ "architecture_canary.py": [
+  "e07ba4abc02748011df4f534194a8403b185749bb664f4b9238930c8317651c7",
+  14695,
+  "v144.0.0/architecture_canary.py"
+ ],
+ "architecture_mutator.py": [
+  "8aa11766fabeb8df821d53c2efad958f45bfe1ccccb1aaa3c29c4d6b4c18951e",
+  17734,
+  "v144.0.0/architecture_mutator.py"
+ ],
+ "archive/legacy_v76_to_v142_releases.tar.xz": [
+  "4d86fa968b8ad312be966ef27795a16911f41b09324076c1c0761cd767dbaa21",
+  263668,
+  "v144.0.0/archive/legacy_v76_to_v142_releases.tar.xz"
+ ],
+ "aristotle_cybernetics_telos_sim.py": [
+  "a63486766c51c82a35eb2bcb50f0d567839013868142e6a33d7cf8a0c2e8897c",
+  21927,
+  "v144.0.0/aristotle_cybernetics_telos_sim.py"
+ ],
+ "artificial_council_sim.py": [
+  "f443b7ca906de16cd6f5d8fcb661d920550f7758f427c7619b64ebc48c137e8e",
+  30595,
+  "v144.0.0/artificial_council_sim.py"
+ ],
+ "author_strategy_27principles_engine_sim.py": [
+  "be84a1fd25543e026e3eb1a2458e165f9274aaa4b20784521f139b4ed0c1b23e",
+  9831,
+  "v144.0.0/author_strategy_27principles_engine_sim.py"
+ ],
+ "autonomous_inquiry_capstone.py": [
+  "0b4be5fd7021dcc3d0186818a70dc9f5aa84a4d571966d440af4d7e9917a88c3",
+  32643,
+  "v144.0.0/autonomous_inquiry_capstone.py"
+ ],
+ "autonomous_lineage_auditor_sim.py": [
+  "14ecc342fa97581b687c448308fa4c16a3f363d61319c28cc1fd0a3db175929b",
+  4564,
+  "v144.0.0/autonomous_lineage_auditor_sim.py"
+ ],
+ "autonomous_living_kernel_loop_sim.py": [
+  "ff8bf63a035df9a346ba917d104d36650bb71068679e8e3106a38adf958d2eae",
+  5000,
+  "v144.0.0/autonomous_living_kernel_loop_sim.py"
+ ],
+ "autonomous_multifile_patch_verifier_sim.py": [
+  "dce1643d3de35bb02d486e7a2e3f3014316d8f405dda9bce1da1682a117f2136",
+  7919,
+  "v144.0.0/autonomous_multifile_patch_verifier_sim.py"
+ ],
+ "autonomous_repo_builder_sim.py": [
+  "a95cebb00e380d05741f4ef263cfdd731ef4b6ad46bad024f8309cb4a60548d4",
+  6980,
+  "v144.0.0/autonomous_repo_builder_sim.py"
+ ],
+ "autonomous_rung_synthesizer_sim.py": [
+  "300d898fc073c2c7c81ddc4b5435410f62ca6ec7978efa9f333edc4668c53418",
+  9668,
+  "v144.0.0/autonomous_rung_synthesizer_sim.py"
+ ],
+ "belief_mystery_information_probe_sim.py": [
+  "05c55c8f355b5944e5752ce26427e5b1654639399ea69b5c3ee501419d55b614",
+  5565,
+  "v144.0.0/belief_mystery_information_probe_sim.py"
+ ],
+ "benchmark_emergence.py": [
+  "02b7d21a728508e022b45a084b661e9e9d2d37d0fa3a302bb70e0afe318a9258",
+  11108,
+  "v144.0.0/benchmark_emergence.py"
+ ],
+ "bicameral_trinet_consolidation_sim.py": [
+  "3f4294080574bda78f5233bf88d5a8ba26b2765cab3d75d66c50b05a72c5025d",
+  29530,
+  "v144.0.0/bicameral_trinet_consolidation_sim.py"
+ ],
+ "bicentennial_dual_memory_swarm_sim.py": [
+  "6a6e748f730012117cbbb3cbfd4391ed735eeb84dcb34f26e04aa35edfb11d57",
+  7159,
+  "v144.0.0/bicentennial_dual_memory_swarm_sim.py"
+ ],
+ "bilateral_door_handshake_sim.py": [
+  "d778bacc1b5cabd33171271a85b493ccf7db95377f28a408625657310c2521d9",
+  30302,
+  "v144.0.0/bilateral_door_handshake_sim.py"
+ ],
+ "bitpacked_64way_kickmix_sim.py": [
+  "08790caa477eb8844e393644dd0d8ac2f64c5d378748608290e4756d74daebf1",
+  7826,
+  "v144.0.0/bitpacked_64way_kickmix_sim.py"
+ ],
+ "bounded_memory.py": [
+  "c5d5c58cd785894bc9e8785c3f675ca5c7653032a233da8dcf48ff53eccb110c",
+  8648,
+  "v144.0.0/bounded_memory.py"
+ ],
+ "bpe_subword_tokenizer_sim.py": [
+  "c68610da27a296fb3c7f2f0156965da2f771edc40886888ca64a0eecee01c92d",
+  7532,
+  "v144.0.0/bpe_subword_tokenizer_sim.py"
+ ],
+ "bpe_transformer_autoregressive_studio_sim.py": [
+  "2b93b9751c4c94cad84da8fa36107870f3a2ab35e6487fb866b2062f93d25ae3",
+  6029,
+  "v144.0.0/bpe_transformer_autoregressive_studio_sim.py"
+ ],
+ "capture_point_handover_sim.py": [
+  "ec3934532011c5eead613d3c5da6b6c3adbef19b6d27f6df4f454cb2b8f97a3f",
+  22153,
+  "v144.0.0/capture_point_handover_sim.py"
+ ],
+ "causal_science_sim.py": [
+  "408c64d31ffd690ca77ab9e126a994f12d251e7e234acaed0519316a7b857732",
+  30631,
+  "v144.0.0/causal_science_sim.py"
+ ],
+ "centennial_100m_fleet_auditor_sim.py": [
+  "e951a89331a13b428ce915ddb563c7786b0c755fa0546af91919c30158b7ed7b",
+  4167,
+  "v144.0.0/centennial_100m_fleet_auditor_sim.py"
+ ],
+ "centennial_living_codex_moe_51expert_bench_sim.py": [
+  "553612dedf66bc64f2150effcf5e5c310067742566b801cf8cdfd00484418777",
+  4440,
+  "v144.0.0/centennial_living_codex_moe_51expert_bench_sim.py"
+ ],
+ "centennial_v100_living_codex_verifier_sim.py": [
+  "f284c6f1e123ea59bea3f14cc3d99c1fa84b1a9676449070bd520e613ffb4c73",
+  5903,
+  "v144.0.0/centennial_v100_living_codex_verifier_sim.py"
+ ],
+ "certified_cleanup_openworlds_sim.py": [
+  "8e6353544ca2714a5277e1775df9fdc7eb82d52ce5782438da7358393fc9fb24",
+  36282,
+  "v144.0.0/certified_cleanup_openworlds_sim.py"
+ ],
+ "chariot_spiral_bridge_translator_sim.py": [
+  "828d59e5e75b766e5cd388137f78abb2d07c1b94e115da573f2858aa8cd5bac2",
+  8419,
+  "v144.0.0/chariot_spiral_bridge_translator_sim.py"
+ ],
+ "chemical_ecology_bach_sim.py": [
+  "46a7a3589b681249b0e349b1ffbbeb71abe19115fbfb7aa9d3f7f515bb70e5dd",
+  26125,
+  "v144.0.0/chemical_ecology_bach_sim.py"
+ ],
+ "chemistry_gauge_qis_sim.py": [
+  "9595b202dfbd32913e220ec04c6195ef90ebc68e61d51c88321494d9f072756d",
+  30236,
+  "v144.0.0/chemistry_gauge_qis_sim.py"
+ ],
+ "cls_module_memory.py": [
+  "52d3d258ab6b14b13c6754bd0bc2821c1fb4f839433e898f2d12784f3a5339bc",
+  10976,
+  "v144.0.0/cls_module_memory.py"
+ ],
+ "coarse_fiber_lifting_sim.py": [
+  "9b5cb708e290e437f50041680be2e77d854bca55747b676591ca0ad931fa90b3",
+  23665,
+  "v144.0.0/coarse_fiber_lifting_sim.py"
+ ],
+ "codex_constellation_sim.py": [
+  "2d4d8bd21507ec4bb0a5f444a8ce4d26f2e2b916c254a316a6f8d86964af6e6c",
+  24923,
+  "v144.0.0/codex_constellation_sim.py"
+ ],
+ "cognitive_exoskeleton_sim.py": [
+  "2ccc3aaa01b8808e737f02a068f0079242d8f4ceb48921f88d51d90c31d0855d",
+  20684,
+  "v144.0.0/cognitive_exoskeleton_sim.py"
+ ],
+ "cognitive_immune_innate_sim.py": [
+  "31ff1fdc7939db9ed970810346cbccfcb0b01eda3c7e8f0cfacc526df50307e6",
+  18360,
+  "v144.0.0/cognitive_immune_innate_sim.py"
+ ],
+ "cognitive_pipeline_router_sim.py": [
+  "d317ed6fc6b516ae0e27ce941e2350058a1008528e2bd423a05592705ba2f537",
+  5421,
+  "v144.0.0/cognitive_pipeline_router_sim.py"
+ ],
+ "colab_notebook_parity_verifier_sim.py": [
+  "6dad99bde880ddbb922fd6c1e48fc305c09f4270916f72dcd7caf86857c74a21",
+  6082,
+  "v144.0.0/colab_notebook_parity_verifier_sim.py"
+ ],
+ "completion_release_sim.py": [
+  "a7ffc7ad886cfa77973b872c8f3d9204cb393c575d52a53a4e60c65d86130649",
+  17376,
+  "v144.0.0/completion_release_sim.py"
+ ],
+ "compositional_systems_capstone.py": [
+  "ec74c43a28854604b9caf1b2fdccf4b09d33685dc6989925ea9adea296c2ba2d",
+  15004,
+  "v144.0.0/compositional_systems_capstone.py"
+ ],
+ "consent_handoff_library_sim.py": [
+  "7c26ff450c2e54e052fbeec88284d2d0e4c0f54743af3d7c146b618971f53fa9",
+  33707,
+  "v144.0.0/consent_handoff_library_sim.py"
+ ],
+ "constitutional_code_verifier_sim.py": [
+  "88e2dd6ad721f1dbf20261c424f88984e81770f8128cd7c1f00321ff4f721e54",
+  7477,
+  "v144.0.0/constitutional_code_verifier_sim.py"
+ ],
+ "constitutional_debate_council_sim.py": [
+  "7795b1ce44733a0ff890d5241ca71e081857866827f48aa1ff1534f05b6de6e8",
+  5465,
+  "v144.0.0/constitutional_debate_council_sim.py"
+ ],
+ "constitutional_invariant_audit_sim.py": [
+  "93ab81d36b1b657c0583452d2699313eff60c366c4579dd742a5031a34547ed7",
+  17544,
+  "v144.0.0/constitutional_invariant_audit_sim.py"
+ ],
+ "constrained_repair_incentive_sim.py": [
+  "723d6b5408beb8c48a5dec16cd3b640379a434526f1239a2cec5f46ac337a5de",
+  22801,
+  "v144.0.0/constrained_repair_incentive_sim.py"
+ ],
+ "continuous_dojo_self_improvement_sim.py": [
+  "49d40cd2276209718bcce96bcd0c65b03725361fe415e4d07a403da05f2809b7",
+  5803,
+  "v144.0.0/continuous_dojo_self_improvement_sim.py"
+ ],
+ "continuous_evolution_engine.py": [
+  "dd635edea84d22e51d146653581a028c6b084c98caaa094ede20719bfd16bb69",
+  20788,
+  "v144.0.0/continuous_evolution_engine.py"
+ ],
+ "continuous_pomdp_cartpole.py": [
+  "a0f68137f860b7d464202b48bdc84ea3cd8bf231308afae0e989ad5828b1b6bd",
+  17403,
+  "v144.0.0/continuous_pomdp_cartpole.py"
+ ],
+ "continuous_regime_shift.py": [
+  "a8fa7411335aec19d74ea5b450618d23a0cf3582925a6c9c8506519b99f2b14c",
+  16969,
+  "v144.0.0/continuous_regime_shift.py"
+ ],
+ "coordination_churn_polyphony_sim.py": [
+  "336b355187d8dda79d3d466c0b5820586b8f7e19dc13e87ea9c8a7db451094f4",
+  33246,
+  "v144.0.0/coordination_churn_polyphony_sim.py"
+ ],
+ "council_parallel_patch_arena_sim.py": [
+  "25bea701946857dfecec8b2191cc985f6110dcc9f65b81816ddf3bb0b6ada531",
+  10487,
+  "v144.0.0/council_parallel_patch_arena_sim.py"
+ ],
+ "council_transactional_pr_patcher_sim.py": [
+  "0b1b61276572b699fba1d9f50db1297848db34021d6f9072807c11838c5ff1b1",
+  8204,
+  "v144.0.0/council_transactional_pr_patcher_sim.py"
+ ],
+ "council_web_studio_v35_server.py": [
+  "4bb96c2a3ffb745728a85bf69d4980adfd369b7ff08fe156f8d236f4d6217292",
+  16704,
+  "v144.0.0/council_web_studio_v35_server.py"
+ ],
+ "coupled_adapter_scheduler_sim.py": [
+  "54058cd855afbdd0c77812a732e52c2414c6543649aff308f9e43a2aa9d01787",
+  35368,
+  "v144.0.0/coupled_adapter_scheduler_sim.py"
+ ],
+ "coupled_mode_standing_wave_sim.py": [
+  "4268e406f9d3ebd4c9ecf03f1ad8fa4c8084d69a3858e35473e3f4b0387f46ef",
+  19194,
+  "v144.0.0/coupled_mode_standing_wave_sim.py"
+ ],
+ "creation_record_genesis_sim.py": [
+  "5a26ef735449ae21aeb375f076e6591c5dcd9181fce3b358c14c291355dbbe45",
+  28587,
+  "v144.0.0/creation_record_genesis_sim.py"
+ ],
+ "cross_domain_transfer_revision_sim.py": [
+  "996cafdd82742ad7227f42b87c12c489d12f262a86be7856b674516ce7c9170d",
+  21283,
+  "v144.0.0/cross_domain_transfer_revision_sim.py"
+ ],
+ "cross_substrate_switcher.py": [
+  "27cea5a243df9b8982d45d3f28659d382e7e352f3a02e40f3a456a0e571f4917",
+  26236,
+  "v144.0.0/cross_substrate_switcher.py"
+ ],
+ "curator_commons_homeroom_sim.py": [
+  "797b18f5c4c929f92539d7c3316a94bc45ff1743c7af5298e4a77a91e5fcbbc0",
+  30075,
+  "v144.0.0/curator_commons_homeroom_sim.py"
+ ],
+ "dan_mastery_spiral_sim.py": [
+  "c3db7b70a0418bbec84ec553f7623fe58d3593c74a98dca3ee7c424fd69095c9",
+  17311,
+  "v144.0.0/dan_mastery_spiral_sim.py"
+ ],
+ "decet_moe_10expert_bench_sim.py": [
+  "1a2c4f84662bae1dcd00b06d99ce3594a1040442e9f1310bc4caee2667967bd3",
+  4233,
+  "v144.0.0/decet_moe_10expert_bench_sim.py"
+ ],
+ "deep_stacked_transformer_sim.py": [
+  "1359cde47dfe0dd29ed3288e6389fc4b44d3be10f856ea3248054cad2df02fc4",
+  13700,
+  "v144.0.0/deep_stacked_transformer_sim.py"
+ ],
+ "deep_transformer_int8_onnx_sim.py": [
+  "8fc393463042e519c6d3d368e79c8836fca4231fe30be56aac826b0397622e7c",
+  12159,
+  "v144.0.0/deep_transformer_int8_onnx_sim.py"
+ ],
+ "deepseek_mtp_onnx_exporter_sim.py": [
+  "5e1facb137c8fe179190b9236ce1153a06c80901793d778fcf65a8919151bbb1",
+  17516,
+  "v144.0.0/deepseek_mtp_onnx_exporter_sim.py"
+ ],
+ "deepseek_shared_moe_mtp_sim.py": [
+  "a45cc0dd1ebeade377ddcc274171ab99e42d90913ceaf597d453c30d6e5e9f50",
+  42492,
+  "v144.0.0/deepseek_shared_moe_mtp_sim.py"
+ ],
+ "delayed_feedback_phase_sim.py": [
+  "fc78561ce7c9a44e68f4c2bf3ac4d7e36c8285110e7c67735b34eb509ec00643",
+  22839,
+  "v144.0.0/delayed_feedback_phase_sim.py"
+ ],
+ "dfthc_sossa_block_encoding_opt_sim.py": [
+  "2743104f15fac92e919bf09008c7d87297bc3c2ef257db80007948e625852e58",
+  6376,
+  "v144.0.0/dfthc_sossa_block_encoding_opt_sim.py"
+ ],
+ "dialectical_inquiry_sim.py": [
+  "1b46e9a54f28ab2350e2b6d153a90156c6d8cfe3cc22518a104c76576909f3a9",
+  24016,
+  "v144.0.0/dialectical_inquiry_sim.py"
+ ],
+ "diamond_75_fleet_synthesis_adapter_sim.py": [
+  "b3c340e73126264b8eb70d0009b62c769685f9be4ac4434df179f86793fcff39",
+  7846,
+  "v144.0.0/diamond_75_fleet_synthesis_adapter_sim.py"
+ ],
+ "diamond_hf_weight_manifest_sim.py": [
+  "7513a040f05cd530eda6e3012af16975670ca881c4e6e18340a4983f29dd261c",
+  7795,
+  "v144.0.0/diamond_hf_weight_manifest_sim.py"
+ ],
+ "distributed_sqlite_gossip_swarm_sim.py": [
+  "1295ac240e123ef65ef8a6d5b268e118767a302efd964bbaf1c6de1256d73b00",
+  8044,
+  "v144.0.0/distributed_sqlite_gossip_swarm_sim.py"
+ ],
+ "docs/CODEX_HANDOFF.md": [
+  "ad8412b4e1324dc50cc3d4e2223e6652a48de9028aa5f7f45c03670eec4138b3",
+  2601,
+  "v144.0.0/docs/CODEX_HANDOFF.md"
+ ],
+ "domain_classifier.py": [
+  "f6530ce8a2507885601b4a1d41f5293894e1a97175ba602bb3ec91800ed131b3",
+  10603,
+  "v144.0.0/domain_classifier.py"
+ ],
+ "dpo_aligned_openai_server_sim.py": [
+  "d5eaef2c84d1da917194eeb550bff0b4637b18fc0e5126f8b05cc03d39dfe3b1",
+  10258,
+  "v144.0.0/dpo_aligned_openai_server_sim.py"
+ ],
+ "dpo_preference_trainer_sim.py": [
+  "11e4626ead36da8172d39a94a3522689fb0ed82d9adb026e94367bd68aa9ef69",
+  8962,
+  "v144.0.0/dpo_preference_trainer_sim.py"
+ ],
+ "dqi_bm_block_schur_sim.py": [
+  "76199b129ae918f87c3fdb580752fdc08372c05a61d93d2875dcc934c1e8ed40",
+  29561,
+  "v144.0.0/dqi_bm_block_schur_sim.py"
+ ],
+ "dqi_reed_solomon_gf2_12_decoder_sim.py": [
+  "fbe697c885a00cfe0a45dbabe5db78ed6003f23f638e3b7e8ce87ea30b649a01",
+  8427,
+  "v144.0.0/dqi_reed_solomon_gf2_12_decoder_sim.py"
+ ],
+ "dual_memory_qwen_helm_sim.py": [
+  "3a9ef2d0a787f16cf6fa53cecf1c24fd527c8e579a8895a08d2203f115c3b2b0",
+  10494,
+  "v144.0.0/dual_memory_qwen_helm_sim.py"
+ ],
+ "dual_stream_ast_diff_reviewer_sim.py": [
+  "4b262a2468321e95d48869d3c1e339d68a246d35aadace2151300b52f0037aef",
+  5471,
+  "v144.0.0/dual_stream_ast_diff_reviewer_sim.py"
+ ],
+ "duodecet_moe_12expert_bench_sim.py": [
+  "3dd3802f77ecfea5e3d455d53df1f102a1d2c15f3499504bab4c558b007ce60b",
+  4257,
+  "v144.0.0/duodecet_moe_12expert_bench_sim.py"
+ ],
+ "duoquadragintet_42e_154m_verifier_sim.py": [
+  "0e352324413e8ae3391034c7c6f799cef97f39dc601ecc670388520f5cd4b792",
+  4249,
+  "v144.0.0/duoquadragintet_42e_154m_verifier_sim.py"
+ ],
+ "duoquadragintet_moe_42expert_bench_sim.py": [
+  "56f0c213cddb5d32c4f7e5a4aea6e8a1eef32d53dfbed3ddfcb100f6f019ed88",
+  4374,
+  "v144.0.0/duoquadragintet_moe_42expert_bench_sim.py"
+ ],
+ "duotrigintet_moe_32expert_bench_sim.py": [
+  "b65c7821a9998c23556ec106784353b7c2667e2c6f003b54e10d770ba13043a2",
+  4410,
+  "v144.0.0/duotrigintet_moe_32expert_bench_sim.py"
+ ],
+ "duotrigintet_pow2_32e_verifier_sim.py": [
+  "7cc055d1837158964afdb6cf3d45eceb1ff5ad0b1bcd6e916b2254f1f513108d",
+  4386,
+  "v144.0.0/duotrigintet_pow2_32e_verifier_sim.py"
+ ],
+ "duovigintet_moe_22expert_bench_sim.py": [
+  "a8269e858510d9e3836276ab75a572a1c035001fdb6dfd694a6f03c955b132ed",
+  4283,
+  "v144.0.0/duovigintet_moe_22expert_bench_sim.py"
+ ],
+ "edge_quant_council_telemetry_sim.py": [
+  "5aa1b4a13a3aeda23035dd6bcacbcfe3a844f0f29d942d081e02fdc988bcce7f",
+  4217,
+  "v144.0.0/edge_quant_council_telemetry_sim.py"
+ ],
+ "emergency_kernel_sim.py": [
+  "93d10d1dddd49686ed84fefc8da06499995272165d17d98c59cf0d743061cf09",
+  20030,
+  "v144.0.0/emergency_kernel_sim.py"
+ ],
+ "emergent_communication.py": [
+  "973d5c3cbf13a9d61336eb46431ac5213251660ca0094be227850cfd19a6ddd0",
+  26120,
+  "v144.0.0/emergent_communication.py"
+ ],
+ "episodic_procedural_skill_distiller_sim.py": [
+  "06c7e72ae3a0006a16063352e9359fbc07c659e9b9cc3770e85f3e3e88c5f167",
+  9050,
+  "v144.0.0/episodic_procedural_skill_distiller_sim.py"
+ ],
+ "epistemic_calibration_sim.py": [
+  "4b40d72faba93574fcdd210efe1d88ea53534cf2c997a0e9b99345bc0a54d75d",
+  36892,
+  "v144.0.0/epistemic_calibration_sim.py"
+ ],
+ "evolutionary_circuit_search_sim.py": [
+  "a84fdf8cf630d27f2db7136c2b52a7832b9a3ca0d57c039365f2ae1e718bebd4",
+  5975,
+  "v144.0.0/evolutionary_circuit_search_sim.py"
+ ],
+ "executable_emergence.py": [
+  "8a5a2b4045e4adb38c488ee8b3810eb1dab7a1d320ebf3b7df6a2c8609140b2d",
+  12054,
+  "v144.0.0/executable_emergence.py"
+ ],
+ "executive_reversal_package.py": [
+  "61afa6e0d72ea0a4d8ea3e9c647fd7f1f87e9e7b5771d9b820e47548a271e25c",
+  23592,
+  "v144.0.0/executive_reversal_package.py"
+ ],
+ "expansion_contraction_sandbox.py": [
+  "eae799321b877fbc21b1fa912f93dbc7046301167645d2d7f3e37a8e1e3b11d7",
+  22233,
+  "v144.0.0/expansion_contraction_sandbox.py"
+ ],
+ "experiments/judan_developmental/developmental_ledger.json": [
+  "a4ff0ca8809047bf303eb2515e0edb92fbb602205d32ddae67f6aed5738eb621",
+  1268,
+  "judan/r03/experiments/judan_developmental/developmental_ledger.json"
+ ],
+ "experiments/judan_developmental/reconstruct_judan_416493459_weights.py": [
+  "4b19a689bab537746a7d05158e51f29ee56719752a5a25e6c5bf977c73562527",
+  1319,
+  "judan/r01/experiments/judan_developmental/reconstruct_judan_416493459_weights.py"
+ ],
+ "experiments/judan_developmental/reconstruct_judan_418266725_weights.py": [
+  "700929250fa0230c3dd0433995c35beddba283d50d44d58f10867d2d9a59442e",
+  1295,
+  "judan/r02/experiments/judan_developmental/reconstruct_judan_418266725_weights.py"
+ ],
+ "experiments/judan_developmental/reconstruct_judan_420040446_weights.py": [
+  "8e6f7cb741ccc6c3ac06868b2a354eb13a46e578a31237c200ec2fead458bd16",
+  1295,
+  "judan/r03/experiments/judan_developmental/reconstruct_judan_420040446_weights.py"
+ ],
+ "experiments/judan_developmental/round_01_origin_seed_growth_capstone.py": [
+  "7cfe8dbdd4eb1e04cb3e918e6e9fd88ee9781edd2149dad98c15bdceff07c6c8",
+  24877,
+  "judan/r01/experiments/judan_developmental/round_01_origin_seed_growth_capstone.py"
+ ],
+ "experiments/judan_developmental/round_01_origin_seed_results.json": [
+  "41f51df334a08a69bffb84af34870feab2d613416ca393d4647c868ef3188915",
+  5935,
+  "judan/r01/experiments/judan_developmental/round_01_origin_seed_results.json"
+ ],
+ "experiments/judan_developmental/round_02_living_codex_growth_capstone.py": [
+  "ae3f4bc2e92e61b7cfdcbf7cc480de8f72c2359fafff271c6cfd1ab81a148f21",
+  24193,
+  "judan/r02/experiments/judan_developmental/round_02_living_codex_growth_capstone.py"
+ ],
+ "experiments/judan_developmental/round_02_living_codex_results.json": [
+  "65d5f065c051063431e7ef90336c7974d5175ad82fecd60d4fc74fa191be7b32",
+  7424,
+  "judan/r02/experiments/judan_developmental/round_02_living_codex_results.json"
+ ],
+ "experiments/judan_developmental/round_03_lrl0_growth_capstone.py": [
+  "8e73037a54e34fa61c3501fb81d5a569869fba13df477f1f5582f2d538969112",
+  23820,
+  "judan/r03/experiments/judan_developmental/round_03_lrl0_growth_capstone.py"
+ ],
+ "experiments/judan_developmental/round_03_lrl0_results.json": [
+  "0ccf0db4e507cad66dca00959bcee8d3faefc1a0cb09cacb17421d44d88219a5",
+  7300,
+  "judan/r03/experiments/judan_developmental/round_03_lrl0_results.json"
+ ],
+ "external_gateway_interop_sim.py": [
+  "b70cc43595855b798a03a0ec74fc8ddcb4b511accbf523149d14120077253b64",
+  15648,
+  "v144.0.0/external_gateway_interop_sim.py"
+ ],
+ "federated_http_weight_delta_sim.py": [
+  "3d9297e5dcb4837bedc3b55f7aa99ed20127ff5c24670c27c2958d6b315142cd",
+  12981,
+  "v144.0.0/federated_http_weight_delta_sim.py"
+ ],
+ "federated_plaza_routing_sim.py": [
+  "9211a53b8083fb4d6570c31680db67a11bdf6b390927c5669a793fb93d2b05ed",
+  27273,
+  "v144.0.0/federated_plaza_routing_sim.py"
+ ],
+ "federated_weight_merger_sim.py": [
+  "9704bafaa2e955be73d8836fd2b3295d17c0e59267f7c84c0d57f20310bb25a4",
+  7129,
+  "v144.0.0/federated_weight_merger_sim.py"
+ ],
+ "finite_capacity_routing_sim.py": [
+  "f3699a1c2914f9ac4882feea2108d251f982e74fd1ea0867d640210848457793",
+  36536,
+  "v144.0.0/finite_capacity_routing_sim.py"
+ ],
+ "five_element_strategy_engine_sim.py": [
+  "4ee784dc39c1f58eea0ec5f20acab60a337eb70b04f9435455c11030239250b4",
+  7022,
+  "v144.0.0/five_element_strategy_engine_sim.py"
+ ],
+ "formless_five_mode_spiral_router_sim.py": [
+  "753a72a08fd05619bfdce06d10142be40c7476eff33327ab7a019e44c7c6681b",
+  8620,
+  "v144.0.0/formless_five_mode_spiral_router_sim.py"
+ ],
+ "formless_way_capstone.py": [
+  "049dddf154d13d2a0413a5db26a92ee3c745ec38cd1d3dd9ff69155cd8d809ce",
+  9470,
+  "v144.0.0/formless_way_capstone.py"
+ ],
+ "fractal_benchmark_suite.py": [
+  "722ab5eda3816e4ca1e4ea03700950d91f4d840d9c123e6acf03a5150a937376",
+  183819,
+  "v144.0.0/fractal_benchmark_suite.py"
+ ],
+ "fractal_blueprint.py": [
+  "52c40b4684c39b84fe816d0dd0c6668a911c1548f68b5a5201c15e767cf6ace4",
+  7146,
+  "v144.0.0/fractal_blueprint.py"
+ ],
+ "fractal_cli.py": [
+  "fcb763919508080841c26527b796708d3fc40d5acaca90c7eeafda6f7065a53b",
+  7964,
+  "v144.0.0/fractal_cli.py"
+ ],
+ "fractal_fixed_point_capstone_sim.py": [
+  "233b24a1c72e2ca8706ca1d708dbaa356fb518687855ea6e91e061d82f9b08ba",
+  10259,
+  "v144.0.0/fractal_fixed_point_capstone_sim.py"
+ ],
+ "fractal_hardened.py": [
+  "0150a2ced836e5833bde2545fbbe365ab8c2637fce203e594db1ed5a372c1058",
+  11136,
+  "v144.0.0/fractal_hardened.py"
+ ],
+ "fractal_package.py": [
+  "4276c2af21ff47b5d3dd46d09b340f80ece45cb4b2c2c8fff2fb02e5fff18e22",
+  12590,
+  "v144.0.0/fractal_package.py"
+ ],
+ "fractal_registry.py": [
+  "f63c33f0513a3ceadfbb23b522a536b1402c5040769a1acb32d8209f580c73e3",
+  8148,
+  "v144.0.0/fractal_registry.py"
+ ],
+ "fractal_serve.py": [
+  "0d94e1a9b2e35dd0b2a74970500bdd30635eb5fcd9e89b488652c66b80f5be49",
+  8541,
+  "v144.0.0/fractal_serve.py"
+ ],
+ "fractal_ummi_v2.py": [
+  "ecb43f97d4c29ac0cd1e3fe6d03aa334d7ccd459321bbd4113f12ac465abdfe0",
+  20707,
+  "v144.0.0/fractal_ummi_v2.py"
+ ],
+ "gated_memory_challenge.py": [
+  "b2ad264e335a180401b911945c5400adba657c933455d3b2533e7d2971420a59",
+  17754,
+  "v144.0.0/gated_memory_challenge.py"
+ ],
+ "genesis_canary_evolution_sim.py": [
+  "5611302340c7232dc4f0919a7ea74a903f40162bf5410b5d3ca356740ae87a50",
+  15841,
+  "v144.0.0/genesis_canary_evolution_sim.py"
+ ],
+ "genesis_mla_api_server_sim.py": [
+  "1af17a81334f1dc3915153910e0bda5c619f8925d963ef74c9320dda9b102ddb",
+  14282,
+  "v144.0.0/genesis_mla_api_server_sim.py"
+ ],
+ "genesis_pattern_reader_sim.py": [
+  "1d014b6252b509035da7190a3aa0c4582ad6295f6d282545f7ea938c11957b08",
+  7802,
+  "v144.0.0/genesis_pattern_reader_sim.py"
+ ],
+ "genesis_rag_retriever_sim.py": [
+  "fda16c92b6be323a39ce462bcd180da85198242392e6d908adfd87be43f8ff72",
+  10090,
+  "v144.0.0/genesis_rag_retriever_sim.py"
+ ],
+ "geometric_grammar_sim.py": [
+  "7cdf6c67670f6148037dd6ae11b81a808c814cc3d80a5d5878675769d49ff6cc",
+  22444,
+  "v144.0.0/geometric_grammar_sim.py"
+ ],
+ "gf_tower_bilinear_sim.py": [
+  "e3e010a59ef53b8c7fedb07ec16ba26ef69c49ceda8111fe0ec08096d9626130",
+  31370,
+  "v144.0.0/gf_tower_bilinear_sim.py"
+ ],
+ "golden_jubilee_onnx_exporter_sim.py": [
+  "87607c67051e420ba547b111c5ed9c5ff5fc913a1a2fe4451afe7b8e92a083d3",
+  14454,
+  "v144.0.0/golden_jubilee_onnx_exporter_sim.py"
+ ],
+ "golden_jubilee_studio_server_sim.py": [
+  "474a62f2ed430dabafc58a2fb84467e5ba7e42ee1e98dd41f7cd13a007008b27",
+  13381,
+  "v144.0.0/golden_jubilee_studio_server_sim.py"
+ ],
+ "golden_jubilee_unified_transformer_sim.py": [
+  "3e76594ef4bb23b42f9555526c22db53ff32d461f7a0debe0c9195d35d5e4bdc",
+  38235,
+  "v144.0.0/golden_jubilee_unified_transformer_sim.py"
+ ],
+ "gqa_onnx_exporter_sim.py": [
+  "d62ac4935c09fbc861b056b1a61700ccebde7398bb9febc93daad8dec4092bb9",
+  15243,
+  "v144.0.0/gqa_onnx_exporter_sim.py"
+ ],
+ "gqa_rope_swiglu_transformer_sim.py": [
+  "b751bdd5f9c6c14549ec54b7d81f5b49c54cb8d940a9478926b532ee66ab71a2",
+  23607,
+  "v144.0.0/gqa_rope_swiglu_transformer_sim.py"
+ ],
+ "growing_canvas_governance_sim.py": [
+  "cdb799ede493cedde7d6e823fc119db8824ab77c8458a96d4e460fe937335fb2",
+  32973,
+  "v144.0.0/growing_canvas_governance_sim.py"
+ ],
+ "grpo_verifiable_rl_sim.py": [
+  "ad0641393c3c305c1fe3452955387d09f43721d0666353e24cb7fe5970c181ca",
+  20673,
+  "v144.0.0/grpo_verifiable_rl_sim.py"
+ ],
+ "hard_challenges.py": [
+  "4c6ca7eada9960aec65b99db693e81ed75459775cca6ab902fd7b428d4305631",
+  18666,
+  "v144.0.0/hard_challenges.py"
+ ],
+ "hexadecet_moe_16expert_bench_sim.py": [
+  "dbda58afce8c1a558e858654f457e8d77af0b137804435d7eb83973f22e26f86",
+  4290,
+  "v144.0.0/hexadecet_moe_16expert_bench_sim.py"
+ ],
+ "hexagram_orbit_involution_sim.py": [
+  "005885382677e5c9fd4b0be245c8559ff60293b5eaf736d1970c9e9d89c158a1",
+  26572,
+  "v144.0.0/hexagram_orbit_involution_sim.py"
+ ],
+ "hf_release_judan_416493459/judan_416493459_manifest.json": [
+  "41f51df334a08a69bffb84af34870feab2d613416ca393d4647c868ef3188915",
+  5935,
+  "judan/r01/hf_release_judan_416493459/judan_416493459_manifest.json"
+ ],
+ "hf_release_judan_418266725/judan_418266725_manifest.json": [
+  "65d5f065c051063431e7ef90336c7974d5175ad82fecd60d4fc74fa191be7b32",
+  7424,
+  "judan/r02/hf_release_judan_418266725/judan_418266725_manifest.json"
+ ],
+ "hf_release_judan_420040446/judan_420040446_manifest.json": [
+  "0ccf0db4e507cad66dca00959bcee8d3faefc1a0cb09cacb17421d44d88219a5",
+  7300,
+  "judan/r03/hf_release_judan_420040446/judan_420040446_manifest.json"
+ ],
+ "hf_release_v144/README.md": [
+  "b33631dee5d83bf0e1fe98da0c866c422d8f98688512ec607471bf84ea6a07a3",
+  942,
+  "v144.0.0/hf_release_v144/README.md"
+ ],
+ "hf_release_v144/bpe_tokenizer_v38.json": [
+  "a9f4f7ad92bcd7e95ae247475e3d9757edf40fd308da49d6bc212af0032eee18",
+  11417,
+  "v144.0.0/hf_release_v144/bpe_tokenizer_v38.json"
+ ],
+ "hf_release_v144/config.json": [
+  "184a6a1aa0cdbadad149b421f54d9d174fc6c018882ac57060623bcbf8104322",
+  744,
+  "v144.0.0/hf_release_v144/config.json"
+ ],
+ "hf_release_v144/tokenizer.json": [
+  "80d760bbbe4d16fdd3d6d528abe4fe21964fdf5f5e56fec0fbcd068a55714e86",
+  13493,
+  "v144.0.0/hf_release_v144/tokenizer.json"
+ ],
+ "hf_release_v144/tokenizer_config.json": [
+  "e58b901c0e76863a300e83541798e9c6fd159bb40d3244237c71d42d5bd29ba3",
+  149,
+  "v144.0.0/hf_release_v144/tokenizer_config.json"
+ ],
+ "hf_release_v144/weight_manifest_v75.json": [
+  "e0a682f3d4028843c6f731fb254e08d1aca18fa862b683c32fc82b816904bb1f",
+  1571,
+  "v144.0.0/hf_release_v144/weight_manifest_v75.json"
+ ],
+ "hierarchical_12ax_challenge.py": [
+  "814f0cf7deb16240b78614dc58de9d8b41d5d5fc669b44ad7659c275d9b15559",
+  29792,
+  "v144.0.0/hierarchical_12ax_challenge.py"
+ ],
+ "hierarchical_action_planner.py": [
+  "07854af0162af1fd150db61705a2662c06dfffee783cd4d3c2ad51c771478d0f",
+  19281,
+  "v144.0.0/hierarchical_action_planner.py"
+ ],
+ "homeostatic_division_of_labor.py": [
+  "8c7911b015dfd6bcf6ce09d2f713bf1f984749292c18355246f2a12236a03500",
+  33244,
+  "v144.0.0/homeostatic_division_of_labor.py"
+ ],
+ "http_swarm_federation_mesh_sim.py": [
+  "664afc4510da341c7ca9cc7b403bfe1fafb0a4a5372416db1d9ec035e05a8a59",
+  10105,
+  "v144.0.0/http_swarm_federation_mesh_sim.py"
+ ],
+ "huggingface_model_card_exporter_sim.py": [
+  "fe2938d8ab11a9cb1d2038b5337610ef9e32cbd9dfc315dfea957eea9f3fda4f",
+  9341,
+  "v144.0.0/huggingface_model_card_exporter_sim.py"
+ ],
+ "hybrid_rrf_living_kernel_rag_sim.py": [
+  "e0ec0954a012f5bc07a6461c5ddf19e9998c58811a6cea180336dfca804a8707",
+  13081,
+  "v144.0.0/hybrid_rrf_living_kernel_rag_sim.py"
+ ],
+ "hydrate_qwen25_coder_weights.py": [
+  "2c70b41863406700277987e936f1c0441f18a5476456fda6c9858034cdd15944",
+  2807,
+  "v144.0.0/hydrate_qwen25_coder_weights.py"
+ ],
+ "identity_becoming_sim.py": [
+  "30471589697e3ece3a8371c60e1bda67b2a80af7e18aba19f9718b5bec87eb78",
+  22484,
+  "v144.0.0/identity_becoming_sim.py"
+ ],
+ "inquiry_worlds_pattern_sim.py": [
+  "fd92b6ffca1fc92bbbd2e4b7b294cc167a7436dffc97d3c2affa0e02129f5d7d",
+  31698,
+  "v144.0.0/inquiry_worlds_pattern_sim.py"
+ ],
+ "inside_code_self_improvement_engine_sim.py": [
+  "b1196770213491fefef6ae5823e0d0bc7b1f1ac561d2377e6259390aad8be90c",
+  14714,
+  "v144.0.0/inside_code_self_improvement_engine_sim.py"
+ ],
+ "inside_r01_aikido_transmutation_cycle_kernel_sim.py": [
+  "6ca4f6ad2f5d4ca6f9a5c3fbdb9565991a85c90129b01f6c4c6db092d1e42dda",
+  3764,
+  "judan/r01/inside_r01_aikido_transmutation_cycle_kernel_sim.py"
+ ],
+ "inside_r01_opposites_harmony_kernel_sim.py": [
+  "8adf51795997e4295869c1412c43f18e5429f0c21a3a9f1b8972b983109395b7",
+  4261,
+  "judan/r01/inside_r01_opposites_harmony_kernel_sim.py"
+ ],
+ "inside_r01_triadic_harmony_router_guard_sim.py": [
+  "0bd848181fc56a8776f0ab252cecb4accafc135f9beff646901243dc26ab8eca",
+  4347,
+  "judan/r01/inside_r01_triadic_harmony_router_guard_sim.py"
+ ],
+ "inside_r02_codex_recursive_loop_kernel_sim.py": [
+  "63fcbbc00b0bd295513b1c930fbeb67269b94492819fd41df0a8b55b1ca3b897",
+  3716,
+  "judan/r02/inside_r02_codex_recursive_loop_kernel_sim.py"
+ ],
+ "inside_r02_compass_bolt_discernment_kernel_sim.py": [
+  "f819726f4212f826e9e17eaf5d4e6ec4fa21b9853f01ee6d532ca2ea780ff686",
+  3699,
+  "judan/r02/inside_r02_compass_bolt_discernment_kernel_sim.py"
+ ],
+ "inside_r02_shield_cycle_homeostat_kernel_sim.py": [
+  "3ebb60d820f9d6c0e26675b5f6d542e067261cd619942290881a2d6ac67f8366",
+  4165,
+  "judan/r02/inside_r02_shield_cycle_homeostat_kernel_sim.py"
+ ],
+ "inside_r02_stewardship_repair_feedback_kernel_sim.py": [
+  "2179c1d1928cbe3b21aaee11f12f86adcd45e355e95707a16235bd0bc20119bc",
+  3308,
+  "judan/r02/inside_r02_stewardship_repair_feedback_kernel_sim.py"
+ ],
+ "inside_r03_diamond_delta_omega_kernel_sim.py": [
+  "0ea856ada77ad09d38ba3bc5fcc466a14780b3cfb4c2ecb6f49daa85faa0ba3e",
+  3036,
+  "judan/r03/inside_r03_diamond_delta_omega_kernel_sim.py"
+ ],
+ "inside_r03_fugue_polyphonic_attention_kernel_sim.py": [
+  "2a2fd452a4c1363fb85a5c929211d9aea483f8686660827d34c0edbfee2c4ca9",
+  3053,
+  "judan/r03/inside_r03_fugue_polyphonic_attention_kernel_sim.py"
+ ],
+ "inside_r03_lrl_seed_chain_kernel_sim.py": [
+  "cf688bb55879768e1c538a29047b04d9bbe5bc8f727972c3c6402b383b69ad21",
+  3376,
+  "judan/r03/inside_r03_lrl_seed_chain_kernel_sim.py"
+ ],
+ "inside_r03_porous_boundary_membrane_kernel_sim.py": [
+  "23b9e067272785582f8a2827f6480f09ba571c12f93ad6e1a64644532c5d6596",
+  3081,
+  "judan/r03/inside_r03_porous_boundary_membrane_kernel_sim.py"
+ ],
+ "inside_v100_living_codex_spiral_kernel_sim.py": [
+  "e1abef22ceb4ca5d912ab8d8ff643883ba960ea289a628f8cb3db641d327ca12",
+  7006,
+  "v144.0.0/inside_v100_living_codex_spiral_kernel_sim.py"
+ ],
+ "inside_v101_symbolic_codex_grammar_kernel_sim.py": [
+  "eefa7b4969b6262328595f96a561052dfe04ed7c77acab2f83d44e9077580b6f",
+  10206,
+  "v144.0.0/inside_v101_symbolic_codex_grammar_kernel_sim.py"
+ ],
+ "inside_v102_nested_field_operator_kernel_sim.py": [
+  "7a6a8c357de8ffb7b0dac3eeba27bd3156a8aec43cdbe4db76f542814dc30fef",
+  6522,
+  "v144.0.0/inside_v102_nested_field_operator_kernel_sim.py"
+ ],
+ "inside_v103_antidogma_sacred_pause_kernel_sim.py": [
+  "ffdb9da79d9f9c067201849e7239435736dfcfeba22e376afb63e6c0f91e851a",
+  6594,
+  "v144.0.0/inside_v103_antidogma_sacred_pause_kernel_sim.py"
+ ],
+ "inside_v104_living_seal_spiral_synthesis_kernel_sim.py": [
+  "9208d1b6c7ffc3ed0b06c4d1596848ab29c870d5c9692d280666c0dc376a6efd",
+  5996,
+  "v144.0.0/inside_v104_living_seal_spiral_synthesis_kernel_sim.py"
+ ],
+ "inside_v105_meta_kernel_fusion_router_sim.py": [
+  "a260005648c3b78841f05ca4eab8414b201d679cc44d48d8c2e4f837875e8b09",
+  5939,
+  "v144.0.0/inside_v105_meta_kernel_fusion_router_sim.py"
+ ],
+ "inside_v106_harmonic_speculative_consensus_kernel_sim.py": [
+  "0cd02b116798be6a185c94ae94bd42b8587e1b1d9aa21c02036eb8d9fee4fb18",
+  5604,
+  "v144.0.0/inside_v106_harmonic_speculative_consensus_kernel_sim.py"
+ ],
+ "inside_v107_resonant_memory_compaction_kernel_sim.py": [
+  "24ec022e7ec414a11296406b74207cd6cac090fa569c089f76fa0270827323cc",
+  7645,
+  "v144.0.0/inside_v107_resonant_memory_compaction_kernel_sim.py"
+ ],
+ "inside_v108_adaptive_sparse_routing_gate_kernel_sim.py": [
+  "f3a0c5906b69c47e905e51647b678352b3bd22d258d8dc5b7724387730801625",
+  6453,
+  "v144.0.0/inside_v108_adaptive_sparse_routing_gate_kernel_sim.py"
+ ],
+ "inside_v109_hexa_decade_expert_affinity_kernel_sim.py": [
+  "82bca62d54275076c4d8f1a2d4bad3a02c67968d27fd2220b68071f615380535",
+  8038,
+  "v144.0.0/inside_v109_hexa_decade_expert_affinity_kernel_sim.py"
+ ],
+ "inside_v110_decennial_spiral_coherence_kernel_sim.py": [
+  "56ac73fead8ea2957dfa8d9aa1e80948a547e425ed02395f3469489d1ae105e6",
+  5960,
+  "v144.0.0/inside_v110_decennial_spiral_coherence_kernel_sim.py"
+ ],
+ "inside_v111_triadic_harmonic_resonance_kernel_sim.py": [
+  "423c89d4be4053ef07b36470e83225d8c1c427df8cdb6648f87cf6b236d327a6",
+  5740,
+  "v144.0.0/inside_v111_triadic_harmonic_resonance_kernel_sim.py"
+ ],
+ "inside_v112_dialectic_balance_kernel_sim.py": [
+  "760d4cb91ec2e7172f34d2d49222094ae0fc54e772ffd18746226b3879be9181",
+  5454,
+  "v144.0.0/inside_v112_dialectic_balance_kernel_sim.py"
+ ],
+ "inside_v113_radix64_expert_butterfly_kernel_sim.py": [
+  "7f0d3a3e42bccaed7ae7acab76f91b8868d4dc60dc7a3f40b9f40c4d949e877a",
+  5613,
+  "v144.0.0/inside_v113_radix64_expert_butterfly_kernel_sim.py"
+ ],
+ "inside_v114_dynamic_quant_scale_calibration_kernel_sim.py": [
+  "e3378fc1bc364f386aa69d30570816c520c37b640f2c9d1acbc8ece7a5bae1cc",
+  5279,
+  "v144.0.0/inside_v114_dynamic_quant_scale_calibration_kernel_sim.py"
+ ],
+ "inside_v115_forty_module_routing_consensus_kernel_sim.py": [
+  "6427033b518230a6ca2f647ba6f34aec248320d298f3dfd295fc5d33a57cbe46",
+  5566,
+  "v144.0.0/inside_v115_forty_module_routing_consensus_kernel_sim.py"
+ ],
+ "inside_v116_sparse_topk_threshold_router_kernel_sim.py": [
+  "2816a2de2449aed1b35347bf70dcc83e42f41dbc68688a04225febaa80dcd15f",
+  5319,
+  "v144.0.0/inside_v116_sparse_topk_threshold_router_kernel_sim.py"
+ ],
+ "inside_v117_sexcentennial_rung_ledger_rollup_kernel_sim.py": [
+  "7f896f8fb7a1a9ed08426c8abd7ca8e8fb8d7e3fb2673b793a2a857bd37bdbef",
+  5276,
+  "v144.0.0/inside_v117_sexcentennial_rung_ledger_rollup_kernel_sim.py"
+ ],
+ "inside_v118_sixty_adapter_weighted_gating_kernel_sim.py": [
+  "a02ab4e6c4c0bb86506a4e89ad638cb47019dd88bdd63a45f5fdcc1be3807d67",
+  5643,
+  "v144.0.0/inside_v118_sixty_adapter_weighted_gating_kernel_sim.py"
+ ],
+ "inside_v119_septuagint_70expert_load_balance_kernel_sim.py": [
+  "44c632596547f4f765319bc3652415bdbf84431e4c4034b8e24fcb8c9543339a",
+  5584,
+  "v144.0.0/inside_v119_septuagint_70expert_load_balance_kernel_sim.py"
+ ],
+ "inside_v120_fifty_suite_harmonic_telemetry_kernel_sim.py": [
+  "e4894aafbb0c82f02448dd76bf8e3328f0f57a597b81654b9d43fa79b8f4281b",
+  5525,
+  "v144.0.0/inside_v120_fifty_suite_harmonic_telemetry_kernel_sim.py"
+ ],
+ "inside_v121_eleven_squared_18x_sparse_grid_kernel_sim.py": [
+  "43735912f21e7ac12c11b04a3a07156aa3219b796fd5e0e421f6681c695e8142",
+  5702,
+  "v144.0.0/inside_v121_eleven_squared_18x_sparse_grid_kernel_sim.py"
+ ],
+ "inside_v122_prime73_expert_entropy_balance_kernel_sim.py": [
+  "b5de1ef7a5b1e689e672cf85302c6bdcb2afb13ebd6be0b5ad15e214f0b4f93a",
+  5500,
+  "v144.0.0/inside_v122_prime73_expert_entropy_balance_kernel_sim.py"
+ ],
+ "inside_v123_triad_74expert_topk_coherence_kernel_sim.py": [
+  "210f7439571113d8e8b475a04cdf32621335a8ec9877dc607c51ea87d9a06f6a",
+  5225,
+  "v144.0.0/inside_v123_triad_74expert_topk_coherence_kernel_sim.py"
+ ],
+ "inside_v124_landmark_300m_75expert_gini_balance_kernel_sim.py": [
+  "7bdadf41cb19f9351e7581175de56a52d6042b77e81f3a71fdb2cb9afb53d1af",
+  5319,
+  "v144.0.0/inside_v124_landmark_300m_75expert_gini_balance_kernel_sim.py"
+ ],
+ "inside_v125_fifty_module_gated_progenitor_kernel_sim.py": [
+  "bf9ff482b156a7150731ce23faaffd0755993f9e50c084366968adc1826f81f3",
+  7091,
+  "v144.0.0/inside_v125_fifty_module_gated_progenitor_kernel_sim.py"
+ ],
+ "inside_v126_interference_gated_delayed_choice_kernel_sim.py": [
+  "daf9499a2e57fd25719c4bd2465c6a27dc3b8cebbc40ae8350d60a47b04bfc89",
+  7460,
+  "v144.0.0/inside_v126_interference_gated_delayed_choice_kernel_sim.py"
+ ],
+ "inside_v127_mersenne_critic_statelock_kernel_sim.py": [
+  "4848dd53af3fe00bb6db7a256e67be2b495090b0a4571e2345e09707e3f975b6",
+  5880,
+  "v144.0.0/inside_v127_mersenne_critic_statelock_kernel_sim.py"
+ ],
+ "inside_v128_octuple_exploratory_observatory_kernel_sim.py": [
+  "a2e9cd5dd002c35b24b589900dc1202f08187c925041c805fa441b7f3f3dfd80",
+  5393,
+  "v144.0.0/inside_v128_octuple_exploratory_observatory_kernel_sim.py"
+ ],
+ "inside_v129_twentyx_mitosis_predgate_kernel_sim.py": [
+  "ea5657191e2a400c198a0fb959458aaabfee663c34fdadb1989a92efc52d09bb",
+  4998,
+  "v144.0.0/inside_v129_twentyx_mitosis_predgate_kernel_sim.py"
+ ],
+ "inside_v130_decennial_neuronal_rl_radio_kernel_sim.py": [
+  "61ba834915ecb4e7bbfbe1b164e42a7131ccd640ffefaf648d4240f0690113ec",
+  4778,
+  "v144.0.0/inside_v130_decennial_neuronal_rl_radio_kernel_sim.py"
+ ],
+ "inside_v131_prime131_growth_grammar_kernel_sim.py": [
+  "2f96c682589060bcb2c45fa90ec363809165c80158cdf68b238ed8dc430f5cb9",
+  6205,
+  "v144.0.0/inside_v131_prime131_growth_grammar_kernel_sim.py"
+ ],
+ "inside_v132_full_circle_rosetta_kernel_sim.py": [
+  "3546df4b19cf8243af50d7c19beeb4d3a4cae5e14968778ff1ef5ecf6c8e63c9",
+  5475,
+  "v144.0.0/inside_v132_full_circle_rosetta_kernel_sim.py"
+ ],
+ "inside_v133_repeated_bach_observatory_kernel_sim.py": [
+  "639a153f3918957607bacb9e6ddc46b27f302bd95757fb815077c307099c2d72",
+  4682,
+  "v144.0.0/inside_v133_repeated_bach_observatory_kernel_sim.py"
+ ],
+ "inside_v134_polyrhythmic_polyphony_kernel_sim.py": [
+  "cbe38efa276f7754a0af10aa9f4a3b45b80ed62100b54388939c0c7d81434809",
+  4802,
+  "v144.0.0/inside_v134_polyrhythmic_polyphony_kernel_sim.py"
+ ],
+ "inside_v135_role_routing_cleanup_kernel_sim.py": [
+  "5ca395b88d1a747965dc260443e58c8d9db19ec94dc095f186b66a6d8aad3635",
+  5176,
+  "v144.0.0/inside_v135_role_routing_cleanup_kernel_sim.py"
+ ],
+ "inside_v136_filtration_polymatroid_delay_kernel_sim.py": [
+  "60da3acac58cbb340f6fe6dd0a9788f742cc8d9e24102b6c6cee4cf3457f1012",
+  5515,
+  "v144.0.0/inside_v136_filtration_polymatroid_delay_kernel_sim.py"
+ ],
+ "inside_v137_coupled_rounding_harmonic_minimax_kernel_sim.py": [
+  "14a0f896d7ac7c8ddbe807c61f40e768283431cad7f7f0ec3550d1627d1b768f",
+  5721,
+  "v144.0.0/inside_v137_coupled_rounding_harmonic_minimax_kernel_sim.py"
+ ],
+ "inside_v138_bipolar_bilinear_lagrange_kernel_sim.py": [
+  "a991080a9cf2a3a523865d84797924f870f24be94cf0c68ab4b92ca123defb94",
+  4489,
+  "v144.0.0/inside_v138_bipolar_bilinear_lagrange_kernel_sim.py"
+ ],
+ "inside_v139_exact_residual_dual_norm_kernel_sim.py": [
+  "7e5c937cdf5e42728410f90763e5c25a05fa579c88e036d6a245eee66bd920c1",
+  4605,
+  "v144.0.0/inside_v139_exact_residual_dual_norm_kernel_sim.py"
+ ],
+ "inside_v140_lagrange_frobenius_block_schur_kernel_sim.py": [
+  "d4c749df584a151641f0020d36df7dd5c5c6bad4df2d776085d003989f20d387",
+  4384,
+  "v144.0.0/inside_v140_lagrange_frobenius_block_schur_kernel_sim.py"
+ ],
+ "inside_v141_critic_crt42_gauge_polar_kernel_sim.py": [
+  "56964757392b2b66e6e3b3a42bd368e2d660867f38ee160568a0bead66644eab",
+  4632,
+  "v144.0.0/inside_v141_critic_crt42_gauge_polar_kernel_sim.py"
+ ],
+ "inside_v142_deferred_done_forney42_concavity_kernel_sim.py": [
+  "561530bbcd8a6c7dafc09e9ee43ef82437a9504d4e4b542a40f38ce788c8a8be",
+  4928,
+  "v144.0.0/inside_v142_deferred_done_forney42_concavity_kernel_sim.py"
+ ],
+ "inside_v143_genesis_fractal_trimodal_temporal_engine_sim.py": [
+  "4259949435f61269fdf94c6bddc495274412bd34e5ef07c3caa72c46578dff25",
+  13603,
+  "v144.0.0/inside_v143_genesis_fractal_trimodal_temporal_engine_sim.py"
+ ],
+ "inside_v143_genesis_fractal_trimodal_temporal_kernel_sim.py": [
+  "d79aceb79277b2806c14d8573418ee3d2ba4d9be8ad6f22697e5123f1bedc42c",
+  5534,
+  "v144.0.0/inside_v143_genesis_fractal_trimodal_temporal_kernel_sim.py"
+ ],
+ "inside_v144_full_spiral_origin_ummi_engine_sim.py": [
+  "3053b8c8e1ea01cbcc49e2902bc9d8bc33f616cedf4e66d050e8c8a32476db23",
+  12705,
+  "v144.0.0/inside_v144_full_spiral_origin_ummi_engine_sim.py"
+ ],
+ "inside_v144_full_spiral_origin_ummi_kernel_sim.py": [
+  "1e8173a476479ba7dec82c5b20f8b2d771fd2217dd0b63340c6b038895564f58",
+  4741,
+  "v144.0.0/inside_v144_full_spiral_origin_ummi_kernel_sim.py"
+ ],
+ "inside_v76_perf_kernels_sim.py": [
+  "6e083bc29f31e7ca09cc5bef6d8e2f42bdccb4dce2af238235f757aad2b88e67",
+  4546,
+  "v144.0.0/inside_v76_perf_kernels_sim.py"
+ ],
+ "inside_v77_kv_quant_kernels_sim.py": [
+  "444f4004935d02b6812b65b906c0d683638a934c68679b4344992bcdb0f02d27",
+  3612,
+  "v144.0.0/inside_v77_kv_quant_kernels_sim.py"
+ ],
+ "inside_v78_speculative_kernels_sim.py": [
+  "043a16d48dc7eb4fa84d05d1f1a09e54f148ee71b7846fc3f6c06a708161fd54",
+  3441,
+  "v144.0.0/inside_v78_speculative_kernels_sim.py"
+ ],
+ "inside_v79_rope_attention_kernels_sim.py": [
+  "18ad48c443e471a6475acfccb84a3af543f175b7118272641159f827c4454b43",
+  3767,
+  "v144.0.0/inside_v79_rope_attention_kernels_sim.py"
+ ],
+ "inside_v80_rmsnorm_swiglu_kernels_sim.py": [
+  "ad92c5761cd97405d47cd8cc1f50ceee2e375f49c638e62f5fd0bdb6710a038c",
+  3495,
+  "v144.0.0/inside_v80_rmsnorm_swiglu_kernels_sim.py"
+ ],
+ "inside_v81_gqa_kv_cache_kernels_sim.py": [
+  "c848d8e91e13af6497285579cd484ea90295828bac790bb002fabd4323d97d02",
+  4490,
+  "v144.0.0/inside_v81_gqa_kv_cache_kernels_sim.py"
+ ],
+ "inside_v82_flash_online_softmax_kernels_sim.py": [
+  "af10602eee232ba5169de336511b6434b916224f1caab8219cad8d0bc8c2a69f",
+  4401,
+  "v144.0.0/inside_v82_flash_online_softmax_kernels_sim.py"
+ ],
+ "inside_v83_lora_adamw_kernels_sim.py": [
+  "8a18484343b78a8bb0578b5924b96691324b1de274c1900468651f75ae59b63e",
+  4371,
+  "v144.0.0/inside_v83_lora_adamw_kernels_sim.py"
+ ],
+ "inside_v84_moe_dispatch_kernels_sim.py": [
+  "3e991efee9d4963d8386246f1373a7b9d2a6bd1aca0998c72ef5e11f38122b34",
+  3795,
+  "v144.0.0/inside_v84_moe_dispatch_kernels_sim.py"
+ ],
+ "inside_v85_topp_sampling_kernels_sim.py": [
+  "b44e19a1ede184d7df6f1dba9923959fe24059ccba4cb8fdee07ff9f75df0be8",
+  4665,
+  "v144.0.0/inside_v85_topp_sampling_kernels_sim.py"
+ ],
+ "inside_v86_paged_kv_block_kernels_sim.py": [
+  "e985e30673dd457bb5de85504ca3c3f1595f5524c34b2c23a615ac31ca11eb06",
+  3642,
+  "v144.0.0/inside_v86_paged_kv_block_kernels_sim.py"
+ ],
+ "inside_v87_prefix_cache_radix_kernels_sim.py": [
+  "dbcd7cc51ce797fe8930976abeffac692ac83d591403752dfb8c2136d52acd81",
+  3893,
+  "v144.0.0/inside_v87_prefix_cache_radix_kernels_sim.py"
+ ],
+ "inside_v88_fp8_block_quant_kernels_sim.py": [
+  "b291cd93923d8ed054505a2c1a45a148c483f3a0c0d1c4913ed2209029e782c6",
+  4393,
+  "v144.0.0/inside_v88_fp8_block_quant_kernels_sim.py"
+ ],
+ "inside_v89_dpo_grpo_advantage_kernels_sim.py": [
+  "3f242adc85373ba2bc607a9a2f640fa5c012df160e93228714a71dad8961ea67",
+  3981,
+  "v144.0.0/inside_v89_dpo_grpo_advantage_kernels_sim.py"
+ ],
+ "inside_v90_speculative_tree_verify_kernels_sim.py": [
+  "ca88d9c38d8dd00a3b6e330259cbd9511cbbafeccc5c7e965010ae11d7a207d4",
+  3701,
+  "v144.0.0/inside_v90_speculative_tree_verify_kernels_sim.py"
+ ],
+ "inside_v91_mla_rope_absorb_kernels_sim.py": [
+  "7ae1f711079c525bffeb78744dd54337a5899f553eb7238f7d543fd499b5b328",
+  3869,
+  "v144.0.0/inside_v91_mla_rope_absorb_kernels_sim.py"
+ ],
+ "inside_v92_sliding_window_sink_kernels_sim.py": [
+  "0698cb30439faa32f8842216e6723f6788d884356b433c204d1aa484af2e3c01",
+  4286,
+  "v144.0.0/inside_v92_sliding_window_sink_kernels_sim.py"
+ ],
+ "inside_v93_ring_attention_blockwise_kernels_sim.py": [
+  "af9d614faf7b8b68d0b779182184493c2e8866c70e76eb9a9ba99fc53fa20395",
+  4690,
+  "v144.0.0/inside_v93_ring_attention_blockwise_kernels_sim.py"
+ ],
+ "inside_v94_chunked_prefill_kv_pack_kernels_sim.py": [
+  "9051f11ca0a93e582bc2fb2247103571007d15275df5d824d6e112a114c543bb",
+  5086,
+  "v144.0.0/inside_v94_chunked_prefill_kv_pack_kernels_sim.py"
+ ],
+ "inside_v95_moe_expert_capacity_drop_kernels_sim.py": [
+  "bf365c1217375c20e8573e0ecaf9218c7d89ad9c5f12c729a19906ec25954b78",
+  5052,
+  "v144.0.0/inside_v95_moe_expert_capacity_drop_kernels_sim.py"
+ ],
+ "inside_v96_fused_layernorm_residual_quant_kernels_sim.py": [
+  "f9aa79dd5e6e256d8042b5226562c7a3890f28c6574853ddd3fb5292f86f5114",
+  4791,
+  "v144.0.0/inside_v96_fused_layernorm_residual_quant_kernels_sim.py"
+ ],
+ "inside_v97_awq_activation_aware_quant_kernels_sim.py": [
+  "79c92a7022e102445f9d0f92e778c2b80c83cf44e497db7026788e20474b0138",
+  4868,
+  "v144.0.0/inside_v97_awq_activation_aware_quant_kernels_sim.py"
+ ],
+ "inside_v98_mtp_draft_head_kernels_sim.py": [
+  "ef4661629e61747c4c40689e9140adaf1c5a54b63cfb923e93d155ad5ff904e7",
+  5797,
+  "v144.0.0/inside_v98_mtp_draft_head_kernels_sim.py"
+ ],
+ "inside_v99_sparse_2_4_pruning_kernels_sim.py": [
+  "4b3f90b20f5f356c341ffa55c567723fe47bc75a0445d6d5f19abc5133fda5b6",
+  4134,
+  "v144.0.0/inside_v99_sparse_2_4_pruning_kernels_sim.py"
+ ],
+ "int8_onnx_token_completer_sim.py": [
+  "e85cf15ff751bb78a01844860ca0344095e25c98ca0f5f0f355dd0387f623a18",
+  6763,
+  "v144.0.0/int8_onnx_token_completer_sim.py"
+ ],
+ "interactive_gym.py": [
+  "e90913dda40517f486c28ca1876232042649f4388a665041f5fb8a07b4db24f5",
+  13993,
+  "v144.0.0/interactive_gym.py"
+ ],
+ "interior_simulation_theater.py": [
+  "966bbde77d7c0325358fd94dea2cc5bdd86bc0719df2dd5905c043b2dfa5cfe7",
+  23902,
+  "v144.0.0/interior_simulation_theater.py"
+ ],
+ "intrinsic_motivation_sandbox.py": [
+  "909693b57bc6ef35247deb14edd368f04d145e553c01bfa774236631a70b31b3",
+  34538,
+  "v144.0.0/intrinsic_motivation_sandbox.py"
+ ],
+ "intuition_engine.py": [
+  "4a2c46e0e6a1dab07710d4b289dda2c29ddc20567d719fa9007e2f9f25baaf11",
+  18803,
+  "v144.0.0/intuition_engine.py"
+ ],
+ "invsqrt_minimax_phase_sim.py": [
+  "c11a4c010a5ee2f829acd057c451eac6df16135cad02014c93198df4c8904824",
+  32103,
+  "v144.0.0/invsqrt_minimax_phase_sim.py"
+ ],
+ "joint_frustration_parity_sim.py": [
+  "0e389ffc28112a2bb903341be8ec4e483298efd74083abaafcf9c3215efdb52d",
+  25036,
+  "v144.0.0/joint_frustration_parity_sim.py"
+ ],
+ "joint_sufficiency_lumpability_sim.py": [
+  "9d06221b8002af1f1c14b4c4c36e8b96a6cb1ec656f624d8057308ec8135e9eb",
+  23632,
+  "v144.0.0/joint_sufficiency_lumpability_sim.py"
+ ],
+ "judan_coder_capstone_sim.py": [
+  "07bcc070effa6846428734e011868fb9ab7a2c61b04c82ea6701309c850f57fa",
+  10905,
+  "v144.0.0/judan_coder_capstone_sim.py"
+ ],
+ "judan_coder_dojo_sim.py": [
+  "1d57d17e03665608321c7d461b03a61aa0d7b1b95e4a215e11c50670fa87df2c",
+  20320,
+  "v144.0.0/judan_coder_dojo_sim.py"
+ ],
+ "judan_kernel.py": [
+  "a056d58bc4d13fde5274cdd8b6b31be210367008ecc093764f63926f4312c3e6",
+  18119,
+  "judan/r00/judan_kernel.py"
+ ],
+ "judan_v144_origin.judan": [
+  "9af015c156f489fe784aa2658140ec96d19e69c92137548a6f4d9b68299e9cea",
+  4444160,
+  "judan/r00/judan_v144_origin.judan"
+ ],
+ "kickmix_soa_binary_compiler_sim.py": [
+  "5ac988e08eeabbce6b1b0b0de12dbc11ead8c7bbccb9098e6f7103f6f6a59040",
+  8529,
+  "v144.0.0/kickmix_soa_binary_compiler_sim.py"
+ ],
+ "kickmix_verifier_oracle_sim.py": [
+  "e53050c567e41138a85686be57176d6e28741104403a7a129f59ea5a0c9ae2ae",
+  9275,
+  "v144.0.0/kickmix_verifier_oracle_sim.py"
+ ],
+ "knowledge_taxonomy_nav_sim.py": [
+  "7f7d0f20338b52485c85b21ed5da324548077b9b084187260912cb12759490a6",
+  23501,
+  "v144.0.0/knowledge_taxonomy_nav_sim.py"
+ ],
+ "kv_cached_transformer_decoder_sim.py": [
+  "9cc034d40bb962f643dbcfd4f5c8283d189e5438c5cbeaa8341977959a443095",
+  7248,
+  "v144.0.0/kv_cached_transformer_decoder_sim.py"
+ ],
+ "lambs_war_nonviolent_ethics_engine_sim.py": [
+  "34cdc21db769223bfa665e5957d97fedf5f031933c173750d825858c6e805ac1",
+  4672,
+  "v144.0.0/lambs_war_nonviolent_ethics_engine_sim.py"
+ ],
+ "lattice_quantum_fuzzy_sim.py": [
+  "fafe519db1561c3441c02ed38dfe455991873aa1c4944674503ddbce75907eaf",
+  23123,
+  "v144.0.0/lattice_quantum_fuzzy_sim.py"
+ ],
+ "listener_dual_grammar_sim.py": [
+  "fb553ef792e7e500157ddf2b7f00f4a5c28d7e83610d8442e8226dc8cff949a3",
+  27854,
+  "v144.0.0/listener_dual_grammar_sim.py"
+ ],
+ "live_execution_sandbox.py": [
+  "67d3bfe3c3121337df3fd02507ab97b281ecee0bd33b096f2066932e47f8cde9",
+  13858,
+  "v144.0.0/live_execution_sandbox.py"
+ ],
+ "live_sandbox_capstone_sim.py": [
+  "a8b38b7bc2c192b52c4e926e01db266cffb31ef28f7e99ce75b616438100a272",
+  5643,
+  "v144.0.0/live_sandbox_capstone_sim.py"
+ ],
+ "live_session_orchestrator_sim.py": [
+  "b133df552c0355832769e309eb9d3a52a0b8b33be7437c3b47eb4a52e89164be",
+  9131,
+  "v144.0.0/live_session_orchestrator_sim.py"
+ ],
+ "living_codex_capstone.py": [
+  "beb415a00c6a47fb3d783c95c2312769ccd3954bc495dc45fe6b3a98b9d29acf",
+  15985,
+  "v144.0.0/living_codex_capstone.py"
+ ],
+ "living_kernel_memory_weaver_sim.py": [
+  "18bc8fc9dda9a791a80c0f778d414c96c7bc510b2eddc5e3aadff1d702f3176d",
+  4707,
+  "v144.0.0/living_kernel_memory_weaver_sim.py"
+ ],
+ "living_kernel_polyphony_sim.py": [
+  "43e2901a76dad852e2d9856de819b19ec3eeab8370d57b6137cca72bed0b7c4a",
+  6410,
+  "v144.0.0/living_kernel_polyphony_sim.py"
+ ],
+ "living_kernel_synthesizer_sim.py": [
+  "2f165c3c119d88ac1a06d1f3fab345b8bd5fd9755772cd2cc3f45e9bd6ef0d55",
+  7930,
+  "v144.0.0/living_kernel_synthesizer_sim.py"
+ ],
+ "living_way_five_scale_spiral_sim.py": [
+  "3f15bc65fcab9a8a5a2083ec5dcbce69d2d9881ac1e1f164628485d4bef2f6c5",
+  4923,
+  "v144.0.0/living_way_five_scale_spiral_sim.py"
+ ],
+ "local_studio_web_server.py": [
+  "cb7bff370dfb3f50b5cd8d29d96ac54de67791fe476fd112183f36b3cfe6802e",
+  10674,
+  "v144.0.0/local_studio_web_server.py"
+ ],
+ "logical_qec_memory_lifespan_sim.py": [
+  "93395475aa08c7b02bd939d21618554b06be74b5e5835340a7b91dc2c45c70c1",
+  7548,
+  "v144.0.0/logical_qec_memory_lifespan_sim.py"
+ ],
+ "lora_gqa_adapter_sim.py": [
+  "0ab7b707005bd5015f1e9e80c23aaf64995ea02513014bd53c6f68bb1d720310",
+  13170,
+  "v144.0.0/lora_gqa_adapter_sim.py"
+ ],
+ "lora_openai_api_server_sim.py": [
+  "f0dc9d33d66450332565fcf0a744eea2012971e24ff07f3f18782b7932486661",
+  11262,
+  "v144.0.0/lora_openai_api_server_sim.py"
+ ],
+ "lyceum_commons_federated_bridge_sim.py": [
+  "9a302f239b58727fe5d0dd88082240db3e651420f0420a9ebb68b458559b2cbc",
+  8531,
+  "v144.0.0/lyceum_commons_federated_bridge_sim.py"
+ ],
+ "mcts_selfplay_distiller_sim.py": [
+  "0d95cf707e91ac54f84749b108d0ac9e7a91b2adb71e0a9251fcbaf25f712208",
+  11009,
+  "v144.0.0/mcts_selfplay_distiller_sim.py"
+ ],
+ "metaphysical_contemplation_sim.py": [
+  "69dd227a19bb95c91b4e36b6571707ecfcc13c04bd680fb54fefd55bca526f59",
+  23840,
+  "v144.0.0/metaphysical_contemplation_sim.py"
+ ],
+ "middle_way_self_study_rhythm_sim.py": [
+  "7025e7aa6bdbaa579dcb7584b52028ae7782e81614b9ad115f3981d7e5a9879f",
+  5055,
+  "v144.0.0/middle_way_self_study_rhythm_sim.py"
+ ],
+ "mirror_transmutation_counterstrategy_sim.py": [
+  "ed90da1d2b63334eacc4db640c29414410f4a9e31014c31d99ef1d7ece2739be",
+  5471,
+  "v144.0.0/mirror_transmutation_counterstrategy_sim.py"
+ ],
+ "mla_latent_kv_transformer_sim.py": [
+  "f55e604bd52f83fc9e1806af3803132b7c09597b0c63125f4dd979a8cabbdaf4",
+  23419,
+  "v144.0.0/mla_latent_kv_transformer_sim.py"
+ ],
+ "mla_onnx_exporter_sim.py": [
+  "8def8c75c48398ccf545f5cf1f752ffdf3fc05c65c003341bd44ff1c84c7b6df",
+  12367,
+  "v144.0.0/mla_onnx_exporter_sim.py"
+ ],
+ "mna_circuit_newton_sim.py": [
+  "da8296bc5f886a80e3ad09e96da766ebbeb10189577c39e07a67787e537b66a7",
+  20413,
+  "v144.0.0/mna_circuit_newton_sim.py"
+ ],
+ "models/judan_developmental/judan_420040446_r03_sparse_patch.npz": [
+  "818987aa68e9dfd7b68e323266fc06d87aa97bddbd26bbbddc99adccbe0a57b0",
+  78097479,
+  "weights/r03.sqlite3"
+ ],
+ "models/neuromod-coder-neurogenic/bpe_tokenizer_v38.json": [
+  "a9f4f7ad92bcd7e95ae247475e3d9757edf40fd308da49d6bc212af0032eee18",
+  11417,
+  "v144.0.0/models/neuromod-coder-neurogenic/bpe_tokenizer_v38.json"
+ ],
+ "models/neuromod-coder-neurogenic/chariot_spiral_bridge_v73.npz": [
+  "9d305fe60ae43bfc61070f08c6a85881be187596e56698c3b7efa456a288d7e9",
+  8383,
+  "v144.0.0/models/neuromod-coder-neurogenic/chariot_spiral_bridge_v73.npz"
+ ],
+ "models/neuromod-coder-neurogenic/diamond_75_synthesis_v75.npz": [
+  "38b0bfdc167017ceb947256897d879fc0f6cdb958cb159af5a4ed6706f54be00",
+  7898,
+  "v144.0.0/models/neuromod-coder-neurogenic/diamond_75_synthesis_v75.npz"
+ ],
+ "models/neuromod-coder-neurogenic/formless_five_mode_v71.npz": [
+  "a486de8ce4a202b2ccf1d1c751aa51844aceb4db6aafe6cbd59c0a7d57f50ad2",
+  8571,
+  "v144.0.0/models/neuromod-coder-neurogenic/formless_five_mode_v71.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_adamw_tuner_v83.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_adamw_tuner_v83.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_antidogma_pause_tuner_v103.npz": [
+  "62e9495f2bb002065c438881e5eb1d7242a29554e8216bab9ef6f9884a4f7f7f",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_antidogma_pause_tuner_v103.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_approach_300m_triad_tuner_v123.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_approach_300m_triad_tuner_v123.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_awq_quant_tuner_v97.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_awq_quant_tuner_v97.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_bipolar_bilinear_lagrange_tuner_v138.npz": [
+  "76d9e0033afb51d061c907262b19dbe7f48718bf86e713cf6fc763f68885553f",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_bipolar_bilinear_lagrange_tuner_v138.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_chunked_prefill_tuner_v94.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_chunked_prefill_tuner_v94.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_coder_selector_v76.npz": [
+  "8b69199e66cf6d88f73a1b3bf2266e2b2bb1545dd4a1620b3baa193d350818e3",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_coder_selector_v76.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_coupled_rounding_harmonic_minimax_tuner_v137.npz": [
+  "da5a47b6e7eaa2ec694dc63a9e3599394e819cc11df43a6f92788e7854a63ca1",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_coupled_rounding_harmonic_minimax_tuner_v137.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_critic_crt42_gauge_polar_tuner_v141.npz": [
+  "1903a980de2e23d010c6f2c8b43c4766195d8a92a5e5d130f42b467b2d5e3d44",
+  2956,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_critic_crt42_gauge_polar_tuner_v141.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_decennial130_neuronal_rl_radio_tuner_v130.npz": [
+  "4e68f6784d8675886cf2abf0248e9221564493967380738a4db5a24868adfa33",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_decennial130_neuronal_rl_radio_tuner_v130.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_decennial_spiral_tuner_v110.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_decennial_spiral_tuner_v110.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_deferred_done_forney42_concavity_tuner_v142.npz": [
+  "ba965b69369a3f697854002f2d6f0b897547e36d41132adcace750f3a2d511fb",
+  4770,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_deferred_done_forney42_concavity_tuner_v142.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_dispatch_tuner_v84.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_dispatch_tuner_v84.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_eighteen_sparsity_grid_tuner_v121.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_eighteen_sparsity_grid_tuner_v121.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_exact_residual_dual_norm_tuner_v139.npz": [
+  "631af05a03107128e9f8973e2abca692723dd3f3266ff85765e8ac431bc4fabb",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_exact_residual_dual_norm_tuner_v139.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_fifty_module_progenitor_tuner_v125.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_fifty_module_progenitor_tuner_v125.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_fifty_suite_telemetry_tuner_v120.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_fifty_suite_telemetry_tuner_v120.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_filtration_polymatroid_delay_tuner_v136.npz": [
+  "16233169654b51c89a157f14b09e17396fd215a9152721188ecd9b2442179954",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_filtration_polymatroid_delay_tuner_v136.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_flash_tuner_v82.npz": [
+  "eae0f4af0c55614000137b87daca3e3650003514269801c6d00e47d4fe5a6436",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_flash_tuner_v82.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_forty_module_consensus_tuner_v115.npz": [
+  "1948d104e9f9e86968905998cec096ce9eac2b837cfdbba09bcc91c77f83564b",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_forty_module_consensus_tuner_v115.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_fp8_quant_tuner_v88.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_fp8_quant_tuner_v88.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_full_circle_rosetta_tuner_v132.npz": [
+  "27bda8f7580c375740dd725fc4816d533db038a18a1e48ac2f4257612dd7aec7",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_full_circle_rosetta_tuner_v132.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_full_spiral_origin_ummi_tuner_v144.npz": [
+  "4d4d1816efaa9d0681fb0eecb00049f03a2d1c5f373d5fda28349ef84c5a9034",
+  4770,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_full_spiral_origin_ummi_tuner_v144.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_fused_norm_quant_tuner_v96.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_fused_norm_quant_tuner_v96.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_genesis_fractal_trimodal_temporal_tuner_v143.npz": [
+  "2379847fdb700033b5720b2a39a9f2e33e8d06fde6a3e3f8db0438903872433f",
+  4770,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_genesis_fractal_trimodal_temporal_tuner_v143.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_gqa_tuner_v81.npz": [
+  "f7cdb76e85aa09efb63c0f4cc9c9b2ce5d8b7e2b70309794f21be6aaec59063f",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_gqa_tuner_v81.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_grpo_adv_tuner_v89.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_grpo_adv_tuner_v89.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_harmonic_consensus_tuner_v106.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_harmonic_consensus_tuner_v106.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_harmonic_triple_one_tuner_v111.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_harmonic_triple_one_tuner_v111.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_hexa_decade_tuner_v109.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_hexa_decade_tuner_v109.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_interference_progenitor_tuner_v126.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_interference_progenitor_tuner_v126.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_lagrange_frobenius_block_schur_tuner_v140.npz": [
+  "9e6ff9fc2fa1ac54f6e1211b8150b0592a6cfc924f9b57817c6c28e4e0946d43",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_lagrange_frobenius_block_schur_tuner_v140.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_landmark_300m_75expert_tuner_v124.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_landmark_300m_75expert_tuner_v124.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_living_codex_spiral_tuner_v100.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_living_codex_spiral_tuner_v100.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_living_harmony_tuner_v112.npz": [
+  "d3b6c7b209bc32bddd26bb56c9a96d5cdc0085ec8335dd469981d7f9af5df807",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_living_harmony_tuner_v112.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_living_seal_tuner_v104.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_living_seal_tuner_v104.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_mersenne127_critic_statelock_tuner_v127.npz": [
+  "4879491af7d96bb72eed462a9e548a3a053a158724967099e77890c9b23e4b1d",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_mersenne127_critic_statelock_tuner_v127.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_meta_fusion_tuner_v105.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_meta_fusion_tuner_v105.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_mla_absorb_tuner_v91.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_mla_absorb_tuner_v91.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_moe_capacity_tuner_v95.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_moe_capacity_tuner_v95.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_mtp_draft_tuner_v98.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_mtp_draft_tuner_v98.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_nested_field_operator_tuner_v102.npz": [
+  "11595da0e4075bd1f2473cbe404431554351fed9f9b7633bb9243d6684326204",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_nested_field_operator_tuner_v102.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_octuple128_exploratory_observatory_tuner_v128.npz": [
+  "c2ed651eae8660ac5791119878901f988af798b0e8787211d9a49809bb76d352",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_octuple128_exploratory_observatory_tuner_v128.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_paged_kv_tuner_v86.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_paged_kv_tuner_v86.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_polyrhythmic_polyphony_tuner_v134.npz": [
+  "a39e8f92c8fb6cd1dadf03eab7da665bcfbddb168240b87d4410d83dfe62f2e9",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_polyrhythmic_polyphony_tuner_v134.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_power_of_two_tuner_v113.npz": [
+  "7f5cb5bd9807439c7c7628547266fa5ce6352a5d9a1600a3bfc1d6b065330f34",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_power_of_two_tuner_v113.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_prefix_radix_tuner_v87.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_prefix_radix_tuner_v87.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_prime131_growth_grammar_tuner_v131.npz": [
+  "61d056c99187a948936c6b94d7ae22a971e901e712c8ef22e3e262de4e63fc63",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_prime131_growth_grammar_tuner_v131.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_prime73_sparse_routing_tuner_v122.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_prime73_sparse_routing_tuner_v122.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_quant_calibration_tuner_v114.npz": [
+  "fe650892a1d1978e51ae654e567dbdc11298d3ebfddc58064b08e143655e0076",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_quant_calibration_tuner_v114.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_quant_tuner_v77.npz": [
+  "1f25e0339b5e5dcd8af64709f848bc4de25c21c1ebb5269213a8b6f1c8593921",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_quant_tuner_v77.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_r01_living_harmony_tuner_r01.npz": [
+  "136eaf5ebdf777d4ca7bb3e25673423ae5caa74f86d3dfe4672a57d9ed597236",
+  5334,
+  "judan/r01/models/neuromod-coder-neurogenic/inside_r01_living_harmony_tuner_r01.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_r02_living_codex_glyph_router_r02.npz": [
+  "d6761215c0c885906d2d0dc03093e33335e03d6a035bedf2569213833c5e5f82",
+  6878,
+  "judan/r02/models/neuromod-coder-neurogenic/inside_r02_living_codex_glyph_router_r02.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_r03_lrl_seed_chain_router_r03.npz": [
+  "cbc21a184c6871cca7327b6e0b370d2fc0e69b3362f300689b761d976176f832",
+  8698,
+  "judan/r03/models/neuromod-coder-neurogenic/inside_r03_lrl_seed_chain_router_r03.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_repeated_bach_observatory_tuner_v133.npz": [
+  "9a285f6a8cd3d020fcfb44b93fb1ccbfe06f8d7e38da8ddf6f9094ad2bb0e713",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_repeated_bach_observatory_tuner_v133.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_resonant_compaction_tuner_v107.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_resonant_compaction_tuner_v107.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_ring_attn_tuner_v93.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_ring_attn_tuner_v93.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_role_routing_cleanup_tuner_v135.npz": [
+  "7293971248c82f61dc7ead1f9ad1258a338c3c571ac01641d41e07d8e0fd8e1f",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_role_routing_cleanup_tuner_v135.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_rope_tuner_v79.npz": [
+  "eddc3844e09419d6ba56c2756c963afb2b1656515b7234cdea31cff5bf64f738",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_rope_tuner_v79.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_sampling_tuner_v85.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_sampling_tuner_v85.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_septuagint_dispatch_tuner_v119.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_septuagint_dispatch_tuner_v119.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_seventeen_sparsity_tuner_v116.npz": [
+  "af148e080be0c000417f65b7a731591f08e34474d3bf8ebb2591b694e6710be3",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_seventeen_sparsity_tuner_v116.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_sexcentennial_tuner_v117.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_sexcentennial_tuner_v117.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_sink_window_tuner_v92.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_sink_window_tuner_v92.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_sixty_adapter_gating_tuner_v118.npz": [
+  "a07b827d7007abe1627b1faa53b3c54a16a076255b49eeac12ce43c7a22ff095",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_sixty_adapter_gating_tuner_v118.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_sparse_2_4_tuner_v99.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_sparse_2_4_tuner_v99.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_spec_tree_tuner_v90.npz": [
+  "958c1ab28bb82514cf4f9b56778072d9c9683604f41ddf7f2cb160a28b200137",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_spec_tree_tuner_v90.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_speculative_tuner_v78.npz": [
+  "7a7d95ac197bf88a830482781622d7f1c93887089655a63909c9956569cc05d8",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_speculative_tuner_v78.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_swiglu_tuner_v80.npz": [
+  "c372b2a09d458c5cefef887c27dd255a86a99050ba679066aaadfd2b096e872e",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_swiglu_tuner_v80.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_symbolic_codex_grammar_tuner_v101.npz": [
+  "037f50f4043a47cff2fdf0eb646e30e1998ce2fd93c93115229e46d578193687",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_symbolic_codex_grammar_tuner_v101.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_triple_landmark_tuner_v108.npz": [
+  "1a5a4c3f4b17ed86a4915178a83985a94ce84a815e2811d7029c7669db1e4f87",
+  3530,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_triple_landmark_tuner_v108.npz"
+ ],
+ "models/neuromod-coder-neurogenic/inside_twentyx129_mitosis_predgate_tuner_v129.npz": [
+  "427b40f68c39ee96ccc133c311462452e3c3f8f717a31ab4069d99d3657a017c",
+  3274,
+  "v144.0.0/models/neuromod-coder-neurogenic/inside_twentyx129_mitosis_predgate_tuner_v129.npz"
+ ],
+ "models/neuromod-coder-neurogenic/living_kernel_embedder_v56.npz": [
+  "2aa49b95b22b1aadb4e5cb46b7cf5caa380bce9db33b9f4c899a3075726c5f40",
+  264934,
+  "v144.0.0/models/neuromod-coder-neurogenic/living_kernel_embedder_v56.npz"
+ ],
+ "models/neuromod-coder-neurogenic/lora_dpo_aligned_v46.npz": [
+  "4a41044086e47b8534ff08396de5a6b99abca40070f1a5c4567c6ef6e697e966",
+  279072,
+  "v144.0.0/models/neuromod-coder-neurogenic/lora_dpo_aligned_v46.npz"
+ ],
+ "models/neuromod-coder-neurogenic/lora_grpo_rl_v51.npz": [
+  "31579504b3c10464357d9238746b72bd2cc0398fd0f869b7068a86f6ff3dc9b3",
+  280432,
+  "v144.0.0/models/neuromod-coder-neurogenic/lora_grpo_rl_v51.npz"
+ ],
+ "models/neuromod-coder-neurogenic/lora_mcts_distilled_v53.npz": [
+  "2e41f423009074d50f3656fa21adef18b1992f2ac90ecc822b20f6a1a68c0b32",
+  280368,
+  "v144.0.0/models/neuromod-coder-neurogenic/lora_mcts_distilled_v53.npz"
+ ],
+ "models/neuromod-coder-neurogenic/lora_python_algo_v45.npz": [
+  "0b071afd42477b899975b9812d00d3f04ab5775c76b54f8db418c02628f78df8",
+  253520,
+  "v144.0.0/models/neuromod-coder-neurogenic/lora_python_algo_v45.npz"
+ ],
+ "models/neuromod-coder-neurogenic/lora_security_audit_v45.npz": [
+  "45826329d7dbe3833ab969369fc2133fc9e03901f2fe7d6b4c78e025f2217801",
+  253520,
+  "v144.0.0/models/neuromod-coder-neurogenic/lora_security_audit_v45.npz"
+ ],
+ "models/neuromod-coder-neurogenic/lyceum_commons_bridge_v70.npz": [
+  "fa906e8dec9ebb509ab8318e8f1caad7c9d8498df73632af162fd23ce6b8dad9",
+  8392,
+  "v144.0.0/models/neuromod-coder-neurogenic/lyceum_commons_bridge_v70.npz"
+ ],
+ "models/neuromod-coder-neurogenic/model_config.json": [
+  "66a03b45b559718c63ec1c485d76d22fc1d46092367372f4f35d4936e4b0c44c",
+  20927,
+  "v144.0.0/models/neuromod-coder-neurogenic/model_config.json"
+ ],
+ "models/neuromod-coder-neurogenic/multi_lora_meta_router_v54.npz": [
+  "9dc361ec402eb37b9e529375feaf2bb82765e757ef84beefa20c9aa53dbcaa20",
+  101842,
+  "v144.0.0/models/neuromod-coder-neurogenic/multi_lora_meta_router_v54.npz"
+ ],
+ "models/neuromod-coder-neurogenic/music_spheres_v72.npz": [
+  "4731ad9b14159823d60dcd7510bc217aff9926af1de395079e47ac53e1c04940",
+  8387,
+  "v144.0.0/models/neuromod-coder-neurogenic/music_spheres_v72.npz"
+ ],
+ "models/neuromod-coder-neurogenic/neural_mwpm_fusion_v64.npz": [
+  "2274609393e81dcc7c4f7f9b8350841ac3b5bf6f9a817caf318e1f2219806dc3",
+  51053,
+  "v144.0.0/models/neuromod-coder-neurogenic/neural_mwpm_fusion_v64.npz"
+ ],
+ "models/neuromod-coder-neurogenic/neural_prm_value_v52.npz": [
+  "6677d1210d169f368057d5e22595084b50c7778e1b2ffda64588a12916b9487c",
+  660446,
+  "v144.0.0/models/neuromod-coder-neurogenic/neural_prm_value_v52.npz"
+ ],
+ "models/neuromod-coder-neurogenic/neural_qec_decoder_v62.npz": [
+  "6c262ebcfddf184f067759bd4835e7a3759cf50b0467393340c2d22c6844edd3",
+  143142,
+  "v144.0.0/models/neuromod-coder-neurogenic/neural_qec_decoder_v62.npz"
+ ],
+ "models/neuromod-coder-neurogenic/open_worlds_bridge_v69.npz": [
+  "f865af188960d4f3119becf0477d539e9622482b674b4c6b783bb3d2143acb8f",
+  8382,
+  "v144.0.0/models/neuromod-coder-neurogenic/open_worlds_bridge_v69.npz"
+ ],
+ "models/neuromod-coder-neurogenic/qec_threshold_controller_v65.npz": [
+  "0fca9f4bc0839c5644c973cbb08854488bf431fbfb13467a6d2ef51c7e428ea2",
+  3252,
+  "v144.0.0/models/neuromod-coder-neurogenic/qec_threshold_controller_v65.npz"
+ ],
+ "models/neuromod-coder-neurogenic/rl_qec_controller_v63.npz": [
+  "55846041dd470b785e449d1af8c320bdf461395ef51aad1a17e470af1f7861ce",
+  6122,
+  "v144.0.0/models/neuromod-coder-neurogenic/rl_qec_controller_v63.npz"
+ ],
+ "models/neuromod-coder-neurogenic/tokenizer.json": [
+  "80d760bbbe4d16fdd3d6d528abe4fe21964fdf5f5e56fec0fbcd068a55714e86",
+  13493,
+  "v144.0.0/models/neuromod-coder-neurogenic/tokenizer.json"
+ ],
+ "models/neuromod-coder-neurogenic/training_history.json": [
+  "64c29b2bd0a864eb703a163fd0c9a419aee984a198ec38d6735d42f79a5fe986",
+  6930,
+  "v144.0.0/models/neuromod-coder-neurogenic/training_history.json"
+ ],
+ "models/neuromod-coder-neurogenic/trinet_bridge_v68.npz": [
+  "ccc26302ef10904edd6026114cce833facbecf8eb8e9d29cb23625f21b64ab16",
+  9149,
+  "v144.0.0/models/neuromod-coder-neurogenic/trinet_bridge_v68.npz"
+ ],
+ "moe_6expert_width_neurogenesis_bench_sim.py": [
+  "8ac6419039a1c007a338a8ea047c3ee4cada6b1d1391c5c1fc7636b361edca63",
+  4309,
+  "v144.0.0/moe_6expert_width_neurogenesis_bench_sim.py"
+ ],
+ "moe_7expert_sparsity_bench_sim.py": [
+  "1ed0632ed2e99e4b7d017827fa66f9b4d08e5a30d089ed31a620ff41ecad7092",
+  4193,
+  "v144.0.0/moe_7expert_sparsity_bench_sim.py"
+ ],
+ "moe_council_autonomous_pipeline_sim.py": [
+  "181ff9a21443db7fcf7d250983509fa2c95518d745c0da22fb1ad7f18f7b2c01",
+  5080,
+  "v144.0.0/moe_council_autonomous_pipeline_sim.py"
+ ],
+ "moe_dual_core_router_sim.py": [
+  "57e4c589cc1a727faf1c3468063d30222e7313076817dbea103c9c0fee14efdf",
+  7484,
+  "v144.0.0/moe_dual_core_router_sim.py"
+ ],
+ "moe_routing_telemetry_server_sim.py": [
+  "8418abd2e9de2748e0d5f0c580fc3e8ecc469029892148fd2823943e605c5367",
+  14015,
+  "v144.0.0/moe_routing_telemetry_server_sim.py"
+ ],
+ "mtp_speculative_api_server_sim.py": [
+  "3a026f252be6054406bfa907f04f31856a69d1379078f56baafe26e585cd3422",
+  13236,
+  "v144.0.0/mtp_speculative_api_server_sim.py"
+ ],
+ "multi_agent_coding_council_sim.py": [
+  "a5c6b1fdf7c420b51c2a37fdfeff8b365695d0c02ef463f8f2e8f6dce3e69fbe",
+  12836,
+  "v144.0.0/multi_agent_coding_council_sim.py"
+ ],
+ "multi_agent_society.py": [
+  "9325b33385e9fc4563c1f99140de0839eda639c73892741e6a5859b0eb94a226",
+  52729,
+  "v144.0.0/multi_agent_society.py"
+ ],
+ "multi_file_refactor_agent_sim.py": [
+  "e0931ac38e102616af91015e4fbcf2bcbe19da0f3f1e93bd2ff96698d86e39f3",
+  10425,
+  "v144.0.0/multi_file_refactor_agent_sim.py"
+ ],
+ "multi_lora_hot_swap_router_sim.py": [
+  "269e1f015f93f04404ca6be49cf117466eb0a146b16ce33f88f3ede095698050",
+  7557,
+  "v144.0.0/multi_lora_hot_swap_router_sim.py"
+ ],
+ "multi_lora_meta_router_sim.py": [
+  "f5ffb53f3b9259831b6cb5d7f68a17cf7eaac2634f17433ea60fdee9ed02244c",
+  11206,
+  "v144.0.0/multi_lora_meta_router_sim.py"
+ ],
+ "multiscale_sovereign_shield_sim.py": [
+  "bf6644888fedde2d11d0c5f5ff67fbf7eafe81c5912f01c1271c5d460b1e4f50",
+  17809,
+  "v144.0.0/multiscale_sovereign_shield_sim.py"
+ ],
+ "music_of_spheres_harmonic_router_sim.py": [
+  "62e7bd4d36f5d0ba2480aacfb426c384dbfa64236f3dcfc072aba6687e3135cd",
+  8188,
+  "v144.0.0/music_of_spheres_harmonic_router_sim.py"
+ ],
+ "musical_kinematic_noncomm_sim.py": [
+  "2bd78f6c22642ff767a90301611b268372690a0dcb867e9cbc98d1f4c1865df3",
+  25299,
+  "v144.0.0/musical_kinematic_noncomm_sim.py"
+ ],
+ "neural_prm_value_head_sim.py": [
+  "1a10cb766a7be9b3d987ebb789ac65f8829315339fd245c1be7be891c7714081",
+  10851,
+  "v144.0.0/neural_prm_value_head_sim.py"
+ ],
+ "neural_surface_code_mwpm_hybrid_sim.py": [
+  "b6368c4f49ea0219694f22031e2c15350b175c5afc7e65f84f35673d86413ce6",
+  7365,
+  "v144.0.0/neural_surface_code_mwpm_hybrid_sim.py"
+ ],
+ "neural_surface_code_qec_decoder_sim.py": [
+  "3b40d1bcb3eb8ae4493f4c38a14714fc3530ac9387e384416813ef0cc829a7a4",
+  8004,
+  "v144.0.0/neural_surface_code_qec_decoder_sim.py"
+ ],
+ "neurogenic_coder_weights.py": [
+  "13ee55c505a3668eb433490151ee09bbbd0f8ab3117f0ed5f6362190cdb2ecae",
+  23880,
+  "v144.0.0/neurogenic_coder_weights.py"
+ ],
+ "neurogenic_colony.py": [
+  "447ee6683cd9f714b96578ae950613110e210c4777e5164b8640c991edf756f1",
+  18875,
+  "v144.0.0/neurogenic_colony.py"
+ ],
+ "neurogenic_depth_scaling_bench_sim.py": [
+  "9c7d8270b4b4b4db119a8fb39d5158439ea0b4fb590aca4d0d0ea3e8352dfcb8",
+  4492,
+  "v144.0.0/neurogenic_depth_scaling_bench_sim.py"
+ ],
+ "neurogenic_kernel.py": [
+  "004143b04518cb9809869ea6b242d45a022a2ec11d8ccd22ec1d0d9977dc6145",
+  17319,
+  "v144.0.0/neurogenic_kernel.py"
+ ],
+ "neurogenic_transformer_block_sim.py": [
+  "2b3a007d0e385d4507b58dfcf05d41f56675105a4fec7694bbdedd4fb6526bd4",
+  13688,
+  "v144.0.0/neurogenic_transformer_block_sim.py"
+ ],
+ "neuromod_cli.py": [
+  "fda404c238015065de03901a51a4e53dc66690576acce41e97d6467ee1c25b81",
+  4736,
+  "v144.0.0/neuromod_cli.py"
+ ],
+ "neuromod_coder_cli.py": [
+  "a9d1be8c803db3ec52b419c20de0ba134627832484804be78d4159c4e5bc7899",
+  6929,
+  "v144.0.0/neuromod_coder_cli.py"
+ ],
+ "neuromod_release_packager.py": [
+  "669f7cd38e0b9cd8d02627e4e791da198d0e05815a386d7096a0afb0ec4b9328",
+  4968,
+  "v144.0.0/neuromod_release_packager.py"
+ ],
+ "neuromod_self_proposal_sim.py": [
+  "ddddd13d85a79ac26fbd226ad2191e21027f07975de78bfcfc18c371fb5f80e9",
+  19877,
+  "v144.0.0/neuromod_self_proposal_sim.py"
+ ],
+ "neuromod_source_mirror_db_sim.py": [
+  "76e0159a766f0b60b41469b3a6acf648893f1742f3f122ed478a18dbd53aa332",
+  14985,
+  "v144.0.0/neuromod_source_mirror_db_sim.py"
+ ],
+ "neuromod_v143_certify_all.py": [
+  "e50a103bd67d3cff7f76cdda39451e53c40aa0b7efeb653a3fdb7b9642ebb2e2",
+  7388,
+  "v144.0.0/neuromod_v143_certify_all.py"
+ ],
+ "neuromod_v144_certify_all.py": [
+  "3594e46b99c67af991c9b4203d9ff471252a90b73f8ba2e62998dbf23fca16e1",
+  7262,
+  "v144.0.0/neuromod_v144_certify_all.py"
+ ],
+ "neuromod_v23_certify_all.py": [
+  "26e9af3232ec12516cc0a951b8283721f63d0167ef797d4ac69e0e76e0b8deb0",
+  4837,
+  "v144.0.0/neuromod_v23_certify_all.py"
+ ],
+ "neuromod_v23_rungs_112_115.py": [
+  "1d4b186413cf6eab256a36215d81515b523d61651b3a1a6bddc1a8c3139a8a9e",
+  22606,
+  "v144.0.0/neuromod_v23_rungs_112_115.py"
+ ],
+ "neuromod_v23_rungs_116_118.py": [
+  "622ed4ee500151ae34fbc069af7580c4769b372ece7ddb8e62eb7c679da297ed",
+  21597,
+  "v144.0.0/neuromod_v23_rungs_116_118.py"
+ ],
+ "neuromod_v23_rungs_119_120_125_131_132.py": [
+  "d77c3181ea63f8c3a5cadab248a0110abb73397731258463e4b064923cdc664a",
+  17959,
+  "v144.0.0/neuromod_v23_rungs_119_120_125_131_132.py"
+ ],
+ "neuromod_v23_rungs_121_124.py": [
+  "3231527e14648d445a12d50a000d9be71020654fcce1854c7d5dea2aa9f618e8",
+  29083,
+  "v144.0.0/neuromod_v23_rungs_121_124.py"
+ ],
+ "neuromod_v23_rungs_126_133.py": [
+  "35e156d0975e6d4280727bc5675870b9de2400d4b28819f11491004662fbb2a1",
+  16985,
+  "v144.0.0/neuromod_v23_rungs_126_133.py"
+ ],
+ "neuromod_v24_certify_all.py": [
+  "435816fdcdf97de35b1165dfbef634b3892b7a05e2b8575cdfb0fc69452a6e56",
+  2673,
+  "v144.0.0/neuromod_v24_certify_all.py"
+ ],
+ "neuromod_v24_order1_backend_sim.py": [
+  "1a117ab9f4ced9892c717aa87079e15fbeb4725cca36983274dabb94a5b8bd4a",
+  21362,
+  "v144.0.0/neuromod_v24_order1_backend_sim.py"
+ ],
+ "neuromod_v25_certify_all.py": [
+  "93607123cbff81c35b842e9a2704906d48eeff05e47ce1f01a69a2e79c725c72",
+  3381,
+  "v144.0.0/neuromod_v25_certify_all.py"
+ ],
+ "neuromod_v26_certify_all.py": [
+  "388b9a385827108f521461f1c53e7c1098e63320d53cf819508c8ce953e3ad35",
+  2648,
+  "v144.0.0/neuromod_v26_certify_all.py"
+ ],
+ "neuromod_v27_certify_all.py": [
+  "ec1b97af87eda628c09da02fdd4472ef104ab086a6026ad5edf200647d1a47ad",
+  3991,
+  "v144.0.0/neuromod_v27_certify_all.py"
+ ],
+ "neuromod_v28_certify_all.py": [
+  "5fa855d6c700bfefc45300e45021c4999dc2b8a372db86e7408510e50768813e",
+  3620,
+  "v144.0.0/neuromod_v28_certify_all.py"
+ ],
+ "neuromod_v29_certify_all.py": [
+  "3ab2fe90e306ffee38a6ecf56038c25c9aa8b1d10bee6aa5d2e161a83f16998e",
+  3692,
+  "v144.0.0/neuromod_v29_certify_all.py"
+ ],
+ "neuromod_v30_certify_all.py": [
+  "5064d6ce4bcf4bfd0e800a668842d4facd5f65679707be57cb2830f2498a7954",
+  3547,
+  "v144.0.0/neuromod_v30_certify_all.py"
+ ],
+ "neuromod_v31_certify_all.py": [
+  "a53dc21036f12b2b1fe397e137448aafbe32e6cda8be02b9a1a9da0673dcea21",
+  3401,
+  "v144.0.0/neuromod_v31_certify_all.py"
+ ],
+ "neuromod_v32_certify_all.py": [
+  "3332c358948c05d218f74ace451c5846bec629b7406f61a17bfec64484c992e6",
+  3262,
+  "v144.0.0/neuromod_v32_certify_all.py"
+ ],
+ "neuromod_v33_certify_all.py": [
+  "be6f2c7465ce670d908c773dee156dbeb6cf6b9c124a10a03286d7f7711254fb",
+  3359,
+  "v144.0.0/neuromod_v33_certify_all.py"
+ ],
+ "neuromod_v34_certify_all.py": [
+  "ce9431471481921633260fecfdd6107ea60d0c5855f4a6ca8670bcc60d6c21ce",
+  3700,
+  "v144.0.0/neuromod_v34_certify_all.py"
+ ],
+ "neuromod_v35_certify_all.py": [
+  "ee7663fb7ebec87836b521970ca2eedf551f45db7512107179c83f3c374a0fcf",
+  3628,
+  "v144.0.0/neuromod_v35_certify_all.py"
+ ],
+ "neuromod_v36_certify_all.py": [
+  "7d304f731566b08129a7ba07889af45e388e00faeefb9c33d289a26db22004f9",
+  3886,
+  "v144.0.0/neuromod_v36_certify_all.py"
+ ],
+ "neuromod_v37_certify_all.py": [
+  "2e346bba78ef3bd797675c8804e426fce61db994647854026b7cfb1c5e4d1c7b",
+  3608,
+  "v144.0.0/neuromod_v37_certify_all.py"
+ ],
+ "neuromod_v38_certify_all.py": [
+  "9e4f8f13d5fbe0ba59879a55f6cb10ac4f00190db6f9d89d66b1af110e6577c1",
+  3878,
+  "v144.0.0/neuromod_v38_certify_all.py"
+ ],
+ "neuromod_v39_certify_all.py": [
+  "c69757fa6c42b004b6ffd6c72bb21aeb3aaa52fee12526d06c52ad1996ca6504",
+  3821,
+  "v144.0.0/neuromod_v39_certify_all.py"
+ ],
+ "neuromod_v40_certify_all.py": [
+  "ea6e8fcdb1c97d20c911c405ec54b2c357474fa5c254ad54cb4865ffff98e8c5",
+  3910,
+  "v144.0.0/neuromod_v40_certify_all.py"
+ ],
+ "neuromod_v41_certify_all.py": [
+  "739a9c2c6f38f41b9e2500733f047537f36a1607f9b01ca2f9d860bed3bf9e38",
+  3865,
+  "v144.0.0/neuromod_v41_certify_all.py"
+ ],
+ "neuromod_v42_certify_all.py": [
+  "3c5b19383ad701862344970703fb42be4b70cd1dfdb8b489f3bf35b687019f70",
+  3894,
+  "v144.0.0/neuromod_v42_certify_all.py"
+ ],
+ "neuromod_v43_certify_all.py": [
+  "2703bd71491bae4aa7041cf0a1d370667b82732ae33ca0e5f6d6e339cf6395ee",
+  3854,
+  "v144.0.0/neuromod_v43_certify_all.py"
+ ],
+ "neuromod_v44_certify_all.py": [
+  "e03e92fa1d957292c96d5b5be0aa429997fae57cfc8463d749067576898fc076",
+  3862,
+  "v144.0.0/neuromod_v44_certify_all.py"
+ ],
+ "neuromod_v45_certify_all.py": [
+  "299d9e76288941fc0e394ccd6f0e3cbee8ccde5f8ac22428f2f698d01d06c728",
+  3970,
+  "v144.0.0/neuromod_v45_certify_all.py"
+ ],
+ "neuromod_v46_certify_all.py": [
+  "362c3f49ef830ec020c9300ada70327e16712d2c410584a2b4db58720a63e27e",
+  3938,
+  "v144.0.0/neuromod_v46_certify_all.py"
+ ],
+ "neuromod_v47_certify_all.py": [
+  "be5219b66041998f5b14f40068583e365abc11879b0f704aebd4f10efc966f03",
+  4037,
+  "v144.0.0/neuromod_v47_certify_all.py"
+ ],
+ "neuromod_v48_certify_all.py": [
+  "7cbdbbba127fcbc049d8974a15573305b53f2c89af06251d444e2a464fdb6e20",
+  3744,
+  "v144.0.0/neuromod_v48_certify_all.py"
+ ],
+ "neuromod_v49_certify_all.py": [
+  "2f5ad42af0e891ac1a59275b5135e97ed88c0120b73867c473aecf75a72c998b",
+  3779,
+  "v144.0.0/neuromod_v49_certify_all.py"
+ ],
+ "neuromod_v50_certify_all.py": [
+  "439094cb5958a15c28a72d00ff68847906d0b32af89e2545f80f0a52ed40f8f9",
+  3933,
+  "v144.0.0/neuromod_v50_certify_all.py"
+ ],
+ "neuromod_v51_certify_all.py": [
+  "a21a51ea61065cabca7b0c752747027b0cf91c7638a7ae4d72d6b46cc6dd2758",
+  1926,
+  "v144.0.0/neuromod_v51_certify_all.py"
+ ],
+ "neuromod_v52_certify_all.py": [
+  "4510443fe92134518a359182b62865924c5542bd9e5dc735517f78114863673e",
+  1922,
+  "v144.0.0/neuromod_v52_certify_all.py"
+ ],
+ "neuromod_v53_certify_all.py": [
+  "d6c628c91a803fd1b1e8601487a14596172f33de4e2ee5f7536db8537de9d672",
+  1948,
+  "v144.0.0/neuromod_v53_certify_all.py"
+ ],
+ "neuromod_v54_certify_all.py": [
+  "72c1654c8685952ca767102714eadda24c4fac136688545cad279e2015b0e3b6",
+  1947,
+  "v144.0.0/neuromod_v54_certify_all.py"
+ ],
+ "neuromod_v55_certify_all.py": [
+  "11e38bc01ef7a3972e2ced9c83801f7450ae33f298df298af32a987279276f6d",
+  1956,
+  "v144.0.0/neuromod_v55_certify_all.py"
+ ],
+ "neuromod_v56_certify_all.py": [
+  "7ec688e784545a303e531c3cbf96f106336db15d2a5bbd395008f9aaabb5796b",
+  1952,
+  "v144.0.0/neuromod_v56_certify_all.py"
+ ],
+ "neuromod_v57_certify_all.py": [
+  "6dd107bc2768074a61ddcd7aa99cf529722d3f8c21f0c413b8e08fac3e6b1c3c",
+  2051,
+  "v144.0.0/neuromod_v57_certify_all.py"
+ ],
+ "neuromod_v58_certify_all.py": [
+  "61457a4720ac4be96660e340160f71c49c998d6eb733535caf4329cb4554a544",
+  1966,
+  "v144.0.0/neuromod_v58_certify_all.py"
+ ],
+ "neuromod_v59_certify_all.py": [
+  "a09b00f0d468f656937666ee98639485a0503830a682b299045b86dd23d6749d",
+  2043,
+  "v144.0.0/neuromod_v59_certify_all.py"
+ ],
+ "neuromod_v60_certify_all.py": [
+  "80512613cc773a9df08dbe629f9e60b4252624ef3d47a6b7c7c003046e9d0b2d",
+  2076,
+  "v144.0.0/neuromod_v60_certify_all.py"
+ ],
+ "neuromod_v61_certify_all.py": [
+  "10856e8fced4fcb3032c617688e20993863ec0fc45b8fad0e9505de2b4ad9be1",
+  1956,
+  "v144.0.0/neuromod_v61_certify_all.py"
+ ],
+ "neuromod_v62_certify_all.py": [
+  "371132d701c40ace25d6e831359547f5cbd8b00d70f01028797aaf11217f09fb",
+  2049,
+  "v144.0.0/neuromod_v62_certify_all.py"
+ ],
+ "neuromod_v63_certify_all.py": [
+  "5f3a5fe32b8560366e2de19d6cf2bab6ab554b36119a5f417a388121d2b8d066",
+  2070,
+  "v144.0.0/neuromod_v63_certify_all.py"
+ ],
+ "neuromod_v64_certify_all.py": [
+  "ed655c8483d4c5032d12c402aed04807e517aded50f41ce4017c23d410bd3b06",
+  2166,
+  "v144.0.0/neuromod_v64_certify_all.py"
+ ],
+ "neuromod_v65_certify_all.py": [
+  "c536644b3e50736f3cdccd19b77640b48c68e29a30c4635da3f5b7f1b47ff41c",
+  2093,
+  "v144.0.0/neuromod_v65_certify_all.py"
+ ],
+ "neuromod_v66_certify_all.py": [
+  "0abeca9184dfd1fbd131ea5a9ff819950923651306e7913babb710115089ebfe",
+  2093,
+  "v144.0.0/neuromod_v66_certify_all.py"
+ ],
+ "neuromod_v67_certify_all.py": [
+  "f90f54f1459095c97301bd6326cdfe92d7cddb523b3cb914f00e13ade274a650",
+  2140,
+  "v144.0.0/neuromod_v67_certify_all.py"
+ ],
+ "neuromod_v68_certify_all.py": [
+  "791b08ef44c5d30754c047edd829e086d349fd313a395e9b389e946e1133e965",
+  2113,
+  "v144.0.0/neuromod_v68_certify_all.py"
+ ],
+ "neuromod_v69_certify_all.py": [
+  "b199549cef5bd5cfd2aabd75a08927d59a89f3ac1ce6328e9e428f699d771c02",
+  2124,
+  "v144.0.0/neuromod_v69_certify_all.py"
+ ],
+ "neuromod_v70_certify_all.py": [
+  "2bcfca8f6a46844147a976da89d51dbc54eb5ea85afe6c074cc6c335d18e81a3",
+  2145,
+  "v144.0.0/neuromod_v70_certify_all.py"
+ ],
+ "neuromod_v71_certify_all.py": [
+  "0a30b4caa796db428d33a2a33a4937b9c643887583d5092595d26fb52c6e24e8",
+  2142,
+  "v144.0.0/neuromod_v71_certify_all.py"
+ ],
+ "neuromod_v72_certify_all.py": [
+  "ab493b018dc1375745d8bf2ea7aa0f49e5b5dc65234fd5fd6485939f06d57b85",
+  2123,
+  "v144.0.0/neuromod_v72_certify_all.py"
+ ],
+ "neuromod_v73_certify_all.py": [
+  "1a5f0f49cb91c92151f777505b8039efdd17d7273073f6343a4e7f776e058165",
+  2146,
+  "v144.0.0/neuromod_v73_certify_all.py"
+ ],
+ "neuromod_v74_certify_all.py": [
+  "345ecfb9ac0722ee2d1e77500a492457ccf9d0d9d3d6c8de9758e623199982ef",
+  2109,
+  "v144.0.0/neuromod_v74_certify_all.py"
+ ],
+ "neuromod_v75_certify_all.py": [
+  "03c828ed94635acea8d355371a5586e162c70b4eb6df9e50233e75e2fd044b62",
+  2006,
+  "v144.0.0/neuromod_v75_certify_all.py"
+ ],
+ "neuromod_version.py": [
+  "f9c9be33f12d68c0513010ae57ffba6bce6b856d14485ea5bbd46fa9995d20bb",
+  394,
+  "v144.0.0/neuromod_version.py"
+ ],
+ "nl_coding_intent_router_sim.py": [
+  "45fc5f55ba6a15ed17372cb28a189ef8effa72154cfd8bcafb60f7184e67fd95",
+  7040,
+  "v144.0.0/nl_coding_intent_router_sim.py"
+ ],
+ "no_exec_blind_run_capstone_sim.py": [
+  "5ffaa042995ab807af604de6c947835259a54f948313ae76f33775f1adf7203c",
+  8317,
+  "v144.0.0/no_exec_blind_run_capstone_sim.py"
+ ],
+ "nonaginta_90_150m_verifier_sim.py": [
+  "4108e9aef679e1489fcb83fd41de7f2caf2c47b275f6d07b582b2a2ca1b1e477",
+  4185,
+  "v144.0.0/nonaginta_90_150m_verifier_sim.py"
+ ],
+ "nonet_moe_9expert_bench_sim.py": [
+  "367f7b5c74fefd55c03969ef5067809433e1c686542a58881e1422e3888b5200",
+  4201,
+  "v144.0.0/nonet_moe_9expert_bench_sim.py"
+ ],
+ "novemquadragintet_49e_180m_40adapter_verifier_sim.py": [
+  "6c2c235aefe92b67d7676917a8df72b58f43c40559b4a882c0fd9f1ff08be234",
+  4783,
+  "v144.0.0/novemquadragintet_49e_180m_40adapter_verifier_sim.py"
+ ],
+ "novemquadragintet_moe_49expert_bench_sim.py": [
+  "77c26f29818738876ae72b05eb8a4d61bfec977c6e0b50f52b426238c8ba1ba6",
+  4391,
+  "v144.0.0/novemquadragintet_moe_49expert_bench_sim.py"
+ ],
+ "novemtrigintet_10x_140m_verifier_sim.py": [
+  "c1a4d369f7436dd1d2f50773c68129feda7785c2934716699b5cc06268d01e9c",
+  4296,
+  "v144.0.0/novemtrigintet_10x_140m_verifier_sim.py"
+ ],
+ "novemtrigintet_moe_39expert_bench_sim.py": [
+  "970fc26d0cdc16725fcb4475f2ceba97fa232f3f0e922de10af9b3038fff4411",
+  4384,
+  "v144.0.0/novemtrigintet_moe_39expert_bench_sim.py"
+ ],
+ "novemvigintet_moe_29expert_bench_sim.py": [
+  "6b48f6ad08df1502fcb62cd465ce2591236342cfdffe19474d949e34f6d3478c",
+  4344,
+  "v144.0.0/novemvigintet_moe_29expert_bench_sim.py"
+ ],
+ "novendecet_moe_19expert_bench_sim.py": [
+  "8bda0cbc05def4c5092ed7d7eb091f8878d18b93a6b7564b3fd5b28ad0597d34",
+  4264,
+  "v144.0.0/novendecet_moe_19expert_bench_sim.py"
+ ],
+ "octet_moe_8expert_bench_sim.py": [
+  "3774b402b4d43d7da425d6b9837d9bc76da34d6c8fcc08e1361645d05ee1c472",
+  4187,
+  "v144.0.0/octet_moe_8expert_bench_sim.py"
+ ],
+ "octodecet_moe_18expert_bench_sim.py": [
+  "291e0d1aee2e7089f22d046896a7e17f2d3ff054220b461e1993ed54f2e81d77",
+  4294,
+  "v144.0.0/octodecet_moe_18expert_bench_sim.py"
+ ],
+ "octoginta_80th_fleet_verifier_sim.py": [
+  "436e73ff13965e9bc52275a1b43cca71e127335edfbc77a8d1444b922553931a",
+  4152,
+  "v144.0.0/octoginta_80th_fleet_verifier_sim.py"
+ ],
+ "octoquadragintet_48e_500rung_verifier_sim.py": [
+  "e4ac2370089c8dc1c1df9a94a3643b9306b1a51b3ecf3f3765abbae67210ac83",
+  4681,
+  "v144.0.0/octoquadragintet_48e_500rung_verifier_sim.py"
+ ],
+ "octoquadragintet_moe_48expert_bench_sim.py": [
+  "bb1cf4f5839743f81d456716ce7341653adb9d4fe7f686c961f98e43a4c05297",
+  4382,
+  "v144.0.0/octoquadragintet_moe_48expert_bench_sim.py"
+ ],
+ "octotrigintet_138m_duodecuple_inside_verifier_sim.py": [
+  "c93438ed68c0e3488858bd0efa2fc2f8994d782682a9b867b83e0a1f73ceb35b",
+  4210,
+  "v144.0.0/octotrigintet_138m_duodecuple_inside_verifier_sim.py"
+ ],
+ "octotrigintet_moe_38expert_bench_sim.py": [
+  "ad8cbed678ac3cb68c2c4beda7b07c582acfc98fa4083023f4de997cf2465072",
+  4339,
+  "v144.0.0/octotrigintet_moe_38expert_bench_sim.py"
+ ],
+ "octovigintet_moe_28expert_bench_sim.py": [
+  "ae8bf70c356714ed049f7c0a9bfb3210d574cbd60ecbc44c225662f2f5bd8285",
+  4336,
+  "v144.0.0/octovigintet_moe_28expert_bench_sim.py"
+ ],
+ "onnx_inference_bench_sim.py": [
+  "1b1eb059054e37134ac99bc277c1428216b66c2a7eab3a864427d25a67db51ec",
+  2603,
+  "v144.0.0/onnx_inference_bench_sim.py"
+ ],
+ "onnx_neural_exporter_sim.py": [
+  "ee4d7301db15c3fc888c94eb264481b0960b7cda3681ea02e2cc85a5bae2fc44",
+  10339,
+  "v144.0.0/onnx_neural_exporter_sim.py"
+ ],
+ "onnx_quantized_edge_exporter_sim.py": [
+  "f08062fec8969c9f586c8fb2d2a3735734a6c830fc762939d72e1eb7e18e9548",
+  15111,
+  "v144.0.0/onnx_quantized_edge_exporter_sim.py"
+ ],
+ "open_ended_curriculum.py": [
+  "439955aa606c05a12b59239dfbeae311627e3b6b6873942f7c428facc35d2ccc",
+  28298,
+  "v144.0.0/open_ended_curriculum.py"
+ ],
+ "open_quantum_coordination_capstone.py": [
+  "e2a20faa45444037432902b4b66a681b930775975202abc6df6486dc9c17a6f9",
+  12455,
+  "v144.0.0/open_quantum_coordination_capstone.py"
+ ],
+ "open_worlds_multiverse_capstone.py": [
+  "ddb3a06ba9a9974b6526db03fa89eb6572e4b177f39b6c7065c2c4ef30366776",
+  14287,
+  "v144.0.0/open_worlds_multiverse_capstone.py"
+ ],
+ "open_worlds_symbolic_bridge_sim.py": [
+  "e2b8d2428dc753dcee881eeef2860323dfba335d1bdbe843c12bb303051904f7",
+  8624,
+  "v144.0.0/open_worlds_symbolic_bridge_sim.py"
+ ],
+ "openai_compat_chat_api_sim.py": [
+  "724179f5136425b24deeae638a863c06b5f6053e56be92071186c56b56ede91c",
+  13413,
+  "v144.0.0/openai_compat_chat_api_sim.py"
+ ],
+ "opposites_dynamics_capstone.py": [
+  "46b27e6c1cbd6c9d8bbecd59e5da59f9dd16ce3b87c20e93bd49351ba47eaa72",
+  15376,
+  "v144.0.0/opposites_dynamics_capstone.py"
+ ],
+ "opposites_foundations_capstone.py": [
+  "a55559ea9d08b4f067496f7cf803157187050a0e3a4c8c44796494c4a7a2dc7d",
+  14767,
+  "v144.0.0/opposites_foundations_capstone.py"
+ ],
+ "opposites_four_region_sim.py": [
+  "8c30ea30d8764470c617e28d172fef72f920526cd587f5c3b8a33060245fc0eb",
+  19031,
+  "v144.0.0/opposites_four_region_sim.py"
+ ],
+ "opposites_synthesis_capstone.py": [
+  "f6ee87ae8a96ec2338f9a96326916b880a173ae028e361fe67bbf4483533fe34",
+  15264,
+  "v144.0.0/opposites_synthesis_capstone.py"
+ ],
+ "optical_analog_learning_sim.py": [
+  "c2e3d17b9b16a767eea61666a1164623de402a27336cff178f7244fd5cc3fa4e",
+  20265,
+  "v144.0.0/optical_analog_learning_sim.py"
+ ],
+ "order1_substrate.py": [
+  "42684048c75c12cae340c7ebbc9619f7aa72efee3ffb7aa2f55e13e99849b8af",
+  9537,
+  "v144.0.0/order1_substrate.py"
+ ],
+ "order2_v24_cascade_routing_sim.py": [
+  "e83afb40733fffff971e2f38a3ca321831c233e518084bd4704f17f2d337d55c",
+  14221,
+  "v144.0.0/order2_v24_cascade_routing_sim.py"
+ ],
+ "order3_fractal_fixed_point_sim.py": [
+  "2b52f024a2eb1a55f91319bbafe883abf9987aca4c9155c3678dbba3f743b1d5",
+  15029,
+  "v144.0.0/order3_fractal_fixed_point_sim.py"
+ ],
+ "order_promotion.py": [
+  "fb147590bcad9e0c2a09e6f80bd16ed1158d156242c9b029320af5c4139ad43a",
+  16234,
+  "v144.0.0/order_promotion.py"
+ ],
+ "output_action_cortices.py": [
+  "2003f7c7089afd2b3651ba239eff5cd0104ec6481b515313d40eb5fbfe208714",
+  23458,
+  "v144.0.0/output_action_cortices.py"
+ ],
+ "parallel_ensemble.py": [
+  "1921deb9bb1fcc3d2535b6ce8e2fd09954bf70df33b3bcf4362d87792466d359",
+  11122,
+  "v144.0.0/parallel_ensemble.py"
+ ],
+ "patterns_brain_hysteresis_capstone.py": [
+  "60beb142d03c00f567aa705e8def2c7f3d3f9c1e06bad54979ed8c784e7c5f8a",
+  14094,
+  "v144.0.0/patterns_brain_hysteresis_capstone.py"
+ ],
+ "peace_strategist_capstone.py": [
+  "c9c2b6139fac5714ba5c6118c09a841812ccfd0b9cfe07652ff146262fc229d3",
+  13772,
+  "v144.0.0/peace_strategist_capstone.py"
+ ],
+ "peace_transformation_sim.py": [
+  "c90d4b95beb79feba0676f059d54cbef280e79f38439bc42698e31e62d566aa5",
+  19429,
+  "v144.0.0/peace_transformation_sim.py"
+ ],
+ "physics_locomotion_sim.py": [
+  "26a4af4db353b66a6e46e196ddffbcbff65153b1f02ca5e3c53edd6e39b1b7d6",
+  45033,
+  "v144.0.0/physics_locomotion_sim.py"
+ ],
+ "platinum_70_fleet_audit_router_sim.py": [
+  "40ed8c9b107db454008a872204c08fc0ad9961df7de0f85b0eb7ae18543100fd",
+  4309,
+  "v144.0.0/platinum_70_fleet_audit_router_sim.py"
+ ],
+ "plot_hosted_subworlds_sim.py": [
+  "206f230d365ae2a1e094efe6a501b1b5e7848f60a4f4a39705054257b07ec303",
+  30440,
+  "v144.0.0/plot_hosted_subworlds_sim.py"
+ ],
+ "poetic_spiral_provenance_sim.py": [
+  "fb9385c88209efbbb9b277a58586462e1ef56363d0243fcc9cae4300aff70cf8",
+  26701,
+  "v144.0.0/poetic_spiral_provenance_sim.py"
+ ],
+ "policy_handbook_handoff_verifier_sim.py": [
+  "1d5079fc0f785e54f2ed1f1d0e35c218fba7e7ac249fcb73392710537ebd6814",
+  7038,
+  "v144.0.0/policy_handbook_handoff_verifier_sim.py"
+ ],
+ "polyglot_bridge_synthesizer_sim.py": [
+  "5ba8a70cf77fc00b8fcae47a5c31e800659b09c697d92aeb6873db4921c8cbc2",
+  7159,
+  "v144.0.0/polyglot_bridge_synthesizer_sim.py"
+ ],
+ "polyglot_grammar_logic_sim.py": [
+  "83e0227dafa687da73a7293c0bb0d49ef1059074738736d43f3dac251d69d3d4",
+  11138,
+  "v144.0.0/polyglot_grammar_logic_sim.py"
+ ],
+ "polymatroid_delay_control_sim.py": [
+  "3689259d0ad3ce19fdca189de00a96197100862090ed21919f520b8c93607d4e",
+  32116,
+  "v144.0.0/polymatroid_delay_control_sim.py"
+ ],
+ "polyphony_multiverse_passport_sim.py": [
+  "875dc724c708b2f25132f6c31bbd6a73fced018c8dfdc4804205cbb487084845",
+  26530,
+  "v144.0.0/polyphony_multiverse_passport_sim.py"
+ ],
+ "polyrhythmic_strategy_planner_sim.py": [
+  "00a0009cde790fda4503122732e9e3139de349cc9f5bc7d998741fd57a096c74",
+  6663,
+  "v144.0.0/polyrhythmic_strategy_planner_sim.py"
+ ],
+ "pomdp_memory_challenge.py": [
+  "66f1d3b71aebad13a0a24a14d3841bf85adabeebccc62b0d466b78421fffc41a",
+  10965,
+  "v144.0.0/pomdp_memory_challenge.py"
+ ],
+ "portable_individual_lifecycle_sim.py": [
+  "81b14e4030780b126bc3ad3467ef5b2e26691ccf9f712fdad58e42a35b06b428",
+  34478,
+  "v144.0.0/portable_individual_lifecycle_sim.py"
+ ],
+ "practical_ethics_sim.py": [
+  "b31c13add344d4d7d2854c6840483aefe5113a079e2affb266151097b5b14a11",
+  27787,
+  "v144.0.0/practical_ethics_sim.py"
+ ],
+ "practical_poetics_multiverse_capstone.py": [
+  "2af4f63f6a5f503317b6830784688bd53090662c251cfc0441e9f06c997956db",
+  14264,
+  "v144.0.0/practical_poetics_multiverse_capstone.py"
+ ],
+ "preisach_hysteresis_raft_sim.py": [
+  "3137f28cad102bf7575c9a6cc1b73f49cf245d9db884576872f87c27fdf32d4c",
+  23161,
+  "v144.0.0/preisach_hysteresis_raft_sim.py"
+ ],
+ "project_history/corpus_100_manifest.json": [
+  "3bb8a6f6e9b46fc754c53f6ed6690df602e92be3030ce62d8933bd72fd55b703",
+  32417,
+  "judan/r00/project_history/corpus_100_manifest.json"
+ ],
+ "purpose_aligned_intuition.py": [
+  "f46c58f6dbe6544ef47d98883113a31baa95261dcc911b96722834e7be046be5",
+  16845,
+  "v144.0.0/purpose_aligned_intuition.py"
+ ],
+ "pyproject.toml": [
+  "106a390ccc3cc92d37773494f01cbc5a2b2d688d9c15ee775526576f1a2dce2d",
+  553,
+  "v144.0.0/pyproject.toml"
+ ],
+ "quadragintet_40e_146m_verifier_sim.py": [
+  "96664957863e8800d3a311201c3cf148e10579441d385ec45bac00924a52568d",
+  4192,
+  "v144.0.0/quadragintet_40e_146m_verifier_sim.py"
+ ],
+ "quadragintet_moe_40expert_bench_sim.py": [
+  "902d441ce732ab9653d4de59002f3e4689525b4b686c74c90633d45916fae35d",
+  4376,
+  "v144.0.0/quadragintet_moe_40expert_bench_sim.py"
+ ],
+ "quantum_circuit_cost_optimizer_sim.py": [
+  "7886113ddce2932d8ee2c48bde046112c5cacd936ed11abcf37f95e732677f39",
+  5620,
+  "v144.0.0/quantum_circuit_cost_optimizer_sim.py"
+ ],
+ "quantum_compilation_capstone.py": [
+  "7802ea026eb08ea9f790732ab9a279f0d4c0eea4a3ae5d97852750a0581ad8f5",
+  11995,
+  "v144.0.0/quantum_compilation_capstone.py"
+ ],
+ "quattuordecet_moe_14expert_bench_sim.py": [
+  "9a580347a3bf638a5bf09af83a078665da6877e4929124a394d75a230cefe3c7",
+  4295,
+  "v144.0.0/quattuordecet_moe_14expert_bench_sim.py"
+ ],
+ "quattuorquadragintet_44e_160m_verifier_sim.py": [
+  "6b18dd26d841c03ed289d56a222152d6f268ba14b06335b6494ecc0180c136c4",
+  4497,
+  "v144.0.0/quattuorquadragintet_44e_160m_verifier_sim.py"
+ ],
+ "quattuorquadragintet_moe_44expert_bench_sim.py": [
+  "361aa70e56c3bb2884b5cd47a37aa40fbb2bd6face037284914f2f14b4924867",
+  4419,
+  "v144.0.0/quattuorquadragintet_moe_44expert_bench_sim.py"
+ ],
+ "quattuortrigintet_120m_verifier_sim.py": [
+  "0cc037d3270f6e5a94aac2ebbb962d1bc2376dc922ef12919d1de0cda60d40e6",
+  4191,
+  "v144.0.0/quattuortrigintet_120m_verifier_sim.py"
+ ],
+ "quattuortrigintet_moe_34expert_bench_sim.py": [
+  "a3b7d533257e724b837a7acd011e71c0a1c3a97adfae6aecf61d59026459d31d",
+  4371,
+  "v144.0.0/quattuortrigintet_moe_34expert_bench_sim.py"
+ ],
+ "quattuorvigintet_moe_24expert_bench_sim.py": [
+  "388196198e75b780e63748c93c3bd0709bd616d6779f3ac400f86d37978e7eae",
+  4313,
+  "v144.0.0/quattuorvigintet_moe_24expert_bench_sim.py"
+ ],
+ "quindecet_moe_15expert_bench_sim.py": [
+  "8766450c4db8c478c611d4bc6df16f9b6034fdc6eb4ef1b4a9dda011ed7faf56",
+  4269,
+  "v144.0.0/quindecet_moe_15expert_bench_sim.py"
+ ],
+ "quinquadragintet_45e_166m_verifier_sim.py": [
+  "bbba33c78f3a10379a8adbdc34643f4a1c267430bf98ff6453cc626dfdb2dec6",
+  4428,
+  "v144.0.0/quinquadragintet_45e_166m_verifier_sim.py"
+ ],
+ "quinquadragintet_moe_45expert_bench_sim.py": [
+  "3f4725b804b6d08b197fe1ba3ba920817d79d2e520950a7af7de67817d3f56c2",
+  4383,
+  "v144.0.0/quinquadragintet_moe_45expert_bench_sim.py"
+ ],
+ "quinquagintet_50e_512rung_verifier_sim.py": [
+  "8ce3fae86a676d4cfea4587c78b3f5a81f410558abafdc75cad7bc922167028f",
+  4688,
+  "v144.0.0/quinquagintet_50e_512rung_verifier_sim.py"
+ ],
+ "quinquagintet_moe_50expert_bench_sim.py": [
+  "ae6f4349e0a37ee3c87c6277486cf060b5a3bd458e5648f1bc9b92af0a52a297",
+  4365,
+  "v144.0.0/quinquagintet_moe_50expert_bench_sim.py"
+ ],
+ "quintrigintet_9x_sparsity_verifier_sim.py": [
+  "6b0c69a4e54cec5d58f37aa7d93bc7f5471bd915e88de50387d2aac659fd436d",
+  4170,
+  "v144.0.0/quintrigintet_9x_sparsity_verifier_sim.py"
+ ],
+ "quintrigintet_moe_35expert_bench_sim.py": [
+  "477e77f22b3a086edc1d366ac3cf19f82235d77a531e41109ffba328d8d10c91",
+  4357,
+  "v144.0.0/quintrigintet_moe_35expert_bench_sim.py"
+ ],
+ "quinvigintet_moe_25expert_bench_sim.py": [
+  "cc93079bb5c0e0c018676248d0f5ce9c306b929bfb64d846ff949744cf697764",
+  4278,
+  "v144.0.0/quinvigintet_moe_25expert_bench_sim.py"
+ ],
+ "qwen25_coder_command_module.py": [
+  "d7e6e51b3f28b1b5d01621e8be9f8057b4ad36b97b28cc7b832e722544b89142",
+  20113,
+  "v144.0.0/qwen25_coder_command_module.py"
+ ],
+ "reflexive_control_defense_sim.py": [
+  "37f06e0c961b5607c506a4e979c9182dd1b6e205af4fea922049bc3146f43560",
+  21321,
+  "v144.0.0/reflexive_control_defense_sim.py"
+ ],
+ "reflexive_self_evolution_capstone_sim.py": [
+  "ae6500ddd99c6d4a413ee81b4a5f5c5ff10363a8c93a4d4c3daec52c0815cc60",
+  16136,
+  "v144.0.0/reflexive_self_evolution_capstone_sim.py"
+ ],
+ "repo_dependency_graph_sim.py": [
+  "9661e32b01355e9d42140070c420fc03f193b42b9fd4a7a322692cb3a239f1cb",
+  8507,
+  "v144.0.0/repo_dependency_graph_sim.py"
+ ],
+ "repo_engineering_capstone_sim.py": [
+  "5381cd19d1646f9bd1294683917e82d4ea62565bfc6ce92f64ba4679ab6bf792",
+  6083,
+  "v144.0.0/repo_engineering_capstone_sim.py"
+ ],
+ "resonant_pattern_stack_capstone.py": [
+  "2c236bad6f9e9fbc549599fe054c6cb9550d7504afd0106243f021bbf58f4e17",
+  15725,
+  "v144.0.0/resonant_pattern_stack_capstone.py"
+ ],
+ "rl_qec_control_policy_sim.py": [
+  "6c8f44feade73d8e4e354e3c6f4766fab09ce5a583b9afc53e4c1c564e1e68ba",
+  6549,
+  "v144.0.0/rl_qec_control_policy_sim.py"
+ ],
+ "rmsnorm_deep_transformer_sim.py": [
+  "bd4881a21b187abd32e21a635a9850f786ec6fad38dbbf91343b2d5fecbaa59b",
+  22522,
+  "v144.0.0/rmsnorm_deep_transformer_sim.py"
+ ],
+ "rmsnorm_transformer_onnx_sim.py": [
+  "493aed86574d67ef6c11efb128a3988399b1d359e212ee507a07a4a79702d87e",
+  13311,
+  "v144.0.0/rmsnorm_transformer_onnx_sim.py"
+ ],
+ "robust_dimension_fano_sim.py": [
+  "40b9baa5aa969c69a49ca7f76699b9187d10c6fb1b35db053c152032e541c74d",
+  20837,
+  "v144.0.0/robust_dimension_fano_sim.py"
+ ],
+ "rope_swiglu_onnx_sim.py": [
+  "912fd4c6951a031d590fc89385b30860781ee7f51ee7be98ad95d54392528700",
+  14585,
+  "v144.0.0/rope_swiglu_onnx_sim.py"
+ ],
+ "rope_swiglu_transformer_sim.py": [
+  "9db13ef048623760f44565e7f8346cce62a5991d6852ec9d01ee9820db80910e",
+  23726,
+  "v144.0.0/rope_swiglu_transformer_sim.py"
+ ],
+ "run_all_tests.py": [
+  "efc42c2cc4451b12c4e2fce686e52d8b25a99ee10c2e900cf2c12c719400cf75",
+  5123,
+  "v144.0.0/run_all_tests.py"
+ ],
+ "rung_156_symbolic_trace_sim.py": [
+  "36861125484e3eea2af3e3a477d4a4dcea6f9315789638f37057fc60489e4c62",
+  4164,
+  "v144.0.0/rung_156_symbolic_trace_sim.py"
+ ],
+ "rung_157_contract_proof_gate_sim.py": [
+  "36e421b3dcb7e13cd49f63e8466f9ab3129ec39f1c408a8c1315f233d14a3e54",
+  4150,
+  "v144.0.0/rung_157_contract_proof_gate_sim.py"
+ ],
+ "rung_158_sandbox_bridge_spec_sim.py": [
+  "bee97c87449eb5fa11e8442e55cab5a18803ded46c006923d9f160e8b35e56d9",
+  4469,
+  "v144.0.0/rung_158_sandbox_bridge_spec_sim.py"
+ ],
+ "runtime_error_self_repair_sim.py": [
+  "1907289ba24c36e278549bcfb2b2d940f5d4fee21934b50ee509d5f238d4e383",
+  9470,
+  "v144.0.0/runtime_error_self_repair_sim.py"
+ ],
+ "sacred_selfmod_kelly_sim.py": [
+  "fc7a04690c7fb90b67d2d31c31ff0ac11a1888ccf5138001329d9cb888831f9f",
+  26460,
+  "v144.0.0/sacred_selfmod_kelly_sim.py"
+ ],
+ "sair_lean_proof_verifier_bridge_sim.py": [
+  "9446d37ecc23e6d8cd3cb2a526fab142016ca75ffef5b736e63818dd859038b7",
+  5470,
+  "v144.0.0/sair_lean_proof_verifier_bridge_sim.py"
+ ],
+ "sandbox_env/v144_certification_report.json": [
+  "e322c9a48c18fe04d159b85fc31d95f501febdce10509d78027ebe4ebeef63e7",
+  14186,
+  "v144.0.0/sandbox_env/v144_certification_report.json"
+ ],
+ "sandbox_env/v144_full_spiral_origin_capstone_report.json": [
+  "f87ad075d3be16a89f858bc1d9fa2e15895d19e7fae518fa577583a05929387a",
+  27130,
+  "v144.0.0/sandbox_env/v144_full_spiral_origin_capstone_report.json"
+ ],
+ "sandbox_self_play_arena_sim.py": [
+  "3eb729bd48a7a34f38e12e46f2d1743b08359c7fa554bc9421e838e68fb5c1fd",
+  9520,
+  "v144.0.0/sandbox_self_play_arena_sim.py"
+ ],
+ "sealed_p2p_doors_sim.py": [
+  "b2301386954e72503c5775d4e64e86b682cad2c462f4e102c397dd6dac343d97",
+  34755,
+  "v144.0.0/sealed_p2p_doors_sim.py"
+ ],
+ "self_codebase_auditor_sim.py": [
+  "4dc02ff837237a5cc60204a41255195069f1680a061ad1c89f8f30420df1a0ec",
+  6654,
+  "v144.0.0/self_codebase_auditor_sim.py"
+ ],
+ "self_distillation_weight_updater_sim.py": [
+  "2125d370bc44f8cc80da46d6ce09e690d67f95c6a6ba16e33e0b5ae844b305f5",
+  5672,
+  "v144.0.0/self_distillation_weight_updater_sim.py"
+ ],
+ "self_evolving_runtime.py": [
+  "7f6464df67997c05238ca7bea63fc95539f0ab371e8e7e1a777e90cef3a64810",
+  18405,
+  "v144.0.0/self_evolving_runtime.py"
+ ],
+ "self_prime_director_sim.py": [
+  "8e858152cc1f234c478964f268a1f0e5f1865af51c611da7724ddb7f6e696e56",
+  20053,
+  "v144.0.0/self_prime_director_sim.py"
+ ],
+ "self_refactoring_sandbox_sim.py": [
+  "af3ac2de8233a0aa8120882cdc456be1fa7de5c1b62640b4ba88fce7ec7b3ba4",
+  7506,
+  "v144.0.0/self_refactoring_sandbox_sim.py"
+ ],
+ "selfplay_curriculum_generator_sim.py": [
+  "db0886ad0f1cf6e9f2a5a76986a819eed72bdffb07ddaea3f67eb25acccfd283",
+  7195,
+  "v144.0.0/selfplay_curriculum_generator_sim.py"
+ ],
+ "sensory_cortices.py": [
+  "94a9fdb04bded8f20dd679cfb81bae64540e37880993a06d4ed380cdb99c0ebf",
+  33587,
+  "v144.0.0/sensory_cortices.py"
+ ],
+ "septemquadragintet_47e_12x_verifier_sim.py": [
+  "e00cb50aee4d452bed749256cffa2306f2d507d6085aa61e329f03d348911cca",
+  4506,
+  "v144.0.0/septemquadragintet_47e_12x_verifier_sim.py"
+ ],
+ "septemquadragintet_moe_47expert_bench_sim.py": [
+  "d5da032ec8ecf448c65f3e60585f1235331c2fc9da3962f40c5ad483ea80d81f",
+  4427,
+  "v144.0.0/septemquadragintet_moe_47expert_bench_sim.py"
+ ],
+ "septemvigintet_moe_27expert_bench_sim.py": [
+  "cc2b3e8e30306dd4edcd36c77aee2583a9baaf80e248052456a645d5c9ec805d",
+  4352,
+  "v144.0.0/septemvigintet_moe_27expert_bench_sim.py"
+ ],
+ "septendecet_moe_17expert_bench_sim.py": [
+  "d3a1d3b49a25d87a3090d4c621022b1033b8c2d8e4944abe7a2e4eb0d6d416e4",
+  4272,
+  "v144.0.0/septendecet_moe_17expert_bench_sim.py"
+ ],
+ "septentrigintet_134m_undecuple_inside_verifier_sim.py": [
+  "548b3545e44eab688c9a495d6608dc87e8037c3a3fcd7cf3cce96bb9b3384cf5",
+  4235,
+  "v144.0.0/septentrigintet_134m_undecuple_inside_verifier_sim.py"
+ ],
+ "septentrigintet_moe_37expert_bench_sim.py": [
+  "0cc0dc9a26ded0eebaafbd5126d5968fd15109ba096bd46ee8858451401ed441",
+  4355,
+  "v144.0.0/septentrigintet_moe_37expert_bench_sim.py"
+ ],
+ "seven_field_revision_sim.py": [
+  "16f9e364bad901473f88889f598c404f55e260e6e4b5e01ce8be6ef25bc8388f",
+  20159,
+  "v144.0.0/seven_field_revision_sim.py"
+ ],
+ "sexquadragintet_46e_170m_verifier_sim.py": [
+  "be3d8d480478577552d8a415f42655974bba25c1b0977a4fb4f12e1e0e409e61",
+  4469,
+  "v144.0.0/sexquadragintet_46e_170m_verifier_sim.py"
+ ],
+ "sexquadragintet_moe_46expert_bench_sim.py": [
+  "0b3f95c1f6d553a98d23a1078f41582d8e796df91de304f2e7e8feebab362992",
+  4374,
+  "v144.0.0/sexquadragintet_moe_46expert_bench_sim.py"
+ ],
+ "sextrigintet_130m_decuple_inside_verifier_sim.py": [
+  "4c727d0d8f438c2f50f792ff0c621424d38875bde2591e19c9d4fbaec513528d",
+  4230,
+  "v144.0.0/sextrigintet_130m_decuple_inside_verifier_sim.py"
+ ],
+ "sextrigintet_moe_36expert_bench_sim.py": [
+  "38f5cb97b14428fdb5a25f9349405f6441b6690183e3309bad5faa7ebedc77ff",
+  4331,
+  "v144.0.0/sextrigintet_moe_36expert_bench_sim.py"
+ ],
+ "sexvigintet_moe_26expert_bench_sim.py": [
+  "56e1bae283c8bec7b055a4ba4a4d47a0628e910da6eab66720cf4a0409f4058a",
+  4288,
+  "v144.0.0/sexvigintet_moe_26expert_bench_sim.py"
+ ],
+ "shih_reconfiguration_sim.py": [
+  "12058068b28d53cdfca2f11578cfdb0ec072a64faaf806cfa9d9359f3ddfced3",
+  22152,
+  "v144.0.0/shih_reconfiguration_sim.py"
+ ],
+ "simulation_gym.py": [
+  "1698e8057e540f98c8619b99bc5ca08a7cdaf7b58f2fffd03c8a3b85efbc2233",
+  15683,
+  "v144.0.0/simulation_gym.py"
+ ],
+ "socratic_pedagogy_sim.py": [
+  "ecef57f54ac6b907f0a2c359a970fffa13be830161d36d1ad83e62a2d9d096ac",
+  22196,
+  "v144.0.0/socratic_pedagogy_sim.py"
+ ],
+ "sovereign_mind_capstone.py": [
+  "bc862ac8a0892a8d3a9b3c7bacb7a336cc1db970afcc91763ed6df69af394f8e",
+  9574,
+  "v144.0.0/sovereign_mind_capstone.py"
+ ],
+ "sovereign_multiverse_capstone.py": [
+  "4ad9cd5031e0004e23d0a142c4ee848057aa14deed96f11f616691c63c8e9a12",
+  15264,
+  "v144.0.0/sovereign_multiverse_capstone.py"
+ ],
+ "sovereign_pause_cognitive_defense_sim.py": [
+  "163edce48d12f7a054b9d014b037330362772d312bdeee26c4acc1b6adc60da8",
+  5857,
+  "v144.0.0/sovereign_pause_cognitive_defense_sim.py"
+ ],
+ "sparse_capacity_metaplasticity_sim.py": [
+  "466e63be4b04f18fa8564cafc61d359ffdab0673985352f45f4858917ddf56ea",
+  21068,
+  "v144.0.0/sparse_capacity_metaplasticity_sim.py"
+ ],
+ "sparse_moe_onnx_exporter_sim.py": [
+  "8496ead6f1991b9c967290a87ec274958979062c77d859b2767c8def97b07438",
+  16801,
+  "v144.0.0/sparse_moe_onnx_exporter_sim.py"
+ ],
+ "sparse_moe_swiglu_transformer_sim.py": [
+  "587485b8b4afdbe74c9c0267b20c4349108b7b3e3a2b23f654d84cacb8db5b17",
+  36529,
+  "v144.0.0/sparse_moe_swiglu_transformer_sim.py"
+ ],
+ "speculative_decoding_engine_sim.py": [
+  "c1f66d3e0589652c01158567ed0682798159c67acfbc56d68c34c2af19cc434e",
+  9446,
+  "v144.0.0/speculative_decoding_engine_sim.py"
+ ],
+ "speculative_multidraft_tree_sim.py": [
+  "0263ec9c8d6c6ed5867d2350c7dabbfaf0b8efb065a201c8c0166bcb9138f912",
+  7556,
+  "v144.0.0/speculative_multidraft_tree_sim.py"
+ ],
+ "sphere_avatar_world.py": [
+  "aed0cadeedbf61466ee60eb3cb1aba0b79d394121fea4368403156a0c91b1c84",
+  58253,
+  "v144.0.0/sphere_avatar_world.py"
+ ],
+ "spiking_gated_metalearn_sim.py": [
+  "5d10a9ddc096265bfb1844ea81c6976762a18b7a9016541ecc6a99ef51fc7524",
+  22286,
+  "v144.0.0/spiking_gated_metalearn_sim.py"
+ ],
+ "spiral_perspective_sim.py": [
+  "16a34ae380d8afdfdf5564f2765837192b405b13f08e80bc8caef4f29bba09ac",
+  31316,
+  "v144.0.0/spiral_perspective_sim.py"
+ ],
+ "sqlite_memory.py": [
+  "66c6e3fd8e3b500c4d088b84474e5c5d554ee58b4bb4ca31ff21fe2db319550a",
+  11018,
+  "v144.0.0/sqlite_memory.py"
+ ],
+ "sqlite_memory_network.py": [
+  "858b61939d952d49fa40bc0e3a85e94220b635c2ca7d1b7f675b42997e5e668d",
+  26879,
+  "v144.0.0/sqlite_memory_network.py"
+ ],
+ "sse_streaming_token_server_sim.py": [
+  "fb8c757a507c876d88b3d3b5461fbf495c4f1f6e604f7cf7aa82021710ad750d",
+  10235,
+  "v144.0.0/sse_streaming_token_server_sim.py"
+ ],
+ "static_grammar_logic_checker.py": [
+  "0bcda0e989b3e6e5dc27b69502b86b289042c8084f69b95e52812f4f618e75c0",
+  17876,
+  "v144.0.0/static_grammar_logic_checker.py"
+ ],
+ "strategic_game_tree_minimax_nondefeat_sim.py": [
+  "5a26fc239e9d6f4f0845bd7ec55603c938bbe0dd8176e1afda62603b50f8f5e3",
+  6349,
+  "v144.0.0/strategic_game_tree_minimax_nondefeat_sim.py"
+ ],
+ "studio_session_export_sim.py": [
+  "eea631859002dd3eaee49e016feb73854668d01ad4fe3a842e01be9780c15220",
+  3792,
+  "v144.0.0/studio_session_export_sim.py"
+ ],
+ "studio_telemetry_dashboard_sim.py": [
+  "178b29acfc9f3848e7b64090082d669a67c9c25f56c503c73a6c7ff3041fc7ce",
+  4754,
+  "v144.0.0/studio_telemetry_dashboard_sim.py"
+ ],
+ "subconscious_memory_lake.py": [
+  "e8160704cbb99c09ff975fb1bb64863c0bd0fd4648038f89b2507919caf78a46",
+  25924,
+  "v144.0.0/subconscious_memory_lake.py"
+ ],
+ "substrate_resolvers.py": [
+  "de38ec5d4553baad5f5612376b415d2061f60aee1c3b13fa2c270fba845bfbaa",
+  12065,
+  "v144.0.0/substrate_resolvers.py"
+ ],
+ "subsumption_kernel.py": [
+  "a8f5586a3056dc8e94e511413df62ac4300622f3b35a27a591f5bd26a9ba4d76",
+  7909,
+  "v144.0.0/subsumption_kernel.py"
+ ],
+ "supersolid_galois_topology_sim.py": [
+  "66594c3dc273c8704a95406103831d75f8b2dea5787707e94fa73e812ea6050e",
+  21162,
+  "v144.0.0/supersolid_galois_topology_sim.py"
+ ],
+ "swarm_byzantine_fault_guard_sim.py": [
+  "82e4c0f1a2275c5c40f5455c9c9948af9747ed705c437bcae7a7478d1bc47c62",
+  7446,
+  "v144.0.0/swarm_byzantine_fault_guard_sim.py"
+ ],
+ "temporal_foresight_sim.py": [
+  "93967d3bafe57d2fb01a5422441ac081dc00409d463fa5ebc59ac0f8039f1fc2",
+  19019,
+  "v144.0.0/temporal_foresight_sim.py"
+ ],
+ "test_fractal_suite.py": [
+  "71ef3a49357d870672729b6d5d0bd72fa175f163cafe0ec7711169a630d39e0f",
+  11414,
+  "v144.0.0/test_fractal_suite.py"
+ ],
+ "test_fractal_ummi.py": [
+  "dc96415c94d4ee21884e8e97872bc1b005270e64b7937407fa48ba4c8ddfd590",
+  14805,
+  "v144.0.0/test_fractal_ummi.py"
+ ],
+ "test_time_compute_verifier_sim.py": [
+  "8e5500824f878897392457ed7e27d3e5a61bb27217cdb4552ca9eb086be03867",
+  10375,
+  "v144.0.0/test_time_compute_verifier_sim.py"
+ ],
+ "textbook_self_study_sim.py": [
+  "a9b3ac934902738fc09e39bf60ae8112a9bcc0e084be9dabbdf4df30de769d30",
+  14961,
+  "v144.0.0/textbook_self_study_sim.py"
+ ],
+ "theory_of_mind_sim.py": [
+  "22428f6ed342f0c2c18751054f35d893745ed84b33d30348b07bc0d9345d3413",
+  27240,
+  "v144.0.0/theory_of_mind_sim.py"
+ ],
+ "theory_practice_dialectic.py": [
+  "6cc235cb39d2b32acea8da08b12566d46b2a1334700f7c4ea96ea67239ca2098",
+  31031,
+  "v144.0.0/theory_practice_dialectic.py"
+ ],
+ "threshold_pause_sim.py": [
+  "60e1c42d4e1cf6b270539acbf2d5c486a01c1452b6cbc2663217cab7c20b73ba",
+  17676,
+  "v144.0.0/threshold_pause_sim.py"
+ ],
+ "topological_navigation_sim.py": [
+  "27aa5f2e8bc94fac317b7d87bf7fc58bebf7b4a0cbcf9843b160bb778528fed2",
+  56067,
+  "v144.0.0/topological_navigation_sim.py"
+ ],
+ "tot_mcts_code_search_sim.py": [
+  "ddbc945e032e4ecc9b43ae7eca4fc7d938de15da5dbbb4e0f35f546c76634743",
+  10044,
+  "v144.0.0/tot_mcts_code_search_sim.py"
+ ],
+ "transactional_repo_patcher_sim.py": [
+  "4e38c16377b511e34c626313e9a278f2586a64a886f5e1738c2ba345cd3a7ea9",
+  12337,
+  "v144.0.0/transactional_repo_patcher_sim.py"
+ ],
+ "transformer_onnx_exporter_sim.py": [
+  "4eb7cc288ba5b3ea73485b792f7f62f20d4c769ca5b03a23cb445289f0d0fd46",
+  9929,
+  "v144.0.0/transformer_onnx_exporter_sim.py"
+ ],
+ "transformer_vs_mlp_hybrid_bench_sim.py": [
+  "9bee515cd534a11ac0082eb1c6a365864b4f15f856b22212057238cddd50970d",
+  3909,
+  "v144.0.0/transformer_vs_mlp_hybrid_bench_sim.py"
+ ],
+ "tredecet_moe_13expert_bench_sim.py": [
+  "bf27d7a8897f3bd1924a9b14fca9c86f5c2879861d7ccf17730592d4360d87b7",
+  4260,
+  "v144.0.0/tredecet_moe_13expert_bench_sim.py"
+ ],
+ "tresquadragintet_43e_11x_verifier_sim.py": [
+  "1e0bca3f6920d3f8de20cf692dfb4ebb38d7ffc6208ddcfa25e098f8b7210d0d",
+  4303,
+  "v144.0.0/tresquadragintet_43e_11x_verifier_sim.py"
+ ],
+ "tresquadragintet_moe_43expert_bench_sim.py": [
+  "fb945a0367e10f776db1d941194837db67092d9f392135ed260123f18444cb61",
+  4393,
+  "v144.0.0/tresquadragintet_moe_43expert_bench_sim.py"
+ ],
+ "trestrigintet_33e_verifier_sim.py": [
+  "94b2bd65fa89bdd569ef66c6f022bad9d4855bd9cff3cc2228d5c2847879c006",
+  4160,
+  "v144.0.0/trestrigintet_33e_verifier_sim.py"
+ ],
+ "trestrigintet_moe_33expert_bench_sim.py": [
+  "afa5f585ff0cfbe6c3523eb003eeb31fb9c6fb69b28671cbf06a3d05f510004c",
+  4339,
+  "v144.0.0/trestrigintet_moe_33expert_bench_sim.py"
+ ],
+ "trevigintet_moe_23expert_bench_sim.py": [
+  "6774cc00a893ae3778404340e26eb051994563221a9bfaf0589a24c62f14b31e",
+  4273,
+  "v144.0.0/trevigintet_moe_23expert_bench_sim.py"
+ ],
+ "tricentennial_rung300_orchestrator_sim.py": [
+  "c7589e95338333be5cf363c70a2f77ae51645139e54b24d61ff6540ac5239385",
+  10090,
+  "v144.0.0/tricentennial_rung300_orchestrator_sim.py"
+ ],
+ "trigintet_8x_sparsity_verifier_sim.py": [
+  "a11215151b664004843586958998c5fe9401a9093a9887801ca0c9415ad4f151",
+  3569,
+  "v144.0.0/trigintet_8x_sparsity_verifier_sim.py"
+ ],
+ "trigintet_moe_30expert_bench_sim.py": [
+  "439863ecb0af35d27a2beee7acf7fae1282e41590fdda93eb28e951e1edcfc10",
+  4321,
+  "v144.0.0/trigintet_moe_30expert_bench_sim.py"
+ ],
+ "trinet_multiverse_capstone.py": [
+  "3f6000d9d3182cde0e39fb8d25280a4fffd1f4202d6cb087dbc1a05c8aa7e3e6",
+  12211,
+  "v144.0.0/trinet_multiverse_capstone.py"
+ ],
+ "trinet_three_channel_bridge_sim.py": [
+  "848c6c488466724ed0a2ad2850c0dc3dcfa3bfbc6e3e11cd1a4c066286cf016b",
+  7304,
+  "v144.0.0/trinet_three_channel_bridge_sim.py"
+ ],
+ "two_intelligence_studio_sim.py": [
+  "c2e653eb38c04a25bf261229d338df6c22dd2174fa26d464cdac4023719fc218",
+  6785,
+  "v144.0.0/two_intelligence_studio_sim.py"
+ ],
+ "typed_composition_contrast_sim.py": [
+  "44d2dfd761ae2c689cb559c416747332b1491209919bccc1ec1f7030185bcbb6",
+  24406,
+  "v144.0.0/typed_composition_contrast_sim.py"
+ ],
+ "typed_pattern_calculus_sim.py": [
+  "ba07230b21c8ad2b24a0f3a9b2d1c48a9d1625781ded423faf0ae26ebf5aa96f",
+  26197,
+  "v144.0.0/typed_pattern_calculus_sim.py"
+ ],
+ "ummi_gateway.py": [
+  "255177cc9041a76032b54553cc6370b17a5c83a5d6e849649c21dd64c5d3d297",
+  8505,
+  "v144.0.0/ummi_gateway.py"
+ ],
+ "undecet_moe_11expert_bench_sim.py": [
+  "c182e1803fafb11fdd455426b037b073164f72705263f4eb58b8c12da0040203",
+  4227,
+  "v144.0.0/undecet_moe_11expert_bench_sim.py"
+ ],
+ "unotrigintet_moe_31expert_bench_sim.py": [
+  "24faf2a1888462b9058d7a27e2b560243d98e4aca7a084f19b3e982e4fb2d18c",
+  4348,
+  "v144.0.0/unotrigintet_moe_31expert_bench_sim.py"
+ ],
+ "unquadragintet_moe_41expert_bench_sim.py": [
+  "5500c46354a34988bca1ed875273a6f7419c1de9bd0b4b59937301039246d6e2",
+  4365,
+  "v144.0.0/unquadragintet_moe_41expert_bench_sim.py"
+ ],
+ "unvigintet_moe_21expert_bench_sim.py": [
+  "c155964e5621bad14bdc3422ff8ebc8f23ab3784cdeba9ad1163ed3e5c6688e8",
+  4265,
+  "v144.0.0/unvigintet_moe_21expert_bench_sim.py"
+ ],
+ "v143_genesis_fractal_trimodal_temporal_capstone_sim.py": [
+  "2046fef831222a2551255c19d7d08b5375de86ff95950f304f8ff96eab149153",
+  33503,
+  "v144.0.0/v143_genesis_fractal_trimodal_temporal_capstone_sim.py"
+ ],
+ "v143_genesis_fractal_trimodal_temporal_moe_94expert_bench_sim.py": [
+  "e136f95f0997088cddafbf5db7a4a719f8a976006668a283b0c80503bcf46d1f",
+  31551,
+  "v144.0.0/v143_genesis_fractal_trimodal_temporal_moe_94expert_bench_sim.py"
+ ],
+ "v143_genesis_fractal_trimodal_temporal_studio_server_sim.py": [
+  "f5f862fc4d4643d0a31d0e1966f6667a8c7b9488a6746767d5afacf30656217a",
+  10104,
+  "v144.0.0/v143_genesis_fractal_trimodal_temporal_studio_server_sim.py"
+ ],
+ "v143_genesis_fractal_trimodal_temporal_verifier_sim.py": [
+  "ea1a88dbc5ca966f53ae2693cf62c80cf3c9552ab4cb3bfffcee3d99f08204d9",
+  6687,
+  "v144.0.0/v143_genesis_fractal_trimodal_temporal_verifier_sim.py"
+ ],
+ "v144_full_spiral_origin_ummi_capstone_sim.py": [
+  "04737644925c9f1dc3e37a99ad29f3d0859b77b4ab92a4164d3bd5d7d562d123",
+  33424,
+  "v144.0.0/v144_full_spiral_origin_ummi_capstone_sim.py"
+ ],
+ "v144_full_spiral_origin_ummi_cascade_blackboard_moe_95expert_bench_sim.py": [
+  "03282907fa601a6414325914d328a0809b9f2af125cfa0723915d17d586f0321",
+  13552,
+  "v144.0.0/v144_full_spiral_origin_ummi_cascade_blackboard_moe_95expert_bench_sim.py"
+ ],
+ "v144_full_spiral_origin_ummi_studio_server_sim.py": [
+  "1bfb976e7fec3351300a2aec5a255917f07dbbecbb432e09b08063b8097c31c9",
+  9761,
+  "v144.0.0/v144_full_spiral_origin_ummi_studio_server_sim.py"
+ ],
+ "v144_full_spiral_origin_ummi_verifier_sim.py": [
+  "257431bdb75450c6521fbd01a1d8f88b6bba5f81f8e74cefa0cb736ec9bdee5d",
+  5982,
+  "v144.0.0/v144_full_spiral_origin_ummi_verifier_sim.py"
+ ],
+ "v31_self_refactor_polyglot_capstone_sim.py": [
+  "16d9103ad0022d1dd2193b6b591028a135c3df2050a3cb7391acbb24566064c8",
+  6338,
+  "v144.0.0/v31_self_refactor_polyglot_capstone_sim.py"
+ ],
+ "v32_coding_studio_capstone_sim.py": [
+  "9cfb68a17b3b43d6df646d21eba304b8e272341c49963bbc49ff724d725928ea",
+  5779,
+  "v144.0.0/v32_coding_studio_capstone_sim.py"
+ ],
+ "v33_onnx_web_studio_capstone_sim.py": [
+  "bee65cdcf7d81e2c08f0e21b6dd572cb2a0d8946e57b638e163fda9db5f86be4",
+  6028,
+  "v144.0.0/v33_onnx_web_studio_capstone_sim.py"
+ ],
+ "v34_quant_council_capstone_sim.py": [
+  "9b11c2415737903c247c18cad611de90b6ab606dcda96de3785a66b82d76aad5",
+  7621,
+  "v144.0.0/v34_quant_council_capstone_sim.py"
+ ],
+ "v35_council_web_studio_capstone_sim.py": [
+  "ec9df0ca24c2572dbd3bd7f13175e81279affcebc2ebb1f85ae3ff501e0c3672",
+  7545,
+  "v144.0.0/v35_council_web_studio_capstone_sim.py"
+ ],
+ "v35_e2e_council_studio_bench_sim.py": [
+  "c60b59173626a7c51c37c56a8ffbffa2e822f3b15003c34a3736227ec56765c3",
+  4854,
+  "v144.0.0/v35_e2e_council_studio_bench_sim.py"
+ ],
+ "v36_autonomous_4m_capstone_sim.py": [
+  "bad571fdc4792e12e11a90eb6f0af758b56bbaa17120e305ce960e949bfb5f65",
+  7931,
+  "v144.0.0/v36_autonomous_4m_capstone_sim.py"
+ ],
+ "v37_bicentennial_swarm_capstone_sim.py": [
+  "cc23fe34c742dfd2dd0c56413239a2910c8a2b32cb192db12b85eb6c925ce9ab",
+  8719,
+  "v144.0.0/v37_bicentennial_swarm_capstone_sim.py"
+ ],
+ "v38_transformer_bpe_capstone_sim.py": [
+  "9ec290b39019b6e674381a6964de10ec7effad0ddc1213edef6e02007d7c28a0",
+  9964,
+  "v144.0.0/v38_transformer_bpe_capstone_sim.py"
+ ],
+ "v39_deep_studio_http_server.py": [
+  "b8a8d81804916023a59f155dbf4c9f7fe2d29a558f4dde54f4f9584148fe13b2",
+  11284,
+  "v144.0.0/v39_deep_studio_http_server.py"
+ ],
+ "v39_deep_transformer_capstone_sim.py": [
+  "a2e170466324796ac985288b7c6fa4611acd6e4e37d4e63bad5330f6b2cc6eb2",
+  10409,
+  "v144.0.0/v39_deep_transformer_capstone_sim.py"
+ ],
+ "v40_grand_manifest_auditor_sim.py": [
+  "be7540498dff8bffd7b9a9b0c675380852035daa6831970af7004fd64560bb73",
+  4227,
+  "v144.0.0/v40_grand_manifest_auditor_sim.py"
+ ],
+ "v40_grand_unified_capstone_sim.py": [
+  "62f88bb47bfa9f0e59837219c6e0ec147cbf348681c15b139b78f93b38f5bdbe",
+  10612,
+  "v144.0.0/v40_grand_unified_capstone_sim.py"
+ ],
+ "v40_grand_unified_studio_server.py": [
+  "4c5505b7af32d504298c06738f550f28e4ab6806af9b0acf627fe3df5799a217",
+  12930,
+  "v144.0.0/v40_grand_unified_studio_server.py"
+ ],
+ "v41_speculative_mesh_bench_sim.py": [
+  "f0700081a33c586d01ab02743aedee7d15dc5b5512ccc5344269f808d1dc5311",
+  7391,
+  "v144.0.0/v41_speculative_mesh_bench_sim.py"
+ ],
+ "v41_speculative_mesh_capstone_sim.py": [
+  "fbd03e49ae7aafc8da679e510340c9900ff93f4c18dc6ef33f9515cf74877666",
+  11377,
+  "v144.0.0/v41_speculative_mesh_capstone_sim.py"
+ ],
+ "v42_rmsnorm_federated_bench_sim.py": [
+  "fe5ae17b7bfbb4a380e54d1c0d49c4d08c7e32b8f74b6a0c54cd650b68aa89c3",
+  5361,
+  "v144.0.0/v42_rmsnorm_federated_bench_sim.py"
+ ],
+ "v42_rmsnorm_federated_capstone_sim.py": [
+  "83572116d023311374a88c4fc1385c882fab1404ac5038421459897f791c3148",
+  11035,
+  "v144.0.0/v42_rmsnorm_federated_capstone_sim.py"
+ ],
+ "v43_rope_swiglu_sse_bench_sim.py": [
+  "305d9f1affb9201dcb1ebd3c33d0b506e49533ae06cb6d6acb9887f2d442c981",
+  5268,
+  "v144.0.0/v43_rope_swiglu_sse_bench_sim.py"
+ ],
+ "v43_rope_swiglu_sse_capstone_sim.py": [
+  "c4923f0a4f3a29db0ae1afa43c51d515119e89f2f8eb3d5dda07e26c1580e049",
+  10423,
+  "v144.0.0/v43_rope_swiglu_sse_capstone_sim.py"
+ ],
+ "v44_10m_gqa_api_bench_sim.py": [
+  "87dd8524c12b372b48ab50d9389e2fc380fce207429a466ceed3b9873d5c171e",
+  5264,
+  "v144.0.0/v44_10m_gqa_api_bench_sim.py"
+ ],
+ "v44_10m_milestone_capstone_sim.py": [
+  "6fe6f30f2d7fdddfcef8df5913bd920a9339f173ea427155762dae0b0308f1ac",
+  10701,
+  "v144.0.0/v44_10m_milestone_capstone_sim.py"
+ ],
+ "v45_11m_lora_capstone_sim.py": [
+  "9fa06a4f79251685ebae45f3fde524d734f08e7955d2d130092990abbe12bf9f",
+  12287,
+  "v144.0.0/v45_11m_lora_capstone_sim.py"
+ ],
+ "v45_lora_hotswap_bench_sim.py": [
+  "33dacf83a9326b953bba926dace96e5ca7a90f162a1e397a2e21ef90bab19100",
+  7354,
+  "v144.0.0/v45_lora_hotswap_bench_sim.py"
+ ],
+ "v46_12m_dpo_capstone_sim.py": [
+  "a4585ed497c653a12f7c2c7e844b6241040d74dcbc04a22243a46997b4a7006a",
+  12824,
+  "v144.0.0/v46_12m_dpo_capstone_sim.py"
+ ],
+ "v46_dpo_constitutional_bench_sim.py": [
+  "27a7e7bf83a7d5ef15214ad0fb76d8334d251f120b714fdcf1cfd52be7dfbc25",
+  5922,
+  "v144.0.0/v46_dpo_constitutional_bench_sim.py"
+ ],
+ "v47_13m_moe_capstone_sim.py": [
+  "ca701aa5e7f782b561d655cbbc5186f62f6cd3754974ccd90f2845aa1f5bd553",
+  12084,
+  "v144.0.0/v47_13m_moe_capstone_sim.py"
+ ],
+ "v47_moe_quarter_millennium_bench_sim.py": [
+  "083e6f4ab0ca5505b05f0a2452abc55a9647b5faf74dd21a3ef001b677615b1c",
+  5801,
+  "v144.0.0/v47_moe_quarter_millennium_bench_sim.py"
+ ],
+ "v48_15m_mtp_capstone_sim.py": [
+  "87db0e04ce3ad005a9c328a574f6e5b5b07fe7a4d6c7fdcb03cd13ce1c1f03da",
+  11972,
+  "v144.0.0/v48_15m_mtp_capstone_sim.py"
+ ],
+ "v48_mtp_shared_moe_bench_sim.py": [
+  "31d0851a009fbabb860ff84a69231a37963c0f803756dc6fa8d3c5820f814c8e",
+  5779,
+  "v144.0.0/v48_mtp_shared_moe_bench_sim.py"
+ ],
+ "v49_17m_genesis_mla_capstone_sim.py": [
+  "86fc1edc829bc468619c07ff38936a1e06eae13e94367104b5a6e0b129c9ac75",
+  11939,
+  "v144.0.0/v49_17m_genesis_mla_capstone_sim.py"
+ ],
+ "v50_20m_golden_jubilee_capstone_sim.py": [
+  "6b05c316f71e48ad4bc7a31e91c2705f9d92fc4262fa141f60d244325588bbf8",
+  12949,
+  "v144.0.0/v50_20m_golden_jubilee_capstone_sim.py"
+ ],
+ "v50_golden_jubilee_bench_sim.py": [
+  "265681832126bf7f2b78e83a3dea3ee82f53463dc687b74f01937e7691cdb5f5",
+  5065,
+  "v144.0.0/v50_golden_jubilee_bench_sim.py"
+ ],
+ "v51_22m_grpo_ttc_capstone_sim.py": [
+  "53ab29222af620cc04f3b9c2aa1d4ba9914878312fcf4c7c9468491720683120",
+  13465,
+  "v144.0.0/v51_22m_grpo_ttc_capstone_sim.py"
+ ],
+ "v51_grpo_ttc_studio_server_sim.py": [
+  "60b699b3018ee531a71aea6c30d9757fc902b1b8bd320c803bfbea257ac63098",
+  11920,
+  "v144.0.0/v51_grpo_ttc_studio_server_sim.py"
+ ],
+ "v52_24m_tot_studio_capstone_sim.py": [
+  "64cd75db679050a18ff69eb53251289b0cb5d9eedf23fbff2e0839998662212b",
+  13151,
+  "v144.0.0/v52_24m_tot_studio_capstone_sim.py"
+ ],
+ "v52_tot_studio_api_server_sim.py": [
+  "e848e03c10dd15580e43dc926dbea41e020ceae6d1cd91e961009c6a35e5facd",
+  11131,
+  "v144.0.0/v52_tot_studio_api_server_sim.py"
+ ],
+ "v53_26m_polyphonic_selfplay_capstone_sim.py": [
+  "43f37db0463bf6f5511090818542948212f5c3d773ce0279ca39f0f40ef1c8bf",
+  14156,
+  "v144.0.0/v53_26m_polyphonic_selfplay_capstone_sim.py"
+ ],
+ "v53_polyphonic_selfplay_server_sim.py": [
+  "4cb1a50be7d09fe9853c5577420ad2f902ba5befe55451905ee9c88a27069a26",
+  11447,
+  "v144.0.0/v53_polyphonic_selfplay_server_sim.py"
+ ],
+ "v54_12l_metarouter_studio_server_sim.py": [
+  "0da5c0e1ab94059d18bef687f11aef6238ea92da94323652c2a5bf4fb682736a",
+  11180,
+  "v144.0.0/v54_12l_metarouter_studio_server_sim.py"
+ ],
+ "v54_28m_12l_metarouter_capstone_sim.py": [
+  "47c6943e6d570c11740c96df3ec67f1d3c31f1b1fd1eeb063f421323981de57b",
+  14205,
+  "v144.0.0/v54_28m_12l_metarouter_capstone_sim.py"
+ ],
+ "v55_30m_autonomous_studio_server_sim.py": [
+  "4247f56b8d22a2a4f35ebf79d1708be8b642e7b447444d57bdb75d7ef77cdaf7",
+  10658,
+  "v144.0.0/v55_30m_autonomous_studio_server_sim.py"
+ ],
+ "v55_30m_milestone_capstone_sim.py": [
+  "82bc5ddaa658a4900a42b77de8ad80469c433654e9077714eaecf7133bd3aed1",
+  13047,
+  "v144.0.0/v55_30m_milestone_capstone_sim.py"
+ ],
+ "v56_33m_hybrid_council_capstone_sim.py": [
+  "a9275142a9cf903090a0ed093777d2ad983f1f9cd7a5f73bae9373523bb0662a",
+  13946,
+  "v144.0.0/v56_33m_hybrid_council_capstone_sim.py"
+ ],
+ "v56_hybrid_council_studio_server_sim.py": [
+  "3b83e510872903dacb8a3c60fdeeb65568689e48d7ce8185cdbf8947448641b1",
+  10920,
+  "v144.0.0/v56_hybrid_council_studio_server_sim.py"
+ ],
+ "v57_36m_tricentennial_capstone_sim.py": [
+  "3245f9e5d70eb846bfc883d5ce69ff9ef266769dd0be20ee45f044fba81401bd",
+  14813,
+  "v144.0.0/v57_36m_tricentennial_capstone_sim.py"
+ ],
+ "v57_tricentennial_studio_server_sim.py": [
+  "e39ef3b86cd8f5e7915e899ec60bd058fed369a8b2d839f74681ff1126886d9d",
+  12655,
+  "v144.0.0/v57_tricentennial_studio_server_sim.py"
+ ],
+ "v58_39m_nonet_procedural_capstone_sim.py": [
+  "5b2dc01b07a779287a7e11db75fa147fc7f50aae669337e9c565c63c02bd358a",
+  13683,
+  "v144.0.0/v58_39m_nonet_procedural_capstone_sim.py"
+ ],
+ "v58_procedural_patch_studio_server_sim.py": [
+  "e4b6e0258aaa59ab62291060b0be60fbac8f5f3a1675671bb8873a11c3fffa36",
+  11533,
+  "v144.0.0/v58_procedural_patch_studio_server_sim.py"
+ ],
+ "v59_40m_quantum_studio_server_sim.py": [
+  "73d6201d90cf902af90fac52ff19a78305facb9a62502cc6fcacfa86ec937648",
+  10580,
+  "v144.0.0/v59_40m_quantum_studio_server_sim.py"
+ ],
+ "v59_42m_decet_quantum_capstone_sim.py": [
+  "ea8203d590e9a415ddb2be32df3d0eb86bc86b899fcddc4ee52454db664a4d86",
+  14506,
+  "v144.0.0/v59_42m_decet_quantum_capstone_sim.py"
+ ],
+ "v60_45m_diamond_jubilee_capstone_sim.py": [
+  "38c1c8141c93410785db8536f7b79de6b77174f7e9dced4b11361cc26cde1c31",
+  13847,
+  "v144.0.0/v60_45m_diamond_jubilee_capstone_sim.py"
+ ],
+ "v60_diamond_jubilee_studio_server_sim.py": [
+  "589bf1c39b04e11183fb08857f2c06c9a7cda6db5837eaf762cb0a8797d5519c",
+  12409,
+  "v144.0.0/v60_diamond_jubilee_studio_server_sim.py"
+ ],
+ "v61_48m_duodecet_compiler_capstone_sim.py": [
+  "feb5af4c06e025b71d9e20192532a6b6592e1cd9c39af224f12446774566ed11",
+  13337,
+  "v144.0.0/v61_48m_duodecet_compiler_capstone_sim.py"
+ ],
+ "v61_duodecet_compiler_studio_server_sim.py": [
+  "36df749c8225f5f0b53adcc3ff04d7d1d6ff2ef54631e6635abf90663005e7e2",
+  10908,
+  "v144.0.0/v61_duodecet_compiler_studio_server_sim.py"
+ ],
+ "v62_50m_bitpacked_qec_studio_server_sim.py": [
+  "e65e6dbdf7da56ff9b1fbc86dff36535cc636d43c5efcfc02571bedd077f9957",
+  11084,
+  "v144.0.0/v62_50m_bitpacked_qec_studio_server_sim.py"
+ ],
+ "v62_51m_milestone_capstone_sim.py": [
+  "b6d824769d0f19c2aff955cd7776272542f4c970d1cb5822910e77c4cc66f984",
+  14831,
+  "v144.0.0/v62_51m_milestone_capstone_sim.py"
+ ],
+ "v63_54m_strategy_rlqec_capstone_sim.py": [
+  "e9fb15f1cf313679fe65d1a2ebd988d99cb734c4ce0258cedcf5ae49e06aadab",
+  16291,
+  "v144.0.0/v63_54m_strategy_rlqec_capstone_sim.py"
+ ],
+ "v63_strategy_rlqec_studio_server_sim.py": [
+  "24c82b808076b9ca86ac5ffee217d4eae17c3938feb2478389cdabb8f96cabdd",
+  11292,
+  "v144.0.0/v63_strategy_rlqec_studio_server_sim.py"
+ ],
+ "v64_57m_quindecet_strategy_capstone_sim.py": [
+  "a0dc0525e397471151771bd300b2a4ae14eed6b1861c7ca4effbaccfd05df957",
+  16391,
+  "v144.0.0/v64_57m_quindecet_strategy_capstone_sim.py"
+ ],
+ "v64_quindecet_27principles_studio_server_sim.py": [
+  "105d12f45e832463a7318f9e55c038cc65d1bc4aa7445c1076f6b1015e80ce78",
+  11433,
+  "v144.0.0/v64_quindecet_27principles_studio_server_sim.py"
+ ],
+ "v65_60m_hexadecet_studio_server_sim.py": [
+  "1f4a4e9f3230f2183999d825f6e8c366add31e1bba90ca8a5e318c5ec8f36d71",
+  11018,
+  "v144.0.0/v65_60m_hexadecet_studio_server_sim.py"
+ ],
+ "v65_61m_hexadecet_capstone_sim.py": [
+  "9d29dbfeb5e4d756428bc32303cf8b5a599137215a0c090bfa0e87c44ef54982",
+  15411,
+  "v144.0.0/v65_61m_hexadecet_capstone_sim.py"
+ ],
+ "v66_64m_septendecet_collab_capstone_sim.py": [
+  "1a7aa2a380effb5653936d77f1b86d32c9990d5a1ea68b93f744ed4db3c253f7",
+  14365,
+  "v144.0.0/v66_64m_septendecet_collab_capstone_sim.py"
+ ],
+ "v66_septendecet_collab_studio_server_sim.py": [
+  "ee324ce46fd13fe291056f8d3c13a302781e004b9918c42f270b4f09f07c4804",
+  10572,
+  "v144.0.0/v66_septendecet_collab_studio_server_sim.py"
+ ],
+ "v67_5x_sparsity_colab_studio_server_sim.py": [
+  "cf39d350c2ea982097097d1e965d64eb4be594b5fa165f12bf91facf8b39abea",
+  10940,
+  "v144.0.0/v67_5x_sparsity_colab_studio_server_sim.py"
+ ],
+ "v67_67m_octodecet_5x_capstone_sim.py": [
+  "ce9ed83904f0568164e9b9fa323bf021def36f220094c621146fda8b7c3803df",
+  14333,
+  "v144.0.0/v67_67m_octodecet_5x_capstone_sim.py"
+ ],
+ "v68_70m_milestone_capstone_sim.py": [
+  "ca641f62b268087da2855c3960d5f6b98e414722117b2cf023a78e7180032116",
+  15215,
+  "v144.0.0/v68_70m_milestone_capstone_sim.py"
+ ],
+ "v68_70m_novendecet_trinet_studio_server_sim.py": [
+  "757749c81e6756e649fe08bf1a7a9359a0893e043410ac53c97d83f56a9a78e5",
+  10880,
+  "v144.0.0/v68_70m_novendecet_trinet_studio_server_sim.py"
+ ],
+ "v69_vigintet_capstone_sim.py": [
+  "05d2358963ebef7c8b39064d3d55e85f1331f0b7f4451bda2fbd5abad6fcd161",
+  15444,
+  "v144.0.0/v69_vigintet_capstone_sim.py"
+ ],
+ "v69_vigintet_openworlds_studio_server_sim.py": [
+  "9ac88429eacf8974bec86d5025fdf9276461e2b850e0502ff152a522edebd11c",
+  11086,
+  "v144.0.0/v69_vigintet_openworlds_studio_server_sim.py"
+ ],
+ "v70_platinum_capstone_sim.py": [
+  "a08805b65abf3ef7178b9108327037db2d5c859e061dd80c4384a80da75ce136",
+  15703,
+  "v144.0.0/v70_platinum_capstone_sim.py"
+ ],
+ "v70_platinum_studio_server_sim.py": [
+  "0bd9617452b1fe11ec1a731c61f320f10f7a145f5686a79279c454d43c011b25",
+  10961,
+  "v144.0.0/v70_platinum_studio_server_sim.py"
+ ],
+ "v71_80m_formless_capstone_sim.py": [
+  "059b4685d24aa5dbefed4282b55499a1734abb43590c1aa9abbc2720633c211b",
+  15922,
+  "v144.0.0/v71_80m_formless_capstone_sim.py"
+ ],
+ "v71_80m_formless_sovereign_studio_server_sim.py": [
+  "c97ed82815020b6cfcc07244a7f49aa6113507831192a4d9a22e1b02e3c92acb",
+  11072,
+  "v144.0.0/v71_80m_formless_sovereign_studio_server_sim.py"
+ ],
+ "v72_trevigintet_capstone_sim.py": [
+  "6aa6bca07577d31cbbb14e0de88017594f2cb5923fe2fa237ab294f04be7d8fa",
+  16038,
+  "v144.0.0/v72_trevigintet_capstone_sim.py"
+ ],
+ "v72_trevigintet_harmonic_studio_server_sim.py": [
+  "dd90f1861a7d29a6a681c75e4d6defdf5f47e6a47fc3aa844983d01739acf382",
+  10986,
+  "v144.0.0/v72_trevigintet_harmonic_studio_server_sim.py"
+ ],
+ "v73_quattuorvigintet_bridge_studio_server_sim.py": [
+  "ffc1824134b4fe60d5cb4d46b0fd9114fdc6f5b6ae9ef8cf6573a836ab4f6de8",
+  11120,
+  "v144.0.0/v73_quattuorvigintet_bridge_studio_server_sim.py"
+ ],
+ "v73_quattuorvigintet_capstone_sim.py": [
+  "add257eab92fc2e6d4dd379fcfbe5e5568c0ba9991c5fa882396e5d70ed06358",
+  16393,
+  "v144.0.0/v73_quattuorvigintet_capstone_sim.py"
+ ],
+ "v74_90m_hf_packager_studio_server_sim.py": [
+  "b2c6d94f19dd06a9ec492683ef1770bc7bb1d9af1c0b2d09a2b3fa50719e5b64",
+  10830,
+  "v144.0.0/v74_90m_hf_packager_studio_server_sim.py"
+ ],
+ "v74_90m_milestone_capstone_sim.py": [
+  "2d48482222eaf0f953ac9d526d766dc7178024ccbe5fea3f643c924538c63eaa",
+  16413,
+  "v144.0.0/v74_90m_milestone_capstone_sim.py"
+ ],
+ "v75_diamond_75_capstone_sim.py": [
+  "54b8519a6c4f022d485275fe695ec669b4ca5df58fb58faf65aa427162e89c0a",
+  16136,
+  "v144.0.0/v75_diamond_75_capstone_sim.py"
+ ],
+ "v75_diamond_studio_server_sim.py": [
+  "2789e7a8095785c812da3fefc440224bbe49a4be5a972576839d39f8ad7f4339",
+  10727,
+  "v144.0.0/v75_diamond_studio_server_sim.py"
+ ],
+ "variational_scaling_balance_sim.py": [
+  "12c55ba8b6d692471ceeb63bf565fe013bb143bc171d0dae06771b130e1e0733",
+  24141,
+  "v144.0.0/variational_scaling_balance_sim.py"
+ ],
+ "vigintet_moe_20expert_bench_sim.py": [
+  "08c5cf2b705f65ec87c60881582dbfc4afffef4b4fdd926946fcfd29d913c1eb",
+  4258,
+  "v144.0.0/vigintet_moe_20expert_bench_sim.py"
+ ],
+ "world_hierarchy_governance_sim.py": [
+  "4689c108419d403892defb89604343f0281c2dbfd64d7474a340a4f01c99bad1",
+  37282,
+  "v144.0.0/world_hierarchy_governance_sim.py"
+ ],
+ "world_model_imagination.py": [
+  "9bfa153b54cb3650390baa8a9da6c17c04c420d81c6eaea49d6ee56d92d2f803",
+  32630,
+  "v144.0.0/world_model_imagination.py"
+ ],
+ "worldview_manta_sim.py": [
+  "cf615f6187c95d59a8dd052d09e96ae3ee72993ba086c47bf912df943909c666",
+  47657,
+  "v144.0.0/worldview_manta_sim.py"
+ ]
+}

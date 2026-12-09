@@ -1,0 +1,236 @@
+{
+  "model_name": "Judan-420040446",
+  "architecture_version": "NeuroMod v144.0.0 (Active Neurogenic Growth Mode)",
+  "training_round": 3,
+  "record_ingested": {
+    "index": 3,
+    "filename": "003-CGPT-LRL_0.txt",
+    "sha256": "17a2272346216289435f505a7b7f3ecb398243953855111aa82636b5890379c3"
+  },
+  "rungs": {
+    "previous_total": 751,
+    "added": [
+      752,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759
+    ],
+    "new_total": 759
+  },
+  "combined_trained_parameters": 420040446,
+  "parameter_growth_delta": 1773721,
+  "fleet_breakdown": {
+    "sparse_moe_12L_98E_total": 177118488,
+    "sparse_moe_12L_98E_active": 7249176,
+    "sparsity_x": 24.433,
+    "width_growth_drift_97_to_98": 0.0,
+    "active_expert_slots": "119/1176",
+    "new_expert_98_routing_share_pct": 2.21,
+    "new_expert_98_w_down_l2_mean": 0.00138,
+    "coder_mlp_H14784": 242349952,
+    "adapters_count": 89,
+    "adapters_total_params": 572006,
+    "adapter_89": {
+      "adapter_index": 89,
+      "path": "models/neuromod-coder-neurogenic/inside_r03_lrl_seed_chain_router_r03.npz",
+      "param_count": 1933,
+      "bytes": 8698,
+      "val_accuracy": 1.0,
+      "sha256": "cbc21a184c6871cca7327b6e0b370d2fc0e69b3362f300689b761d976176f832"
+    }
+  },
+  "inside_modules": {
+    "total_inside_modules": 80,
+    "added_this_round": [
+      {
+        "index": 77,
+        "ast": {
+          "file": "inside_r03_lrl_seed_chain_kernel_sim.py",
+          "lines": 95,
+          "bytes": 3376,
+          "functions": 3,
+          "symbols": [
+            "seed_chain_step_scalar_ref",
+            "seed_chain_step_vectorized",
+            "benchmark_seed_chain"
+          ],
+          "merge_ready": true,
+          "sha256": "cf688bb55879768e1c538a29047b04d9bbe5bc8f727972c3c6402b383b69ad21"
+        },
+        "bench": {
+          "module": "inside_r03_lrl_seed_chain_kernel_sim.py",
+          "max_abs_diff": 5.551115123125783e-17,
+          "max_simplex_closure_err": 4.440892098500626e-16,
+          "speedup_x": 90.46,
+          "scalar_ms": 24.264,
+          "vectorized_ms": 0.268
+        }
+      },
+      {
+        "index": 78,
+        "ast": {
+          "file": "inside_r03_diamond_delta_omega_kernel_sim.py",
+          "lines": 89,
+          "bytes": 3036,
+          "functions": 3,
+          "symbols": [
+            "diamond_delta_omega_scalar_ref",
+            "diamond_delta_omega_vectorized",
+            "benchmark_diamond_delta_omega"
+          ],
+          "merge_ready": true,
+          "sha256": "0ea856ada77ad09d38ba3bc5fcc466a14780b3cfb4c2ecb6f49daa85faa0ba3e"
+        },
+        "bench": {
+          "module": "inside_r03_diamond_delta_omega_kernel_sim.py",
+          "max_abs_diff": 4.440892098500626e-16,
+          "speedup_x": 38.41,
+          "scalar_ms": 82.094,
+          "vectorized_ms": 2.137
+        }
+      },
+      {
+        "index": 79,
+        "ast": {
+          "file": "inside_r03_fugue_polyphonic_attention_kernel_sim.py",
+          "lines": 81,
+          "bytes": 3053,
+          "functions": 3,
+          "symbols": [
+            "fugue_polyphony_scalar_ref",
+            "fugue_polyphony_vectorized",
+            "benchmark_fugue_polyphony"
+          ],
+          "merge_ready": true,
+          "sha256": "2a2fd452a4c1363fb85a5c929211d9aea483f8686660827d34c0edbfee2c4ca9"
+        },
+        "bench": {
+          "module": "inside_r03_fugue_polyphonic_attention_kernel_sim.py",
+          "max_abs_diff": 8.881784197001252e-16,
+          "mean_voice_rms": 0.6601,
+          "speedup_x": 47.26,
+          "scalar_ms": 18.426,
+          "vectorized_ms": 0.39
+        }
+      },
+      {
+        "index": 80,
+        "ast": {
+          "file": "inside_r03_porous_boundary_membrane_kernel_sim.py",
+          "lines": 88,
+          "bytes": 3081,
+          "functions": 3,
+          "symbols": [
+            "porous_membrane_scalar_ref",
+            "porous_membrane_vectorized",
+            "benchmark_porous_membrane"
+          ],
+          "merge_ready": true,
+          "sha256": "23b9e067272785582f8a2827f6480f09ba571c12f93ad6e1a64644532c5d6596"
+        },
+        "bench": {
+          "module": "inside_r03_porous_boundary_membrane_kernel_sim.py",
+          "max_abs_diff": 1.1102230246251565e-15,
+          "perm_min": 0.3832,
+          "perm_max": 0.5225,
+          "speedup_x": 73.2,
+          "scalar_ms": 67.108,
+          "vectorized_ms": 0.917
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "pre_round3_from_r02_97E": {
+      "val_r3_main_loss": 5.6776,
+      "val_r3_ppl": 292.25,
+      "val_r3_mtp_loss": 5.8761,
+      "val_r2_retention_loss": 5.4691,
+      "val_r2_retention_ppl": 237.24,
+      "val_r1_retention_loss": 5.2394,
+      "val_r1_retention_ppl": 188.55,
+      "val_code_retention_loss": 6.0634,
+      "val_code_retention_ppl": 429.84,
+      "routing_aux_loss": 1.548684,
+      "routing_norm_entropy": 0.4203,
+      "active_experts_routed": 9
+    },
+    "post_round3_grown_98E": {
+      "val_r3_main_loss": 5.4585,
+      "val_r3_ppl": 234.74,
+      "val_r3_mtp_loss": 5.6486,
+      "val_r2_retention_loss": 5.2343,
+      "val_r2_retention_ppl": 187.61,
+      "val_r1_retention_loss": 5.0748,
+      "val_r1_retention_ppl": 159.95,
+      "val_code_retention_loss": 6.0373,
+      "val_code_retention_ppl": 418.74,
+      "routing_aux_loss": 1.258142,
+      "routing_norm_entropy": 0.4476,
+      "active_experts_routed": 11
+    },
+    "epoch_logs_98E": [
+      {
+        "epoch": 1,
+        "train_main_loss": 5.5626,
+        "train_mtp_loss": 5.2596,
+        "train_aux_loss": 1.1928,
+        "triadic_harmony": 0.6406,
+        "membrane_permeability_mean": 0.2522,
+        "new_expert_98_cycle_plasticity": 0.9333
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 5.1834,
+        "train_mtp_loss": 4.9467,
+        "train_aux_loss": 1.1273,
+        "triadic_harmony": 0.6577,
+        "membrane_permeability_mean": 0.2522,
+        "new_expert_98_cycle_plasticity": 0.9077
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 4.8933,
+        "train_mtp_loss": 4.7129,
+        "train_aux_loss": 1.0776,
+        "triadic_harmony": 0.6606,
+        "membrane_permeability_mean": 0.2522,
+        "new_expert_98_cycle_plasticity": 0.9055
+      }
+    ]
+  },
+  "verification": {
+    "bit_exact_reload_max_abs_diff": 0.0,
+    "kv_parity_max_abs_diff": 4.887580871582031e-06,
+    "kv_compression_ratio": 8.0,
+    "ort_fp32": {
+      "main_max_abs_diff": 5.4836273193359375e-06,
+      "mtp0_max_abs_diff": 6.4373016357421875e-06,
+      "main_cosine_sim": 0.9999999999995162,
+      "mtp0_cosine_sim": 0.9999999999993573
+    },
+    "ort_int8": {
+      "main_max_abs_diff": 0.6067323684692383,
+      "mtp0_max_abs_diff": 0.8687506914138794,
+      "main_cosine_sim": 0.9974920077829819,
+      "mtp0_cosine_sim": 0.996590354466883
+    },
+    "onnx_fp32_mb": 708.64,
+    "onnx_int8_mb": 178.95,
+    "onnx_int8_compression_x": 3.96,
+    "source_mirror": {
+      "total_files": 966,
+      "outside_files": 886,
+      "inside_files": 80,
+      "total_lines": 273109
+    },
+    "sparse_patch_bytes": 78097479,
+    "sparse_patch_sha256": "818987aa68e9dfd7b68e323266fc06d87aa97bddbd26bbbddc99adccbe0a57b0",
+    "full_weights_sha256": "8bad2a472fd89177bfb16420b6a9bb0db5f8ee3aff8df251da521fb1a052ba61"
+  },
+  "elapsed_sec": 284.71
+}
