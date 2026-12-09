@@ -1,0 +1,48 @@
+{
+  "release": "144.0.0",
+  "evidence_status": "measured on samples",
+  "combined_trained_neural_params": 414720579,
+  "verified_weight_artifacts": [
+    {
+      "filename": "golden_414m_v144_weights.npz",
+      "bytes": 687264328,
+      "sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9"
+    },
+    {
+      "filename": "neuromod_414m_v144.onnx",
+      "bytes": 687352494,
+      "sha256": "23d21938330c99951502dfb91a2786e21d2cf22a4464213e92b053df34a3d79f"
+    },
+    {
+      "filename": "neuromod_414m_v144_int8.onnx",
+      "bytes": 173576378,
+      "sha256": "d32b5f5fff53f78fa4d65bb661beab3e3c2e900a34fd490d508d67e99a218e3c"
+    },
+    {
+      "filename": "weights_judan_10dan.npz",
+      "bytes": 969401492,
+      "sha256": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733"
+    },
+    {
+      "filename": "neuromod_coder_judan.onnx",
+      "bytes": 969400518,
+      "sha256": "32de5b18f5af110cfab3c5fcb1aeca2b4be72d43c803c74c02b93d48bb81beec"
+    },
+    {
+      "filename": "neuromod_coder_judan_fp16.onnx",
+      "bytes": 484761989,
+      "sha256": "ae922af35d142b625e3a1f4ee970189ff5ea1fb651feda26ef5a800640809bc3"
+    },
+    {
+      "filename": "neuromod_coder_judan_int8.onnx",
+      "bytes": 242442764,
+      "sha256": "1a44fab67cd14f93098543272da5aa4a62466bbc756033b3072a23fa2280b02f"
+    },
+    {
+      "filename": "inside_full_spiral_origin_ummi_tuner_v144.npz",
+      "bytes": 4770,
+      "sha256": "4d4d1816efaa9d0681fb0eecb00049f03a2d1c5f373d5fda28349ef84c5a9034"
+    }
+  ],
+  "total_artifact_bytes": 4214204733
+}

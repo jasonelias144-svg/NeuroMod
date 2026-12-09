@@ -1,0 +1,74 @@
+{
+  "reference": {
+    "v33_coder": 3271936,
+    "v33_hidden_width": 1152,
+    "v144_reported_transformer_total": 171803124,
+    "v144_reported_transformer_active": 7242228,
+    "v144_reported_coder": 242349952,
+    "v144_reported_hidden_width": 14784,
+    "v144_reported_86_heads": 567503,
+    "v144_reported_combined": 414720579,
+    "checkpoint_status": "Large reference weights missing from the three supplied packages; referenced by hash. The small terminal adapter was exactly reproduced."
+  },
+  "native": {
+    "parent": "NeuroMod2 v33, five residents; direct milestone study",
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "coder_hidden_layers": [
+      2,
+      2
+    ],
+    "coder_hidden_width": [
+      1152,
+      1152
+    ],
+    "coder_parameters": [
+      3271936,
+      3271936
+    ],
+    "coder_dense_connections": [
+      3170304,
+      3170304
+    ],
+    "router_shape": [
+      8,
+      32,
+      16,
+      1
+    ],
+    "new_router_connections": 784,
+    "new_router_biases": 49,
+    "active_parameters_per_resident": [
+      3275493,
+      3276326
+    ],
+    "trainable_per_resident_in_v144_course": 833,
+    "inherited_v33_buffers_per_resident": 1918,
+    "states_across_seeds": [
+      1030,
+      1040
+    ],
+    "tensor_blobs_across_seeds": [
+      312,
+      372
+    ],
+    "tier_entries_across_seeds": [
+      735,
+      735
+    ],
+    "new_shared_board_entries": 330,
+    "shared_frozen_qwen_params": 494032768,
+    "inherited_frozen_scalars_by_seed": {
+      "19": 16,
+      "36": 16,
+      "42": 20,
+      "7": 16,
+      "99": 20
+    }
+  }
+}

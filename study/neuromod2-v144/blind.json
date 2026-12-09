@@ -1,0 +1,6 @@
+{
+  "cases": 30,
+  "exhaustive_correct": 30,
+  "exhaustive_reads": 120,
+  "wrong_accepts": 30
+}

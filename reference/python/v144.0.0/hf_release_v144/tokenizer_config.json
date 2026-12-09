@@ -1,0 +1,6 @@
+{
+  "tokenizer_class": "BPECodeTokenizer",
+  "bpe_vocab_file": "bpe_tokenizer_v38.json",
+  "code_vocab_file": "tokenizer.json",
+  "vocab_size": 512
+}

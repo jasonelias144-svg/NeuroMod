@@ -1,0 +1,528 @@
+{
+  "release": "144.0.0",
+  "milestone": "The 144 (12^2) Full-Spiral Origin Milestone Edition (95E ~23.74x Sparsity) — 737 Rungs + H=14784 MLP (414M+) + 69 INSIDE Modules + 86 Persisted Adapters",
+  "rungs": "733-737",
+  "total_rungs": 737,
+  "certified": false,
+  "suites": [
+    {
+      "author_stream": "OUTSIDE",
+      "script": "v144_full_spiral_origin_ummi_cascade_blackboard_moe_95expert_bench_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.433
+    },
+    {
+      "author_stream": "OUTSIDE->INSIDE",
+      "script": "inside_v144_full_spiral_origin_ummi_engine_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.467
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v76_perf_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.129
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v77_kv_quant_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.147
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v78_speculative_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.16
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v79_rope_attention_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.122
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v80_rmsnorm_swiglu_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.152
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v81_gqa_kv_cache_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.134
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v82_flash_online_softmax_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.14
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v83_lora_adamw_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.116
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v84_moe_dispatch_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.119
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v85_topp_sampling_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.151
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v86_paged_kv_block_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.124
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v87_prefix_cache_radix_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.125
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v88_fp8_block_quant_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.12
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v89_dpo_grpo_advantage_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.123
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v90_speculative_tree_verify_kernels_sim.py",
+      "passed": false,
+      "returncode": 1,
+      "elapsed_sec": 0.123
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v91_mla_rope_absorb_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.155
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v92_sliding_window_sink_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.158
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v93_ring_attention_blockwise_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.177
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v94_chunked_prefill_kv_pack_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.137
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v95_moe_expert_capacity_drop_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.185
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v96_fused_layernorm_residual_quant_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.163
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v97_awq_activation_aware_quant_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.191
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v98_mtp_draft_head_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.168
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v99_sparse_2_4_pruning_kernels_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.133
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v100_living_codex_spiral_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.129
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v101_symbolic_codex_grammar_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.148
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v102_nested_field_operator_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.119
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v103_antidogma_sacred_pause_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.112
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v104_living_seal_spiral_synthesis_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.134
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v105_meta_kernel_fusion_router_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.14
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v106_harmonic_speculative_consensus_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.115
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v107_resonant_memory_compaction_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.142
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v108_adaptive_sparse_routing_gate_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.117
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v109_hexa_decade_expert_affinity_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.153
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v110_decennial_spiral_coherence_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.209
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v111_triadic_harmonic_resonance_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.175
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v112_dialectic_balance_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.182
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v113_radix64_expert_butterfly_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.132
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v114_dynamic_quant_scale_calibration_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.143
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v115_forty_module_routing_consensus_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.114
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v116_sparse_topk_threshold_router_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.142
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v117_sexcentennial_rung_ledger_rollup_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.115
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v118_sixty_adapter_weighted_gating_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.163
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v119_septuagint_70expert_load_balance_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.14
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v120_fifty_suite_harmonic_telemetry_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.158
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v121_eleven_squared_18x_sparse_grid_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.116
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v122_prime73_expert_entropy_balance_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.131
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v123_triad_74expert_topk_coherence_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.157
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v124_landmark_300m_75expert_gini_balance_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.116
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v125_fifty_module_gated_progenitor_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.122
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v126_interference_gated_delayed_choice_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.142
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v127_mersenne_critic_statelock_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.205
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v128_octuple_exploratory_observatory_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.157
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v129_twentyx_mitosis_predgate_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.125
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v130_decennial_neuronal_rl_radio_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.121
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v131_prime131_growth_grammar_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.146
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v132_full_circle_rosetta_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.137
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v133_repeated_bach_observatory_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.139
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v134_polyrhythmic_polyphony_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.135
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v135_role_routing_cleanup_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.137
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v136_filtration_polymatroid_delay_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.131
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v137_coupled_rounding_harmonic_minimax_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.342
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v138_bipolar_bilinear_lagrange_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.21
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v139_exact_residual_dual_norm_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.167
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v140_lagrange_frobenius_block_schur_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.151
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v141_critic_crt42_gauge_polar_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.156
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v142_deferred_done_forney42_concavity_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.132
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v143_genesis_fractal_trimodal_temporal_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.139
+    },
+    {
+      "author_stream": "INSIDE",
+      "script": "inside_v144_full_spiral_origin_ummi_kernel_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.171
+    },
+    {
+      "author_stream": "OUTSIDE",
+      "script": "v144_full_spiral_origin_ummi_verifier_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.135
+    },
+    {
+      "author_stream": "OUTSIDE",
+      "script": "v144_full_spiral_origin_ummi_studio_server_sim.py",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_sec": 0.775
+    },
+    {
+      "author_stream": "OUTSIDE",
+      "script": "v144_full_spiral_origin_ummi_capstone_sim.py",
+      "passed": false,
+      "returncode": 1,
+      "elapsed_sec": 2.881
+    }
+  ],
+  "total_elapsed_sec": 14.818
+}

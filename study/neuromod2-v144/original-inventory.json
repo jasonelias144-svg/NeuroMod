@@ -1,0 +1,29 @@
+{
+  "archived_mlp_fp32_passed": false,
+  "capstone_reported_params": 414720579,
+  "certificate_archived_passes": 74,
+  "judan_kernel_rows": {
+    "knowledge_edges": 699,
+    "knowledge_nodes": 3495,
+    "lineage_log": 2,
+    "neural_adapters": 92
+  },
+  "milestone_db_rows": {
+    "apex_knowledge_nodes": 252,
+    "neural_adapter_weights": 92,
+    "order1_knowledge_nodes": 982,
+    "order2_knowledge_nodes": 1825,
+    "order3_knowledge_nodes": 436,
+    "source_files": 955
+  },
+  "observed_experts_with_nonzero_usage_in_archived_sample": 5,
+  "original_missing_checkpoints": [
+    "golden_408m_v143_weights.npz",
+    "golden_414m_v144_weights.npz",
+    "weights_judan_10dan.npz"
+  ],
+  "stage1_patch_sha256": "6b5ea84f36778fde652f83a6bbfad24997f872510a270921717fba83707fe4e3",
+  "stage1_requires_base_sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+  "v144_adapter_params": 833,
+  "v144_adapter_replay_exact": true
+}

@@ -1,0 +1,10 @@
+{
+  "original_filename": "NeuroMod-v144.0.0.zip",
+  "bytes": 7453266,
+  "sha256": "cbc273989b3c59bcf582b50e01f00eba381a9ce6d10d2f21cc6cdca33765d130",
+  "unchanged_members_in_public_copy": 711,
+  "original_members": 712,
+  "private_member_digests": {
+    "project_history/project_history_records_01_to_22.tar.xz": "3869863a53c52cd3dd2f30dbd6e81a57ab359a6666ba448cc02e6e36be75cdb4"
+  }
+}

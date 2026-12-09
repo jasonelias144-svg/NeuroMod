@@ -1,0 +1,50 @@
+{
+  "cold_native_sqlite_all_rows_and_tensors_matched": true,
+  "downloads": [
+    {
+      "bytes": 450401633,
+      "name": "NeuroMod2-v144.0.0-full.zip",
+      "offline_audit": {
+        "parent": "native",
+        "residents": 5,
+        "router_snapshots": 10,
+        "verified_board_entries": 330
+      },
+      "sha256": "63eb8e2a2d77848cf7c5ac3c21e8712e60550d3cdf887cc1dd8d50d9d018dcc7",
+      "unauthenticated_download_verified": true,
+      "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v144.0.0-study/NeuroMod2-v144.0.0-full.zip"
+    },
+    {
+      "bytes": 1238696882,
+      "name": "NeuroMod2-v144.0.0-with-Qwen-full.zip",
+      "offline_audit": {
+        "parent": "with-Qwen",
+        "residents": 5,
+        "router_snapshots": 10,
+        "verified_board_entries": 330
+      },
+      "sha256": "52a1894938aeceed8d96c3747b48c06537c178de52891eed0b9e7c70ebedfcc1",
+      "unauthenticated_download_verified": true,
+      "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v144.0.0-study/NeuroMod2-v144.0.0-with-Qwen-full.zip"
+    }
+  ],
+  "fresh_offline_install_and_inference_both_packages": true,
+  "full_wayfarer_runs_with_identical_requests_responses": 2,
+  "github_run": "https://github.com/jasonelias144-svg/NeuroMod/actions/runs/48257103153",
+  "hosted_colab_executed": false,
+  "matched_rehearsal_requests_per_run": 12222,
+  "native_tests": 135,
+  "optional_notebook_trained_locally": true,
+  "original_private_archive_verified_byte_for_byte": true,
+  "original_suites_first_pass": 72,
+  "original_suites_total": 74,
+  "resident_code_logits_held_out_contexts_per_seed": 1024,
+  "standalone_timing_suite_retries_passed": 3,
+  "unmarked_change_controls": {
+    "cases": 30,
+    "exhaustive_correct": 30,
+    "exhaustive_reads": 120,
+    "wrong_accepts": 30
+  },
+  "v1_python_rust_regression_passed": true
+}
