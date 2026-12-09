@@ -1,0 +1,195 @@
+{
+  "model_name": "Judan-416493459",
+  "architecture_version": "NeuroMod v144.0.0 (Active Neurogenic Growth Mode)",
+  "training_round": 1,
+  "record_ingested": {
+    "index": 1,
+    "filename": "living_harmony_origin_seed.txt",
+    "sha256": "add50ad1e2c23b84d817a0ee5f9004e7e5c015085d7a6ff66a8090001f31dd4a"
+  },
+  "rungs": {
+    "previous_total": 737,
+    "added": [
+      738,
+      739,
+      740,
+      741,
+      742,
+      743
+    ],
+    "new_total": 743
+  },
+  "combined_trained_parameters": 416493459,
+  "parameter_growth_delta": 1772880,
+  "fleet_breakdown": {
+    "sparse_moe_12L_96E_total": 173574912,
+    "sparse_moe_12L_96E_active": 7244544,
+    "sparsity_x": 23.959,
+    "width_growth_drift_95_to_96": 0.0,
+    "active_expert_slots": "77/1152",
+    "new_expert_96_routing_share_pct": 10.07,
+    "new_expert_96_w_down_l2_mean": 0.00336,
+    "coder_mlp_H14784": 242349952,
+    "adapters_count": 87,
+    "adapters_total_params": 568595,
+    "adapter_87": {
+      "adapter_index": 87,
+      "path": "models/neuromod-coder-neurogenic/inside_r01_living_harmony_tuner_r01.npz",
+      "param_count": 1092,
+      "bytes": 5334,
+      "val_accuracy": 0.95,
+      "sha256": "136eaf5ebdf777d4ca7bb3e25673423ae5caa74f86d3dfe4672a57d9ed597236"
+    }
+  },
+  "inside_modules": {
+    "total_inside_modules": 72,
+    "added_this_round": [
+      {
+        "index": 70,
+        "ast": {
+          "file": "inside_r01_opposites_harmony_kernel_sim.py",
+          "lines": 118,
+          "bytes": 4261,
+          "functions": 3,
+          "symbols": [
+            "opposites_harmony_scalar_ref",
+            "opposites_harmony_vectorized",
+            "benchmark_opposites_kernel"
+          ],
+          "merge_ready": true,
+          "sha256": "8adf51795997e4295869c1412c43f18e5429f0c21a3a9f1b8972b983109395b7"
+        },
+        "bench": {
+          "module": "inside_r01_opposites_harmony_kernel_sim.py",
+          "max_abs_diff": 2.7755575615628914e-16,
+          "relation_exact_match": 1.0,
+          "speedup_x": 58.76,
+          "scalar_ms": 32.347,
+          "vectorized_ms": 0.55
+        }
+      },
+      {
+        "index": 71,
+        "ast": {
+          "file": "inside_r01_aikido_transmutation_cycle_kernel_sim.py",
+          "lines": 103,
+          "bytes": 3764,
+          "functions": 3,
+          "symbols": [
+            "aikido_transmute_scalar_ref",
+            "aikido_transmute_vectorized",
+            "benchmark_aikido_kernel"
+          ],
+          "merge_ready": true,
+          "sha256": "6ca4f6ad2f5d4ca6f9a5c3fbdb9565991a85c90129b01f6c4c6db092d1e42dda"
+        },
+        "bench": {
+          "module": "inside_r01_aikido_transmutation_cycle_kernel_sim.py",
+          "max_abs_diff": 8.881784197001252e-16,
+          "flag_exact_match": 1.0,
+          "conflict_elimination_rate": 1.0,
+          "speedup_x": 39.62,
+          "scalar_ms": 61.972,
+          "vectorized_ms": 1.564
+        }
+      },
+      {
+        "index": 72,
+        "ast": {
+          "file": "inside_r01_triadic_harmony_router_guard_sim.py",
+          "lines": 112,
+          "bytes": 4347,
+          "functions": 3,
+          "symbols": [
+            "triadic_router_guard_scalar_ref",
+            "triadic_router_guard_vectorized",
+            "benchmark_triadic_guard"
+          ],
+          "merge_ready": true,
+          "sha256": "0bd848181fc56a8776f0ab252cecb4accafc135f9beff646901243dc26ab8eca"
+        },
+        "bench": {
+          "module": "inside_r01_triadic_harmony_router_guard_sim.py",
+          "max_abs_diff": 0.0,
+          "mean_harmony_score": 0.7233,
+          "speedup_x": 5.81,
+          "scalar_ms": 0.3894,
+          "vectorized_ms": 0.0671
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "stage_0_baseline_95E": {
+      "val_r1_main_loss": 6.1417,
+      "val_r1_ppl": 464.85,
+      "val_r1_mtp_loss": 6.446,
+      "val_code_main_loss": 6.2824,
+      "val_code_ppl": 535.08
+    },
+    "control_fixed_95E": {
+      "val_r1_main_loss": 5.5229,
+      "val_r1_ppl": 250.36,
+      "val_r1_mtp_loss": 5.7982,
+      "val_code_main_loss": 6.1127,
+      "val_code_ppl": 451.57,
+      "routing_aux_loss": 2.578171,
+      "routing_norm_entropy": 0.3215,
+      "active_experts_routed": 5
+    },
+    "grown_96E_with_triadic_guard": {
+      "val_r1_main_loss": 5.5431,
+      "val_r1_ppl": 255.48,
+      "val_r1_mtp_loss": 5.8119,
+      "val_code_main_loss": 6.1498,
+      "val_code_ppl": 468.64,
+      "routing_aux_loss": 1.947917,
+      "routing_norm_entropy": 0.3804,
+      "active_experts_routed": 7
+    },
+    "epoch_logs_96E": [
+      {
+        "epoch": 1,
+        "train_main_loss": 5.9912,
+        "triadic_harmony_score": 0.7544
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 5.3072,
+        "triadic_harmony_score": 0.7639
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 4.857,
+        "triadic_harmony_score": 0.7736
+      }
+    ]
+  },
+  "verification": {
+    "bit_exact_reload_max_abs_diff": 0.0,
+    "kv_parity_max_abs_diff": 7.152557373046875e-06,
+    "kv_compression_ratio": 8.0,
+    "ort_fp32": {
+      "main_max_abs_diff": 6.67572021484375e-06,
+      "mtp0_max_abs_diff": 9.119510650634766e-06,
+      "main_cosine_sim": 0.9999999999991386,
+      "mtp0_cosine_sim": 0.9999999999989989
+    },
+    "ort_int8": {
+      "main_max_abs_diff": 1.0420260429382324,
+      "mtp0_max_abs_diff": 1.4749016761779785,
+      "main_cosine_sim": 0.9861874885053958,
+      "mtp0_cosine_sim": 0.9836255209471284
+    },
+    "onnx_fp32_mb": 694.45,
+    "onnx_int8_mb": 175.37,
+    "onnx_int8_compression_x": 3.96,
+    "source_mirror_total_files": 958,
+    "source_mirror_outside_files": 886,
+    "source_mirror_inside_files": 72,
+    "source_mirror_total_lines": 272346,
+    "sparse_patch_bytes": 55956653,
+    "sparse_patch_sha256": "e09d44bbda1ea5806ee81864e47b032cde95f2ac3ad4b890e767b3c2d49b7257",
+    "full_weights_sha256": "32d93262fe5dea71de029fdab250cf5a6bc1b1aeb4492e8eab8eb91e9ca1dda7"
+  }
+}

@@ -1,0 +1,908 @@
+{
+  "total_files": 100,
+  "total_bytes": 127048270,
+  "total_mb": 121.16,
+  "total_lines": 4095424,
+  "records": [
+    {
+      "index": 1,
+      "stage": "000 Origin Seed",
+      "filename": "living_harmony_origin_seed.txt",
+      "bytes": 40595,
+      "lines": 1001,
+      "sha256": "add50ad1e2c23b84d817a0ee5f9004e7e5c015085d7a6ff66a8090001f31dd4a",
+      "location": "project_history/living_harmony_origin_seed.txt"
+    },
+    {
+      "index": 2,
+      "stage": "002 Living Codex",
+      "filename": "002-CGPT-Living_Codex.txt",
+      "bytes": 1919654,
+      "lines": 151424,
+      "sha256": "9a9549d24d4d618f4f595114f8184936cc37494c232ab820f15a1d0b895800af",
+      "location": "project_history_002-011.zip::002-CGPT-Living_Codex.txt"
+    },
+    {
+      "index": 3,
+      "stage": "003 Language (LRL)",
+      "filename": "003-CGPT-LRL_0.txt",
+      "bytes": 2720903,
+      "lines": 178925,
+      "sha256": "17a2272346216289435f505a7b7f3ecb398243953855111aa82636b5890379c3",
+      "location": "project_history_002-011.zip::003-CGPT-LRL_0.txt"
+    },
+    {
+      "index": 4,
+      "stage": "003 Language (LRL)",
+      "filename": "003-CGPT-LRL_1.txt",
+      "bytes": 2005577,
+      "lines": 125048,
+      "sha256": "0ee069ba370ebca74fe753551146e81fbbb596b96ff764853c691b9fdef79ed5",
+      "location": "project_history_002-011.zip::003-CGPT-LRL_1.txt"
+    },
+    {
+      "index": 5,
+      "stage": "003 Language (LRL)",
+      "filename": "003-CGPT-LRL_2.txt",
+      "bytes": 2127150,
+      "lines": 161420,
+      "sha256": "339048fb421914ef0ececeabc8a5f931a20689f0f7c33e8968ff0f17dd09bd08",
+      "location": "project_history_002-011.zip::003-CGPT-LRL_2.txt"
+    },
+    {
+      "index": 6,
+      "stage": "003 Language (LRL)",
+      "filename": "003-CGPT-LRL_3.txt",
+      "bytes": 2076165,
+      "lines": 150758,
+      "sha256": "44d5400b1a78e1b5a45b70ddc49cf3f4956e95a99b2bb1f4cca89ff663699932",
+      "location": "project_history_002-011.zip::003-CGPT-LRL_3.txt"
+    },
+    {
+      "index": 7,
+      "stage": "003 Language (LRL)",
+      "filename": "003-CGPT-LRL_4.txt",
+      "bytes": 1942498,
+      "lines": 141671,
+      "sha256": "5ff745f274a7ac424a4a8545224adddbed44a204bd41e027351ecc07b06f69a9",
+      "location": "project_history_002-011.zip::003-CGPT-LRL_4.txt"
+    },
+    {
+      "index": 8,
+      "stage": "003 Language (LRL)",
+      "filename": "003-CGPT-LRL_5.txt",
+      "bytes": 4401759,
+      "lines": 295432,
+      "sha256": "40e7d2eb92f315d6219765739385f0ebefabc8ee0f378af1ea2aa7838fd3b1fb",
+      "location": "project_history_002-011.zip::003-CGPT-LRL_5.txt"
+    },
+    {
+      "index": 9,
+      "stage": "003 Language (LRL)",
+      "filename": "003-CGPT-LRL_6.txt",
+      "bytes": 496752,
+      "lines": 30562,
+      "sha256": "117f6fdec79b64eb7ac409d5cf3f967ec5d5e9a12fdb904a716805cf354ea3de",
+      "location": "project_history_002-011.zip::003-CGPT-LRL_6.txt"
+    },
+    {
+      "index": 10,
+      "stage": "004 Pattern (LI)",
+      "filename": "004-CGPT-LI_0.txt",
+      "bytes": 2083082,
+      "lines": 104055,
+      "sha256": "98376b49ac3fb5dcc1af94f49d41ec4fb3f52898637fd0d62eaa0b0d280be339",
+      "location": "project_history_002-011.zip::004-CGPT-LI_0.txt"
+    },
+    {
+      "index": 11,
+      "stage": "004 Pattern (LI)",
+      "filename": "004-CGPT-LI_1.txt",
+      "bytes": 2582363,
+      "lines": 183803,
+      "sha256": "dfe87f20096e7a11ac64937a193d07e70ecd996c0f5f6492f0c67ece108e599d",
+      "location": "project_history_002-011.zip::004-CGPT-LI_1.txt"
+    },
+    {
+      "index": 12,
+      "stage": "004 Pattern (LI)",
+      "filename": "004-CGPT-LI_2.txt",
+      "bytes": 2118982,
+      "lines": 112773,
+      "sha256": "1b8842b49364604d6373c11930b632dcfc45c6ec314dbe52f59ba5dcd43421b9",
+      "location": "project_history_002-011.zip::004-CGPT-LI_2.txt"
+    },
+    {
+      "index": 13,
+      "stage": "004 Pattern (LI)",
+      "filename": "004-CGPT-LI_3.txt",
+      "bytes": 2090947,
+      "lines": 188109,
+      "sha256": "a57b4db52ab9095256944449bc04625d10d539ada379b92ae35af44c7d461d11",
+      "location": "project_history_002-011.zip::004-CGPT-LI_3.txt"
+    },
+    {
+      "index": 14,
+      "stage": "004 Pattern (LI)",
+      "filename": "004-CGPT-LI_4.txt",
+      "bytes": 2277067,
+      "lines": 234035,
+      "sha256": "b88b8c33db25f1d85096c5eb191050123888b51b705fb80e8e58aed23631c9a3",
+      "location": "project_history_002-011.zip::004-CGPT-LI_4.txt"
+    },
+    {
+      "index": 15,
+      "stage": "004 Pattern (LI)",
+      "filename": "004-CGPT-LI_5.txt",
+      "bytes": 1728077,
+      "lines": 114866,
+      "sha256": "b2504bbe314fdcc00376e5c031eb2a1537b4a06fc1dc9d79e9255c34ad68ac35",
+      "location": "project_history_002-011.zip::004-CGPT-LI_5.txt"
+    },
+    {
+      "index": 16,
+      "stage": "004 Pattern (LI)",
+      "filename": "004-CGPT-LI_6.txt",
+      "bytes": 1007389,
+      "lines": 35727,
+      "sha256": "540bdd3f8cc19ea06df4589d1d0adda5a44ff8720adb836509daf31c6e7ca858",
+      "location": "project_history_002-011.zip::004-CGPT-LI_6.txt"
+    },
+    {
+      "index": 17,
+      "stage": "005 Method (OI)",
+      "filename": "005-CGPT-OI_0.txt",
+      "bytes": 1969736,
+      "lines": 36439,
+      "sha256": "da53c1b50e3685b51faed485f39fcc94d50065684bf7920b60470b3fe8162592",
+      "location": "project_history_002-011.zip::005-CGPT-OI_0.txt"
+    },
+    {
+      "index": 18,
+      "stage": "005 Method (OI)",
+      "filename": "005-CGPT-OI_1.txt",
+      "bytes": 417861,
+      "lines": 7684,
+      "sha256": "d6a64e5ae77a56ac1ecf6f772033dd96251b1e0a6b58d029c44556689737c4b7",
+      "location": "project_history_002-011.zip::005-CGPT-OI_1.txt"
+    },
+    {
+      "index": 19,
+      "stage": "005 Method (OI)",
+      "filename": "005-CGPT-OI_2.txt",
+      "bytes": 1151521,
+      "lines": 28423,
+      "sha256": "426af10435805161dcf781fe4ff824ecaf6ca4cf78823ec03ff830f33e0bcfcc",
+      "location": "project_history_002-011.zip::005-CGPT-OI_2.txt"
+    },
+    {
+      "index": 20,
+      "stage": "005 Method (OI)",
+      "filename": "005-CGPT-OI_3.txt",
+      "bytes": 252602,
+      "lines": 5009,
+      "sha256": "17cc4712fff7f6dd6476495e197359234d18bb9487b6872533c166f3b13cd6c1",
+      "location": "project_history_002-011.zip::005-CGPT-OI_3.txt"
+    },
+    {
+      "index": 21,
+      "stage": "005 Method (OI)",
+      "filename": "005-CGPT-OI_4.txt",
+      "bytes": 320578,
+      "lines": 5007,
+      "sha256": "2d25f1f8bb884ac764a618fe76127a515800bd2b245876a47608e56ea42d9560",
+      "location": "project_history_002-011.zip::005-CGPT-OI_4.txt"
+    },
+    {
+      "index": 22,
+      "stage": "005 Method (OI)",
+      "filename": "005-CGPT-OI_5.txt",
+      "bytes": 5269,
+      "lines": 58,
+      "sha256": "c961997bcb649043abbc9e1091682be001ac1d08b9c5569e42193aeba342e3a7",
+      "location": "project_history_002-011.zip::005-CGPT-OI_5.txt"
+    },
+    {
+      "index": 23,
+      "stage": "005 Method (OI)",
+      "filename": "005-CGPT-OI_6.txt",
+      "bytes": 2458964,
+      "lines": 95875,
+      "sha256": "c5a4f20490d00bc5244a6291443778d7a45207792094ad84c474f95893ecdbe2",
+      "location": "project_history_002-011.zip::005-CGPT-OI_6.txt"
+    },
+    {
+      "index": 24,
+      "stage": "006 Grok",
+      "filename": "006-Grok.txt",
+      "bytes": 1403060,
+      "lines": 18797,
+      "sha256": "fe7a4f55d2a3bf5c85faa10aa2f84e6b3bd981c214db3368efb7b8e3b346a00e",
+      "location": "project_history_002-011.zip::006-Grok.txt"
+    },
+    {
+      "index": 25,
+      "stage": "007 Claude",
+      "filename": "007-Claude.txt",
+      "bytes": 790285,
+      "lines": 4204,
+      "sha256": "32d490fc1339671fec2203fa561e4330dc0055598d8636731e4bd842b3058218",
+      "location": "project_history_002-011.zip::007-Claude.txt"
+    },
+    {
+      "index": 26,
+      "stage": "008 Multi-Agent",
+      "filename": "008-Multi_Agent.txt",
+      "bytes": 1343318,
+      "lines": 29059,
+      "sha256": "e8ddd73602a4d4a48f75b574971e6e2f357e6d4f3eca223a0bf352e0f9194294",
+      "location": "project_history_002-011.zip::008-Multi_Agent.txt"
+    },
+    {
+      "index": 27,
+      "stage": "009 Strategy",
+      "filename": "009-00-Notes_on_Strategy.txt",
+      "bytes": 12406,
+      "lines": 658,
+      "sha256": "9304789d51ce99042e2d30d48eebd4cd04ec673ba5507f20738063b4d3227daa",
+      "location": "project_history_002-011.zip::009-00-Notes_on_Strategy.txt"
+    },
+    {
+      "index": 28,
+      "stage": "009 Strategy",
+      "filename": "009-01-Strategy_Corpus.txt",
+      "bytes": 4255616,
+      "lines": 91146,
+      "sha256": "9ea44dd673c129539ff5e2e331971495ceb69921d5ed9e892fc152f88c597451",
+      "location": "project_history_002-011.zip::009-01-Strategy_Corpus.txt"
+    },
+    {
+      "index": 29,
+      "stage": "009 Strategy",
+      "filename": "009-02-DS-Strategy.txt",
+      "bytes": 228171,
+      "lines": 3497,
+      "sha256": "a32afa9cacc4a28b22bd202d0de16db0a222cee8667bc9a21ec668d1e95731c9",
+      "location": "project_history_002-011.zip::009-02-DS-Strategy.txt"
+    },
+    {
+      "index": 30,
+      "stage": "009 Strategy",
+      "filename": "009-03-CGPT-Strategy.txt",
+      "bytes": 1029604,
+      "lines": 29839,
+      "sha256": "dcd4ad3da3cadfadaa5c2acd22be91b7606e14d0bb24f0dfed081259c8b2dc4c",
+      "location": "project_history_002-011.zip::009-03-CGPT-Strategy.txt"
+    },
+    {
+      "index": 31,
+      "stage": "009 Strategy",
+      "filename": "009-04-CGPT-AWP.txt",
+      "bytes": 1302216,
+      "lines": 56506,
+      "sha256": "b1a33e3225f1f0427636d6bd1e421771f353b9f86a223ba335a981b0b8e7103f",
+      "location": "project_history_002-011.zip::009-04-CGPT-AWP.txt"
+    },
+    {
+      "index": 32,
+      "stage": "009 Strategy",
+      "filename": "009-05-CGPT-AWP-Strategic_Patterns.txt",
+      "bytes": 2042495,
+      "lines": 37927,
+      "sha256": "00f7077de383882a5c4d401d61cd5b88e0e066834f58bb7ed2ee0f699abbfc95",
+      "location": "project_history_002-011.zip::009-05-CGPT-AWP-Strategic_Patterns.txt"
+    },
+    {
+      "index": 33,
+      "stage": "009 Strategy",
+      "filename": "009-06-CGPT-AWP-Strategic_Categories.txt",
+      "bytes": 2295630,
+      "lines": 22539,
+      "sha256": "a4c527e4b43d4bc25b824e12544a0f0b2d9d1f928059c84664d871510ac42a2c",
+      "location": "project_history_002-011.zip::009-06-CGPT-AWP-Strategic_Categories.txt"
+    },
+    {
+      "index": 34,
+      "stage": "009 Strategy",
+      "filename": "009-07-CGPT-Theoretical_Strategics.txt",
+      "bytes": 247189,
+      "lines": 1943,
+      "sha256": "5896baf14ee6173f0303c32a239184b785b814463d0af9b26a4f5cbe641af783",
+      "location": "project_history_002-011.zip::009-07-CGPT-Theoretical_Strategics.txt"
+    },
+    {
+      "index": 35,
+      "stage": "009 Strategy",
+      "filename": "009-08-DS-Strategy_Compositions.txt",
+      "bytes": 2172298,
+      "lines": 42791,
+      "sha256": "443ac91df0f361acc299667f140794d661f32ebf4296fb8dba961fca748b6ab7",
+      "location": "project_history_002-011.zip::009-08-DS-Strategy_Compositions.txt"
+    },
+    {
+      "index": 36,
+      "stage": "009 Strategy",
+      "filename": "009-09-DS-Five-Elements.txt",
+      "bytes": 2190338,
+      "lines": 51200,
+      "sha256": "0b87a30bd995914eb3dfa79a10a971c011e06d894bb9ea7ca183794768406500",
+      "location": "project_history_002-011.zip::009-09-DS-Five-Elements.txt"
+    },
+    {
+      "index": 37,
+      "stage": "009 Strategy",
+      "filename": "009-10-DS-From_Notes_on_Strategy.txt",
+      "bytes": 2322446,
+      "lines": 44654,
+      "sha256": "cf00e7ca4ccd324c362d6bf15118d25ed6cbc1a259b8a33dc5fff633f9912416",
+      "location": "project_history_002-011.zip::009-10-DS-From_Notes_on_Strategy.txt"
+    },
+    {
+      "index": 38,
+      "stage": "009 Strategy",
+      "filename": "009-11-CGPT-Strategy_Analysis.txt",
+      "bytes": 1838932,
+      "lines": 24268,
+      "sha256": "8bcab281187a5af75551f5614092e8f3a015315846696d5f07f12d0ecb68a076",
+      "location": "project_history_002-011.zip::009-11-CGPT-Strategy_Analysis.txt"
+    },
+    {
+      "index": 39,
+      "stage": "009 Strategy",
+      "filename": "009-12-CGPT-On_Peace.txt",
+      "bytes": 175735,
+      "lines": 3901,
+      "sha256": "da441819fd5e81d56486b7cb1208c8748919709170d8308419d7938639c0b011",
+      "location": "project_history_002-011.zip::009-12-CGPT-On_Peace.txt"
+    },
+    {
+      "index": 40,
+      "stage": "009 Strategy",
+      "filename": "009-13-CGPT-Peace_and_the_Strategist.txt",
+      "bytes": 443723,
+      "lines": 8677,
+      "sha256": "1856242f1c092294a7ac689422c091a6dd44c827a683d167d8bc577fc5c433f1",
+      "location": "project_history_002-011.zip::009-13-CGPT-Peace_and_the_Strategist.txt"
+    },
+    {
+      "index": 41,
+      "stage": "010 Formless Way",
+      "filename": "010-00-DS-Living_Way.txt",
+      "bytes": 380203,
+      "lines": 8950,
+      "sha256": "37a641a0dc80e81386ca52e5ed5864657f4de76cacf04a6197b4a5bc03c587c1",
+      "location": "project_history_002-011.zip::010-00-DS-Living_Way.txt"
+    },
+    {
+      "index": 42,
+      "stage": "010 Formless Way",
+      "filename": "010-01-DS-Middle_Way.txt",
+      "bytes": 1566055,
+      "lines": 32016,
+      "sha256": "485e9a1d25c3be2f9b122162ce60a9eab3b39a4f13a202471d5905eb9139d9d2",
+      "location": "project_history_002-011.zip::010-01-DS-Middle_Way.txt"
+    },
+    {
+      "index": 43,
+      "stage": "010 Formless Way",
+      "filename": "010-02-DS-Formless_Way.txt",
+      "bytes": 1870884,
+      "lines": 37636,
+      "sha256": "209e2a4757943774317725580da85aa7e249a085bfee3f7afc2369e1da2f6b3b",
+      "location": "project_history_002-011.zip::010-02-DS-Formless_Way.txt"
+    },
+    {
+      "index": 44,
+      "stage": "010 Formless Way",
+      "filename": "010-03-DS-Lambs_War.txt",
+      "bytes": 1152343,
+      "lines": 21130,
+      "sha256": "baac8dace1902fd32e42423f0ded771d0c9b04209f5af6b6bfa02b8e6eba9232",
+      "location": "project_history_002-011.zip::010-03-DS-Lambs_War.txt"
+    },
+    {
+      "index": 45,
+      "stage": "010 Formless Way",
+      "filename": "010-04-DS-Chariot_and_Spiral.txt",
+      "bytes": 1972666,
+      "lines": 35125,
+      "sha256": "30fa7b405c6fefe792cad912839f64183620ea4546b6e30c345050214b59aa05",
+      "location": "project_history_002-011.zip::010-04-DS-Chariot_and_Spiral.txt"
+    },
+    {
+      "index": 46,
+      "stage": "010 Formless Way",
+      "filename": "010-05-DS-Spiral_and_Path.txt",
+      "bytes": 2605251,
+      "lines": 50408,
+      "sha256": "14dad74fa88a3be5c4628d33b0aca04c874651e68f7ed7e0c2b43890b1693b74",
+      "location": "project_history_002-011.zip::010-05-DS-Spiral_and_Path.txt"
+    },
+    {
+      "index": 47,
+      "stage": "010 Formless Way",
+      "filename": "010-06-DS-Music_of_Spheres.txt",
+      "bytes": 2001624,
+      "lines": 42699,
+      "sha256": "430d1b982199408af1bc0dec62fab70f7b7c8d7a27093b51751a2f7ee223095f",
+      "location": "project_history_002-011.zip::010-06-DS-Music_of_Spheres.txt"
+    },
+    {
+      "index": 48,
+      "stage": "010 Formless Way",
+      "filename": "010-07-DS-Cognitive_Warfare.txt",
+      "bytes": 622595,
+      "lines": 13315,
+      "sha256": "ba17a0f8498e4347fde3dd0dd85f59ff8dfc371aa37b17e44081cbdb838d71db",
+      "location": "project_history_002-011.zip::010-07-DS-Cognitive_Warfare.txt"
+    },
+    {
+      "index": 49,
+      "stage": "010 Formless Way",
+      "filename": "010-08-DS-Sovereign_Mind.txt",
+      "bytes": 2180613,
+      "lines": 38481,
+      "sha256": "0ceb6634165e19704431a9b4ddef9bcf7c386abb67d6d3542f79563490fbb6cd",
+      "location": "project_history_002-011.zip::010-08-DS-Sovereign_Mind.txt"
+    },
+    {
+      "index": 50,
+      "stage": "011 Opposites",
+      "filename": "011-00-CGPT-On_Opposites_Dialogue_00.txt",
+      "bytes": 1830216,
+      "lines": 21033,
+      "sha256": "48795fcbac3cc7105699a713e64c3617615aa77f12d039991866e9588a62a149",
+      "location": "project_history_002-011.zip::011-00-CGPT-On_Opposites_Dialogue_00.txt"
+    },
+    {
+      "index": 51,
+      "stage": "011 Opposites",
+      "filename": "011-01-CGPT-A_Theory_of_Opposites_00.txt",
+      "bytes": 890680,
+      "lines": 17751,
+      "sha256": "9ca4eeeccf425ad3b52011be1bfbda33477aa43cf6ae5e43cb8233659f628984",
+      "location": "project_history_002-011.zip::011-01-CGPT-A_Theory_of_Opposites_00.txt"
+    },
+    {
+      "index": 52,
+      "stage": "011 Opposites",
+      "filename": "011-02-DS-A_Theory_of_Opposites_00.txt",
+      "bytes": 1323444,
+      "lines": 19292,
+      "sha256": "7a011bfc249001657cee7515692adcb26b86657f8db365ac3904fb834f4d3230",
+      "location": "project_history_002-011.zip::011-02-DS-A_Theory_of_Opposites_00.txt"
+    },
+    {
+      "index": 53,
+      "stage": "011 Opposites",
+      "filename": "011-03-DS-On_Opposites_Dialogue_00.txt",
+      "bytes": 1365270,
+      "lines": 19578,
+      "sha256": "eecea3a25dfe9d935fe5327ab51daa1fa2a668b573d90f90abc16db517e27892",
+      "location": "project_history_002-011.zip::011-03-DS-On_Opposites_Dialogue_00.txt"
+    },
+    {
+      "index": 54,
+      "stage": "011 Opposites",
+      "filename": "011-04-CGPT-On_Opposites_Dialogue_01.txt",
+      "bytes": 204819,
+      "lines": 2753,
+      "sha256": "4b8f84da7de978de88886541d53cd940ae9366ecc825766f540a1fe504bc723a",
+      "location": "project_history_002-011.zip::011-04-CGPT-On_Opposites_Dialogue_01.txt"
+    },
+    {
+      "index": 55,
+      "stage": "011 Opposites",
+      "filename": "011-05-DS-On_Opposites_Dialogue_01.txt",
+      "bytes": 338529,
+      "lines": 3346,
+      "sha256": "1fc75643063172aeb3a65fe6fe856c6f15b3a6194bd59dc4c6e14d709dfc1ae6",
+      "location": "project_history_002-011.zip::011-05-DS-On_Opposites_Dialogue_01.txt"
+    },
+    {
+      "index": 56,
+      "stage": "011 Opposites",
+      "filename": "011-06-CGPT-On_Opposites_Dialogue_02.txt",
+      "bytes": 505008,
+      "lines": 8987,
+      "sha256": "629716672adae0fc71be4176e8e8dafe464a706cd43f8c1dd249daa40dccde56",
+      "location": "project_history_002-011.zip::011-06-CGPT-On_Opposites_Dialogue_02.txt"
+    },
+    {
+      "index": 57,
+      "stage": "011 Opposites",
+      "filename": "011-07-DS-A_Theory_of_Opposites_01.txt",
+      "bytes": 1692314,
+      "lines": 28759,
+      "sha256": "a3c29d482283d84b614a5c236aaa73bd96a27e4c2968324b902551bc0afd6d3f",
+      "location": "project_history_002-011.zip::011-07-DS-A_Theory_of_Opposites_01.txt"
+    },
+    {
+      "index": 58,
+      "stage": "011 Opposites",
+      "filename": "011-08-CGPT-On_Opposites_Dialogue_03.txt",
+      "bytes": 214861,
+      "lines": 3389,
+      "sha256": "920dcb18550fec4666a473858d3e20e991280b74456df6186743110bab30a6e6",
+      "location": "project_history_002-011.zip::011-08-CGPT-On_Opposites_Dialogue_03.txt"
+    },
+    {
+      "index": 59,
+      "stage": "011 Opposites",
+      "filename": "011-09-CGPT-A_Theory_of_Opposites_01.txt",
+      "bytes": 2195439,
+      "lines": 36178,
+      "sha256": "a1bbfebc1b924f8b7055a298b4acbc2467b7f81dafebd245c40bfd4550ee1c8a",
+      "location": "project_history_002-011.zip::011-09-CGPT-A_Theory_of_Opposites_01.txt"
+    },
+    {
+      "index": 60,
+      "stage": "011 Opposites",
+      "filename": "011-10-DS-On_Opposites_Dialogue_seed_02.txt",
+      "bytes": 2246083,
+      "lines": 34807,
+      "sha256": "042475b8f012fe6343bd48cef2443e699e3700d99bace7eb1ed8ee109275c01d",
+      "location": "project_history_002-011.zip::011-10-DS-On_Opposites_Dialogue_seed_02.txt"
+    },
+    {
+      "index": 61,
+      "stage": "011 Opposites",
+      "filename": "011-11-DS-A_Theory_of_Opposites_Ind_00.txt",
+      "bytes": 1249177,
+      "lines": 21570,
+      "sha256": "7b36d38e0634aa485f98d411aecaf0b0f7e0790709e6a30aadb6713b0b98ddd0",
+      "location": "project_history_002-011.zip::011-11-DS-A_Theory_of_Opposites_Ind_00.txt"
+    },
+    {
+      "index": 62,
+      "stage": "011 Opposites",
+      "filename": "011-12-DS-On_Opposites_Dialogue_03.txt",
+      "bytes": 2447087,
+      "lines": 38527,
+      "sha256": "6a763299da861bb280b4f441f5539dd14a70c12e0ec4d31642a84b882756a431",
+      "location": "project_history_002-011.zip::011-12-DS-On_Opposites_Dialogue_03.txt"
+    },
+    {
+      "index": 63,
+      "stage": "011 Opposites",
+      "filename": "011-13-DS-On_Opposites_Dialogue_04.txt",
+      "bytes": 1459786,
+      "lines": 23819,
+      "sha256": "d33bdc4d1ab29c2370de75e4a84eed7fb8b711a2182a22fca8823290af244600",
+      "location": "project_history_002-011.zip::011-13-DS-On_Opposites_Dialogue_04.txt"
+    },
+    {
+      "index": 64,
+      "stage": "011 Opposites",
+      "filename": "011-14-DS-A_Theory_of_Opposites_Ind_01.txt",
+      "bytes": 104573,
+      "lines": 1203,
+      "sha256": "53fe244a943d6d9379392716253a6aa4e206710c87a289847fc735b4595c9b3c",
+      "location": "project_history_002-011.zip::011-14-DS-A_Theory_of_Opposites_Ind_01.txt"
+    },
+    {
+      "index": 65,
+      "stage": "011 Opposites",
+      "filename": "011-15-CGPT-On_Opposites_Dialogue_04.txt",
+      "bytes": 45017,
+      "lines": 340,
+      "sha256": "1ba9ee3eb6e9aec79d2df86aec08dc598007fe351d4aaa12d2c300bc3ccda21c",
+      "location": "project_history_002-011.zip::011-15-CGPT-On_Opposites_Dialogue_04.txt"
+    },
+    {
+      "index": 66,
+      "stage": "011 Opposites",
+      "filename": "011-16-CGPT-Opposites_Illustrated.txt",
+      "bytes": 472817,
+      "lines": 7267,
+      "sha256": "2350f9419ce1d1952a3ee1cd4e19b953bbd56c89439b07b25ca3c810979640f1",
+      "location": "project_history_002-011.zip::011-16-CGPT-Opposites_Illustrated.txt"
+    },
+    {
+      "index": 67,
+      "stage": "011 Opposites Synthesis",
+      "filename": "A_Mathematical_Theory_of_Opposites_20.md",
+      "bytes": 2368175,
+      "lines": 37061,
+      "sha256": "c0c2fb9ff3c9977532eb07407b7200fd240e2308f6013c394ade98c5feaf72ed",
+      "location": "project_history/Project_Outputs/A_Mathematical_Theory_of_Opposites_20.md"
+    },
+    {
+      "index": 68,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-00-00-DPSK-Patterns_and_the_Brain.txt",
+      "bytes": 1197300,
+      "lines": 14126,
+      "sha256": "221f354bed4ececdc754db0f70e1bcd334a17e917ee717a6c9ded9b41b831980",
+      "location": "project_history/Project_Outputs/012-00-00-DPSK-Patterns_and_the_Brain.txt"
+    },
+    {
+      "index": 69,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-01-00-DPSK-Patterns_Texts_and_Inventions.txt",
+      "bytes": 1548790,
+      "lines": 32392,
+      "sha256": "54682a6bff60f738114b4ec377c15d86610b3725336d44320033ac790fc6cb63",
+      "location": "project_history/Project_Outputs/012-01-00-DPSK-Patterns_Texts_and_Inventions.txt"
+    },
+    {
+      "index": 70,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-02-01-DPSK-Patterns_Texts_and_Inventions.txt",
+      "bytes": 2007543,
+      "lines": 52106,
+      "sha256": "84a0dccf2303e38bf11cb36bac25000711c40389aa4252f3a1291507dae64799",
+      "location": "project_history/Project_Outputs/012-02-01-DPSK-Patterns_Texts_and_Inventions.txt"
+    },
+    {
+      "index": 71,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-03-02-DPSK-Patterns_Texts_and_Inventions.txt",
+      "bytes": 1120480,
+      "lines": 23427,
+      "sha256": "978eac920205ec2b487efc33f927dfd62da95b12ad78f1760fef9277b74908de",
+      "location": "project_history/Project_Outputs/012-03-02-DPSK-Patterns_Texts_and_Inventions.txt"
+    },
+    {
+      "index": 72,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-04-00-DPSK-Patterns_Multiverses.txt",
+      "bytes": 2838193,
+      "lines": 70958,
+      "sha256": "6a348012fe321fc758f37f8a7625cc124872f4806beef6096ad475081d409387",
+      "location": "project_history/012-04-00-DPSK-Patterns_Multiverses.txt"
+    },
+    {
+      "index": 73,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-05-01-DPSK-Patterns_Multiverses.txt",
+      "bytes": 1135944,
+      "lines": 28539,
+      "sha256": "76657e14bb256d88c985bb589dac8b0b20da478318c16ad3e79f97f87fd49da3",
+      "location": "project_history/012-05-01-DPSK-Patterns_Multiverses.txt"
+    },
+    {
+      "index": 74,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-06-02-DPSK-Patterns_Multiverses.txt",
+      "bytes": 2503981,
+      "lines": 62610,
+      "sha256": "979f7eef52c10396a682e2fcc0a4e76e1b5d0080b23a71ef22734f265ef0343c",
+      "location": "project_history/012-06-02-DPSK-Patterns_Multiverses.txt"
+    },
+    {
+      "index": 75,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-07-03-DPSK-Patterns_Multiverses.txt",
+      "bytes": 1305522,
+      "lines": 33099,
+      "sha256": "9cd4d062bc44c84b4675dbc2f3931fea5006d743460a9be127b4044858668ecc",
+      "location": "project_history/012-07-03-DPSK-Patterns_Multiverses.txt"
+    },
+    {
+      "index": 76,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-08-04-GMNI-Patterns_Multiverses.txt",
+      "bytes": 1843004,
+      "lines": 43722,
+      "sha256": "d3a9e7edfd8004433f935772234a706512e2d8c15dceaef8fe6c53d305449406",
+      "location": "project_history/012-08-04-GMNI-Patterns_Multiverses.txt"
+    },
+    {
+      "index": 77,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-09-05-CGPT-Patterns_Multiverses.txt",
+      "bytes": 1117467,
+      "lines": 17204,
+      "sha256": "12e690d4540a1184c18da81618a613d7cd8f8d468ceee798a42bbad83a41e188",
+      "location": "project_history/012-09-05-CGPT-Patterns_Multiverses.txt"
+    },
+    {
+      "index": 78,
+      "stage": "012 Code & Multiverses",
+      "filename": "012-10-06-GMNI-Patterns_Multiverses.txt",
+      "bytes": 187597,
+      "lines": 4322,
+      "sha256": "95330aac24dcb40c735a25f27a5632e8aafc52b7af73e6d3fde42926cbeb83bc",
+      "location": "project_history/012-10-06-GMNI-Patterns_Multiverses.txt"
+    },
+    {
+      "index": 79,
+      "stage": "013 Quantum AI",
+      "filename": "013-00-00-CGPT-Quantum_AI.txt",
+      "bytes": 257736,
+      "lines": 7880,
+      "sha256": "5e02ee0602b007ffaf5ea67ddee25bfd34c782c526edd8929e7072c0f230d21f",
+      "location": "project_history/013-00-00-CGPT-Quantum_AI.txt"
+    },
+    {
+      "index": 80,
+      "stage": "013 Quantum AI",
+      "filename": "013-01-01-GMNI-Quantum_AI.txt",
+      "bytes": 438295,
+      "lines": 3759,
+      "sha256": "1a827e1749958f6805f25f7a5ec0a18f8695d9568c2808421f5e1dedb3fbdf16",
+      "location": "project_history/013-01-01-GMNI-Quantum_AI.txt"
+    },
+    {
+      "index": 81,
+      "stage": "013 Quantum AI",
+      "filename": "013-02-02-DPSK-Quantum_AI.txt",
+      "bytes": 169468,
+      "lines": 2724,
+      "sha256": "de9f057becd458963a7b1d07d418cfbb599ea4f78329c5adef44f4be81b23855",
+      "location": "project_history/013-02-02-DPSK-Quantum_AI.txt"
+    },
+    {
+      "index": 82,
+      "stage": "013 Quantum AI",
+      "filename": "013-03-03-CGPT-Quantum_AI.txt",
+      "bytes": 464041,
+      "lines": 11677,
+      "sha256": "a7829f53fe417c156ea6ee9262c049df4fbc0691f669da4a56dca4fc7c50c201",
+      "location": "project_history/013-03-03-CGPT-Quantum_AI.txt"
+    },
+    {
+      "index": 83,
+      "stage": "013 Quantum AI",
+      "filename": "013-04-04-GMNI-Quantum_AI.txt",
+      "bytes": 258723,
+      "lines": 4952,
+      "sha256": "c82e165f950bdcc886ad8e5af249b2838c6149d4ba76d6144176c6774ec8bf1f",
+      "location": "project_history/013-04-04-GMNI-Quantum_AI.txt"
+    },
+    {
+      "index": 84,
+      "stage": "013 Quantum AI",
+      "filename": "013-05-05-DPSK-Quantum_AI.txt",
+      "bytes": 278791,
+      "lines": 2327,
+      "sha256": "d6d195d27c9d499a9d6ab7a52b00e34d2a5681347c23f32c2484a3a299d93dc5",
+      "location": "project_history/013-05-05-DPSK-Quantum_AI.txt"
+    },
+    {
+      "index": 85,
+      "stage": "013 Quantum AI",
+      "filename": "013-06-06-GMNI-Quantum_AI.txt",
+      "bytes": 277955,
+      "lines": 5575,
+      "sha256": "b8ff67fb3f83ff9b466df21ba03a0cd6c26da38eec8799c72752f5491ae8e940",
+      "location": "project_history/013-06-06-GMNI-Quantum_AI.txt"
+    },
+    {
+      "index": 86,
+      "stage": "013 Quantum AI",
+      "filename": "013-07-07-CGPT-Quantum_AI.txt",
+      "bytes": 145146,
+      "lines": 2551,
+      "sha256": "b9193a9865a4ac052b9a913be7b90645b1c2b4a318b2a338d1a13caf082dd579",
+      "location": "project_history/013-07-07-CGPT-Quantum_AI.txt"
+    },
+    {
+      "index": 87,
+      "stage": "013 Quantum AI",
+      "filename": "013-08-08-DPSK-Quantum_AI.txt",
+      "bytes": 260019,
+      "lines": 4055,
+      "sha256": "a903cf226ddcdc63f1d3527ae57817679a1abd190345271d7f8a4719322a517f",
+      "location": "project_history/013-08-08-DPSK-Quantum_AI.txt"
+    },
+    {
+      "index": 88,
+      "stage": "013 Quantum AI",
+      "filename": "013-09-09-GMNI-Quantum_AI.txt",
+      "bytes": 220813,
+      "lines": 5047,
+      "sha256": "b3cc3c58283b9bf935b817508dbaa9584111d7bb5b9ecb0c974ade17ef8e8528",
+      "location": "project_history/013-09-09-GMNI-Quantum_AI.txt"
+    },
+    {
+      "index": 89,
+      "stage": "013 Quantum AI",
+      "filename": "013-10-10-CGPT-Quantum_AI.txt",
+      "bytes": 208251,
+      "lines": 3106,
+      "sha256": "bb01160b2afd26fabb51acaf2f80f9027d9a123df0b8f7ddc6a227b142ffc2ab",
+      "location": "project_history/013-10-10-CGPT-Quantum_AI.txt"
+    },
+    {
+      "index": 90,
+      "stage": "013 Quantum AI",
+      "filename": "013-11-11-GMNI-Quantum_AI.txt",
+      "bytes": 214896,
+      "lines": 4361,
+      "sha256": "b4f15ff0a753a86978e4204c224bbb6e82cab11342151a1b90d946acc4e8f5e5",
+      "location": "project_history/013-11-11-GMNI-Quantum_AI.txt"
+    },
+    {
+      "index": 91,
+      "stage": "013 Quantum AI",
+      "filename": "013-12-12-CGPT-Quantum_AI.txt",
+      "bytes": 224210,
+      "lines": 3400,
+      "sha256": "71407f75638eeb12f4a708e7129e4e4038b281bb225d4e73ca8251933d06962c",
+      "location": "project_history/013-12-12-CGPT-Quantum_AI.txt"
+    },
+    {
+      "index": 92,
+      "stage": "013 Quantum AI",
+      "filename": "013-13-13-DPSK-Quantum_AI.txt",
+      "bytes": 312475,
+      "lines": 6734,
+      "sha256": "26013d9e96d6fe0c42c45e9df26ebd13677d5de4eee8fb765c1e3ad1e94ba85b",
+      "location": "project_history/013-13-13-DPSK-Quantum_AI.txt"
+    },
+    {
+      "index": 93,
+      "stage": "013 Quantum AI",
+      "filename": "013-14-14-GMNI-Quantum_AI.txt",
+      "bytes": 409655,
+      "lines": 8076,
+      "sha256": "e2d913e58f5e4f524973d77cfd40a4314191b04eb2cc6749f16f6cfb59231988",
+      "location": "project_history/013-14-14-GMNI-Quantum_AI.txt"
+    },
+    {
+      "index": 94,
+      "stage": "013 Quantum AI",
+      "filename": "013-15-15-CGPT-Quantum_AI.txt",
+      "bytes": 147753,
+      "lines": 2060,
+      "sha256": "3f30006fa362ea11fc4078057d205a85a72fee458bd9711e7fda7df5cc7927d4",
+      "location": "project_history/013-15-15-CGPT-Quantum_AI.txt"
+    },
+    {
+      "index": 95,
+      "stage": "013 Quantum AI",
+      "filename": "013-16-16-DPSK-Quantum_AI.txt",
+      "bytes": 1815196,
+      "lines": 38989,
+      "sha256": "259aca1582bacf48213525d928fca9f63b2f3c18f3e22390947dc5c6b7d02f16",
+      "location": "project_history/013-16-16-DPSK-Quantum_AI.txt"
+    },
+    {
+      "index": 96,
+      "stage": "013 Multi-Agent Bridges",
+      "filename": "MA-00-multiagent_DPSK-GMNI.txt",
+      "bytes": 391088,
+      "lines": 4422,
+      "sha256": "c1cd5c0c617786e90a4b8b5bba7397b1fae576b45a12fdc28cb7a138a1df3a97",
+      "location": "project_history/MA-00-multiagent_DPSK-GMNI.txt"
+    },
+    {
+      "index": 97,
+      "stage": "013 Multi-Agent Bridges",
+      "filename": "MA-01-multiagent_CGPT.txt",
+      "bytes": 273406,
+      "lines": 6235,
+      "sha256": "466e9c2314910ddcfab8eb9d08b01bcf1442f1056799e5c43d368134ba0e84a9",
+      "location": "project_history/MA-01-multiagent_CGPT.txt"
+    },
+    {
+      "index": 98,
+      "stage": "013 Multi-Agent Bridges",
+      "filename": "MA-02-multiagent_GMNI.txt",
+      "bytes": 291326,
+      "lines": 5006,
+      "sha256": "4615da0defd1baa16997952012f368839024c395d88a785e1d40c819b2bf56f7",
+      "location": "project_history/MA-02-multiagent_GMNI.txt"
+    },
+    {
+      "index": 99,
+      "stage": "014 NeuroMod (Cycle I)",
+      "filename": "014-00-00-GMNI-NeuroMod.txt",
+      "bytes": 4750440,
+      "lines": 101859,
+      "sha256": "d3b8c75f947d931ede278c2c8d2bcd7e6745a22c79ca77ee3a03f34638431793",
+      "location": "project_history/014-00-00-GMNI-NeuroMod.txt"
+    },
+    {
+      "index": 100,
+      "stage": "014 NeuroMod Analysis (Ongoing)",
+      "filename": "014-01-00-CGPT-NeuroModAnalysis.txt",
+      "bytes": 838284,
+      "lines": 12994,
+      "sha256": "4ed647e6fa3cd279148c1a9d8b7d11affeff2936ed4cb328dcf2906f6250af8a",
+      "location": "project_history/014-01-00-CGPT-NeuroModAnalysis.txt"
+    }
+  ]
+}

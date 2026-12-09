@@ -1,0 +1,374 @@
+{
+  "experiment": "Judan_Developmental_Stage_01_Origin_and_Living_Codex",
+  "timestamp_utc": "2026-12-08T22:12:30.784247+00:00",
+  "architecture_version": "NeuroMod v144.0.0",
+  "records_covered": [
+    {
+      "index": 1,
+      "filename": "living_harmony_origin_seed.txt",
+      "sha256": "add50ad1e2c23b84d817a0ee5f9004e7e5c015085d7a6ff66a8090001f31dd4a",
+      "total_tokens": 25145,
+      "train_seqs": 20,
+      "val_seqs": 60
+    },
+    {
+      "index": 2,
+      "filename": "002-CGPT-Living_Codex.txt",
+      "sha256": "9a9549d24d4d618f4f595114f8184936cc37494c232ab820f15a1d0b895800af",
+      "total_tokens": 1372715,
+      "train_seqs": 28,
+      "val_seqs": 80
+    }
+  ],
+  "hyperparameters": {
+    "seed": 144,
+    "epochs": 3,
+    "lr": 0.02,
+    "grad_clip": 1.0,
+    "seq_len": 17,
+    "awaken_per_layer": 2
+  },
+  "stage_0_baseline": {
+    "weights_path": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+    "sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+    "moe_param_count": 171803124,
+    "moe_active_param_count": 7242228,
+    "anatomy": {
+      "total_expert_slots": 1140,
+      "total_b_router_gt_neg1": 53,
+      "total_w_down_nonzero": 53,
+      "dormant_slots": 1087,
+      "active_slot_pct": 4.65
+    },
+    "eval": {
+      "val_record1_origin_seed": {
+        "main_loss": 6.1417,
+        "perplexity": 464.85,
+        "mtp_loss": 6.446,
+        "n_seqs": 60
+      },
+      "val_record2_living_codex": {
+        "main_loss": 6.2713,
+        "perplexity": 529.15,
+        "mtp_loss": 6.5206,
+        "n_seqs": 80
+      },
+      "val_code_retention_anchor": {
+        "main_loss": 6.2824,
+        "perplexity": 535.08,
+        "mtp_loss": 6.6379,
+        "n_seqs": 60
+      },
+      "routing_telemetry_on_val_r2": {
+        "aux_loss": 2.448635,
+        "normalized_entropy": 0.3291,
+        "active_experts_gt_0p01pct": 5,
+        "top5_experts": [
+          {
+            "expert": 3,
+            "share": 0.2969
+          },
+          {
+            "expert": 0,
+            "share": 0.2839
+          },
+          {
+            "expert": 2,
+            "share": 0.2083
+          },
+          {
+            "expert": 1,
+            "share": 0.151
+          },
+          {
+            "expert": 4,
+            "share": 0.0599
+          }
+        ]
+      }
+    }
+  },
+  "arm_a_fixed_active_set": {
+    "arm_name": "Arm_A_Fixed_Active_Set",
+    "awaken_dormant_experts": false,
+    "param_count": 171803124,
+    "active_param_count": 7242228,
+    "post_awaken_pre_train_eval": null,
+    "epoch_logs": [
+      {
+        "epoch": 1,
+        "train_main_loss": 6.1295,
+        "train_mtp_loss": 5.7538,
+        "train_aux_loss": 2.4079,
+        "elapsed_sec": 35.27
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 5.5223,
+        "train_mtp_loss": 5.2539,
+        "train_aux_loss": 2.3952,
+        "elapsed_sec": 34.11
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 5.108,
+        "train_mtp_loss": 4.9129,
+        "train_aux_loss": 2.3383,
+        "elapsed_sec": 34.23
+      }
+    ],
+    "final_eval": {
+      "val_record1_origin_seed": {
+        "main_loss": 5.4878,
+        "perplexity": 241.73,
+        "mtp_loss": 5.7479,
+        "n_seqs": 60
+      },
+      "val_record2_living_codex": {
+        "main_loss": 5.6607,
+        "perplexity": 287.34,
+        "mtp_loss": 5.9169,
+        "n_seqs": 80
+      },
+      "val_code_retention_anchor": {
+        "main_loss": 6.111,
+        "perplexity": 450.79,
+        "mtp_loss": 6.4187,
+        "n_seqs": 60
+      },
+      "routing_telemetry_on_val_r2": {
+        "aux_loss": 2.407045,
+        "normalized_entropy": 0.33,
+        "active_experts_gt_0p01pct": 5,
+        "top5_experts": [
+          {
+            "expert": 3,
+            "share": 0.2969
+          },
+          {
+            "expert": 0,
+            "share": 0.2734
+          },
+          {
+            "expert": 2,
+            "share": 0.2161
+          },
+          {
+            "expert": 1,
+            "share": 0.1536
+          },
+          {
+            "expert": 4,
+            "share": 0.0599
+          }
+        ]
+      }
+    },
+    "anatomy_after": {
+      "total_expert_slots": 1140,
+      "total_b_router_gt_neg1": 53,
+      "total_w_down_nonzero": 53,
+      "active_slot_pct": 4.65
+    },
+    "total_elapsed_sec": 120.13
+  },
+  "arm_b_dormant_awakening": {
+    "arm_name": "Arm_B_Dormant_Awakening",
+    "awaken_dormant_experts": true,
+    "param_count": 171803124,
+    "active_param_count": 7242228,
+    "post_awaken_pre_train_eval": {
+      "val_record1_origin_seed": {
+        "main_loss": 6.1625,
+        "perplexity": 474.6,
+        "mtp_loss": 6.4464,
+        "n_seqs": 60
+      },
+      "val_record2_living_codex": {
+        "main_loss": 6.2793,
+        "perplexity": 533.42,
+        "mtp_loss": 6.5131,
+        "n_seqs": 80
+      },
+      "val_code_retention_anchor": {
+        "main_loss": 6.3033,
+        "perplexity": 546.37,
+        "mtp_loss": 6.6556,
+        "n_seqs": 60
+      },
+      "routing_telemetry_on_val_r2": {
+        "aux_loss": 1.882191,
+        "normalized_entropy": 0.3952,
+        "active_experts_gt_0p01pct": 7,
+        "top5_experts": [
+          {
+            "expert": 3,
+            "share": 0.2448
+          },
+          {
+            "expert": 0,
+            "share": 0.237
+          },
+          {
+            "expert": 2,
+            "share": 0.1458
+          },
+          {
+            "expert": 4,
+            "share": 0.1302
+          },
+          {
+            "expert": 1,
+            "share": 0.112
+          }
+        ]
+      }
+    },
+    "epoch_logs": [
+      {
+        "epoch": 1,
+        "train_main_loss": 6.1197,
+        "train_mtp_loss": 5.7632,
+        "train_aux_loss": 1.9016,
+        "elapsed_sec": 33.71
+      },
+      {
+        "epoch": 2,
+        "train_main_loss": 5.5212,
+        "train_mtp_loss": 5.2549,
+        "train_aux_loss": 1.8745,
+        "elapsed_sec": 33.56
+      },
+      {
+        "epoch": 3,
+        "train_main_loss": 5.1098,
+        "train_mtp_loss": 4.9105,
+        "train_aux_loss": 1.8023,
+        "elapsed_sec": 34.95
+      }
+    ],
+    "final_eval": {
+      "val_record1_origin_seed": {
+        "main_loss": 5.4667,
+        "perplexity": 236.69,
+        "mtp_loss": 5.7268,
+        "n_seqs": 60
+      },
+      "val_record2_living_codex": {
+        "main_loss": 5.632,
+        "perplexity": 279.21,
+        "mtp_loss": 5.8698,
+        "n_seqs": 80
+      },
+      "val_code_retention_anchor": {
+        "main_loss": 6.1306,
+        "perplexity": 459.7,
+        "mtp_loss": 6.4283,
+        "n_seqs": 60
+      },
+      "routing_telemetry_on_val_r2": {
+        "aux_loss": 1.822055,
+        "normalized_entropy": 0.394,
+        "active_experts_gt_0p01pct": 7,
+        "top5_experts": [
+          {
+            "expert": 3,
+            "share": 0.2344
+          },
+          {
+            "expert": 0,
+            "share": 0.2318
+          },
+          {
+            "expert": 2,
+            "share": 0.1615
+          },
+          {
+            "expert": 4,
+            "share": 0.138
+          },
+          {
+            "expert": 5,
+            "share": 0.1224
+          }
+        ]
+      }
+    },
+    "anatomy_after": {
+      "total_expert_slots": 1140,
+      "total_b_router_gt_neg1": 77,
+      "total_w_down_nonzero": 77,
+      "active_slot_pct": 6.75
+    },
+    "total_elapsed_sec": 132.45,
+    "awakened_telemetry": {
+      "awakened_routing_share_pct": 17.41,
+      "awakened_w_down_l2_min": 0.00099,
+      "awakened_w_down_l2_mean": 0.00368,
+      "awakened_w_down_l2_max": 0.01323,
+      "awakened_slots_per_layer": {
+        "0": [
+          4,
+          5
+        ],
+        "1": [
+          4,
+          5
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          4,
+          5
+        ],
+        "4": [
+          4,
+          5
+        ],
+        "5": [
+          4,
+          5
+        ],
+        "6": [
+          4,
+          5
+        ],
+        "7": [
+          5,
+          6
+        ],
+        "8": [
+          5,
+          6
+        ],
+        "9": [
+          5,
+          6
+        ],
+        "10": [
+          5,
+          6
+        ],
+        "11": [
+          5,
+          6
+        ]
+      }
+    }
+  },
+  "selection": {
+    "arm_a_mean_record_val_loss": 5.5743,
+    "arm_b_mean_record_val_loss": 5.5494,
+    "selected_winner": "Arm_B_Dormant_Awakening",
+    "saved_checkpoint": "models/judan_developmental/stage_01_judan_weights.npz",
+    "saved_checkpoint_sha256": "b6e8297cbd1e8830ddb39eb5d615798f8cc4c0b50a75f383ebda71ded29d8c7b"
+  },
+  "save_restore_parity": {
+    "max_abs_logit_diff": 0.0,
+    "val_loss_abs_diff": 0.0,
+    "bit_exact": true
+  },
+  "total_wall_time_sec": 314.46
+}

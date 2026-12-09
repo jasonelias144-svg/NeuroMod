@@ -1,0 +1,21 @@
+{
+  "kv_parity_max_abs_diff": 6.258487701416016e-06,
+  "kv_compression_ratio": 8.0,
+  "fp32_bytes": 687352494,
+  "int8_bytes": 173576378,
+  "fp32_mb": 687.35,
+  "int8_mb": 173.58,
+  "int8_compression_ratio": 3.96,
+  "ort_fp32": {
+    "main_max_abs_diff": 4.0531158447265625e-06,
+    "mtp0_max_abs_diff": 7.152557373046875e-06,
+    "main_cosine_sim": 0.9999999999996454,
+    "mtp0_cosine_sim": 0.9999999999995275
+  },
+  "ort_int8": {
+    "main_max_abs_diff": 0.3923208713531494,
+    "mtp0_max_abs_diff": 0.5407030582427979,
+    "main_cosine_sim": 0.9985247531887712,
+    "mtp0_cosine_sim": 0.9981304401118261
+  }
+}

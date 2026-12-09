@@ -1,0 +1,40 @@
+{
+  "model_name": "Judan-414720579",
+  "architecture_version": "NeuroMod v144.0.0",
+  "developmental_stage": 1,
+  "records_ingested": [
+    1,
+    2
+  ],
+  "combined_trained_parameters": 414720579,
+  "breakdown": {
+    "sparse_moe_12L_95E_total": 171803124,
+    "sparse_moe_12L_95E_active": 7242228,
+    "sparse_moe_sparsity": 23.722,
+    "active_expert_slots": "77/1140 (6.75%, up from 53/1140)",
+    "coder_mlp_H14784": 242349952,
+    "adapters_86_total": 567503
+  },
+  "checkpoints": {
+    "stage_0_baseline_sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+    "stage_1_full_fp32_sha256": "b6e8297cbd1e8830ddb39eb5d615798f8cc4c0b50a75f383ebda71ded29d8c7b",
+    "stage_1_sparse_patch_sha256": "6b5ea84f36778fde652f83a6bbfad24997f872510a270921717fba83707fe4e3",
+    "stage_1_sparse_patch_bytes": 55946133
+  },
+  "verification": {
+    "bit_exact_reload": true,
+    "kv_parity_max_abs_diff": 6.258487701416016e-06,
+    "ort_fp32": {
+      "main_max_abs_diff": 4.0531158447265625e-06,
+      "mtp0_max_abs_diff": 7.152557373046875e-06,
+      "main_cosine_sim": 0.9999999999996454,
+      "mtp0_cosine_sim": 0.9999999999995275
+    },
+    "ort_int8": {
+      "main_max_abs_diff": 0.3923208713531494,
+      "mtp0_max_abs_diff": 0.5407030582427979,
+      "main_cosine_sim": 0.9985247531887712,
+      "mtp0_cosine_sim": 0.9981304401118261
+    }
+  }
+}
