@@ -43,9 +43,10 @@ def build(target):
                         raw=(REFERENCE/loc).read_bytes()
                     if len(raw)!=size or hashlib.sha256(raw).hexdigest()!=sha:
                         raise ValueError(f'Original member changed: {label} / {name}')
-                    if loc.startswith('weights/'):
+                    round_head = Path(name).name.startswith('inside_r0') and name.endswith('.npz')
+                    if loc.startswith('weights/') or round_head:
                         db.execute('INSERT INTO files VALUES(?,?,?)',(name,sha,raw))
-                    else:
+                    if not loc.startswith('weights/'):
                         put('reference/python/'+loc,raw)
                 db.commit()
                 put(f'weights/{label}.sqlite3',db.serialize())

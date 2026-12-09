@@ -21,18 +21,18 @@ class Edition:
 
     def read(self, name):
         expected, size, locator = self.inventory[name]
-        if locator.startswith('weights/'):
-            db = self.root/locator
-            if db.is_file():
-                with closing(sqlite3.connect(db.as_uri()+'?mode=ro&immutable=1',uri=True)) as con:
-                    row = con.execute('SELECT payload FROM files WHERE name=?',(name,)).fetchone()
-                    if row is None:
-                        raise ValueError(f'Missing stored weight {name}')
-                    data = row[0]
-            else:
-                directory = self.reference/'judan'/self.label/'weights'
-                parts = sorted(directory.glob(Path(name).name+'.part*'))
-                data = b''.join(p.read_bytes() for p in parts)
+        db = self.root/'weights'/f'{self.label}.sqlite3'
+        round_head = Path(name).name.startswith('inside_r0') and name.endswith('.npz')
+        if db.is_file() and (locator.startswith('weights/') or round_head):
+            with closing(sqlite3.connect(db.as_uri()+'?mode=ro&immutable=1',uri=True)) as con:
+                row = con.execute('SELECT payload FROM files WHERE name=?',(name,)).fetchone()
+                if row is None:
+                    raise ValueError(f'Missing stored weight {name}')
+                data = row[0]
+        elif locator.startswith('weights/'):
+            directory = self.reference/'judan'/self.label/'weights'
+            parts = sorted(directory.glob(Path(name).name+'.part*'))
+            data = b''.join(p.read_bytes() for p in parts)
         else:
             data = (self.reference/locator).read_bytes()
         if len(data) != size or hashlib.sha256(data).hexdigest() != expected:
