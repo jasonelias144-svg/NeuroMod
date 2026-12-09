@@ -1,5 +1,8 @@
 # NeuroMod2 v25.0.0 · The director and the exchange
 
+**Maintenance note, December 9, 2026.** A v25 session restricted to writing could resume another session’s saved weaving purpose and act on it. This can happen when two sessions share a SQLite memory or a resident reopens it with a narrower list. The [source correction and regression test](maintenance/director-session.patch) make the restricted session abstain until an allowed purpose is selected. From an extracted v25 installable source directory, run `git apply /path/to/director-session.patch`, then `PYTHONPATH=src python -m pytest tests/test_director.py`. The original source and full ZIPs preserve the bytes pinned by the v26 studies and the Colab notebook. The correction changes the session rule and requires no retraining.
+
+
 This closes the first 25 NeuroMod2 editions. A policy carried forward from the bridge study now sits at both ends of a decision. At the top it filters proposals against the current purpose. A three-order executive delivers the chosen action to a replaceable order-one office, which checks it with the same policy. The Wayfarer course asks what changes when two residents both need an edition of the same work.
 
 [Full offline model](../../packages/NeuroMod2-v25.0.0-full.zip) · [Original Gemini ZIP](../../packages/NeuroMod-v25.0.0.zip) · [Notebook kit](../../packages/NeuroMod2-v25.0.0-colab.zip) · [Architecture census](architecture-comparison.json)
