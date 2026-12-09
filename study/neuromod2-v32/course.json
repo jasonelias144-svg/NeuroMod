@@ -1,0 +1,358 @@
+{
+  "seeds": [
+    {
+      "entry": {
+        "historical": {
+          "correct": 434,
+          "loss": 3.120492,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 619,
+          "loss": 2.428249,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.735273,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 143,
+          "loss": 2.524498,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 190,
+          "loss": 2.721816,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 894,
+          "loss": 2.900216,
+          "windows": 1977
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 431,
+          "loss": 3.078989,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 730,
+          "loss": 1.825199,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.708202,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 149,
+          "loss": 2.521261,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 188,
+          "loss": 2.641758,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 875,
+          "loss": 2.814633,
+          "windows": 1977
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 7,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 413,
+          "loss": 3.144049,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 611,
+          "loss": 2.492272,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 62,
+          "loss": 2.744556,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 160,
+          "loss": 2.473648,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 193,
+          "loss": 2.774073,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 859,
+          "loss": 2.881432,
+          "windows": 1977
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 424,
+          "loss": 3.105442,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 721,
+          "loss": 1.877425,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 66,
+          "loss": 2.70688,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 160,
+          "loss": 2.443057,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 196,
+          "loss": 2.696598,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 880,
+          "loss": 2.781157,
+          "windows": 1977
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 19,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 416,
+          "loss": 3.160856,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 622,
+          "loss": 2.50147,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 61,
+          "loss": 2.705663,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 137,
+          "loss": 2.577617,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 187,
+          "loss": 2.729331,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 871,
+          "loss": 2.912228,
+          "windows": 1977
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 425,
+          "loss": 3.119017,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 720,
+          "loss": 1.875229,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 62,
+          "loss": 2.737717,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 137,
+          "loss": 2.556027,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 183,
+          "loss": 2.686717,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 882,
+          "loss": 2.812488,
+          "windows": 1977
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 36,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 419,
+          "loss": 3.185394,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 614,
+          "loss": 2.438555,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 68,
+          "loss": 2.897138,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 141,
+          "loss": 2.555929,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 203,
+          "loss": 2.713365,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 910,
+          "loss": 2.877749,
+          "windows": 1977
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 421,
+          "loss": 3.145108,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 726,
+          "loss": 1.809897,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.89408,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 145,
+          "loss": 2.547565,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 196,
+          "loss": 2.662976,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 916,
+          "loss": 2.785556,
+          "windows": 1977
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 42,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 415,
+          "loss": 3.17241,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 634,
+          "loss": 2.361931,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 72,
+          "loss": 2.84199,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 139,
+          "loss": 2.673853,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 197,
+          "loss": 2.73964,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 887,
+          "loss": 2.847545,
+          "windows": 1977
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 427,
+          "loss": 3.115127,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 753,
+          "loss": 1.756394,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 68,
+          "loss": 2.786101,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 146,
+          "loss": 2.647056,
+          "windows": 306
+        },
+        "v31": {
+          "correct": 192,
+          "loss": 2.678326,
+          "windows": 419
+        },
+        "withheld_studio": {
+          "correct": 905,
+          "loss": 2.742065,
+          "windows": 1977
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 99,
+      "steps": 20
+    }
+  ],
+  "training_files": [
+    "nl_coding_intent_router_sim.py",
+    "live_session_orchestrator_sim.py",
+    "v32_coding_studio_capstone_sim.py"
+  ],
+  "withheld_files": [
+    "neuromod_coder_cli.py",
+    "studio_telemetry_dashboard_sim.py"
+  ]
+}

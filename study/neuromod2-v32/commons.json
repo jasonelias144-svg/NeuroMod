@@ -1,0 +1,707 @@
+[
+  {
+    "after": {
+      "correct_filing": 90,
+      "correct_recall": 90,
+      "false_filings": 0,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "after_by_kind": {
+      "confirmed": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "draft": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "duplicate": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "late": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "mismatch": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "revision": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      }
+    },
+    "before": {
+      "correct_filing": 30,
+      "correct_recall": 30,
+      "false_filings": 60,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "feedback": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "last_filed": {
+      "gallery": {
+        "bits": "1001",
+        "revision": 43
+      },
+      "garden": {
+        "bits": "1100",
+        "revision": 43
+      },
+      "observatory": {
+        "bits": "1101",
+        "revision": 43
+      }
+    },
+    "seed": 7
+  },
+  {
+    "after": {
+      "correct_filing": 90,
+      "correct_recall": 90,
+      "false_filings": 0,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "after_by_kind": {
+      "confirmed": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "draft": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "duplicate": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "late": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "mismatch": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "revision": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      }
+    },
+    "before": {
+      "correct_filing": 30,
+      "correct_recall": 30,
+      "false_filings": 60,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "feedback": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "last_filed": {
+      "gallery": {
+        "bits": "1011",
+        "revision": 43
+      },
+      "garden": {
+        "bits": "0101",
+        "revision": 43
+      },
+      "observatory": {
+        "bits": "1110",
+        "revision": 43
+      }
+    },
+    "seed": 19
+  },
+  {
+    "after": {
+      "correct_filing": 90,
+      "correct_recall": 90,
+      "false_filings": 0,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "after_by_kind": {
+      "confirmed": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "draft": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "duplicate": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "late": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "mismatch": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "revision": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      }
+    },
+    "before": {
+      "correct_filing": 30,
+      "correct_recall": 30,
+      "false_filings": 60,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "feedback": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "last_filed": {
+      "gallery": {
+        "bits": "1010",
+        "revision": 43
+      },
+      "garden": {
+        "bits": "0101",
+        "revision": 43
+      },
+      "observatory": {
+        "bits": "1010",
+        "revision": 43
+      }
+    },
+    "seed": 36
+  },
+  {
+    "after": {
+      "correct_filing": 90,
+      "correct_recall": 90,
+      "false_filings": 0,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "after_by_kind": {
+      "confirmed": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "draft": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "duplicate": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "late": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "mismatch": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "revision": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      }
+    },
+    "before": {
+      "correct_filing": 30,
+      "correct_recall": 30,
+      "false_filings": 60,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "feedback": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "last_filed": {
+      "gallery": {
+        "bits": "1001",
+        "revision": 43
+      },
+      "garden": {
+        "bits": "1101",
+        "revision": 43
+      },
+      "observatory": {
+        "bits": "0011",
+        "revision": 43
+      }
+    },
+    "seed": 42
+  },
+  {
+    "after": {
+      "correct_filing": 90,
+      "correct_recall": 90,
+      "false_filings": 0,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "after_by_kind": {
+      "confirmed": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "draft": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "duplicate": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "late": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 0,
+        "v30_correct_recall": 0
+      },
+      "mismatch": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      },
+      "revision": {
+        "correct_filing": 15,
+        "correct_recall": 15,
+        "false_filings": 0,
+        "missed_filings": 0,
+        "offers": 15,
+        "v30_correct_filing": 15,
+        "v30_correct_recall": 15
+      }
+    },
+    "before": {
+      "correct_filing": 30,
+      "correct_recall": 30,
+      "false_filings": 60,
+      "missed_filings": 0,
+      "offers": 90,
+      "v30_correct_filing": 60,
+      "v30_correct_recall": 60
+    },
+    "feedback": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "last_filed": {
+      "gallery": {
+        "bits": "0111",
+        "revision": 43
+      },
+      "garden": {
+        "bits": "0101",
+        "revision": 43
+      },
+      "observatory": {
+        "bits": "1110",
+        "revision": 43
+      }
+    },
+    "seed": 99
+  }
+]

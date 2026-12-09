@@ -1,0 +1,84 @@
+{
+  "release": "NeuroMod v32.0.0",
+  "layer": "Interactive Dual-Memory Coding Studio, NL Router & Telemetry CLI (Rungs 173\u2013177)",
+  "certified": true,
+  "suites": {
+    "rung_173": {
+      "script": "nl_coding_intent_router_sim.py",
+      "sha256": "45fc5f55ba6a15ed17372cb28a189ef8effa72154cfd8bcafb60f7184e67fd95",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_174": {
+      "script": "live_session_orchestrator_sim.py",
+      "sha256": "b133df552c0355832769e309eb9d3a52a0b8b33be7437c3b47eb4a52e89164be",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_175": {
+      "script": "neuromod_coder_cli.py",
+      "sha256": "a9d1be8c803db3ec52b419c20de0ba134627832484804be78d4159c4e5bc7899",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_176": {
+      "script": "studio_telemetry_dashboard_sim.py",
+      "sha256": "178b29acfc9f3848e7b64090082d669a67c9c25f56c503c73a6c7ff3041fc7ce",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_177": {
+      "script": "v32_coding_studio_capstone_sim.py",
+      "sha256": "9cfb68a17b3b43d6df646d21eba304b8e272341c49963bbc49ff724d725928ea",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "neuromod_coder_cli.py": {
+      "exists": true,
+      "bytes": 6929,
+      "sha256": "a9d1be8c803db3ec52b419c20de0ba134627832484804be78d4159c4e5bc7899"
+    },
+    "sandbox_env/v32_coding_studio_report.json": {
+      "exists": true,
+      "bytes": 556,
+      "sha256": "a1be49e0118aa934a0a6ac6da74d3833b8a95dd414deff55acdda1b785ad30a4"
+    },
+    "sandbox_env/Dockerfile": {
+      "exists": true,
+      "bytes": 770,
+      "sha256": "4ae28f650174b643d3e9a7e5b36e7441594b12e1d49ef8d61eafb4dd7c117338"
+    },
+    "models/neuromod-coder-neurogenic/weights_judan_10dan.npz": {
+      "exists": true,
+      "bytes": 12105876,
+      "sha256": "f2f3db79ce026cfb82c3b5612959f6102f2bae354528c463b4ac9345b6ee94c9"
+    },
+    "models/neuromod-coder-neurogenic/model_config.json": {
+      "exists": true,
+      "bytes": 2810,
+      "sha256": "713451147fc96ea0f6cbae0fd3754b14dc052e0a63c60594ed63498813a6b5f5"
+    },
+    "db_network/order1_substrate.db": {
+      "exists": true,
+      "bytes": 364544,
+      "sha256": "62f1791b6476f6e49d614d6c93c6f704ce0124a871660e50d01825b6821e5ccc"
+    },
+    "db_network/order2_cascade.db": {
+      "exists": true,
+      "bytes": 708608,
+      "sha256": "cbe03f472c367eca59b5aa788dc250c750f424e87cd76e45293eb94c7eab8250"
+    },
+    "db_network/order3_meta.db": {
+      "exists": true,
+      "bytes": 188416,
+      "sha256": "c656ca522c04da504034bfb95253ca3bfcff4def3e757ffee522ec839532375c"
+    },
+    "db_network/apex_command.db": {
+      "exists": true,
+      "bytes": 106496,
+      "sha256": "152665551aa35cd1ec988382b85df82b32c6b3e3093f5d8bd81ca35ce9aa2c01"
+    }
+  }
+}

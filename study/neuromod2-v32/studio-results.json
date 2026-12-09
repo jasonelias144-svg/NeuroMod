@@ -1,0 +1,61 @@
+{
+  "completion": {
+    "candidates": [
+      [
+        "\n",
+        0.5106543302536011
+      ],
+      [
+        "\\",
+        0.36779192090034485
+      ],
+      [
+        " ",
+        0.05149589106440544
+      ],
+      [
+        "a",
+        0.01653091050684452
+      ],
+      [
+        "->",
+        0.008284430019557476
+      ]
+    ]
+  },
+  "initial_recall": {
+    "desk": "garden",
+    "last_filed": null
+  },
+  "recall_after_reopening": {
+    "bits": "1001",
+    "revision": 4
+  },
+  "review": {
+    "decoded": "1001",
+    "filed": true,
+    "matches": true
+  },
+  "source_audit": {
+    "functions": [
+      "initialize",
+      "recall",
+      "review",
+      "lineage",
+      "command",
+      "main"
+    ],
+    "parsed": true
+  },
+  "status": {
+    "nondecreasing": true,
+    "notes": 0,
+    "seed": 7,
+    "widths_v30_to_v32": [
+      960,
+      1024,
+      1088
+    ]
+  },
+  "unsupported_request": "unhandled"
+}
