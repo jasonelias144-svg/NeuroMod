@@ -1,0 +1,89 @@
+{
+  "release": "NeuroMod v31.0.0",
+  "layer": "Autonomous Self-Codebase Refactoring & Polyglot Engineering (Rungs 168\u2013172)",
+  "certified": true,
+  "suites": {
+    "rung_168": {
+      "script": "self_codebase_auditor_sim.py",
+      "sha256": "4dc02ff837237a5cc60204a41255195069f1680a061ad1c89f8f30420df1a0ec",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_169": {
+      "script": "self_refactoring_sandbox_sim.py",
+      "sha256": "af3ac2de8233a0aa8120882cdc456be1fa7de5c1b62640b4ba88fce7ec7b3ba4",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_170": {
+      "script": "polyglot_grammar_logic_sim.py",
+      "sha256": "83e0227dafa687da73a7293c0bb0d49ef1059074738736d43f3dac251d69d3d4",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_171": {
+      "script": "polyglot_bridge_synthesizer_sim.py",
+      "sha256": "5ba8a70cf77fc00b8fcae47a5c31e800659b09c697d92aeb6873db4921c8cbc2",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_172": {
+      "script": "v31_self_refactor_polyglot_capstone_sim.py",
+      "sha256": "16d9103ad0022d1dd2193b6b591028a135c3df2050a3cb7391acbb24566064c8",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "polyglot_bridge/schema.sql": {
+      "exists": true,
+      "bytes": 208,
+      "sha256": "47bc52df9c8a084324d98a2090507dceab43655b93662350ce058f2d1b7a71b7"
+    },
+    "polyglot_bridge/contract.js": {
+      "exists": true,
+      "bytes": 244,
+      "sha256": "3de1f575c2a60c90ab81fa7cabf0db1b84d4e20789a62b085029c4a39d836916"
+    },
+    "polyglot_bridge/bridge.py": {
+      "exists": true,
+      "bytes": 1020,
+      "sha256": "100ed398edb8f03e5e6bc3066556b2ee8f04ffcc9991658b73db37374148229e"
+    },
+    "polyglot_bridge/test_bridge.py": {
+      "exists": true,
+      "bytes": 625,
+      "sha256": "3618a28a36a6cf7fa160ec1713f2ad742d1cbfc96f6cb91c4412129c2c1c645b"
+    },
+    "sandbox_env/v31_self_refactor_polyglot_report.json": {
+      "exists": true,
+      "bytes": 589,
+      "sha256": "b8bac1c3d11bd302ff32e2423585ab84adc17944b3b5b2c627210ef8cf80d90e"
+    },
+    "models/neuromod-coder-neurogenic/weights_judan_10dan.npz": {
+      "exists": true,
+      "bytes": 11155092,
+      "sha256": "e1631d1870ac380bd350a755476cb7dea56c068897dfc8dbdd3f3e7d437ac454"
+    },
+    "db_network/order1_substrate.db": {
+      "exists": true,
+      "bytes": 364544,
+      "sha256": "7b7a5e96a95d4f6623d97122c1b4e81fe21347f5ba39c7fca8e705af27cbaab9"
+    },
+    "db_network/order2_cascade.db": {
+      "exists": true,
+      "bytes": 708608,
+      "sha256": "cbe03f472c367eca59b5aa788dc250c750f424e87cd76e45293eb94c7eab8250"
+    },
+    "db_network/order3_meta.db": {
+      "exists": true,
+      "bytes": 188416,
+      "sha256": "c656ca522c04da504034bfb95253ca3bfcff4def3e757ffee522ec839532375c"
+    },
+    "db_network/apex_command.db": {
+      "exists": true,
+      "bytes": 106496,
+      "sha256": "8f07b358971687616c7a78acf56665f528dcc32f0c4540f1b7a48b431150a651"
+    }
+  }
+}

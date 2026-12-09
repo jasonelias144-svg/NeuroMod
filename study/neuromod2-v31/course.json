@@ -1,0 +1,309 @@
+{
+  "seeds": [
+    {
+      "entry": {
+        "historical": {
+          "correct": 426,
+          "loss": 3.175072,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 578,
+          "loss": 2.597057,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 72,
+          "loss": 2.706305,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 148,
+          "loss": 2.527363,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 186,
+          "loss": 2.74818,
+          "windows": 419
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 434,
+          "loss": 3.120492,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 726,
+          "loss": 1.91409,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 2.735273,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 143,
+          "loss": 2.524498,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 190,
+          "loss": 2.721816,
+          "windows": 419
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 7,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 395,
+          "loss": 3.190756,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 557,
+          "loss": 2.662013,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 68,
+          "loss": 2.743481,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 154,
+          "loss": 2.466896,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 189,
+          "loss": 2.846008,
+          "windows": 419
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 413,
+          "loss": 3.144049,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 699,
+          "loss": 1.969731,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 62,
+          "loss": 2.744556,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 160,
+          "loss": 2.473648,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 193,
+          "loss": 2.774073,
+          "windows": 419
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 19,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 398,
+          "loss": 3.226354,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 580,
+          "loss": 2.677335,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 65,
+          "loss": 2.714976,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 140,
+          "loss": 2.577194,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 186,
+          "loss": 2.789284,
+          "windows": 419
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 416,
+          "loss": 3.160856,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 708,
+          "loss": 1.968021,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 61,
+          "loss": 2.705663,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 137,
+          "loss": 2.577617,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 187,
+          "loss": 2.729331,
+          "windows": 419
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 36,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 416,
+          "loss": 3.234861,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 580,
+          "loss": 2.616649,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 66,
+          "loss": 2.855564,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 150,
+          "loss": 2.554308,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 200,
+          "loss": 2.74474,
+          "windows": 419
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 419,
+          "loss": 3.185394,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 717,
+          "loss": 1.923903,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 68,
+          "loss": 2.897138,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 141,
+          "loss": 2.555929,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 203,
+          "loss": 2.713365,
+          "windows": 419
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 42,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 408,
+          "loss": 3.218075,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 596,
+          "loss": 2.592993,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 76,
+          "loss": 2.788507,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 149,
+          "loss": 2.658381,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 191,
+          "loss": 2.783232,
+          "windows": 419
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 415,
+          "loss": 3.17241,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 736,
+          "loss": 1.909353,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 72,
+          "loss": 2.84199,
+          "windows": 159
+        },
+        "v30": {
+          "correct": 139,
+          "loss": 2.673853,
+          "windows": 306
+        },
+        "withheld_bridge": {
+          "correct": 197,
+          "loss": 2.73964,
+          "windows": 419
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 99,
+      "steps": 20
+    }
+  ],
+  "training_files": [
+    "self_codebase_auditor_sim.py",
+    "self_refactoring_sandbox_sim.py",
+    "polyglot_bridge/contract.js",
+    "polyglot_bridge/schema.sql"
+  ],
+  "withheld_files": [
+    "polyglot_bridge/bridge.py",
+    "polyglot_bridge/test_bridge.py"
+  ]
+}

@@ -1,6 +1,6 @@
-# NeuroMod2 v30.0.0
+# NeuroMod2 v31.0.0
 
-Run `python use_coder.py release 1/0` in the complete trained edition to ask whether a passing station can open while its prerequisite is closed. [Study and offline instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v30/study/neuromod2-v30/README.md)
+Run `python use_coder.py decode garden/0101` in the complete trained edition to ask how its garden desk translates four wire readings. [Study and offline instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v31/study/neuromod2-v31/README.md)
 
 ## NeuroMod2 v28.0.0
 
