@@ -39,6 +39,7 @@ ROLES = (
         "practice.settings",
         "practice.senses",
     ),
+    ("embodiment", "embodiment.samples", "embodiment.visits"),
 )
 
 
@@ -69,6 +70,14 @@ Use `python3 play.py --list` for the roles, `python3 play.py --weights sign` for
 
 The published native checkpoints are preserved as distributed. Additional study states were frozen from deterministic replays with seeds 7, 19, 36, 42 and 99. Synthetic sign and cue inputs and the current edition's sensory calibration examples are included where applicable. Exact package resources and upstream JSON files are also stored in the documents table. These are inference snapshots. Optimizer transient state and every intermediate training step are outside this edition. The model families in the original and native release are distinct. See manifest.json for hashes, provenance and contents.
 """
+    if level == 4:
+        readme += """
+## The v4 expedition
+
+For a first look use `python3 play.py`. The eight joint targets come directly from the stored controller. Inspect every motor and ranking weight with `python3 play.py --weights embodiment`.
+
+With the included native source ZIP installed locally and its PyTorch and NumPy dependencies available, run `python3 mission.py --mission 1 --seed 7` from this directory for a full four-world mission. Add `--zero-prior` to compare it with the same starting conditions and the prior disabled. It loads the chosen stored model and uses the original worlds from the included Gemini ZIP. Working memory is a fresh temporary SQLite database. The release database stays read-only. Missions 1–4 and all five study seeds are available. See STUDY.md for the complete results.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -76,6 +85,10 @@ The published native checkpoints are preserved as distributed. Additional study 
         source.name: source.read_bytes(),
         original.name: original.read_bytes(),
     }
+    if level == 4:
+        study = ROOT / "study/neuromod2-v4"
+        contents["mission.py"] = (study / "bench.py").read_bytes()
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -115,6 +128,7 @@ The published native checkpoints are preserved as distributed. Additional study 
                 ("executive.json", "executive.after"),
                 ("radio.json", "radio.before"),
                 ("senses.json", "senses"),
+                ("embodiment.json", "embodiment"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -145,6 +159,12 @@ The published native checkpoints are preserved as distributed. Additional study 
                         "INSERT INTO n3_settings(instrument,intent,command) VALUES(?,?,?)",
                         [(m, e, json.dumps(p)) for m, e, p in settings],
                     )
+            if level >= 4:
+                mem.put(
+                    "embodiment",
+                    "visits",
+                    selected[7, "embodiment.visits"][0]["visits"],
+                )
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

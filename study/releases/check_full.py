@@ -100,6 +100,18 @@ def check(level, root):
                     == models["senses"].read(tone(6)).label
                     == "RESOURCE_SIGNAL"
                 )
+            if level >= 4:
+                import math
+
+                joints = models["embodiment"].joints(0.125, 0, 0, 0, 0)
+                assert len(joints) == 8 and all(
+                    math.isclose(a, b, abs_tol=1e-12)
+                    for a, b in zip(
+                        joints,
+                        results["joint_targets_at_one_eighth_second"],
+                        strict=True,
+                    )
+                )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -134,5 +146,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in (1, 2, 3):
+        for edition in (1, 2, 3, 4):
             check(edition, Path(tmp))

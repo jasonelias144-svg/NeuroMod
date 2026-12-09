@@ -1,0 +1,22 @@
+#!/bin/sh
+# Use an installed v4 CPU runtime with pytest. Check older studies against their receipts.
+set -eu
+cd "$(dirname "$0")/../.."
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+python study/neuromod2-v4/source_zip.py --check
+python study/releases/check_full.py
+python study/neuromod2-v2/check_compat.py
+sh study/neuromod2-v1/check.sh
+python study/neuromod2-v2/radio_trial.py --seed 7 --export "$work/radio.json"
+cmp "$work/radio.json" neuromod2/src/neuromod2/radio.json
+python study/neuromod2-v2/bench.py > "$work/v2.jsonl"
+cmp "$work/v2.jsonl" study/neuromod2-v2/results.jsonl
+python study/neuromod2-v3/bench.py --export "$work/senses.json"
+cmp "$work/senses.json" neuromod2/src/neuromod2/senses.json
+python study/neuromod2-v3/bench.py > "$work/v3.jsonl"
+cmp "$work/v3.jsonl" study/neuromod2-v3/results.jsonl
+python study/neuromod2-v4/bench.py --default "$work/embodiment.json" --states "$work/v4.jsonl" > "$work/missions.jsonl"
+cmp "$work/missions.jsonl" study/neuromod2-v4/results.jsonl
+cmp "$work/embodiment.json" neuromod2/src/neuromod2/embodiment.json
+python study/neuromod2-v4/verify_states.py "$work/v4.jsonl"
