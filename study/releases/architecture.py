@@ -84,6 +84,8 @@ def census(path):
                     "metric.entry",
                     "survey.paced",
                     "survey.mapped",
+                    "buffer.entry",
+                    "window.adapted",
                 ):
                     counted[role]["graph"] = resident.architecture()
             by_seed[str(seed)] = {

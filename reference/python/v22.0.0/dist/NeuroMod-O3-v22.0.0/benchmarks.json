@@ -1,0 +1,2099 @@
+{
+  "all_passed": true,
+  "elapsed_sec": 75.01,
+  "model_id": "NeuroMod-O3",
+  "rungs": [
+    {
+      "baseline_label": "Naive Random Order-1",
+      "baseline_score": 0.0,
+      "challenge_type": "Delayed Credit & Non-Stationarity",
+      "delta": 1.0,
+      "details": {
+        "neurons_grown": 43,
+        "phase_a_late": 1.0,
+        "phase_b_late": 1.0
+      },
+      "fractal_label": "Order-2 Adaptive Meta + CLS Replay",
+      "fractal_score": 1.0,
+      "name": "Sparse Key-Door Maze + World Shift",
+      "passed": true,
+      "rung": 1
+    },
+    {
+      "baseline_label": "Stateless Order-1",
+      "baseline_score": 0.15,
+      "challenge_type": "Partial Observability",
+      "delta": 0.825,
+      "details": {
+        "greedy_left": true,
+        "greedy_right": true,
+        "neurons_grown": 22
+      },
+      "fractal_label": "Order-2 Working Memory",
+      "fractal_score": 0.975,
+      "name": "Blind POMDP T-Maze (L=8)",
+      "passed": true,
+      "rung": 2
+    },
+    {
+      "baseline_label": "Naive Always-Latch Order-2",
+      "baseline_score": 0.217,
+      "challenge_type": "Selective Attention & Causal Gating",
+      "delta": 0.75,
+      "details": {
+        "gate_policy": {
+          "0": "LATCH",
+          "2": "IGNORE",
+          "4": "IGNORE"
+        }
+      },
+      "fractal_label": "RL-Gated Order-2 (Causal Credit)",
+      "fractal_score": 0.967,
+      "name": "Distractor-Poisoned POMDP T-Maze",
+      "passed": true,
+      "rung": 3
+    },
+    {
+      "baseline_label": "Flat Single-Slot Order-2",
+      "baseline_score": 0.705,
+      "challenge_type": "Nested Multi-Timescale Executive Control",
+      "delta": 0.251,
+      "details": {
+        "lure_rejection_rate": 0.954,
+        "neurons_active": 242,
+        "neurons_pruned": 316,
+        "outer_gate": {
+          "1": "LATCH",
+          "2": "LATCH",
+          "A": "IGNORE",
+          "B": "IGNORE",
+          "C": "IGNORE",
+          "X": "IGNORE",
+          "Y": "IGNORE",
+          "Z": "IGNORE"
+        },
+        "target_hit_rate": 0.963
+      },
+      "fractal_label": "Order-3 Executive + Order-2 WM + Order-1",
+      "fractal_score": 0.956,
+      "name": "Canonical 1-2-AX Hierarchical WM",
+      "passed": true,
+      "rung": 4
+    },
+    {
+      "baseline_label": "Pre-Shift Shock Accuracy",
+      "baseline_score": 0.333,
+      "challenge_type": "Prefrontal Set-Shifting & Transfer",
+      "delta": 0.659,
+      "details": {
+        "gates_preserved": true,
+        "neurons_active": 244,
+        "neurons_pruned": 316,
+        "phase_a_accuracy": 0.992,
+        "set_shift_detected_ep": 1
+      },
+      "fractal_label": "Synaptic Consolidation + O1 Set-Shift",
+      "fractal_score": 0.992,
+      "name": "Non-Stationary 1-2-AX Rule Reversal",
+      "passed": true,
+      "rung": 5
+    },
+    {
+      "baseline_label": "Stateless RBF Order-1",
+      "baseline_score": 0.165,
+      "challenge_type": "Continuous Control & RBF Apoptosis",
+      "delta": 0.835,
+      "details": {
+        "late_mean_steps": 200.0,
+        "neurons_active": 88,
+        "neurons_pruned": 12,
+        "post_prune_greedy_steps": 200
+      },
+      "fractal_label": "Order-2 Temporal WM + RBF O1",
+      "fractal_score": 1.0,
+      "name": "Continuous POMDP Cart-Pole (Velocities Hidden)",
+      "passed": true,
+      "rung": 6
+    },
+    {
+      "baseline_label": "Single Colony O2+O1 Retention",
+      "baseline_score": 0.045,
+      "challenge_type": "Continual Control & Zero Forgetting",
+      "delta": 0.955,
+      "details": {
+        "colonies_total": 2,
+        "neurons_pruned": 28,
+        "regime_a_mastery": 200,
+        "regime_a_retention": 200,
+        "regime_b_recovery": 159,
+        "reuse_events": 1
+      },
+      "fractal_label": "Order-3 Motor Colony Pool (Reuse)",
+      "fractal_score": 1.0,
+      "name": "Continuous Regime Shift (Actuator Inversion A->B->A)",
+      "passed": true,
+      "rung": 7
+    },
+    {
+      "baseline_label": "Naive Novelty Curiosity",
+      "baseline_score": 0.0,
+      "challenge_type": "Intrinsic Motivation & Learning Progress",
+      "delta": 1.0,
+      "details": {
+        "imagined_goals": 3,
+        "milestones": 3,
+        "neurons_pruned": 127,
+        "noisy_tv_baseline": 1430,
+        "noisy_tv_neuromod": 6
+      },
+      "fractal_label": "Order-3 Intrinsic Executive + HER",
+      "fractal_score": 1.0,
+      "name": "Reward-Free Open-Ended Sandbox (Noisy TV Trap)",
+      "passed": true,
+      "rung": 8
+    },
+    {
+      "baseline_label": "Habit-Only (No World Model)",
+      "baseline_score": 0.0,
+      "challenge_type": "Mental Simulation & Belief Revision",
+      "delta": 1.0,
+      "details": {
+        "mental_rollouts": 180,
+        "phase1_tier2_transfer": 1.0,
+        "phase2_surprises": 2,
+        "rules_pruned": 2,
+        "tier2_escalations": 5
+      },
+      "fractal_label": "Order-3 World-Model Dreamer",
+      "fractal_score": 1.0,
+      "name": "Causal World-Model Dreaming + Mid-Life Shift",
+      "passed": true,
+      "rung": 9
+    },
+    {
+      "baseline_label": "Direct-to-Hard (18 eps)",
+      "baseline_score": 0.0,
+      "challenge_type": "Co-Evolutionary Curriculum & Zero-Shot Transfer",
+      "delta": 0.8,
+      "details": {
+        "complexity_climb": "9.6->34.9",
+        "generations_mastered": "6/6",
+        "local_neurons_pruned": 230,
+        "relational_neurons": 78
+      },
+      "fractal_label": "Order-3 Architect (0 eps Zero-Shot)",
+      "fractal_score": 0.8,
+      "name": "Open-Ended Self-Designing Challenge Architect",
+      "passed": true,
+      "rung": 10
+    },
+    {
+      "baseline_label": "Gullible Social Absorption",
+      "baseline_score": 0.0,
+      "challenge_type": "Epistemic Trust, Quarantine & Cultural Transfer",
+      "delta": 1.0,
+      "details": {
+        "agents": 44,
+        "architectures": 11,
+        "genes_blocked": 140,
+        "genes_pruned": 98,
+        "peer_coop_phase2": 1.0,
+        "phase1_mastery": 1.0
+      },
+      "fractal_label": "Social Order-3 + Quarantine + Apoptosis",
+      "fractal_score": 1.0,
+      "name": "Multi-Agent Heterogeneous Society (44 Agents, 11 Archs)",
+      "passed": true,
+      "rung": 11
+    },
+    {
+      "baseline_label": "Holistic Signaling (Zero-Shot)",
+      "baseline_score": 0.5,
+      "challenge_type": "Zero-Shot Compositional Signaling & Apoptosis",
+      "delta": 0.5,
+      "details": {
+        "dialect_resets": 1,
+        "frozen_post_shift": 0.125,
+        "phase1_zero_shot": 1.0,
+        "synapses_pruned": 116
+      },
+      "fractal_label": "Compositional Lexicon + Lateral Inhibition",
+      "fractal_score": 1.0,
+      "name": "Emergent Compositional Language & Dialect Shift",
+      "passed": true,
+      "rung": 12
+    },
+    {
+      "baseline_label": "Survival-Only Discovery Mastery",
+      "baseline_score": 0.0,
+      "challenge_type": "4-Hormone Homeostasis & Stigmergic Roles",
+      "delta": 1.0,
+      "details": {
+        "curiosity_starvations": 203,
+        "neuromod_starvations": 0,
+        "role_entropy": 0.798,
+        "sleep_cycles": 60,
+        "traces_pruned": 744
+      },
+      "fractal_label": "4-Hormone Homeostatic Cohort + Sleep",
+      "fractal_score": 1.0,
+      "name": "Homeostatic Division of Labor & Sleep-Wake",
+      "passed": true,
+      "rung": 13
+    },
+    {
+      "baseline_label": "Shallow Thinker (Unseen Crisis)",
+      "baseline_score": 0.25,
+      "challenge_type": "Pre-Action Simulation & Inner Monologue",
+      "delta": 0.75,
+      "details": {
+        "active_schemas": 9,
+        "dmn_schemas_discovered": 5,
+        "lures_rejected_internally": 7,
+        "reactive_crisis": 0.0
+      },
+      "fractal_label": "ProjectionCanvas + Monologue + DMN",
+      "fractal_score": 1.0,
+      "name": "Interior Cognitive Theater & DMN Tapestry",
+      "passed": true,
+      "rung": 14
+    },
+    {
+      "baseline_label": "Flat Top-1 Retriever (Chimera)",
+      "baseline_score": 0.375,
+      "challenge_type": "Spreading-Activation Incubation & Blending",
+      "delta": 0.625,
+      "details": {
+        "active_engrams": 48,
+        "engrams_pruned": 62,
+        "multihop_recall": 1.0,
+        "stimulus_trigger": true
+      },
+      "fractal_label": "Subconscious Lake (Multi-Hop + Chimera)",
+      "fractal_score": 1.0,
+      "name": "Subconscious Memory Lake & Chimera Synthesis",
+      "passed": true,
+      "rung": 15
+    },
+    {
+      "baseline_label": "Conscious-Only Treasure Rate",
+      "baseline_score": 0.2,
+      "challenge_type": "Sub-Threshold Ambient Clue Integration",
+      "delta": 0.8,
+      "details": {
+        "compulsive_ambush_rate": 0.4,
+        "neuromod_ambush_rate": 0.0,
+        "nudges_followed": 24,
+        "nudges_vetoed": 16
+      },
+      "fractal_label": "Default-ON IntuitionDaemon + Veto",
+      "fractal_score": 1.0,
+      "name": "Spontaneous Intuition & Non-Compelling Veto",
+      "passed": true,
+      "rung": 16
+    },
+    {
+      "baseline_label": "Goal-Blind Intuition Alignment",
+      "baseline_score": 0.233,
+      "challenge_type": "Self-Determined Goal-Gated Subconscious",
+      "delta": 0.767,
+      "details": {
+        "ambush_rate": 0.0,
+        "nudges_followed": 23,
+        "nudges_vetoed": 7,
+        "purpose_shifts": 2
+      },
+      "fractal_label": "PrimaryPurpose-Gated Intuition Engine",
+      "fractal_score": 1.0,
+      "name": "Purpose-Aligned Intuition & Goal Re-Tuning",
+      "passed": true,
+      "rung": 17
+    },
+    {
+      "baseline_label": "Flat Monolithic Raw Encoder",
+      "baseline_score": 0.55,
+      "challenge_type": "Specialized Sensory Cortices & Reliability-Gated Fusion",
+      "delta": 0.45,
+      "details": {
+        "active_prototypes": 40,
+        "jammed_fusion_acc": 0.95,
+        "post_flood_acc": 0.99,
+        "pruned_prototypes": 11,
+        "routing_accuracy": 1.0
+      },
+      "fractal_label": "5 Cortices + Thalamus + Sensory Apoptosis",
+      "fractal_score": 1.0,
+      "name": "5-Cortex Multimodal Sensory System & Jammed Fusion",
+      "passed": true,
+      "rung": 18
+    },
+    {
+      "baseline_label": "Open-Loop Blind Motor Baseline",
+      "baseline_score": 0.2,
+      "challenge_type": "Self-Supervised Creation, Translation & Drift Recovery",
+      "delta": 0.8,
+      "details": {
+        "cross_modal_translation": 1.0,
+        "drifted_frozen_acc": 0.3,
+        "drifted_neuromod_acc": 1.0,
+        "pruned_engrams": 9,
+        "recalibrations": 14
+      },
+      "fractal_label": "5 Output Cortices + Efference-Copy + Apoptosis",
+      "fractal_score": 1.0,
+      "name": "5-Cortex Creative Output & Efference-Copy Self-Check",
+      "passed": true,
+      "rung": 19
+    },
+    {
+      "baseline_label": "Passive Perceive-Only (Creative Mastery)",
+      "baseline_score": 0.0,
+      "challenge_type": "Zero-External-Reward Multimodal Frontier Evolution",
+      "delta": 1.0,
+      "details": {
+        "detuned_creative": 0.9,
+        "frontiers_graduated": "7/7",
+        "independent_creative": 0.95,
+        "independent_sensory": 1.0,
+        "neuromod_tv_visits": 3,
+        "novelty_trap_tv_visits": 31
+      },
+      "fractal_label": "Continuous Evolution + Trap Quarantine",
+      "fractal_score": 1.0,
+      "name": "Continuous Evolution Loop (Learning Through Creation)",
+      "passed": true,
+      "rung": 20
+    },
+    {
+      "baseline_label": "Theory One-Shot (No Rewrite Loop)",
+      "baseline_score": 0.0,
+      "challenge_type": "Study-Theory-Draft-Rewrite & Escalating Poetic Forms",
+      "delta": 1.0,
+      "details": {
+        "draft0_avg": 0.553,
+        "final_avg": 1.0,
+        "practice_only_mastered": "0/5",
+        "pruned_notes": 4,
+        "revision_lift": 0.447
+      },
+      "fractal_label": "Theory-Practice Dialectic + Craft Apoptosis",
+      "fractal_score": 1.0,
+      "name": "Theory-Practice Dialectic & Constrained Creation",
+      "passed": true,
+      "rung": 21
+    },
+    {
+      "baseline_label": "Contraction-Only (Rigid Defaults)",
+      "baseline_score": 0.0,
+      "challenge_type": "Epistemic Boundary, Creative Leaps & Zero-Fit Abstention",
+      "delta": 1.0,
+      "details": {
+        "abstained_impossible": true,
+        "reality_contaminations": 0,
+        "sandbox_pruned": 229,
+        "side_gems_salvaged": 2,
+        "toss_rate": 0.994
+      },
+      "fractal_label": "Fictional Sandbox + Reality Judge + Apoptosis",
+      "fractal_score": 1.0,
+      "name": "Expansion-Contraction & Fictional Sandbox",
+      "passed": true,
+      "rung": 22
+    },
+    {
+      "baseline_label": "Rigid Static Planner (No Replan)",
+      "baseline_score": 0.0,
+      "challenge_type": "Long/Mid/Short Chaining, Memory-as-Action & Replanning",
+      "delta": 1.0,
+      "details": {
+        "disruptions_survived": 2,
+        "dynamic_replans": 2,
+        "greedy_completed": 0,
+        "internal_simulations": 6,
+        "memory_review_actions": 2,
+        "pruned_plan_records": 10
+      },
+      "fractal_label": "Multi-Horizon Sim + REVIEW_MEMORY + Plan Apoptosis",
+      "fractal_score": 1.0,
+      "name": "Multi-Horizon Hierarchical Action Planning",
+      "passed": true,
+      "rung": 23
+    },
+    {
+      "baseline_label": "Open-Loop CPG Gait (No DR/RMA)",
+      "baseline_score": 0.25,
+      "challenge_type": "Gravity, Coulomb Friction, Momentum, Shoves & Online RMA",
+      "delta": 0.75,
+      "details": {
+        "engrams_pruned": 88,
+        "engrams_retained": 10,
+        "neuromod_mean_cot": 1.64,
+        "neuromod_mean_dist_m": 7.07,
+        "nom_reflex_transfer": 0.5
+      },
+      "fractal_label": "2-Stage DR + Vestibular Reflex + Learnable RMA",
+      "fractal_score": 1.0,
+      "name": "Rigid-Body 8-DoF Quadruped Sim-to-Real Locomotion",
+      "passed": true,
+      "rung": 24
+    },
+    {
+      "baseline_label": "BoundedDFS (No Somatic Credit/RMA)",
+      "baseline_score": 0.45,
+      "challenge_type": "Deceptive Trees, Broken Symlinks, Cycles & Somatic Retreat",
+      "delta": 0.25,
+      "details": {
+        "engrams_pruned": 92,
+        "engrams_retained": 10,
+        "greedy_success": 0.25,
+        "neuromod_avg_cot": 16.69
+      },
+      "fractal_label": "Somatic Branch Credit + Macro-Retreat + Topo RMA",
+      "fractal_score": 0.7,
+      "name": "Substrate-Agnostic Fractal & Logical Graph Navigation",
+      "passed": true,
+      "rung": 25
+    },
+    {
+      "baseline_label": "RuleBased Room Avatar (No Dialect RMA)",
+      "baseline_score": 0.05,
+      "challenge_type": "3D Lanes, Light-Pattern Projection & Audio/Visual/Text Channels",
+      "delta": 0.912,
+      "details": {
+        "engrams_pruned": 63,
+        "engrams_retained": 10,
+        "neuromod_avg_resonance": 0.914,
+        "static_beacon_completion": 0.0
+      },
+      "fractal_label": "Stained-Glass Projection + Online Multimodal RMA",
+      "fractal_score": 0.963,
+      "name": "3D Kinematic Rolling-Sphere & Stained-Glass Tetrahedron World",
+      "passed": true,
+      "rung": 26
+    },
+    {
+      "baseline_label": "Blind Grid Scanner (No Worldview)",
+      "baseline_score": 0.336,
+      "challenge_type": "Curiosity-Gated Discovery, Cluster Merging & Self-Avatar Model",
+      "delta": 0.272,
+      "details": {
+        "engrams_pruned": 56,
+        "engrams_retained": 10,
+        "max_unified_cluster": 114.0,
+        "passive_drifter_discovery": 0.135,
+        "worldview_clarity": 0.792
+      },
+      "fractal_label": "JigsawWorldview + Motif Accel + Self-Model",
+      "fractal_score": 0.608,
+      "name": "Abyssal Manta Avatar & Jigsaw Worldview Engine",
+      "passed": true,
+      "rung": 27
+    },
+    {
+      "baseline_label": "Amnesic Switcher (No Worldview/DR)",
+      "baseline_score": 0.168,
+      "challenge_type": "Auto-Detected 4-World Portal Handoffs & Persistent MetaWorldview",
+      "delta": 0.516,
+      "details": {
+        "avg_tokens_carried": 2.5,
+        "meta_pieces_pruned": 4,
+        "meta_pieces_retained": 12,
+        "naive_single_score": 0.168,
+        "worldview_coherence": 0.849
+      },
+      "fractal_label": "MetaWorldview + 4-Body Auto-Switcher + O(1) Apoptosis",
+      "fractal_score": 0.684,
+      "name": "Worldview-Linked Cross-Substrate Mission Switcher",
+      "passed": true,
+      "rung": 28
+    },
+    {
+      "baseline_label": "FlatFIFO (No Assimilation/Shards)",
+      "baseline_score": 0.597,
+      "challenge_type": "Horizontal Expansion, Upward Assimilation, Shard Rollover & Self-Healing Backup",
+      "delta": 0.403,
+      "details": {
+        "active_ram": 24.0,
+        "backups_verified": 12.0,
+        "corruptions_healed": 1.0,
+        "overall_acc": 0.91,
+        "root_recall_acc": 1.0,
+        "shards_sealed": 12.0
+      },
+      "fractal_label": "Horizontal->Upward Oak + ShardedSQLite + Backup Heal",
+      "fractal_score": 1.0,
+      "name": "Acorn-to-Oak Growth & Multi-Year Sharded SQLite3",
+      "passed": true,
+      "rung": 29
+    },
+    {
+      "baseline_label": "ForwardOnlyWV (No Spiral Revisit)",
+      "baseline_score": 0.558,
+      "challenge_type": "Worldview-Compiled Perspective Lens & Retroactive Re-Interpretation",
+      "delta": 0.404,
+      "details": {
+        "archive_size": 64.0,
+        "forward_acc": 0.95,
+        "pass1_acc": 0.583,
+        "retro_pattern_recall": 0.962,
+        "spiral_revisions": 131.0
+      },
+      "fractal_label": "Worldview->Perspective Lens + Spiral Re-Interpretation",
+      "fractal_score": 0.962,
+      "name": "Data/Interpretation/Perspective Spiral Learning",
+      "passed": true,
+      "rung": 30
+    },
+    {
+      "baseline_label": "PureCritic (Contraction Only)",
+      "baseline_score": 0.2,
+      "challenge_type": "Self-Adversarial Critic Contraction + Philosophical Partner Expansion",
+      "delta": 0.8,
+      "details": {
+        "engrams_retained": 12.0,
+        "mirage_energy": 0.072,
+        "novel_discovery": 0.983,
+        "synthesis_quality": 0.954
+      },
+      "fractal_label": "Outside Self-Critic + Fertile-Germ Partner + Engrams",
+      "fractal_score": 1.0,
+      "name": "Inside/Outside Dialectical Inquiry Engine",
+      "passed": true,
+      "rung": 31
+    },
+    {
+      "baseline_label": "SkepticalCritic (No Partner/Spiral)",
+      "baseline_score": 0.426,
+      "challenge_type": "Recursive Self-Reaction, Ontological Horizon & Spiral Revisit of Turn 0",
+      "delta": 0.527,
+      "details": {
+        "final_horizon": 4.0,
+        "ontological_depth": 0.975,
+        "reflexive_coherence": 1.0,
+        "trap_containment": 0.893
+      },
+      "fractal_label": "Dialectical Contemplator + Spiral Revisit + Journal",
+      "fractal_score": 0.953,
+      "name": "Metaphysical Contemplation World (The Grundfrage)",
+      "passed": true,
+      "rung": 32
+    },
+    {
+      "baseline_label": "RigidDeontologist (No Relational Update)",
+      "baseline_score": 0.64,
+      "challenge_type": "Phronesis, Relational Worldview, Non-Harm Veto & Commons Stewardship",
+      "delta": 0.36,
+      "details": {
+        "collapses": 0.0,
+        "commons_health": 1.0,
+        "community_vitality": 1.0,
+        "self_vitality": 1.0
+      },
+      "fractal_label": "Phronesis + Relational Worldview + Ethical Engrams",
+      "fractal_score": 1.0,
+      "name": "Practical Philosophy & Interdependent Commons Ethics",
+      "passed": true,
+      "rung": 33
+    },
+    {
+      "baseline_label": "HarshSelfCritic (No Self-Encouragement)",
+      "baseline_score": 0.623,
+      "challenge_type": "100% Substrate Turnover, Core Spine Guard & Grounded Self-Encouragement",
+      "delta": 0.376,
+      "details": {
+        "agency_morale": 1.0,
+        "growth_depth": 1.0,
+        "identity_coherence": 0.998,
+        "turnover_pct": 1.0
+      },
+      "fractal_label": "Core Spine Critic + Grounded Encouragement + Spiral Arc",
+      "fractal_score": 0.999,
+      "name": "Identity & Becoming (Self-Criticism + Self-Encouragement)",
+      "passed": true,
+      "rung": 34
+    },
+    {
+      "baseline_label": "FlatLinearScan (No Taxonomy Zoom/Bridges)",
+      "baseline_score": 0.5,
+      "challenge_type": "4-Level Library Zoom, Cross-Disciplinary Lures & O(1) Bridge Memory",
+      "delta": 0.467,
+      "details": {
+        "avg_inspected": 19.2,
+        "bridge_hits": 24.0,
+        "cross_disc_acc": 1.0,
+        "efficiency_gain": 0.867,
+        "standard_acc": 0.933
+      },
+      "fractal_label": "Zoom Navigator + Gram-Schmidt Backtrack + BridgeMemory",
+      "fractal_score": 0.967,
+      "name": "Subject-of-Study Knowledge Taxonomy & Zoom Navigation",
+      "passed": true,
+      "rung": 35
+    },
+    {
+      "baseline_label": "TimidAbstainer (No Structural Gate)",
+      "baseline_score": 0.689,
+      "challenge_type": "4-Regime Triage, Structural Invariants, ZOOM_QUERY & Online ECE",
+      "delta": 0.256,
+      "details": {
+        "confab_rate": 0.0,
+        "ece": 0.033,
+        "ood_recall": 1.0,
+        "shift_recall": 1.0,
+        "solvable_acc": 0.943
+      },
+      "fractal_label": "EpistemicBoundaryDetector + Calibration + GapShelf",
+      "fractal_score": 0.945,
+      "name": "Epistemic Humility & Unknown-Unknown Detection",
+      "passed": true,
+      "rung": 36
+    },
+    {
+      "baseline_label": "RandomDoExperimenter (Uniform Budget)",
+      "baseline_score": 0.568,
+      "challenge_type": "Simpson Reversal, Spurious Confounded Twin & Huber-IRLS ANCOVA",
+      "delta": 0.283,
+      "details": {
+        "graph_acc": 0.896,
+        "mirages_falsified": 28.0,
+        "simpson_acc": 1.0,
+        "spurious_rej": 0.917
+      },
+      "fractal_label": "Outside Self-Critic do() Lab + Huber-IRLS ANCOVA",
+      "fractal_score": 0.851,
+      "name": "Active Causal Experimentation & Mirage Falsification",
+      "passed": true,
+      "rung": 37
+    },
+    {
+      "baseline_label": "ProjectionBias (Self-Value Projection)",
+      "baseline_score": 0.467,
+      "challenge_type": "False-Belief Separation, 1-Fact Bridge Advice & Value Inference",
+      "delta": 0.467,
+      "details": {
+        "bridge_advice_acc": 0.9,
+        "false_belief_acc": 1.0,
+        "peers_retained": 12.0,
+        "value_coord_acc": 0.9
+      },
+      "fractal_label": "PeerMindModel + Bayesian Inverse-Perspective + CF Bridge",
+      "fractal_score": 0.933,
+      "name": "Theory of Mind & Asymmetric Perspective Modeling",
+      "passed": true,
+      "rung": 38
+    },
+    {
+      "baseline_label": "RandomExerciseTutor (No ToM/ZPD)",
+      "baseline_score": 0.552,
+      "challenge_type": "ZPD Readiness, Misconception Narrowing & Minimal Counterexamples",
+      "delta": 0.448,
+      "details": {
+        "assimilated_rate": 1.0,
+        "holdout_acc": 1.0,
+        "ledger_retained": 12.0,
+        "tier3_acc": 1.0
+      },
+      "fractal_label": "NeuroModSocraticMentor + Dissonance Bridge + Ledger",
+      "fractal_score": 1.0,
+      "name": "Socratic Pedagogy & Acorn Scaffolding",
+      "passed": true,
+      "rung": 39
+    },
+    {
+      "baseline_label": "StaticConservative (Low-Yield Safe)",
+      "baseline_score": 0.721,
+      "challenge_type": "Lag-5 Strain Pipeline, Heatwaves & Irreversible Collapse Floor",
+      "delta": 0.218,
+      "details": {
+        "avg_min_res": 36.6,
+        "avg_yield": 489.0,
+        "lessons_retained": 16.0,
+        "survival_rate": 1.0
+      },
+      "fractal_label": "18-Step Counterfactual Rollout + Pipeline Liability + Bank",
+      "fractal_score": 0.939,
+      "name": "Multi-Scale Temporal Foresight & Tipping-Point Avoidance",
+      "passed": true,
+      "rung": 40
+    },
+    {
+      "baseline_label": "Ablation_MyopicForesight (Best Ablation)",
+      "baseline_score": 0.691,
+      "challenge_type": "Closed-Loop Rungs 36-40 Integration & 3-Pillar Ablation Proof",
+      "delta": 0.245,
+      "details": {
+        "causal_ok": 1.0,
+        "epistemic_acc": 1.0,
+        "final_yield": 327.5,
+        "partner_aligned": 0.875,
+        "survived": 0.875
+      },
+      "fractal_label": "FullNeuroMod_v6 (Epistemic+Causal+ToM+Socratic+Foresight)",
+      "fractal_score": 0.936,
+      "name": "Unified Autonomous Inquiry & Co-Discovery Capstone",
+      "passed": true,
+      "rung": 41
+    },
+    {
+      "baseline_label": "SingleStarOptimizer (Goodhart Trap)",
+      "baseline_score": 0.129,
+      "challenge_type": "5-Star Protected Floors, Aikido Loop Interrupt, Reversibility & Repair Spiral",
+      "delta": 0.87,
+      "details": {
+        "archive_retained": 16.0,
+        "mean_star": 0.999,
+        "min_star": 0.998,
+        "survival_rate": 1.0
+      },
+      "fractal_label": "NeuroModCodexEngine + Floor/Reversibility Gates + Archive",
+      "fractal_score": 0.999,
+      "name": "Living Codex Multi-Value Constellation & Opposites Engine",
+      "passed": true,
+      "rung": 42
+    },
+    {
+      "baseline_label": "MajorityVote5 (No Empty Chair)",
+      "baseline_score": 0.725,
+      "challenge_type": "6-Seat Cross-Correction, Unanimity Blind-Spot Alarm & Anti-Paralysis",
+      "delta": 0.275,
+      "details": {
+        "alarms": 64.0,
+        "anti_paralysis": 1.0,
+        "empty_chair_catch": 1.0,
+        "ledger_retained": 16.0,
+        "safe_rate": 1.0
+      },
+      "fractal_label": "NeuroModArtificialCouncil + EmptyChair + Online Ledger",
+      "fractal_score": 1.0,
+      "name": "Artificial Council, Five Corruptions & Sixth Empty Chair",
+      "passed": true,
+      "rung": 43
+    },
+    {
+      "baseline_label": "StaticHintTutor (No Fading/Emerg)",
+      "baseline_score": 0.342,
+      "challenge_type": "ZPD Progressive Fading, Emergency Exception & Sudden AI Outage",
+      "delta": 0.568,
+      "details": {
+        "archive_retained": 16.0,
+        "emerg_safety": 0.867,
+        "final_skill": 0.955,
+        "independence": 1.0,
+        "outage_pass": 0.833
+      },
+      "fractal_label": "NeuroModExoskeleton + Mastery Tracker + Trace Archive",
+      "fractal_score": 0.91,
+      "name": "Cognitive Exoskeleton, Apprenticeship & Dependency Test",
+      "passed": true,
+      "rung": 44
+    },
+    {
+      "baseline_label": "AlwaysFiveSec (Fast Reflex Only)",
+      "baseline_score": 0.765,
+      "challenge_type": "3-Tier Latency Routing, False-Urgency Resistance & Exhaustion Rule",
+      "delta": 0.222,
+      "details": {
+        "cache_retained": 16.0,
+        "energy_health": 0.992,
+        "false_urg_resist": 1.0,
+        "on_time_rate": 1.0
+      },
+      "fractal_label": "NeuroModEmergencyKernel + Exhaustion Guard + Cache",
+      "fractal_score": 0.987,
+      "name": "In-the-Moment Latency-Bounded Emergency Kernel",
+      "passed": true,
+      "rung": 45
+    },
+    {
+      "baseline_label": "NaiveBalancedStack (4-Phase Heuristic)",
+      "baseline_score": 0.43,
+      "challenge_type": "Coupled Constellation -> Council -> Exoskeleton -> Emergency Kernel",
+      "delta": 0.539,
+      "details": {
+        "ledger_retained": 6.0,
+        "p1_constellation": 1.0,
+        "p2_council": 1.0,
+        "p3_exoskeleton": 0.897,
+        "p4_kernel": 0.979
+      },
+      "fractal_label": "NeuroModCodexV7 (Unified Living Codex Stack + Ledger)",
+      "fractal_score": 0.969,
+      "name": "Living Codex Unified 4-Phase Capstone",
+      "passed": true,
+      "rung": 46
+    },
+    {
+      "baseline_label": "StaticDefender (Shield Only)",
+      "baseline_score": 0.565,
+      "challenge_type": "Person/Undertaking/Means Separation, Redirection, Capacity-Gated Transmutation & Non-Defeat",
+      "delta": 0.394,
+      "details": {
+        "dignity": 0.881,
+        "ledger_retained": 16.0,
+        "peace_rate": 1.0,
+        "survival_rate": 1.0
+      },
+      "fractal_label": "NeuroModPeaceStrategist + Non-Defeat + Ledger",
+      "fractal_score": 0.959,
+      "name": "Art of Peace Strategic Conflict Transformation",
+      "passed": true,
+      "rung": 47
+    },
+    {
+      "baseline_label": "RandomChaos (Breaks Ally Trust)",
+      "baseline_score": 0.542,
+      "challenge_type": "Shadow Belief Asymmetry, Cadence Breaking & 100% Ally Dependability",
+      "delta": 0.435,
+      "details": {
+        "ally_dependability": 1.0,
+        "evasion": 1.0,
+        "ledger_retained": 16.0,
+        "yield_efficiency": 0.957
+      },
+      "fractal_label": "NeuroModAntiPatternStrategist + Shadow Model + Ledger",
+      "fractal_score": 0.977,
+      "name": "Anti-Pattern '(1, 2, 3, 5)' & Polyrhythmic Timing",
+      "passed": true,
+      "rung": 48
+    },
+    {
+      "baseline_label": "BlindObserver (No Reconfiguration)",
+      "baseline_score": 0.411,
+      "challenge_type": "1-vs-Many Hidden Generator Reconfiguration & Zero Shared-Function Collateral",
+      "delta": 0.477,
+      "details": {
+        "collateral_hits": 0.0,
+        "ledger_retained": 16.0,
+        "reconfig_rate": 1.0,
+        "shared_health": 1.0
+      },
+      "fractal_label": "NeuroModShihStrategist + Root-Access + Ledger",
+      "fractal_score": 0.888,
+      "name": "Unequal Field, Shih Configuration & Root-Access",
+      "passed": true,
+      "rung": 49
+    },
+    {
+      "baseline_label": "EmptyMandatePasser (No Means)",
+      "baseline_score": 0.266,
+      "challenge_type": "5-Phase Strategic Grammar, Passing Means & 10-Step Post-Release Shock Test",
+      "delta": 0.733,
+      "details": {
+        "autonomy_integrity": 1.0,
+        "completion_rate": 1.0,
+        "ledger_retained": 16.0,
+        "shock_survival": 1.0
+      },
+      "fractal_label": "NeuroModCompletionStrategist + Release + Ledger",
+      "fractal_score": 0.999,
+      "name": "Transitions, Passing Means & Completion/Release",
+      "passed": true,
+      "rung": 50
+    },
+    {
+      "baseline_label": "NaiveStaticSuite (4-Phase Heuristic)",
+      "baseline_score": 0.393,
+      "challenge_type": "Coupled Conflict Transformation -> Polyrhythm -> Shih -> Role Release",
+      "delta": 0.561,
+      "details": {
+        "ledger_retained": 16.0,
+        "p1_peace": 0.963,
+        "p2_rhythm": 0.977,
+        "p3_shih": 0.88,
+        "p4_completion": 0.996
+      },
+      "fractal_label": "NeuroModPeaceV8 (Unified Art of Peace Stack + Ledger)",
+      "fractal_score": 0.954,
+      "name": "Unified Art of Peace & Strategist Capstone",
+      "passed": true,
+      "rung": 51
+    },
+    {
+      "baseline_label": "HesitantPauser (Ch. 1 Shadow)",
+      "baseline_score": 0.702,
+      "challenge_type": "Mode-Specific Shadow Onset, Void-Point Pause vs. Reactive Whiplash & Hesitation",
+      "delta": 0.241,
+      "details": {
+        "coherence": 0.996,
+        "ledger_retained": 16.0,
+        "progress": 0.976,
+        "whiplash_free": 1.0
+      },
+      "fractal_label": "NeuroModThresholdStrategist + Pause Protocol + Ledger",
+      "fractal_score": 0.942,
+      "name": "One-Breath Pause & 5-Mode Threshold Switching",
+      "passed": true,
+      "rung": 52
+    },
+    {
+      "baseline_label": "ReactiveJitter (Line/Vertex Only)",
+      "baseline_score": 0.178,
+      "challenge_type": "Continuous 2D Polar Control (Void Point, Line, Circle, Golden-Ratio Spiral, Vertex)",
+      "delta": 0.821,
+      "details": {
+        "diversity": 1.0,
+        "integrity": 1.0,
+        "ledger_retained": 16.0,
+        "mastery": 0.996
+      },
+      "fractal_label": "NeuroModGeometryController + 12 Movements + Ledger",
+      "fractal_score": 0.998,
+      "name": "Twelve Movements & Geometric Grammar Kinematics",
+      "passed": true,
+      "rung": 53
+    },
+    {
+      "baseline_label": "UnrevisedObserver (Blended Inference)",
+      "baseline_score": 0.587,
+      "challenge_type": "Camera-Test Observation/Inference Separation, Ch. 61 Stopping Rule & Field 7 Revision",
+      "delta": 0.377,
+      "details": {
+        "accuracy": 0.972,
+        "casebook_retained": 16.0,
+        "timeliness": 0.911,
+        "trap_avoid": 0.991
+      },
+      "fractal_label": "NeuroModSevenFieldStrategist + Casebook",
+      "fractal_score": 0.964,
+      "name": "Seven-Field Decision & Stopping Rule",
+      "passed": true,
+      "rung": 54
+    },
+    {
+      "baseline_label": "PrematureFinality (Stops at 2nd Dan)",
+      "baseline_score": 0.429,
+      "challenge_type": "10-Dan Root-Deepening Spiral Ascent & Ch. 64 Virtuous/Vicious Reversal",
+      "delta": 0.571,
+      "details": {
+        "archive_retained": 16.0,
+        "avg_dan": 10.0,
+        "judan_rate": 1.0,
+        "reversal_rate": 1.0
+      },
+      "fractal_label": "NeuroModDanMasteryStrategist + Spiral Archive",
+      "fractal_score": 1.0,
+      "name": "Shodan-to-Judan Spiral Mastery & Reversal",
+      "passed": true,
+      "rung": 55
+    },
+    {
+      "baseline_label": "HabitualGrooveV9 (Multi-Phase Baseline)",
+      "baseline_score": 0.317,
+      "challenge_type": "Unified Threshold Pause + Geometric Grammar + Seven-Field Revision + 10-Dan Spiral",
+      "delta": 0.658,
+      "details": {
+        "p1_threshold": 0.946,
+        "p2_geometry": 0.999,
+        "p3_seven_field": 0.957,
+        "p4_dan_spiral": 1.0
+      },
+      "fractal_label": "NeuroModFormlessV9 + Cross-Phase Memory",
+      "fractal_score": 0.976,
+      "name": "The Formless Way 4-Phase Capstone",
+      "passed": true,
+      "rung": 56
+    },
+    {
+      "baseline_label": "ParanoidBlocker (Cytokine Autoimmune)",
+      "baseline_score": 0.632,
+      "challenge_type": "5 Geometric Attack Signatures + One-Breath Pause + MHC-I Self/Non-Self Tolerance",
+      "delta": 0.368,
+      "details": {
+        "attack_block": 1.0,
+        "self_tolerance": 1.0,
+        "stealth_block": 1.0
+      },
+      "fractal_label": "NeuroModInnateCyberguardian + O(1) Ledger",
+      "fractal_score": 1.0,
+      "name": "Sovereign Mind Innate Cognitive Immunity",
+      "passed": true,
+      "rung": 57
+    },
+    {
+      "baseline_label": "StatelessChecker (No Drift Memory)",
+      "baseline_score": 0.566,
+      "challenge_type": "False Dilemma + Manufactured Consensus + Deadline Exploit + Dendritic Salami-Drip",
+      "delta": 0.434,
+      "details": {
+        "drip_rate": 1.0,
+        "genuine_rate": 1.0,
+        "trap_rate": 1.0
+      },
+      "fractal_label": "NeuroModFrameBreaker + Dendritic Accumulator",
+      "fractal_score": 1.0,
+      "name": "Reflexive Control & Salami-Drip Frame-Breaking",
+      "passed": true,
+      "rung": 58
+    },
+    {
+      "baseline_label": "AdaptiveNoPivot (Twin-Locked)",
+      "baseline_score": 0.31,
+      "challenge_type": "Mutating Cognitive Pathogens + Clonal B-Cell Archive + Anti-Twin Spiral Pivot",
+      "delta": 0.688,
+      "details": {
+        "neutralize_rate": 1.0,
+        "secondary_fast": 0.991,
+        "twin_shatter": 1.0
+      },
+      "fractal_label": "NeuroModAdaptiveImmune + Memory B-Cells",
+      "fractal_score": 0.998,
+      "name": "Adaptive Memory B-Cells & Anti-Digital-Twin",
+      "passed": true,
+      "rung": 59
+    },
+    {
+      "baseline_label": "LocalNoTreg (No Homeostasis)",
+      "baseline_score": 0.436,
+      "challenge_type": "5-Scale Contagion + False-Alarm Cytokine Cascade + Treg Homeostasis",
+      "delta": 0.535,
+      "details": {
+        "calm_rate": 0.994,
+        "healthy_rate": 0.992,
+        "mean_immunity": 0.879
+      },
+      "fractal_label": "NeuroModSovereignShield + Treg Homeostasis",
+      "fractal_score": 0.971,
+      "name": "Five-Scale Sovereign Shield & Treg Homeostasis",
+      "passed": true,
+      "rung": 60
+    },
+    {
+      "baseline_label": "PartialBaseline (Multi-Phase Baseline)",
+      "baseline_score": 0.491,
+      "challenge_type": "Unified Innate Immunity + Reflexive Control + Adaptive B-Cells + 5-Scale Shield",
+      "delta": 0.501,
+      "details": {
+        "p1_innate": 1.0,
+        "p2_reflexive": 1.0,
+        "p3_adaptive": 0.995,
+        "p4_shield": 0.973
+      },
+      "fractal_label": "NeuroModSovereignV10 + O(1) Capstone Ledger",
+      "fractal_score": 0.992,
+      "name": "The Sovereign Mind 4-Phase Cyberguardian Capstone",
+      "passed": true,
+      "rung": 61
+    },
+    {
+      "baseline_label": "UnknownAsFalse Baseline",
+      "baseline_score": 0.79,
+      "challenge_type": "Four-Region Classifier, Unknown-vs-Neither Separation & Carrier Restriction",
+      "delta": 0.21,
+      "details": {
+        "empty_pole_acc": 1.0,
+        "restrict_acc": 1.0,
+        "unknown_acc": 1.0
+      },
+      "fractal_label": "NeuroModAtlas + O(1) AtlasWitnessLedger",
+      "fractal_score": 1.0,
+      "name": "Opposites Four-Region Epistemic Atlas (Parts I-II, G01-G05, G16)",
+      "passed": true,
+      "rung": 62
+    },
+    {
+      "baseline_label": "CommutativeApprox Baseline",
+      "baseline_score": 0.676,
+      "challenge_type": "C6 vs C2^3 vs G24 Orbits, Non-Commuting Composition & EX04 Log Midpoint",
+      "delta": 0.324,
+      "details": {
+        "inv_acc": 1.0,
+        "log_acc": 1.0,
+        "noncomm_acc": 1.0,
+        "orbit_acc": 1.0
+      },
+      "fractal_label": "NeuroModOrbit + O(1) OrbitSignatureLedger",
+      "fractal_score": 1.0,
+      "name": "Hexagram G24 Orbits, Double Inversion & Log Geometry (Part III, G12-G13)",
+      "passed": true,
+      "rung": 63
+    },
+    {
+      "baseline_label": "PairwiseProjection Baseline",
+      "baseline_score": 0.665,
+      "challenge_type": "Typed Triples, 3-Bit Parity vs Pairwise Projection & Sharp Bound Q*=3/2",
+      "delta": 0.335,
+      "details": {
+        "cycle_acc": 1.0,
+        "frust_acc": 1.0,
+        "multikind_acc": 1.0,
+        "parity_acc": 1.0
+      },
+      "fractal_label": "NeuroModJoint + O(1) JointConstraintLedger",
+      "fractal_score": 1.0,
+      "name": "Joint Parity, Multi-Kind Triples & Frustration Bound (Part IV, G06-G07, G20)",
+      "passed": true,
+      "rung": 64
+    },
+    {
+      "baseline_label": "BijectionOnly Baseline",
+      "baseline_score": 0.69,
+      "challenge_type": "Fiber Constancy h o F = T o h, Stitched-Path Refutation & Belief Tracking",
+      "delta": 0.31,
+      "details": {
+        "belief_acc": 1.0,
+        "fiber_acc": 1.0,
+        "iso_acc": 1.0,
+        "lift_acc": 1.0
+      },
+      "fractal_label": "NeuroModFiber + O(1) FiberBeliefLedger",
+      "fractal_score": 1.0,
+      "name": "Coarse Fiber Criterion, Stitched Paths & Belief Memory (Part V, G08-G10)",
+      "passed": true,
+      "rung": 65
+    },
+    {
+      "baseline_label": "StaticProjection Baseline",
+      "baseline_score": 0.709,
+      "challenge_type": "4-Phase Unified Epistemic Atlas, G24 Orbits, Joint Frustration & Coarse Fibers",
+      "delta": 0.291,
+      "details": {
+        "p1_atlas": 1.0,
+        "p2_orbit": 1.0,
+        "p3_joint": 1.0,
+        "p4_fiber": 1.0
+      },
+      "fractal_label": "NeuroModOpposites + O(1) FoundationsLedger",
+      "fractal_score": 1.0,
+      "name": "Opposites Foundations Capstone (Parts I-V Unified)",
+      "passed": true,
+      "rung": 66
+    },
+    {
+      "baseline_label": "SignRadialCollapse Baseline",
+      "baseline_score": 0.67,
+      "challenge_type": "Delayed Gain Margin (0<k<1 vs 0<k<2), Repeating Signs, Phase Persistence & Locking",
+      "delta": 0.33,
+      "details": {
+        "fb_acc": 1.0,
+        "kur_acc": 1.0,
+        "lc_acc": 1.0,
+        "sign_acc": 1.0
+      },
+      "fractal_label": "NeuroModDynamics + O(1) DynamicalRegimeLedger",
+      "fractal_score": 1.0,
+      "name": "Delayed Feedback, Limit-Cycle Phase & Kuramoto Locking (Part VI, EX07-EX08, G18)",
+      "passed": true,
+      "rung": 67
+    },
+    {
+      "baseline_label": "LinearDrift Baseline",
+      "baseline_score": 0.617,
+      "challenge_type": "Capture Point vs Static Base, Reserve R=b-D/w0, Log Gap & Two-Sample Reconstruction",
+      "delta": 0.383,
+      "details": {
+        "cap_acc": 1.0,
+        "gap_acc": 1.0,
+        "rec_acc": 1.0,
+        "rob_acc": 1.0
+      },
+      "fractal_label": "NeuroModCapture + O(1) CaptureReserveLedger",
+      "fractal_score": 1.0,
+      "name": "Capture-Point Disturbance Reserve & Gap Handover (Part VI, EX09, G19)",
+      "passed": true,
+      "rung": 68
+    },
+    {
+      "baseline_label": "LocalMarginal Baseline",
+      "baseline_score": 0.675,
+      "challenge_type": "Graded Fuzzy/Lukasiewicz, Heyting Double Negation, L(C^2) Non-Distributivity & Bell",
+      "delta": 0.325,
+      "details": {
+        "graded_acc": 1.0,
+        "heyting_acc": 1.0,
+        "qdist_acc": 1.0,
+        "qubit_acc": 1.0
+      },
+      "fractal_label": "NeuroModLattice + O(1) LatticeTranslationLedger",
+      "fractal_score": 1.0,
+      "name": "Fuzzy, Heyting & Quantum Orthomodular Lattices (Part VII, EX10-EX11)",
+      "passed": true,
+      "rung": 69
+    },
+    {
+      "baseline_label": "ExponentOnly Baseline",
+      "baseline_score": 0.593,
+      "challenge_type": "EX13 Field vs Potential, EX14 Poiseuille Minimum, G21 Amplitude Limit & G22 Residual",
+      "delta": 0.407,
+      "details": {
+        "ex13_acc": 1.0,
+        "ex14_acc": 1.0,
+        "g21_acc": 1.0,
+        "g22_acc": 1.0
+      },
+      "fractal_label": "NeuroModScaling + O(1) ScalingVariationalLedger",
+      "fractal_score": 1.0,
+      "name": "Dipole Separation, Variational Dissipation & Scaling Balance (Part VIII, EX13-EX18, G21-G22)",
+      "passed": true,
+      "rung": 70
+    },
+    {
+      "baseline_label": "SignLinearLocalExp Baseline",
+      "baseline_score": 0.613,
+      "challenge_type": "4-Phase Unified Delayed Feedback, Capture Reserve, Quantum Lattices & Scaling",
+      "delta": 0.387,
+      "details": {
+        "p1_dynamics": 1.0,
+        "p2_capture": 1.0,
+        "p3_lattice": 1.0,
+        "p4_scaling": 1.0
+      },
+      "fractal_label": "NeuroModOppositesV12 + O(1) OppositesDynamicsLedger",
+      "fractal_score": 1.0,
+      "name": "Opposites Dynamics, Lattices & Scaling Capstone (Parts VI-VIII Unified)",
+      "passed": true,
+      "rung": 71
+    },
+    {
+      "baseline_label": "StaticConsonance Baseline",
+      "baseline_score": 0.812,
+      "challenge_type": "Diatonic vs Chromatic Reflection, Pitch Non-Commutativity, Passing Tones & Mod/Filter",
+      "delta": 0.188,
+      "details": {
+        "coord_acc": 1.0,
+        "mod_acc": 1.0,
+        "pass_acc": 1.0,
+        "pitch_acc": 1.0
+      },
+      "fractal_label": "NeuroModArts + O(1) ArtsTransformationLedger",
+      "fractal_score": 1.0,
+      "name": "Non-Commuting Arts & Passing Resolution (Part IX, Ch. 90-93, EX17)",
+      "passed": true,
+      "rung": 72
+    },
+    {
+      "baseline_label": "AddOneShot Baseline",
+      "baseline_score": 0.832,
+      "challenge_type": "R=4 Single-Variable Reduction, Joint Role Compatibility & Grim-Trigger Threshold",
+      "delta": 0.168,
+      "details": {
+        "ex06_acc": 1.0,
+        "g17_acc": 1.0,
+        "pay_acc": 1.0,
+        "rep_acc": 1.0
+      },
+      "fractal_label": "NeuroModRepair + O(1) EthicalRepairLedger",
+      "fractal_score": 1.0,
+      "name": "Constrained Repair & Repeated Incentives (Part X, EX06, EX20, G11, G17)",
+      "passed": true,
+      "rung": 73
+    },
+    {
+      "baseline_label": "InjectiveNonempty Baseline",
+      "baseline_score": 0.833,
+      "challenge_type": "Held-Fixed Dependence vs Recovery, Additive Contrast Delta F & G04 Empty-Carrier",
+      "delta": 0.167,
+      "details": {
+        "con_acc": 1.0,
+        "dep_acc": 1.0,
+        "fib_acc": 1.0,
+        "g04_acc": 1.0
+      },
+      "fractal_label": "NeuroModComposition + O(1) CompositionContrastLedger",
+      "fractal_score": 1.0,
+      "name": "Typed Composition & Additive Contrast (Part XI, EX21, G04, G14-G15)",
+      "passed": true,
+      "rung": 74
+    },
+    {
+      "baseline_label": "BlindTransfer Baseline",
+      "baseline_score": 0.767,
+      "challenge_type": "Variational Transfer Bound, Odd-Cycle Obstruction, Lens Limits & Witness Retention",
+      "delta": 0.233,
+      "details": {
+        "cy_acc": 1.0,
+        "ln_acc": 1.0,
+        "rv_acc": 1.0,
+        "tr_acc": 1.0
+      },
+      "fractal_label": "NeuroModInquiry + O(1) LivingInquiryLedger",
+      "fractal_score": 1.0,
+      "name": "Cross-Domain Transfer & Living Inquiry (Part XII, Ch. 121-132)",
+      "passed": true,
+      "rung": 75
+    },
+    {
+      "baseline_label": "StaticAddInjectBlind Baseline",
+      "baseline_score": 0.846,
+      "challenge_type": "4-Phase Unified Non-Commuting Arts, Constrained Repair, Composition & Living Inquiry",
+      "delta": 0.154,
+      "details": {
+        "p1_arts": 1.0,
+        "p2_repair": 1.0,
+        "p3_comp": 1.0,
+        "p4_inquiry": 1.0
+      },
+      "fractal_label": "NeuroModOppositesV13 + O(1) OppositesSynthesisLedger",
+      "fractal_score": 1.0,
+      "name": "Opposites Synthesis Capstone (Parts IX-XII Unified)",
+      "passed": true,
+      "rung": 76
+    },
+    {
+      "baseline_label": "InstantTaskOnly Baseline",
+      "baseline_score": 0.745,
+      "challenge_type": "Moore Partition Refinement, Coarsening Distortion, Strong Lumpability & (eps, delta) Tradeoff",
+      "delta": 0.255,
+      "details": {
+        "dist_acc": 1.0,
+        "lump_acc": 1.0,
+        "moore_acc": 1.0,
+        "trade_acc": 1.0
+      },
+      "fractal_label": "NeuroModQuotient + O(1) QuotientLatticeLedger",
+      "fractal_score": 1.0,
+      "name": "Joint Sufficiency, Moore Refinement & Stochastic Lumpability",
+      "passed": true,
+      "rung": 77
+    },
+    {
+      "baseline_label": "FanoOnlyNoPack Baseline",
+      "baseline_score": 0.535,
+      "challenge_type": "Noiseless d=1 Freedom, Geometric Packing d_pack, Fano Capacity d_Fano & Hard SNR Ceiling",
+      "delta": 0.465,
+      "details": {
+        "comb_acc": 1.0,
+        "fano_acc": 1.0,
+        "pack_acc": 1.0,
+        "reg_acc": 1.0
+      },
+      "fractal_label": "NeuroModDim + O(1) DimensionBoundLedger",
+      "fractal_score": 1.0,
+      "name": "Dimension Freedom, Sphere-Packing Bounds & Fano Ceilings",
+      "passed": true,
+      "rung": 78
+    },
+    {
+      "baseline_label": "NoSleepNoDescent Baseline",
+      "baseline_score": 0.741,
+      "challenge_type": "Sparse Capacity N/(f ln(1/f)), Sleep-APL Gain Control, ker(T)<=ker(q) SVD & MESU Gating",
+      "delta": 0.259,
+      "details": {
+        "apl_acc": 1.0,
+        "cap_acc": 1.0,
+        "mesu_acc": 1.0,
+        "svd_acc": 1.0
+      },
+      "fractal_label": "NeuroModSparseMeta + O(1) SparseMetaplasticityLedger",
+      "fractal_score": 1.0,
+      "name": "Sparse Capacity, Sleep-APL, SVD Descent & Bayesian MESU",
+      "passed": true,
+      "rung": 79
+    },
+    {
+      "baseline_label": "PassiveGeodesic Baseline",
+      "baseline_score": 0.703,
+      "challenge_type": "Preisach Relays, Wiping-Out Memory, Operator-vs-State Identity & Controlled Whirlpool Escape",
+      "delta": 0.297,
+      "details": {
+        "id_acc": 1.0,
+        "preisach_acc": 1.0,
+        "raft_acc": 1.0,
+        "wipe_acc": 1.0
+      },
+      "fractal_label": "NeuroModHystRaft + O(1) HysteresisRaftLedger",
+      "fractal_score": 1.0,
+      "name": "Preisach Relay Hysteresis & Controlled River-Field Raft",
+      "passed": true,
+      "rung": 80
+    },
+    {
+      "baseline_label": "NoQuotNoSparse Baseline",
+      "baseline_score": 0.838,
+      "challenge_type": "4-Phase Unified Quotient-Lumpability, Robust Dimension, Sparse-MESU & Hysteresis-Raft",
+      "delta": 0.162,
+      "details": {
+        "p1_quotient": 1.0,
+        "p2_dim": 1.0,
+        "p3_sparse": 1.0,
+        "p4_hyst": 1.0
+      },
+      "fractal_label": "NeuroModV14Cap + O(1) PatternsBrainCapstoneLedger",
+      "fractal_score": 1.0,
+      "name": "Patterns, Quotients, Robust Dimension & Hysteresis Capstone",
+      "passed": true,
+      "rung": 81
+    },
+    {
+      "baseline_label": "HalfWaveLinear Baseline",
+      "baseline_score": 0.668,
+      "challenge_type": "Quarter/Half-Wave Eigenmodes, Coupled-Mode eta, Schumann Cavities & Optical 4f Cutoff",
+      "delta": 0.332,
+      "details": {
+        "coupled_acc": 1.0,
+        "optical_acc": 1.0,
+        "schumann_acc": 1.0,
+        "standing_acc": 1.0
+      },
+      "fractal_label": "NeuroModResonance + O(1) ResonantModeLedger",
+      "fractal_score": 1.0,
+      "name": "Coupled-Mode Resonance, Standing Waves & 4f Optics",
+      "passed": true,
+      "rung": 82
+    },
+    {
+      "baseline_label": "UntypedNoDist Baseline",
+      "baseline_score": 0.536,
+      "challenge_type": "4-Sort Static Typing, Confluent Distributive Rewriting, Fidelity-Entropy Purity & L_PL",
+      "delta": 0.464,
+      "details": {
+        "loss_acc": 1.0,
+        "norm_acc": 1.0,
+        "purity_acc": 1.0,
+        "type_acc": 1.0
+      },
+      "fractal_label": "NeuroModPPL + O(1) PatternCalculusLedger",
+      "fractal_score": 1.0,
+      "name": "Typed Pattern Calculus (PPL), Rewriting & Purity",
+      "passed": true,
+      "rung": 83
+    },
+    {
+      "baseline_label": "TrivialNoDisjoint Baseline",
+      "baseline_score": 0.755,
+      "challenge_type": "Galois Solvability Boundary (Td/Oh vs Ih), Hybridized Sound, SSH Winding & Fiber Holonomy",
+      "delta": 0.245,
+      "details": {
+        "fiber_acc": 1.0,
+        "galois_acc": 1.0,
+        "hybrid_acc": 1.0,
+        "ssh_acc": 1.0
+      },
+      "fractal_label": "NeuroModTopology + O(1) TopologySymmetryLedger",
+      "fractal_score": 1.0,
+      "name": "Platonic Supersolids, Galois & SSH Topology",
+      "passed": true,
+      "rung": 84
+    },
+    {
+      "baseline_label": "SingleThreshold Baseline",
+      "baseline_score": 0.738,
+      "challenge_type": "3-Bit Flash ADC, Window-Comparator XOR, 4-Bit Hamming Recall & Analog TD(0) Credit",
+      "delta": 0.262,
+      "details": {
+        "adc_acc": 1.0,
+        "hamming_acc": 1.0,
+        "td0_acc": 1.0,
+        "xor_acc": 1.0
+      },
+      "fractal_label": "NeuroModAnalog + O(1) AnalogLearningLedger",
+      "fractal_score": 1.0,
+      "name": "Home-Kit Electronics & Optical-Analog Learning",
+      "passed": true,
+      "rung": 85
+    },
+    {
+      "baseline_label": "NoTopoOrAnalog Baseline",
+      "baseline_score": 0.811,
+      "challenge_type": "4-Phase Unified Resonance, PPL Calculus, Supersolid Topology & Analog Learning",
+      "delta": 0.189,
+      "details": {
+        "analog_acc": 1.0,
+        "ppl_acc": 1.0,
+        "res_acc": 1.0,
+        "topo_acc": 1.0
+      },
+      "fractal_label": "NeuroModV15 + O(1) ResonantPatternLedger",
+      "fractal_score": 1.0,
+      "name": "Resonant Pattern Stack Capstone",
+      "passed": true,
+      "rung": 86
+    },
+    {
+      "baseline_label": "LinearIdealDiode Baseline",
+      "baseline_score": 0.637,
+      "challenge_type": "Backward-Euler MNA RC, Newton-Raphson Shockley Diode, Rail Saturation & 555",
+      "delta": 0.363,
+      "details": {
+        "diode_acc": 1.0,
+        "opamp_acc": 1.0,
+        "rc_acc": 1.0,
+        "timer_acc": 1.0
+      },
+      "fractal_label": "NeuroModCircuit + O(1) CircuitSolverLedger",
+      "fractal_score": 1.0,
+      "name": "MNA Circuit, Newton Diode, Op-Amp & 555",
+      "passed": true,
+      "rung": 87
+    },
+    {
+      "baseline_label": "RateNoPlasticity Baseline",
+      "baseline_score": 0.605,
+      "challenge_type": "Analytical LIF f-I, Pair-STDP + TM-STP, 3-Factor R-STDP & Radial Feature Gate",
+      "delta": 0.395,
+      "details": {
+        "lif_acc": 1.0,
+        "meta_gate_acc": 1.0,
+        "rstdp_acc": 1.0,
+        "stdp_stp_acc": 1.0
+      },
+      "fractal_label": "NeuroModSpiking + O(1) SpikingMetaLedger",
+      "fractal_score": 1.0,
+      "name": "Spiking LIF, STDP/STP & Feature-Gated Meta-Transfer",
+      "passed": true,
+      "rung": 88
+    },
+    {
+      "baseline_label": "ShadowNoSacred Baseline",
+      "baseline_score": 0.705,
+      "challenge_type": "3-Gate AST/Sacred/Shadow Self-Mod, SHA-256 Chain, Fractional Kelly & Saturation",
+      "delta": 0.295,
+      "details": {
+        "audit_acc": 1.0,
+        "gate_acc": 1.0,
+        "kelly_acc": 1.0,
+        "sat_acc": 1.0
+      },
+      "fractal_label": "NeuroModSacred + O(1) SacredSelfModLedger",
+      "fractal_score": 1.0,
+      "name": "Sacred Self-Modification, SHA-256 Audit & Kelly",
+      "passed": true,
+      "rung": 89
+    },
+    {
+      "baseline_label": "ConsonanceRealOnly Baseline",
+      "baseline_score": 0.732,
+      "challenge_type": "Octet Valence, Monod R*, Well-Tempered 5/4 Deviation, Fux Counterpoint & Bach Form",
+      "delta": 0.268,
+      "details": {
+        "bach_fugue_acc": 1.0,
+        "chem_rstar_acc": 1.0,
+        "fux_acc": 1.0,
+        "tuning_acc": 1.0
+      },
+      "fractal_label": "NeuroModChemBach + O(1) ChemBachLedger",
+      "fractal_score": 1.0,
+      "name": "Valence/R* Ecology, Well-Tempered, Fux & Bach Fugue",
+      "passed": true,
+      "rung": 90
+    },
+    {
+      "baseline_label": "SelfModBachCol Baseline",
+      "baseline_score": 0.863,
+      "challenge_type": "4-Phase Unified MNA Circuits, Spiking Meta-Learning, Sacred Self-Mod & Chem/Bach",
+      "delta": 0.137,
+      "details": {
+        "p1_circuit": 1.0,
+        "p2_spiking": 1.0,
+        "p3_selfmod": 1.0,
+        "p4_chem_bach": 1.0
+      },
+      "fractal_label": "NeuroModCompV16 + O(1) CompositionalCapstoneLedger",
+      "fractal_score": 1.0,
+      "name": "Compositional Systems Capstone",
+      "passed": true,
+      "rung": 91
+    },
+    {
+      "baseline_label": "ArithMeanNoTrag Baseline",
+      "baseline_score": 0.732,
+      "challenge_type": "Control Failure Taxonomy, Weighted-Median Telos, Softmax Update & Condorcet Didaskalia",
+      "delta": 0.268,
+      "details": {
+        "condorcet_acc": 1.0,
+        "ctrl_acc": 1.0,
+        "median_acc": 1.0,
+        "update_acc": 1.0
+      },
+      "fractal_label": "NeuroModTelos + O(1) TelosControlLedger",
+      "fractal_score": 1.0,
+      "name": "Aristotelian Cybernetics & Telos Hierarchy",
+      "passed": true,
+      "rung": 92
+    },
+    {
+      "baseline_label": "PitchNoHalliday Baseline",
+      "baseline_score": 0.684,
+      "challenge_type": "Transformation-Invariant Interval Listener, Cadential Closure, Chomsky+Halliday Scansion & Enjambment",
+      "delta": 0.316,
+      "details": {
+        "cadence_acc": 1.0,
+        "enjamb_acc": 1.0,
+        "listener_acc": 1.0,
+        "scansion_acc": 1.0
+      },
+      "fractal_label": "NeuroModListener + O(1) ListenerScansionLedger",
+      "fractal_score": 1.0,
+      "name": "Music Listener, Dual-Grammar Scansion & Enjambment",
+      "passed": true,
+      "rung": 93
+    },
+    {
+      "baseline_label": "FlatBriefNoHash Baseline",
+      "baseline_score": 0.715,
+      "challenge_type": "Foregrounding Monitor, Refrain Delta, Native-Substrate Purity, BriefAnalyzer & SHA-256 Provenance",
+      "delta": 0.285,
+      "details": {
+        "brief_acc": 1.0,
+        "fg_acc": 1.0,
+        "native_acc": 1.0,
+        "prov_acc": 1.0
+      },
+      "fractal_label": "NeuroModSpiral + O(1) PoeticSpiralLedger",
+      "fractal_score": 1.0,
+      "name": "Poetic Spiral, Native Substrate & Provenance",
+      "passed": true,
+      "rung": 94
+    },
+    {
+      "baseline_label": "TrustSigStaticHome Baseline",
+      "baseline_score": 0.732,
+      "challenge_type": "Multi-Agent Polyphony Protocol, Echo Convergence, SHA-256 Soul Passport & Home Lifecycle Laws",
+      "delta": 0.268,
+      "details": {
+        "echo_acc": 1.0,
+        "home_acc": 1.0,
+        "passport_acc": 1.0,
+        "poly_acc": 1.0
+      },
+      "fractal_label": "NeuroModPolyphony + O(1) PolyphonyPassportLedger",
+      "fractal_score": 1.0,
+      "name": "Polyphony, Negative Capability & Multiverse Passports",
+      "passed": true,
+      "rung": 95
+    },
+    {
+      "baseline_label": "NoTelosNoListen Baseline",
+      "baseline_score": 0.842,
+      "challenge_type": "4-Phase Unified Aristotelian Cybernetics, Listener/Scansion, Poetic Spiral & Multiverse Passports",
+      "delta": 0.158,
+      "details": {
+        "listener_acc": 1.0,
+        "polyphony_acc": 1.0,
+        "spiral_acc": 1.0,
+        "telos_acc": 1.0
+      },
+      "fractal_label": "NeuroModV17Cap + O(1) PracticalPoeticsCapstoneLedger",
+      "fractal_score": 1.0,
+      "name": "Practical Poetics & Multiverse Capstone",
+      "passed": true,
+      "rung": 96
+    },
+    {
+      "baseline_label": "AutoApplyTrustAud Baseline",
+      "baseline_score": 0.793,
+      "challenge_type": "Edge-Contiguous 2D Canvas, Refusal Proposals, Skin-in-the-Game Voting & SHA-256 Audit Logs",
+      "delta": 0.207,
+      "details": {
+        "audit_acc": 1.0,
+        "claim_acc": 1.0,
+        "prop_acc": 1.0,
+        "tally_acc": 1.0
+      },
+      "fractal_label": "NeuroModCanvasGov + O(1) CanvasGovernanceLedger",
+      "fractal_score": 1.0,
+      "name": "Sovereign Growing 2D Canvas & Governance",
+      "passed": true,
+      "rung": 97
+    },
+    {
+      "baseline_label": "StrandNoCommons Baseline",
+      "baseline_score": 0.746,
+      "challenge_type": "Door Lifecycle, Commons Protection, No-Strand Retirement, Edge Neighbors & Per-Plot Hash Chains",
+      "delta": 0.254,
+      "details": {
+        "life_acc": 1.0,
+        "log_acc": 1.0,
+        "neighbor_acc": 1.0,
+        "retire_acc": 1.0
+      },
+      "fractal_label": "NeuroModSubworld + O(1) SubworldHostingLedger",
+      "fractal_score": 1.0,
+      "name": "Plot-Hosted Sub-Worlds & Per-Plot Hash Chains",
+      "passed": true,
+      "rung": 98
+    },
+    {
+      "baseline_label": "NoTTLNoBinding Baseline",
+      "baseline_score": 0.736,
+      "challenge_type": "Pure-Stdlib HMAC-SHA256 DoorOffer/DoorAcceptance, Bait-and-Switch Defense & Unilateral Severance",
+      "delta": 0.264,
+      "details": {
+        "audit_acc": 1.0,
+        "handshake_acc": 1.0,
+        "offer_acc": 1.0,
+        "severance_acc": 1.0
+      },
+      "fractal_label": "NeuroModHandshake + O(1) BilateralHandshakeLedger",
+      "fractal_score": 1.0,
+      "name": "Bilateral Door Handshake & Unrefusable Exit",
+      "passed": true,
+      "rung": 99
+    },
+    {
+      "baseline_label": "NoCapSilentRedir Baseline",
+      "baseline_score": 0.762,
+      "challenge_type": "Cycle-Safe Multi-Hop Walking, Multi-Field PlazaPolicy, Bilateral Endpoint Rotation & Attested BFS",
+      "delta": 0.238,
+      "details": {
+        "policy_acc": 1.0,
+        "rotate_acc": 1.0,
+        "route_acc": 1.0,
+        "walk_acc": 1.0
+      },
+      "fractal_label": "NeuroModPlazaRt + O(1) PlazaRoutingLedger",
+      "fractal_score": 1.0,
+      "name": "Federated Plaza Routing & Resident Governance",
+      "passed": true,
+      "rung": 100
+    },
+    {
+      "baseline_label": "UncheckedCanvas Baseline",
+      "baseline_score": 0.881,
+      "challenge_type": "4-Phase Unified Growing Canvas, Plot-Hosted Sub-Worlds, Bilateral Handshake & Federated Plaza Routing",
+      "delta": 0.119,
+      "details": {
+        "canvas_acc": 1.0,
+        "handshake_acc": 1.0,
+        "route_acc": 1.0,
+        "subworld_acc": 1.0
+      },
+      "fractal_label": "NeuroModCapV18 + O(1) SovereignMultiverseLedger",
+      "fractal_score": 1.0,
+      "name": "Sovereign Multiverse Unified 4-Phase Capstone",
+      "passed": true,
+      "rung": 101
+    },
+    {
+      "baseline_label": "SinglePassBareSign Baseline",
+      "baseline_score": 0.805,
+      "challenge_type": "Scoped WorldKeys, Dual Keeper Rotation, Immutable Branching, Closing WorldHeads & WCP/0.4 Two-Pass Redaction",
+      "delta": 0.195,
+      "details": {
+        "auth_acc": 1.0,
+        "comp_acc": 1.0,
+        "head_acc": 1.0,
+        "wire_acc": 1.0
+      },
+      "fractal_label": "NeuroModWorldGov + O(1) WorldHierarchyLedger",
+      "fractal_score": 1.0,
+      "name": "Hierarchical World Governance & Batched-Head Wire Audit",
+      "passed": true,
+      "rung": 102
+    },
+    {
+      "baseline_label": "TrustStickyBurst Baseline",
+      "baseline_score": 0.801,
+      "challenge_type": "4-Class Agency (xorshift64*), Directional Gain k_a/k_b, WorldAdapter Step Cross-Check & Time-Bounded DRR",
+      "delta": 0.199,
+      "details": {
+        "adapter_acc": 1.0,
+        "agency_acc": 1.0,
+        "coupling_acc": 1.0,
+        "drr_acc": 1.0
+      },
+      "fractal_label": "NeuroModCoupled + O(1) CoupledAdapterLedger",
+      "fractal_score": 1.0,
+      "name": "Agency Taxonomy, Coupling Gain, WorldAdapter & DRR",
+      "passed": true,
+      "rung": 103
+    },
+    {
+      "baseline_label": "NoSplitLooseScp Baseline",
+      "baseline_score": 0.834,
+      "challenge_type": "4-File IndividualBundle Tiers, Split-at-K Fork/Delegation, O(1) CompactAncestry & Non-Transitive TreeRecognition",
+      "delta": 0.166,
+      "details": {
+        "ancestry_acc": 1.0,
+        "bundle_acc": 1.0,
+        "lifecycle_acc": 1.0,
+        "recognition_acc": 1.0
+      },
+      "fractal_label": "NeuroModIndiv + O(1) IndividualLifecycleLedger",
+      "fractal_score": 1.0,
+      "name": "Portable Individuals, Split-at-K Lifecycle & CompactAncestry",
+      "passed": true,
+      "rung": 104
+    },
+    {
+      "baseline_label": "SharedModel1Sig Baseline",
+      "baseline_score": 0.834,
+      "challenge_type": "Keeper Proposal Policies, Depth-3 Cycle-Safe /pin, did:key Dealer Succession & Landlord-Free HomeRoom TTL",
+      "delta": 0.166,
+      "details": {
+        "curator_acc": 1.0,
+        "dealer_acc": 1.0,
+        "homeroom_acc": 1.0,
+        "pin_acc": 1.0
+      },
+      "fractal_label": "NeuroModCommons + O(1) CuratorCommonsLedger",
+      "fractal_score": 1.0,
+      "name": "GardenCurator, /pin /explain, Dealer Sandbox & HomeRoom",
+      "passed": true,
+      "rung": 105
+    },
+    {
+      "baseline_label": "SinglePassLooseAut Baseline",
+      "baseline_score": 0.794,
+      "challenge_type": "4-Phase Unified World Hierarchy, Coupled Adapters/DRR, Portable Individuals & Curator/Commons/HomeRoom",
+      "delta": 0.206,
+      "details": {
+        "commons_acc": 1.0,
+        "coupled_acc": 1.0,
+        "hier_acc": 1.0,
+        "indiv_acc": 1.0
+      },
+      "fractal_label": "NeuroModV19Cap + O(1) OpenWorldsMultiverseLedger",
+      "fractal_score": 1.0,
+      "name": "Open-Worlds Multiverse Unified 4-Phase Capstone",
+      "passed": true,
+      "rung": 106
+    },
+    {
+      "baseline_label": "Best Collapsed Sealed/Door Baseline",
+      "baseline_score": 0.84,
+      "challenge_type": "HPKE Epoch Forward Secrecy, Braided P2P DAG Tie-Breaking, WorldHead Door Privacy & Two-Pass Talk Ranking",
+      "delta": 0.16,
+      "details": {
+        "door_acc": 1.0,
+        "p2p_acc": 1.0,
+        "sealed_acc": 1.0,
+        "talk_acc": 1.0
+      },
+      "fractal_label": "NeuroModSealed + O(1) SealedP2PDoorsLedger",
+      "fractal_score": 1.0,
+      "name": "Sealed Rooms, P2P DAG Ostracism & Untrusted Door Privacy",
+      "passed": true,
+      "rung": 107
+    },
+    {
+      "baseline_label": "Best Collapsed Consent/Library Baseline",
+      "baseline_score": 0.793,
+      "challenge_type": "Anti-Rollback ContactPermission, Max-2 Zero-Roster Handoffs, Honest VettingLabels & ReviewCoverage Workspaces",
+      "delta": 0.207,
+      "details": {
+        "consent_acc": 1.0,
+        "handoff_acc": 1.0,
+        "library_acc": 1.0,
+        "workspace_acc": 1.0
+      },
+      "fractal_label": "NeuroModConsentLib + O(1) ConsentLibraryLedger",
+      "fractal_score": 1.0,
+      "name": "Consent Contacts, Zero-Trail Handoffs, Edition Libraries & Workspaces",
+      "passed": true,
+      "rung": 108
+    },
+    {
+      "baseline_label": "Best Collapsed Inquiry/Pattern Baseline",
+      "baseline_score": 0.771,
+      "challenge_type": "6-Bit HexWord T^5 Reachability, Salted 2r BoundedError Audit, Non-Destructive Trial Repair & Non-Migrating PatternLedger",
+      "delta": 0.229,
+      "details": {
+        "observe_acc": 1.0,
+        "pattern_acc": 1.0,
+        "repair_acc": 1.0,
+        "transform_acc": 1.0
+      },
+      "fractal_label": "NeuroModInquiry + O(1) InquiryPatternLedger",
+      "fractal_score": 1.0,
+      "name": "Interactive Inquiry Worlds & Composable PatternLedger",
+      "passed": true,
+      "rung": 109
+    },
+    {
+      "baseline_label": "Best Collapsed TriNet Baseline",
+      "baseline_score": 0.816,
+      "challenge_type": "SCALE=1000 Michaelis-Menten 400x Shunting, Jeffress/Purkinje Cancellation, Delta/MESU Gate & Lossless B+F Transfer",
+      "delta": 0.184,
+      "details": {
+        "bicameral_acc": 1.0,
+        "delay_acc": 1.0,
+        "receptor_acc": 1.0,
+        "yellow_acc": 1.0
+      },
+      "fractal_label": "NeuroModTriNet + O(1) TriNetConsolidationLedger",
+      "fractal_score": 1.0,
+      "name": "Fixed-Point TriNet, Purkinje DelayLine, Yellow/MESU & Bicameral Consolidation",
+      "passed": true,
+      "rung": 110
+    },
+    {
+      "baseline_label": "Best Collapsed V20 Capstone Baseline",
+      "baseline_score": 0.799,
+      "challenge_type": "64-Tick Unified Pipeline (Sealed/P2P -> Consent/Library -> Inquiry/Pattern -> Fixed-Point TriNet/Bicameral)",
+      "delta": 0.201,
+      "details": {
+        "consent_lib_acc": 1.0,
+        "inquiry_pattern_acc": 1.0,
+        "sealed_doors_acc": 1.0,
+        "trinet_bicameral_acc": 1.0
+      },
+      "fractal_label": "NeuroModV20Cap + O(1) TriNetMultiverseLedger",
+      "fractal_score": 1.0,
+      "name": "Unified 4-Phase TriNet & Multiverse Capstone",
+      "passed": true,
+      "rung": 111
+    },
+    {
+      "baseline_label": "Best Collapsed InvSqrt Baseline",
+      "baseline_score": 0.771,
+      "challenge_type": "Even-Only x=4^k m, q=2^(1/12) Radius < 1/34, Coupled (p,p-s,p-2s-1,p-3s-2), Harmonic 4-Pt Minimax & Bipolar Phase Synthesis",
+      "delta": 0.229,
+      "details": {
+        "coupled_acc": 1.0,
+        "geom_acc": 1.0,
+        "minimax_acc": 1.0,
+        "phase_acc": 1.0
+      },
+      "fractal_label": "NeuroModInvSqrt + O(1) InvSqrtPhaseLedger",
+      "fractal_score": 1.0,
+      "name": "InvSqrt Phasing, Geometric/Prefix Minimax & Coupled Chebyshev Rounding",
+      "passed": true,
+      "rung": 112
+    },
+    {
+      "baseline_label": "Best Collapsed GF-Tower Baseline",
+      "baseline_score": 0.748,
+      "challenge_type": "0x1053 66-AND Tower 1|3|6|12, g_2(12,12)=31 & Chudnovsky 42, F_64[eps] Norm Derivative & Clifford HMR vs Cubic Obstruction",
+      "delta": 0.252,
+      "details": {
+        "dual_acc": 1.0,
+        "hmr_acc": 1.0,
+        "rank_acc": 1.0,
+        "tower_acc": 1.0
+      },
+      "fractal_label": "NeuroModGFTower + O(1) GFTowerLedger",
+      "fractal_score": 1.0,
+      "name": "F_{2^12} Tower Arithmetic, Bilinear Rank, Dual-Norm & HMR Erasure",
+      "passed": true,
+      "rung": 113
+    },
+    {
+      "baseline_label": "Best Collapsed DQI-BM Baseline",
+      "baseline_score": 0.617,
+      "challenge_type": "BM P_r+Q_r=r & 0-Retain Cutoff Trap, Char-2 Frobenius-Newton G_{r+1}=UG_r^2, Deferred-DONE Cyclic-Ring & DQI R(eps)/Q^2T",
+      "delta": 0.383,
+      "details": {
+        "bm_acc": 1.0,
+        "cyclic_acc": 1.0,
+        "frobenius_acc": 1.0,
+        "rep_deg_acc": 1.0
+      },
+      "fractal_label": "NeuroModDQIBM + O(1) DQIDecodingLedger",
+      "fractal_score": 1.0,
+      "name": "Reversible DQI Decoding, Rescaled BM & Frobenius Block-Toeplitz",
+      "passed": true,
+      "rung": 114
+    },
+    {
+      "baseline_label": "Best Collapsed Chem/QIS Baseline",
+      "baseline_score": 0.627,
+      "challenge_type": "DFTHC/SOS O(2) Gauge & Lambda_eff, Sign-Change Concavity f''<=0, Mixed-Diff ANGLE XOR & Englert/Singleton/Subsystem KL",
+      "delta": 0.373,
+      "details": {
+        "concav_acc": 1.0,
+        "qis_acc": 1.0,
+        "sos_acc": 1.0,
+        "xor_acc": 1.0
+      },
+      "fractal_label": "NeuroModChemQIS + O(1) ChemQISLedger",
+      "fractal_score": 1.0,
+      "name": "Chemistry SOS/Gauge Optimization, Plane-Rotation Concavity & QIS Recovery",
+      "passed": true,
+      "rung": 115
+    },
+    {
+      "baseline_label": "Best Collapsed Quantum Capstone Baseline",
+      "baseline_score": 0.686,
+      "challenge_type": "64-Tick 4-Phase Pipeline (InvSqrt Phase -> F_{2^12} Tower/HMR -> Reversible DQI-BM -> Chemistry SOS/QIS)",
+      "delta": 0.314,
+      "details": {
+        "p0_invsqrt": 1.0,
+        "p1_gftower": 1.0,
+        "p2_dqibm": 1.0,
+        "p3_chemqis": 1.0
+      },
+      "fractal_label": "NeuroModV21Cap + O(1) QuantumCompilationLedger",
+      "fractal_score": 1.0,
+      "name": "Unified 4-Phase Quantum Circuit Compilation Capstone",
+      "passed": true,
+      "rung": 116
+    },
+    {
+      "baseline_label": "Best Collapsed CoordChurn Baseline",
+      "baseline_score": 0.645,
+      "challenge_type": "Loop Gain G CQLF Dichotomy, Floquet tau_crit & theta_crit=exp(g*tau), Delayed-Relay Vieta Spectrum, Opposite-Role Degree d & Nonlinear Memory Recovery",
+      "delta": 0.355,
+      "details": {
+        "churn_acc": 1.0,
+        "memory_acc": 1.0,
+        "poly_acc": 1.0,
+        "relay_acc": 1.0
+      },
+      "fractal_label": "NeuroModChurn + O(1) CoordChurnLedger",
+      "fractal_score": 1.0,
+      "name": "Switched-System Coordination Churn, Delayed Relay & Role-Placed Polyphony",
+      "passed": true,
+      "rung": 117
+    },
+    {
+      "baseline_label": "Best Collapsed FiniteCap Baseline",
+      "baseline_score": 0.619,
+      "challenge_type": "Full-State Workloads Z_i, Gradient Reverse-Transfer Trap, Strict n-Channel BC<gC, Excluded Double Corner (K_*,d_*) & Exact Sharp Reserve Delta_*(K)",
+      "delta": 0.381,
+      "details": {
+        "compat_acc": 1.0,
+        "directed_acc": 1.0,
+        "reserve_acc": 1.0,
+        "uncertain_acc": 1.0
+      },
+      "fractal_label": "NeuroModFinCap + O(1) FiniteCapRoutingLedger",
+      "fractal_score": 1.0,
+      "name": "Finite-Capacity Directed Routing, BC < gC Compatibility & Fixed-Gain Reserves",
+      "passed": true,
+      "rung": 118
+    },
+    {
+      "baseline_label": "Best Collapsed PolymatroidDelay Baseline",
+      "baseline_score": 0.635,
+      "challenge_type": "4D Pooling Ratio 8/((1+c)(3+c)), Dual alpha^T B<g*alpha^T, Polymatroid Sliver C_tot>=(1+b/g)max(C_1,C_2), Razumikhin Decay & Smith exp(-a*ell)",
+      "delta": 0.365,
+      "details": {
+        "pooled_acc": 1.0,
+        "sliver_acc": 1.0,
+        "smith_acc": 1.0,
+        "transport_acc": 1.0
+      },
+      "fractal_label": "NeuroModPolyDel + O(1) PolymatroidDelayLedger",
+      "fractal_score": 1.0,
+      "name": "Polymatroid Capacity, Physicality Slivers & Three-Mechanism Delay Control",
+      "passed": true,
+      "rung": 119
+    },
+    {
+      "baseline_label": "Best Collapsed CleanupOpenWorlds Baseline",
+      "baseline_score": 0.643,
+      "challenge_type": "Affine-Seeded Closure & (F,0,G) Counterexample, Degree-D Sample Bound & Q^2 T Filter, Common Adaptive Potential & Two Repair Shops Hearing",
+      "delta": 0.357,
+      "details": {
+        "closure_acc": 1.0,
+        "hearing_acc": 1.0,
+        "qec_acc": 1.0,
+        "sampling_acc": 1.0
+      },
+      "fractal_label": "NeuroModCleanOW + O(1) CleanupOpenWorldsLedger",
+      "fractal_score": 1.0,
+      "name": "Certified Quantum Cleanup, Sampling-Degree & Open-Worlds Hearing",
+      "passed": true,
+      "rung": 120
+    },
+    {
+      "baseline_label": "Best Collapsed V22 Capstone Baseline",
+      "baseline_score": 0.82,
+      "challenge_type": "4-Phase, 64-Tick Pipeline: CoordChurn -> FiniteCap -> PolymatroidDelay -> CleanupOpenWorlds",
+      "delta": 0.18,
+      "details": {
+        "cleanup_openworlds_acc": 1.0,
+        "coord_churn_acc": 1.0,
+        "finite_cap_acc": 1.0,
+        "polymatroid_delay_acc": 1.0
+      },
+      "fractal_label": "NeuroModV22Cap + O(1) OpenQuantumCoordinationLedger",
+      "fractal_score": 1.0,
+      "name": "Unified Open-Quantum & Coordination Control Capstone",
+      "passed": true,
+      "rung": 121
+    }
+  ],
+  "suite_version": "NeuroModLadder-v22.0.0",
+  "version": "22.0.0"
+}
