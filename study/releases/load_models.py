@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "perspective":
+        from neuromod2.inquiry import Perspective
+
+        return Perspective.restore(data)
     if role == "embodiment":
         from neuromod2.embodiment import BodyPolicy
 
