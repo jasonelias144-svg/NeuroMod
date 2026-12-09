@@ -1,8 +1,5 @@
 # NeuroMod2 v144.0.0 milestone study
 
-**Python requirement.** Use Python 3.11 or newer with SQLite serialization enabled for the evidence router and offline audit. The historical source package declares Python 3.10, but its router uses sqlite3.Connection.deserialize and its audit uses hashlib.file_digest. Both require 3.11 or newer.
-
-
 This release takes the five trained NeuroMod2 v33 residents directly to Gemini’s v144 origin-interface exercise. The earlier coder, learned switch preferences, resident memories and five ONNX graphs travel with them. Each gains an 833-parameter PyTorch head that decides when to reuse a local answer and when to ask for fresh evidence. The SQLite blackboard stores the resulting decisions by content hash.
 
 [Complete offline model with frozen Qwen](https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v144.0.0-study/NeuroMod2-v144.0.0-with-Qwen-full.zip) · [Smaller complete native release](https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v144.0.0-study/NeuroMod2-v144.0.0-full.zip)
