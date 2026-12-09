@@ -1,0 +1,5 @@
+{"examples": 41, "scores": {"capstone": [512, 512], "cleanup_openworlds": [512, 512], "coord_churn": [512, 512], "finite_cap": [512, 512], "naive_capstone": [135, 512], "polymatroid_delay": [512, 512]}, "seed": 7}
+{"examples": 27, "scores": {"capstone": [512, 512], "cleanup_openworlds": [512, 512], "coord_churn": [512, 512], "finite_cap": [512, 512], "naive_capstone": [128, 512], "polymatroid_delay": [512, 512]}, "seed": 19}
+{"examples": 36, "scores": {"capstone": [512, 512], "cleanup_openworlds": [512, 512], "coord_churn": [512, 512], "finite_cap": [512, 512], "naive_capstone": [129, 512], "polymatroid_delay": [512, 512]}, "seed": 36}
+{"examples": 30, "scores": {"capstone": [512, 512], "cleanup_openworlds": [512, 512], "coord_churn": [512, 512], "finite_cap": [512, 512], "naive_capstone": [133, 512], "polymatroid_delay": [512, 512]}, "seed": 42}
+{"examples": 38, "scores": {"capstone": [512, 512], "cleanup_openworlds": [512, 512], "coord_churn": [512, 512], "finite_cap": [512, 512], "naive_capstone": [127, 512], "polymatroid_delay": [512, 512]}, "seed": 99}

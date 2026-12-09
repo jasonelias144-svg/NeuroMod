@@ -192,6 +192,15 @@ ROLES = (
         "survey.trials",
         "survey.scores",
     ),
+    (
+        "buffer.entry",
+        "buffer.examples",
+        "buffer.holdout",
+        "buffer.bench",
+        "window.adapted",
+        "window.trials",
+        "window.scores",
+    ),
 )
 
 
@@ -337,6 +346,12 @@ Run `python3 rendezvous_replay.py` to restore a departure from the SQLite weight
 ## V21 · Reading a rotated map
 
 Run `python3 survey_replay.py` to replay a trip from SQLite. Compare entry, pace calibration, and the fitted bend correction with `--stage`. STUDY.md describes the chemistry and Commons rounds.
+"""
+    if level >= 22:
+        readme += """
+## V22 · A phrase before the window closes
+
+Run `python3 window_replay.py` for an offline replay of the two timing policies in the drum circle and ensemble studio.
 """
     contents = {
         "README.md": readme.encode(),
@@ -540,6 +555,21 @@ Run `python3 survey_replay.py` to replay a trip from SQLite. Compare entry, pace
             "v20-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 22:
+        study = ROOT / "study/neuromod2-v22"
+        contents["survey-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["coordination_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "window_replay.py",
+            "window_study.py",
+            "window.mjs",
+            "window-receipts.jsonl",
+            "window-results.jsonl",
+            "sqlite_audit.py",
+            "v21-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -566,6 +596,13 @@ Run `python3 survey_replay.py` to replay a trip from SQLite. Compare entry, pace
                     for role in roles
                 }
                 provenance = {
+                    "buffer.entry": "linear_head_fitted_to_verified_buffer_heights",
+                    "buffer.examples": "original_buffer_measurements",
+                    "buffer.holdout": "disjoint_buffer_inputs",
+                    "buffer.bench": "native_coordination_verdicts",
+                    "window.adapted": "same_head_after_two_room_measurements",
+                    "window.trials": "synthetic_phrases_and_confirmed_room_observations",
+                    "window.scores": "room_choices_and_buffer_retention",
                     "metric.entry": "quadratic_metric_from_verified_rotated_gemini_vectors",
                     "metric.samples": "original_rotated_training_vectors",
                     "metric.holdout": "disjoint_seed_rotated_evaluation_vectors",
@@ -674,6 +711,7 @@ Run `python3 survey_replay.py` to replay a trip from SQLite. Compare entry, pace
                 ("greeting.json", "greeting.return"),
                 ("rendezvous.json", "rendezvous.consolidated"),
                 ("survey.json", "survey.mapped"),
+                ("window.json", "window.adapted"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)

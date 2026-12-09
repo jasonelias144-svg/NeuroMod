@@ -491,6 +491,10 @@ def check(level, root):
                         q = trial["request"]
                         travel = models[role].duration(trial["segments"], q["form"])
                         assert max(0, q["beat"] - q["now"] - travel) == q["wait"]
+        if level >= 22:
+            subprocess.run(
+                [sys.executable, "-I", "-S", str(d / "window_replay.py")], check=True
+            )
         if level >= 16:
             from architecture import compare
 
@@ -543,5 +547,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 22):
+        for edition in range(1, 23):
             check(edition, Path(tmp))

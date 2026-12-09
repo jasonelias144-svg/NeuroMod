@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role in ("buffer.entry", "window.adapted"):
+        from neuromod2.listening_window import ListeningWindow
+
+        return ListeningWindow(data).eval()
     if role in ("metric.entry", "survey.paced", "survey.mapped"):
         from neuromod2.surveyor import Surveyor
 
