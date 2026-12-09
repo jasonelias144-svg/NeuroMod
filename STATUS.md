@@ -1,5 +1,7 @@
 # Status
 
+[Complete original v144 edition](study/v144-original/README.md) adds the sixteen verified weight parts and five companion files, including the full parent checkpoints for Judan.
+
 [Judan in PyTorch](study/judan/README.md) preserves the prelude and six developmental rounds, with offline weights, original code and independent numerical replays.
 
 **December 9, 2026.** The [v144 reading guide and original records](README.md#read-the-v144-records) bring together Gemini’s development history and the independent NeuroMod2 studies. The entries below record the status at the time of each study.

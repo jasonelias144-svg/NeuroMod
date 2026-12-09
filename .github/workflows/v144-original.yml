@@ -1,0 +1,56 @@
+name: Original v144 edition
+on:
+  pull_request:
+    paths:
+      - 'packages/v144-original/**'
+      - 'study/v144-original/**'
+      - '.github/actions/verify-v144-original/**'
+      - '.github/workflows/v144-original.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: &checkout
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/actions/verify-v144-original/
+            /study/v144-original/
+            /packages/v144-original/
+            /reference/python/v144.0.0/NeuroMod_v144_Colab_Runner.ipynb
+      - uses: ./.github/actions/verify-v144-original
+
+  release:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'jasonelias144-svg/NeuroMod'
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: *checkout
+      - id: verified
+        uses: ./.github/actions/verify-v144-original
+      - name: Attach verified downloads to the draft
+        if: steps.verified.outputs.source == 'transfer'
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag=v144-original-20261209
+          test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
+          for file in release/*; do
+            name=$(basename "$file")
+            digest=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq ".[] | select(.tag_name == \"$tag\").assets[] | select(.name == \"$name\").digest")
+            if test -n "$digest"; then
+              test "$digest" = "sha256:$(sha256sum "$file" | cut -d' ' -f1)"
+            else
+              gh release upload "$tag" "$file"
+            fi
+          done

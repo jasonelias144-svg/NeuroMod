@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Judan-Kernel-Protocol-v1.0.zip",
+    "bytes": 3035053,
+    "sha256": "f6a6abd000d89ef322e48ef2dfa8a79017042186b6677fd2727e161f4eac42d8",
+    "git_path": "packages/v144-original/Judan-Kernel-Protocol-v1.0.zip"
+  },
+  {
+    "name": "NeuroMod_v144_Colab_GitHub_Release_Runner_Live.ipynb",
+    "bytes": 13717,
+    "sha256": "b3dfb4007b74e3a6141c080b050a15be9fe2926dd77e8137218e365e2c2f5163",
+    "git_path": "packages/v144-original/NeuroMod_v144_Colab_GitHub_Release_Runner_Live.ipynb"
+  },
+  {
+    "name": "neuromod_v144_full_milestone.db",
+    "bytes": 6057984,
+    "sha256": "c4dfccda5b7c24d5e95ad319071f7da6a945267e4132463e0660565543985dc7",
+    "git_path": "packages/v144-original/neuromod_v144_full_milestone.db"
+  },
+  {
+    "name": "NeuroMod_v144_Colab_Runner.ipynb",
+    "bytes": 5187,
+    "sha256": "dccf4767c8266be9ef45a11962c4906ee570d04556c69cf6bcc890cd5ef6676a",
+    "git_path": "reference/python/v144.0.0/NeuroMod_v144_Colab_Runner.ipynb"
+  },
+  {
+    "name": "NeuroMod-v144.0.0-Milestone-Complete.zip",
+    "bytes": 7130288,
+    "sha256": "2fa8bd4db3c583d0afa9bc9a5ece4f304f0ac697ef740d125ec807fae112137f",
+    "git_path": "packages/v144-original/NeuroMod-v144.0.0-Milestone-Complete.zip"
+  },
+  {
+    "name": "NeuroMod-v144.1.0.zip",
+    "bytes": 153933825,
+    "sha256": "087dbc5d3712766035f5669a54674d16eaf64931c92ec48a002233b25e45a2af"
+  },
+  {
+    "name": "NeuroMod-v144.2.0.zip",
+    "bytes": 146803559,
+    "sha256": "2ae60fcfe054d6bdc5b3aff7f18a36860846cad837a3ad605427f3ccda2c8555"
+  },
+  {
+    "name": "NeuroMod-v144.3.0.zip",
+    "bytes": 146803559,
+    "sha256": "d7f59bd27284731cad0a2ac51351614d40350c75bcaee03645995b21edf9315b"
+  },
+  {
+    "name": "NeuroMod-v144.4.0.zip",
+    "bytes": 146803559,
+    "sha256": "e4f11c78b49dee4207853a0757ab6bd408bad666f5666b9145af0ea872286b25"
+  },
+  {
+    "name": "NeuroMod-v144.5.0.zip",
+    "bytes": 100064687,
+    "sha256": "b197782c43d48a1afa2f724f6b1d3ebdaa418b0c886d64b8fbde82d03353c228"
+  },
+  {
+    "name": "NeuroMod-v144.6.0.zip",
+    "bytes": 146803549,
+    "sha256": "4741f931785e341e06978d9f57c2f2ed56f4371e505e67143a036361db1c69e6"
+  },
+  {
+    "name": "NeuroMod-v144.7.0.zip",
+    "bytes": 146803549,
+    "sha256": "5fd27250ac6cd89e1b9355886fd2236b83598f4639c68facfef15151861bd8f4"
+  },
+  {
+    "name": "NeuroMod-v144.8.0.zip",
+    "bytes": 146803549,
+    "sha256": "5e3c4229c430aa02ef158d8177cabcae8e51ee71ead648eba7f79395c1d89e5a"
+  },
+  {
+    "name": "NeuroMod-v144.9.0.zip",
+    "bytes": 146803549,
+    "sha256": "ca2fcaee67b2113b87dc6f01d5cb3ef942a18c8d6186f8e8182142c5660a8b6d"
+  },
+  {
+    "name": "NeuroMod-v144.10.0.zip",
+    "bytes": 146803549,
+    "sha256": "f7d27a2fe95a686d8f93c388d4b5bfd4fde24e9df934b0e3dbbdf754146dd8d6"
+  },
+  {
+    "name": "NeuroMod-v144.11.0.zip",
+    "bytes": 146803549,
+    "sha256": "8b67b5d2660abfa918d23ec6e07f2beb4e7484f4658d45699ded7852bbb29e0e"
+  },
+  {
+    "name": "NeuroMod-v144.12.0.zip",
+    "bytes": 88600561,
+    "sha256": "a4c89dac50126f7d0b8bb962586942d85598f9f01c5f388b8a7c164643af2ca3"
+  },
+  {
+    "name": "NeuroMod-v144.13.0.zip",
+    "bytes": 146803559,
+    "sha256": "0ed2beca8fbd2702e2f1fbac77fa98133b9beab7a52363bba1567b6f364fe959"
+  },
+  {
+    "name": "NeuroMod-v144.14.0.zip",
+    "bytes": 26778657,
+    "sha256": "8290cd5268465b7c79670b1e864ff839ff0e60c20c414634e3c7b5ecaee2c64d"
+  },
+  {
+    "name": "NeuroMod-v144.15.0.zip",
+    "bytes": 146803563,
+    "sha256": "cb457ce630ff9dbe39073eb389414c404ae3f2ab50f7dc30d7ee92e5fae536a6"
+  },
+  {
+    "name": "NeuroMod-v144.16.0.zip",
+    "bytes": 95645047,
+    "sha256": "03c731c9342138b585026b1aa98828fd2fca652b278fbeb32ea733f3fe4e45e5"
+  }
+]

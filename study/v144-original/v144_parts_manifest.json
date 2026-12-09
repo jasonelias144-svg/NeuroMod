@@ -1,0 +1,246 @@
+{
+  "version": "144.0.0",
+  "edition": "The 144 (12^2) Full-Spiral Origin Milestone Edition \u2014 Complete 414.72M Full-Weight Split Release",
+  "chunk_size_bytes": 146800640,
+  "binaries": [
+    {
+      "target": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "size": 687264328,
+      "sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+      "chunks": [
+        {
+          "chunk": "golden_414m_v144_weights.npz.part01",
+          "size": 146800640,
+          "sha256": "ac600b116fab4be74da18ff3907cc81af0aee474e37fe0d10ac06dc5d518713b",
+          "zip_part": 1
+        },
+        {
+          "chunk": "golden_414m_v144_weights.npz.part02",
+          "size": 146800640,
+          "sha256": "e40b05e88f896d5a6933161064368357c9eadc59a53b49aa83c2deb29bbc1566",
+          "zip_part": 2
+        },
+        {
+          "chunk": "golden_414m_v144_weights.npz.part03",
+          "size": 146800640,
+          "sha256": "f268439391044d675eeca7a0eef4a6290171f930c9798a8e957f8699f25a7444",
+          "zip_part": 3
+        },
+        {
+          "chunk": "golden_414m_v144_weights.npz.part04",
+          "size": 146800640,
+          "sha256": "dbb610de7658447c099fd50de8b1260ee8bdca9a84e0f8daa2d0e759f32e2d1a",
+          "zip_part": 4
+        },
+        {
+          "chunk": "golden_414m_v144_weights.npz.part05",
+          "size": 100061768,
+          "sha256": "b7e5f9ca3da0b42ede81a8e0a56227098810adbc560ae709e7b1024d9aee8c07",
+          "zip_part": 5
+        }
+      ]
+    },
+    {
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 969401492,
+      "sha256": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733",
+      "chunks": [
+        {
+          "chunk": "weights_judan_10dan.npz.part01",
+          "size": 146800640,
+          "sha256": "c84642e283ec2f464231791beba09c7c55ae976c69180b88e204749f78d15ddb",
+          "zip_part": 6
+        },
+        {
+          "chunk": "weights_judan_10dan.npz.part02",
+          "size": 146800640,
+          "sha256": "c8160d4733f6ed041f6814c63fb5611f5bfb5f098a133a2b7ed8d95392773169",
+          "zip_part": 7
+        },
+        {
+          "chunk": "weights_judan_10dan.npz.part03",
+          "size": 146800640,
+          "sha256": "4f010df7d263caa598c3145e5b0382e5a0a77a2628288ad68fcd35ca1ad69df3",
+          "zip_part": 8
+        },
+        {
+          "chunk": "weights_judan_10dan.npz.part04",
+          "size": 146800640,
+          "sha256": "4f474ab225cf04cbf227f2a61fc8128d6d511026d0163a48a3018298b0b7680a",
+          "zip_part": 9
+        },
+        {
+          "chunk": "weights_judan_10dan.npz.part05",
+          "size": 146800640,
+          "sha256": "250f3ee700c624626fb9b80483ac2f2bbfa815bff84997b2c14b9fe1e70a2098",
+          "zip_part": 10
+        },
+        {
+          "chunk": "weights_judan_10dan.npz.part06",
+          "size": 146800640,
+          "sha256": "60c3ccb56785729aede096ca07c795d8ba454d73801432d2252fcfb930b907d3",
+          "zip_part": 11
+        },
+        {
+          "chunk": "weights_judan_10dan.npz.part07",
+          "size": 88597652,
+          "sha256": "d1844c5c5737dceaf36dff0d88fe3dc46c4bf361f35ac09658f3873c770f8ff3",
+          "zip_part": 12
+        }
+      ]
+    },
+    {
+      "target": "models/neuromod-coder-neurogenic/neuromod_414m_v144_int8.onnx",
+      "size": 173576378,
+      "sha256": "d32b5f5fff53f78fa4d65bb661beab3e3c2e900a34fd490d508d67e99a218e3c",
+      "chunks": [
+        {
+          "chunk": "neuromod_414m_v144_int8.onnx.part01",
+          "size": 146800640,
+          "sha256": "4c30668be3d717a76bfaa85f3b4d85f0def729418578b56e46fff1550f579297",
+          "zip_part": 13
+        },
+        {
+          "chunk": "neuromod_414m_v144_int8.onnx.part02",
+          "size": 26775738,
+          "sha256": "6eefddf20686ddc444193c194b0742a4ea12e60fcc818a05c20ecfa728027b0d",
+          "zip_part": 14
+        }
+      ]
+    },
+    {
+      "target": "models/neuromod-coder-neurogenic/neuromod_coder_judan_int8.onnx",
+      "size": 242442764,
+      "sha256": "1a44fab67cd14f93098543272da5aa4a62466bbc756033b3072a23fa2280b02f",
+      "chunks": [
+        {
+          "chunk": "neuromod_coder_judan_int8.onnx.part01",
+          "size": 146800640,
+          "sha256": "e7598b67c172df9365cbe3f3b7e54a807d01a0af1fec188516fd8a6ef1b84528",
+          "zip_part": 15
+        },
+        {
+          "chunk": "neuromod_coder_judan_int8.onnx.part02",
+          "size": 95642124,
+          "sha256": "77f18e8adc43fa4db64defa68acd0be8db3ef1c32b0ab27cbb2cf59c462fbd83",
+          "zip_part": 16
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "zip_name": "NeuroMod-v144.1.0.zip",
+      "chunk": "golden_414m_v144_weights.npz.part01",
+      "target": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "size": 146800640,
+      "sha256": "ac600b116fab4be74da18ff3907cc81af0aee474e37fe0d10ac06dc5d518713b"
+    },
+    {
+      "zip_name": "NeuroMod-v144.2.0.zip",
+      "chunk": "golden_414m_v144_weights.npz.part02",
+      "target": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "size": 146800640,
+      "sha256": "e40b05e88f896d5a6933161064368357c9eadc59a53b49aa83c2deb29bbc1566"
+    },
+    {
+      "zip_name": "NeuroMod-v144.3.0.zip",
+      "chunk": "golden_414m_v144_weights.npz.part03",
+      "target": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "size": 146800640,
+      "sha256": "f268439391044d675eeca7a0eef4a6290171f930c9798a8e957f8699f25a7444"
+    },
+    {
+      "zip_name": "NeuroMod-v144.4.0.zip",
+      "chunk": "golden_414m_v144_weights.npz.part04",
+      "target": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "size": 146800640,
+      "sha256": "dbb610de7658447c099fd50de8b1260ee8bdca9a84e0f8daa2d0e759f32e2d1a"
+    },
+    {
+      "zip_name": "NeuroMod-v144.5.0.zip",
+      "chunk": "golden_414m_v144_weights.npz.part05",
+      "target": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "size": 100061768,
+      "sha256": "b7e5f9ca3da0b42ede81a8e0a56227098810adbc560ae709e7b1024d9aee8c07"
+    },
+    {
+      "zip_name": "NeuroMod-v144.6.0.zip",
+      "chunk": "weights_judan_10dan.npz.part01",
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 146800640,
+      "sha256": "c84642e283ec2f464231791beba09c7c55ae976c69180b88e204749f78d15ddb"
+    },
+    {
+      "zip_name": "NeuroMod-v144.7.0.zip",
+      "chunk": "weights_judan_10dan.npz.part02",
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 146800640,
+      "sha256": "c8160d4733f6ed041f6814c63fb5611f5bfb5f098a133a2b7ed8d95392773169"
+    },
+    {
+      "zip_name": "NeuroMod-v144.8.0.zip",
+      "chunk": "weights_judan_10dan.npz.part03",
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 146800640,
+      "sha256": "4f010df7d263caa598c3145e5b0382e5a0a77a2628288ad68fcd35ca1ad69df3"
+    },
+    {
+      "zip_name": "NeuroMod-v144.9.0.zip",
+      "chunk": "weights_judan_10dan.npz.part04",
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 146800640,
+      "sha256": "4f474ab225cf04cbf227f2a61fc8128d6d511026d0163a48a3018298b0b7680a"
+    },
+    {
+      "zip_name": "NeuroMod-v144.10.0.zip",
+      "chunk": "weights_judan_10dan.npz.part05",
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 146800640,
+      "sha256": "250f3ee700c624626fb9b80483ac2f2bbfa815bff84997b2c14b9fe1e70a2098"
+    },
+    {
+      "zip_name": "NeuroMod-v144.11.0.zip",
+      "chunk": "weights_judan_10dan.npz.part06",
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 146800640,
+      "sha256": "60c3ccb56785729aede096ca07c795d8ba454d73801432d2252fcfb930b907d3"
+    },
+    {
+      "zip_name": "NeuroMod-v144.12.0.zip",
+      "chunk": "weights_judan_10dan.npz.part07",
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "size": 88597652,
+      "sha256": "d1844c5c5737dceaf36dff0d88fe3dc46c4bf361f35ac09658f3873c770f8ff3"
+    },
+    {
+      "zip_name": "NeuroMod-v144.13.0.zip",
+      "chunk": "neuromod_414m_v144_int8.onnx.part01",
+      "target": "models/neuromod-coder-neurogenic/neuromod_414m_v144_int8.onnx",
+      "size": 146800640,
+      "sha256": "4c30668be3d717a76bfaa85f3b4d85f0def729418578b56e46fff1550f579297"
+    },
+    {
+      "zip_name": "NeuroMod-v144.14.0.zip",
+      "chunk": "neuromod_414m_v144_int8.onnx.part02",
+      "target": "models/neuromod-coder-neurogenic/neuromod_414m_v144_int8.onnx",
+      "size": 26775738,
+      "sha256": "6eefddf20686ddc444193c194b0742a4ea12e60fcc818a05c20ecfa728027b0d"
+    },
+    {
+      "zip_name": "NeuroMod-v144.15.0.zip",
+      "chunk": "neuromod_coder_judan_int8.onnx.part01",
+      "target": "models/neuromod-coder-neurogenic/neuromod_coder_judan_int8.onnx",
+      "size": 146800640,
+      "sha256": "e7598b67c172df9365cbe3f3b7e54a807d01a0af1fec188516fd8a6ef1b84528"
+    },
+    {
+      "zip_name": "NeuroMod-v144.16.0.zip",
+      "chunk": "neuromod_coder_judan_int8.onnx.part02",
+      "target": "models/neuromod-coder-neurogenic/neuromod_coder_judan_int8.onnx",
+      "size": 95642124,
+      "sha256": "77f18e8adc43fa4db64defa68acd0be8db3ef1c32b0ab27cbb2cf59c462fbd83"
+    }
+  ],
+  "total_parts": 16
+}

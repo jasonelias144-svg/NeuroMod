@@ -1,5 +1,7 @@
 # NeuroMod2 v144.0.0 milestone study
 
+**Archive update, December 9, 2026.** The [original v144 full-weight edition](../v144-original/README.md) now supplies the 95-expert transformer and 14,784-wide coder parents. The results below record the files and tests available in this earlier study.
+
 This release takes the five trained NeuroMod2 v33 residents directly to Gemini’s v144 origin-interface exercise. The earlier coder, learned switch preferences, resident memories and five ONNX graphs travel with them. Each gains an 833-parameter PyTorch head that decides when to reuse a local answer and when to ask for fresh evidence. The SQLite blackboard stores the resulting decisions by content hash.
 
 [Complete offline model with frozen Qwen](https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v144.0.0-study/NeuroMod2-v144.0.0-with-Qwen-full.zip) · [Smaller complete native release](https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v144.0.0-study/NeuroMod2-v144.0.0-full.zip)
