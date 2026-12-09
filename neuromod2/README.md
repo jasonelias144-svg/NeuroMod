@@ -1,6 +1,6 @@
-# NeuroMod2 v12.0.0
+# NeuroMod2 v13.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v12/study/neuromod2-v12/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v13/study/neuromod2-v13/README.md)
 
 Version 5 ships sharded SQLite memory, the trained perspective models, and agents for five inquiry worlds. Run `python3 play.py --record 12` from the full ZIP to see how four successive models interpret one observation. With the native runtime installed, use `python3 inquiry.py --replay 7` for the seven-world study.
 
@@ -89,3 +89,7 @@ Compare `python3 play.py --bridge-case 0` with `python3 play.py --bridge-case 1`
 ## Delayed feedback in v12
 
 From the full download run `python3 play.py --seed 7 --rehearsal 1 --noise noisy`. It replays a simulated rehearsal where two uses of the same measurements lead to different corrections. Switch the noise setting to `quiet` to read the same timing sensors with less jitter. The offline player uses standard Python and SQLite. With PyTorch and NumPy installed, `python3 dynamics_study.py --replay 7` also reruns the feedback, support transfer, lattice, scaling and combined arenas.
+
+## Music, repair and inquiry in v13
+
+Open `synth-demo.wav` in the full ZIP to hear a filter and ring modulator swap places. From the extracted folder run `python3 play.py --seed 7 --patch-case 4` to replay a model’s decision using the stored measurements. Add `--wide-first` to try a different first observation. With the native dependencies installed, `python3 synthesis_study.py --replay 7` also reproduces the four finite arenas and their combined exercise.

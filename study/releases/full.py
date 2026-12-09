@@ -116,6 +116,13 @@ ROLES = (
         "dynamics.ledgers",
         "dynamics.combined",
     ),
+    (
+        "synthesis.patch",
+        "synthesis.calibration",
+        "synthesis.patches",
+        "synthesis.ledgers",
+        "synthesis.combined",
+    ),
 )
 
 
@@ -208,6 +215,12 @@ Run `python3 play.py --bridge-case 0` and `python3 play.py --bridge-case 1` to c
 
 Run `python3 play.py --rehearsal 1 --noise noisy` to compare two fitted timing decisions and the resulting trajectories. Switch to `--noise quiet` to revisit the same room. With the native dependencies installed, `python3 dynamics_study.py --replay 7` reproduces all five v12 studies. The full database includes the calibration readings and both possible outcomes for every rehearsal.
 """
+    if level >= 13:
+        readme += """
+## The v13 synthesis study
+
+Open synth-demo.wav to hear the same four notes through the two wiring orders. The first phrase filters before modulation, and the second filters afterward. Run `python3 play.py --seed 7 --patch-case 4` to replay a measured patch, or `python3 synthesis_study.py --replay 7` with the native dependencies to reproduce five studies. See STUDY.md for the trials and the bypass control.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -265,6 +278,14 @@ Run `python3 play.py --rehearsal 1 --noise noisy` to compare two fitted timing d
         contents["opposites-study.md"] = contents["STUDY.md"]
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["dynamics_study.py"] = (study / "bench.py").read_bytes()
+    if level >= 13:
+        from neuromod2.patch import audio_example
+
+        study = ROOT / "study/neuromod2-v13"
+        contents["dynamics-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["synthesis_study.py"] = (study / "bench.py").read_bytes()
+        contents["synth-demo.wav"] = audio_example()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -313,6 +334,7 @@ Run `python3 play.py --rehearsal 1 --noise noisy` to compare two fitted timing d
                 ("alert.json", "mind.alert"),
                 ("bridge.json", "opposites.bridge"),
                 ("feedback.json", "dynamics.feedback"),
+                ("patch.json", "synthesis.patch"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -378,6 +400,8 @@ Run `python3 play.py --rehearsal 1 --noise noisy` to compare two fitted timing d
                 mem.put("opposites", "phase_ledgers", selected[7, "opposites.ledgers"])
             if level >= 12:
                 mem.put("dynamics", "phase_ledgers", selected[7, "dynamics.ledgers"])
+            if level >= 13:
+                mem.put("synthesis", "phase_ledgers", selected[7, "synthesis.ledgers"])
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

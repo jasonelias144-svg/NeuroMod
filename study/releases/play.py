@@ -138,6 +138,20 @@ def feedback_choice(weights, history, gain, whole_phrase):
     return {"regime": regime, "gain": (1.25, 0.30)[regime], "errors": errors}
 
 
+def patch_decision(state, first, second, wide_first=False):
+    def score(bands, probe):
+        lo, hi = bands
+        bias, slope = state["weights"][probe]
+        logit = bias + slope * (lo - hi) / (lo + hi)
+        small = math.exp(-abs(logit))
+        return (1.0 if logit >= 0 else small) / (1.0 + small)
+
+    p = score(second, 1) if wide_first else score(first, 0)
+    ask = not wide_first and abs(p - 0.5) <= state["margin"]
+    final = score(second, 1) if ask else p
+    return {"asked": ask, "first_score": p, "final_score": final, "after": final >= 0.5}
+
+
 def evaluate(
     db,
     seed,
@@ -151,6 +165,9 @@ def evaluate(
     bridge_case=0,
     rehearsal=0,
     noise="quiet",
+    patch_case=0,
+    bypass=False,
+    wide_first=False,
 ):
     def state(name):
         row = db.execute(
@@ -338,6 +355,29 @@ def evaluate(
             "actual_delay_beats": room["lag"],
             "choices": choices,
         }
+    if "synthesis.patch" in roles:
+        group = "bypass" if bypass else "filtered"
+        cases = state("synthesis.patches")[group]
+        if not 0 <= patch_case < len(cases):
+            raise ValueError(
+                f"{group} patch index must be between 0 and {len(cases) - 1}"
+            )
+        row = cases[patch_case]
+        decision = patch_decision(
+            state("synthesis.patch"), row["narrow"], row["wide"], wide_first
+        )
+        first_probe = "wide" if wide_first else "narrow"
+        results["patch"] = {
+            "index": patch_case,
+            "condition": group,
+            "carrier_hz": row["carrier"],
+            "first_modulation_hz": row[first_probe + "_hz"],
+            "first_bands": row[first_probe],
+            "second_modulation_hz": row["wide_hz"] if decision["asked"] else None,
+            "second_bands": row["wide"] if decision["asked"] else None,
+            "filter_after_modulation": row["after"],
+            "decision": decision,
+        }
     return results
 
 
@@ -416,6 +456,23 @@ def main():
         default="quiet",
         help="v12 observation track",
     )
+    p.add_argument(
+        "--patch-case",
+        type=int,
+        choices=range(256),
+        default=0,
+        help="index in the v13 synth experiment",
+    )
+    p.add_argument(
+        "--bypass",
+        action="store_true",
+        help="use one of the 32 v13 bypass trials per seed",
+    )
+    p.add_argument(
+        "--wide-first",
+        action="store_true",
+        help="use the wide probe as the sole v13 observation",
+    )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
         "--readiness",
@@ -438,6 +495,8 @@ def main():
         help="print Gemini's original complete executive weight document",
     )
     args = p.parse_args()
+    if args.bypass and args.patch_case >= 32:
+        p.error("bypass patch index must be between 0 and 31")
     with closing(
         sqlite3.connect(
             args.database.resolve().as_uri() + "?mode=ro&immutable=1", uri=True
@@ -490,6 +549,9 @@ def main():
                 args.bridge_case,
                 args.rehearsal,
                 args.noise,
+                args.patch_case,
+                args.bypass,
+                args.wide_first,
             )
         print(json.dumps(result, indent=2, ensure_ascii=False))
 
