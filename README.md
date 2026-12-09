@@ -60,3 +60,7 @@ The [resonance study](study/neuromod2-v15/README.md) compares two resonators tha
 ### NeuroMod2 v16.0.0
 
 [Full offline model](packages/NeuroMod2-v16.0.0-full.zip) · [Original v16](packages/NeuroMod-v16.0.0.zip) · [PyTorch study and architecture comparison](study/neuromod2-v16/README.md) · [Optional Colab kit](packages/NeuroMod2-v16.0.0-colab.zip). This edition builds and tests an amplifier whose hidden width depends on the measured response.
+
+### NeuroMod2 v17.0.0
+
+[Original package](packages/NeuroMod-v17.0.0.zip) · [Full model with both rounds](packages/NeuroMod2-v17.0.0-full.zip) · [Wayfarer duet study](study/neuromod2-v17/README.md) · [Optional Colab kit](packages/NeuroMod2-v17.0.0-colab.zip). The [two-round workflow](study/RELEASE-WORKFLOW.md) carries the rebuilt model into an independently designed Commons exercise.

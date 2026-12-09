@@ -18,6 +18,7 @@ HERE = Path(__file__).resolve().parent
 manifest = HERE / "manifest.json"
 if manifest.exists():
     upstream = HERE / f"NeuroMod-v{json.loads(manifest.read_bytes())['version']}.zip"
+    sys.path.append(str(upstream))  # Flat historical releases are importable at the ZIP root.
     sys.path.insert(0, str(upstream / upstream.stem))
 else:
     sys.path.insert(0, str(HERE.parents[1] / "reference/python/v14.0.0"))

@@ -29,6 +29,7 @@ manifest_path = HERE / "manifest.json"
 if manifest_path.is_file():
     edition = json.loads(manifest_path.read_bytes())["version"]
     archive_path = HERE / f"NeuroMod-v{edition}.zip"
+    sys.path.append(str(archive_path))  # Flat historical releases are importable at the ZIP root.
     archive = archive_path
 sys.path.insert(
     0,

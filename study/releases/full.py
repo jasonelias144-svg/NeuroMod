@@ -145,6 +145,15 @@ ROLES = (
         "systems.ledgers",
         "systems.combined",
     ),
+    (
+        "poetics.foundation",
+        "poetics.practice",
+        "poetics.ledgers",
+        "poetics.combined",
+        "commons.reader",
+        "commons.trials",
+        "commons.results",
+    ),
 )
 
 
@@ -261,6 +270,12 @@ Play `resonators-demo.wav` to compare the two resonators at the midpoint and the
 
 Run `python3 amplifier_replay.py --x 0.5` for inference directly from the SQLite weights using standard Python. Read architecture-comparison.json for per-seed statistics. With the native runtime installed, run `python3 systems_study.py --replay 7` or reproduce the census with `python3 architecture.py --previous PATH_TO_V15_FULL_ZIP`. At this edition sqlite_audit.py compares against v15.
 """
+    if level >= 17:
+        readme += """
+## V17 Wayfarer Commons
+
+Read STUDY.md for the two simulation rounds. Run `python3 duet_replay.py --seed 7 --trial 143` to recall a duet from SQLite and predict its answer with standard Python. With the included native runtime installed, `python3 poetics_study.py --replay 7` reruns the first round and `python3 commons.py --database model.sqlite --states replay.jsonl` replays the second from the recorded world responses. The actual local rehearsal used the pinned Wayfarer service described in WORKFLOW.md. The full model and all receipts are already present.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -368,6 +383,25 @@ Run `python3 amplifier_replay.py --x 0.5` for inference directly from the SQLite
             "v15-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 17:
+        study = ROOT / "study/neuromod2-v17"
+        contents["systems-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["WORKFLOW.md"] = (ROOT / "study/RELEASE-WORKFLOW.md").read_bytes()
+        contents["poetics_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "commons.py",
+            "world.mjs",
+            "commons-receipts.jsonl",
+            "commons-results.jsonl",
+            "check_world.py",
+            "world-audit.json",
+            "duet_replay.py",
+            "sqlite_audit.py",
+            "compare_scratchpads.py",
+            "v16-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -394,6 +428,13 @@ Run `python3 amplifier_replay.py --x 0.5` for inference directly from the SQLite
                     for role in roles
                 }
                 provenance = {
+                    "poetics.foundation": "gemini_listener_calibration_weights",
+                    "poetics.practice": "gemini_generated_listener_pairs",
+                    "poetics.ledgers": "bounded_native_rung_decisions",
+                    "poetics.combined": "native_and_reference_scores",
+                    "commons.reader": "wayfarer_rehearsal_trained_weights",
+                    "commons.trials": "actual_duet_readbacks_choices_and_grades",
+                    "commons.results": "paired_control_and_return_counts",
                     "systems.amplifier": "fitted_hinge_positions_and_coefficients",
                     "systems.growth": "candidate_states_validation_decisions_and_linear_control",
                     "systems.calibration": "training_and_validation_inputs_and_observations",
@@ -460,6 +501,7 @@ Run `python3 amplifier_replay.py --x 0.5` for inference directly from the SQLite
                 ("lantern.json", "patterns.lantern"),
                 ("resonator.json", "resonance.reader"),
                 ("amplifier.json", "systems.amplifier"),
+                ("duet.json", "commons.reader"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
