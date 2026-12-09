@@ -1,0 +1,94 @@
+{
+  "release": "NeuroMod v28.0.0",
+  "layer": "Zero-Execution Static Coding Study & Blind First-Run Proof (Rungs 151\u2013155 + Proposed 156\u2013158)",
+  "certified": true,
+  "suites": {
+    "rung_151": {
+      "script": "static_grammar_logic_checker.py",
+      "sha256": "0bcda0e989b3e6e5dc27b69502b86b289042c8084f69b95e52812f4f618e75c0",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_152": {
+      "script": "textbook_self_study_sim.py",
+      "sha256": "a9b3ac934902738fc09e39bf60ae8112a9bcc0e084be9dabbdf4df30de769d30",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_153": {
+      "script": "genesis_pattern_reader_sim.py",
+      "sha256": "1d014b6252b509035da7190a3aa0c4582ad6295f6d282545f7ea938c11957b08",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_154": {
+      "script": "neuromod_self_proposal_sim.py",
+      "sha256": "ddddd13d85a79ac26fbd226ad2191e21027f07975de78bfcfc18c371fb5f80e9",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_155": {
+      "script": "no_exec_blind_run_capstone_sim.py",
+      "sha256": "5ffaa042995ab807af604de6c947835259a54f948313ae76f33775f1adf7203c",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "textbook/open_python_textbook.json": {
+      "exists": true,
+      "bytes": 6831,
+      "sha256": "484be6b23f439c43caec1616f0449d73da1ba5093d58dc1c2441bfa05aec62c3"
+    },
+    "proposed_rungs/rung_156_symbolic_trace_sim.py": {
+      "exists": true,
+      "bytes": 4164,
+      "sha256": "36861125484e3eea2af3e3a477d4a4dcea6f9315789638f37057fc60489e4c62"
+    },
+    "proposed_rungs/rung_157_contract_proof_gate_sim.py": {
+      "exists": true,
+      "bytes": 4150,
+      "sha256": "36e421b3dcb7e13cd49f63e8466f9ab3129ec39f1c408a8c1315f233d14a3e54"
+    },
+    "proposed_rungs/rung_158_sandbox_bridge_spec_sim.py": {
+      "exists": true,
+      "bytes": 4469,
+      "sha256": "bee97c87449eb5fa11e8442e55cab5a18803ded46c006923d9f160e8b35e56d9"
+    },
+    "proposed_rungs/static_proposal_manifest.json": {
+      "exists": true,
+      "bytes": 2010,
+      "sha256": "b8c3d6657ea5812add702a9336843d66aaabda368a9bf5855123d310db64cc6c"
+    },
+    "proposed_rungs/blind_first_run_report.json": {
+      "exists": true,
+      "bytes": 1487,
+      "sha256": "a8fa192cbc1782431ed80655ff7625cf22b151b052e0f8f4c9afea2cd6d27989"
+    },
+    "models/neuromod-coder-neurogenic/weights_judan_10dan.npz": {
+      "exists": true,
+      "bytes": 8499348,
+      "sha256": "b3375b87334929f23dbef95f999076b371aa9f4911ec50fe8ae271f85018dc1b"
+    },
+    "db_network/order1_substrate.db": {
+      "exists": true,
+      "bytes": 360448,
+      "sha256": "f1552d84bf3974617a3e84a81a8e20b0486e073ad9b0f0bf475771c24a6752d4"
+    },
+    "db_network/order2_cascade.db": {
+      "exists": true,
+      "bytes": 704512,
+      "sha256": "d514c7b12d6c3921151fc4ae70a30a1294d8e768385a5835ab90d139f9f7a9db"
+    },
+    "db_network/order3_meta.db": {
+      "exists": true,
+      "bytes": 184320,
+      "sha256": "60a98c262d5a2f3ce1025eda3141397c8ed31b8afa55dfc07e1dc2fb493c1354"
+    },
+    "db_network/apex_command.db": {
+      "exists": true,
+      "bytes": 106496,
+      "sha256": "88f82085da495bbb954b237e9dbe37865db693a82b4f97889f87b07846b0f47f"
+    }
+  }
+}

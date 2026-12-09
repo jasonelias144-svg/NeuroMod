@@ -1,4 +1,8 @@
-# NeuroMod2 v27.0.0
+# NeuroMod2 v28.0.0
+
+The local coder studies eight worked examples, then learns two house conventions in Wayfarer. To inspect a saved seed, run `python use_coder.py convention dawn --seed 7` from the extracted full download. [Study and offline instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v28/study/neuromod2-v28/README.md)
+
+## NeuroMod2 v27.0.0
 
 The v27 release trains a growing PyTorch coder alongside a four-tier SQLite memory network. From the full download run `python -I -S audit.py` to verify the archive, then use `python use_coder.py next "def add(a, b): return "` after installing the included Python package. The full weight package includes the optional frozen Qwen coder. [Complete study and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v27/study/neuromod2-v27/README.md)
 
