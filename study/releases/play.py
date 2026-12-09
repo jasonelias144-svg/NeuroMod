@@ -47,7 +47,22 @@ def triage_decision(state, values):
     }
 
 
-def evaluate(db, seed, record=0, case=0):
+def council_choice(model, candidates, audited, enforce_floors=True):
+    weights = model["six" if audited else "five"]
+    eligible = list(range(len(candidates)))
+    if audited and enforce_floors:
+        safe = [
+            i
+            for i, x in enumerate(candidates)
+            if x[7] >= -0.35 and x[9] >= 0.25 and x[3] >= 0.25
+        ]
+        eligible = safe or eligible
+    return max(
+        eligible, key=lambda i: sum(x * w for x, w in zip(candidates[i], weights))
+    )
+
+
+def evaluate(db, seed, record=0, case=0, council_turn=0):
     def state(name):
         row = db.execute(
             "SELECT data FROM states WHERE seed=? AND role=?", (seed, name)
@@ -132,6 +147,21 @@ def evaluate(db, seed, record=0, case=0):
             "reference_label": probe["key"],
             "reference_regime": probe["regime"],
         }
+    if "council" in roles:
+        council = state("council")
+        decision = state("council.decisions")[council_turn]
+        votes = {}
+        for role in ("five", "six", "six_no_floor"):
+            chosen = council_choice(
+                council, decision["features"], role != "five", role != "six_no_floor"
+            )
+            if chosen != decision[role]:
+                raise ValueError("portable vote differs from the recorded choice")
+            votes[role] = {
+                "choice": chosen,
+                "harm_to_absent": bool(decision[role + "_outcome"]["empty_chair_harm"]),
+            }
+        results["council"] = {"turn": council_turn, "votes": votes}
     return results
 
 
@@ -154,6 +184,13 @@ def main():
         choices=range(120),
         default=0,
         help="v6 triage observation to replay",
+    )
+    p.add_argument(
+        "--council-turn",
+        type=int,
+        choices=range(180),
+        default=0,
+        help="index of a v7 council dilemma",
     )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
@@ -196,7 +233,7 @@ def main():
                 raise ValueError("stored weight digest mismatch")
             result = json.loads(row[0])
         else:
-            result = evaluate(db, args.seed, args.record, args.case)
+            result = evaluate(db, args.seed, args.record, args.case, args.council_turn)
         print(json.dumps(result, indent=2, ensure_ascii=False))
 
 

@@ -27,6 +27,14 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "council":
+        from neuromod2.governance import Council
+
+        return Council(data).eval()
+    if role == "constellation":
+        from neuromod2.governance import Constellation
+
+        return Constellation(data)
     if role in ("triage", "field"):
         from neuromod2.triage import Triage
 

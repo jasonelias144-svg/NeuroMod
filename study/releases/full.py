@@ -57,6 +57,16 @@ ROLES = (
         "teaching.lessons",
         "foresight.episodes",
     ),
+    (
+        "constellation",
+        "council",
+        "constellation.traces",
+        "council.decisions",
+        "apprenticeship.traces",
+        "kernel.traces",
+        "codex.missions",
+        "codex.calibration",
+    ),
 )
 
 
@@ -111,6 +121,12 @@ Run `python3 play.py --case 0` for a decision from the frozen triage model. Sele
 
 Use `python3 discovery.py --replay 7` to replay all six v6 experiments with the local native dependencies. The model database includes both new classifiers, all five seeds, every original v5 state, calibration observations and decision records. See STUDY.md for outcomes and limits.
 """
+    if level >= 7:
+        readme += """
+## The v7 Living Codex study
+
+Run `python3 play.py --council-turn 0` to seat both councils at an archived decision. Each seed contains 180 dilemmas. The portable player computes the choices directly from the SQLite weights and displays the recorded outcomes. Use `python3 codex_study.py --replay 7` with native dependencies for the five-study replay. STUDY.md gives the measured results and the assumptions in the simulator.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -138,6 +154,11 @@ Use `python3 discovery.py --replay 7` to replay all six v6 experiments with the 
         contents["inquiry-study.md"] = contents["STUDY.md"]
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["discovery.py"] = (study / "bench.py").read_bytes()
+    if level >= 7:
+        study = ROOT / "study/neuromod2-v7"
+        contents["discovery-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["codex_study.py"] = (study / "bench.py").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -180,6 +201,7 @@ Use `python3 discovery.py --replay 7` to replay all six v6 experiments with the 
                 ("embodiment.json", "embodiment"),
                 ("perspective.json", "perspective"),
                 ("triage.json", "triage"),
+                ("council.json", "council"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -233,6 +255,8 @@ Use `python3 discovery.py --replay 7` to replay all six v6 experiments with the 
                 mem.put(
                     "discovery", "lessons", selected[7, "field.missions"]["lessons"]
                 )
+            if level >= 7:
+                mem.put("codex", "lessons", selected[7, "codex.missions"]["salient"])
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

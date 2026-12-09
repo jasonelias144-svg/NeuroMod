@@ -31,6 +31,9 @@ worlds = bundle if bundle.is_file() else HERE.parent.parent / "reference/python/
 edition6 = HERE / "NeuroMod-v6.0.0.zip"
 if edition6.is_file() and not bundle.is_file():
     worlds = edition6 / edition6.stem
+edition7 = HERE / "NeuroMod-v7.0.0.zip"
+if edition7.is_file():
+    worlds = edition7 / edition7.stem
 sys.path.insert(0, str(worlds))
 import acorn_oak_growth_sim as acorn
 import dialectical_inquiry_sim as debate
