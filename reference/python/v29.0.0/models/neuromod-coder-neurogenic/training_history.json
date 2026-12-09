@@ -1,0 +1,271 @@
+{
+  "release": "NeuroMod v27.0.0",
+  "training_seconds": 8.3,
+  "corpus_files": 180,
+  "corpus_training_samples": 4096,
+  "vocab_size": 1024,
+  "initial_val_loss": 6.9404,
+  "final_val_loss": 0.528,
+  "loss_reduction": 6.4124,
+  "final_dan": 10,
+  "final_title": "Judan (10th Dan)",
+  "judan_certified": true,
+  "model_config": {
+    "model_type": "NeuroMod-NeurogenicCoderNet",
+    "vocab_size": 1024,
+    "embed_dim": 96,
+    "context_len": 6,
+    "hidden_dim": 768,
+    "param_count": 1919488,
+    "step_count": 340,
+    "weights_file": "weights_judan_10dan.npz",
+    "weights_bytes": 7679636,
+    "weights_sha256": "762898311a9fa5f487c1b8f591b31f81c524d686be7413a667478e735abc717f",
+    "growth_events": [
+      {
+        "grew": true,
+        "old_h": 192,
+        "new_h": 224,
+        "added_neurons": 32,
+        "param_count": 508352,
+        "reason": "dan_2_Nidan (2nd Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 224,
+        "new_h": 256,
+        "added_neurons": 32,
+        "param_count": 574976,
+        "reason": "dan_3_Sandan (3rd Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 256,
+        "new_h": 320,
+        "added_neurons": 64,
+        "param_count": 714368,
+        "reason": "dan_4_Yondan (4th Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 320,
+        "new_h": 384,
+        "added_neurons": 64,
+        "param_count": 861952,
+        "reason": "dan_5_Godan (5th Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 384,
+        "new_h": 448,
+        "added_neurons": 64,
+        "param_count": 1017728,
+        "reason": "dan_6_Rokudan (6th Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 448,
+        "new_h": 512,
+        "added_neurons": 64,
+        "param_count": 1181696,
+        "reason": "dan_7_Shichidan (7th Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 512,
+        "new_h": 576,
+        "added_neurons": 64,
+        "param_count": 1353856,
+        "reason": "dan_8_Hachidan (8th Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 576,
+        "new_h": 640,
+        "added_neurons": 64,
+        "param_count": 1534208,
+        "reason": "dan_9_Kudan (9th Dan)"
+      },
+      {
+        "grew": true,
+        "old_h": 640,
+        "new_h": 768,
+        "added_neurons": 128,
+        "param_count": 1919488,
+        "reason": "dan_10_Judan (10th Dan)"
+      }
+    ]
+  },
+  "sqlite_ingest": {
+    "files": 180,
+    "order1_nodes": 820,
+    "order2_nodes": 1569,
+    "order3_nodes": 180,
+    "apex_nodes": 31
+  },
+  "sqlite_summary": {
+    "root_dir": "db_network",
+    "total_bytes": 1339392,
+    "total_nodes": 2924,
+    "total_sync_edges": 294,
+    "tiers": {
+      "order1": {
+        "file": "order1_substrate.db",
+        "bytes": 356352,
+        "nodes": 841,
+        "shared_remote_nodes": 15,
+        "sync_edges": 15,
+        "hot_cache_entries": 16
+      },
+      "order2": {
+        "file": "order2_cascade.db",
+        "bytes": 700416,
+        "nodes": 1680,
+        "shared_remote_nodes": 107,
+        "sync_edges": 107,
+        "hot_cache_entries": 16
+      },
+      "order3": {
+        "file": "order3_meta.db",
+        "bytes": 180224,
+        "nodes": 288,
+        "shared_remote_nodes": 102,
+        "sync_edges": 102,
+        "hot_cache_entries": 16
+      },
+      "apex": {
+        "file": "apex_command.db",
+        "bytes": 102400,
+        "nodes": 115,
+        "shared_remote_nodes": 70,
+        "sync_edges": 70,
+        "hot_cache_entries": 16
+      }
+    }
+  },
+  "initial_sync_edges": 267,
+  "final_sync_edges": 6,
+  "sample_generation": " + the * gauss(0.0, 0.04)\n\n    (=",
+  "learning_curve": [
+    {
+      "dan_rank": 1,
+      "dan_title": "Shodan (1st Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H192",
+      "hidden_neurons": 192,
+      "param_count": 443776,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 3.7899,
+      "val_loss": 2.5579,
+      "rag_priors_used": 4,
+      "grew": false
+    },
+    {
+      "dan_rank": 2,
+      "dan_title": "Nidan (2nd Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H224",
+      "hidden_neurons": 224,
+      "param_count": 508352,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 2.4527,
+      "val_loss": 1.7898,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 3,
+      "dan_title": "Sandan (3rd Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H256",
+      "hidden_neurons": 256,
+      "param_count": 574976,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 2.0475,
+      "val_loss": 1.4804,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 4,
+      "dan_title": "Yondan (4th Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H320",
+      "hidden_neurons": 320,
+      "param_count": 714368,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 1.9497,
+      "val_loss": 1.167,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 5,
+      "dan_title": "Godan (5th Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H384",
+      "hidden_neurons": 384,
+      "param_count": 861952,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 1.5034,
+      "val_loss": 0.9304,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 6,
+      "dan_title": "Rokudan (6th Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H448",
+      "hidden_neurons": 448,
+      "param_count": 1017728,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 1.3896,
+      "val_loss": 0.6437,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 7,
+      "dan_title": "Shichidan (7th Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H512",
+      "hidden_neurons": 512,
+      "param_count": 1181696,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 1.3002,
+      "val_loss": 0.7021,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 8,
+      "dan_title": "Hachidan (8th Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H576",
+      "hidden_neurons": 576,
+      "param_count": 1353856,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 1.0649,
+      "val_loss": 0.5432,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 9,
+      "dan_title": "Kudan (9th Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H640",
+      "hidden_neurons": 640,
+      "param_count": 1534208,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 0.967,
+      "val_loss": 0.4368,
+      "rag_priors_used": 4,
+      "grew": true
+    },
+    {
+      "dan_rank": 10,
+      "dan_title": "Judan (10th Dan)",
+      "backend_mode": "neuromod-neurogenic-coder-H768",
+      "hidden_neurons": 768,
+      "param_count": 1919488,
+      "growth_invariance_delta": 0.0,
+      "train_loss": 1.0096,
+      "val_loss": 0.5935,
+      "rag_priors_used": 4,
+      "grew": true
+    }
+  ]
+}

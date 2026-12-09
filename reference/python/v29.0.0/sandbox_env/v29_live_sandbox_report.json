@@ -1,0 +1,19 @@
+{
+  "release": "NeuroMod v29.0.0",
+  "rung": 162,
+  "elapsed_seconds": 2.43,
+  "runtime_repairs_passed": 5,
+  "runtime_repairs_total": 5,
+  "self_play_passed": 6,
+  "self_play_total": 6,
+  "neural_hidden_dim": 896,
+  "neural_param_count": 2337536,
+  "neural_weights_bytes": 9351828,
+  "neural_weights_sha256": "07615450bb91427f65848b56c70afe88bb5d2da5c3adfb461b1b59612b89f557",
+  "live_loss_before": 5.0755,
+  "live_loss_after": 0.2237,
+  "sqlite_total_bytes": 1368064,
+  "sqlite_total_nodes": 2992,
+  "sqlite_total_sync_edges": 327,
+  "docker_spec_present": true
+}

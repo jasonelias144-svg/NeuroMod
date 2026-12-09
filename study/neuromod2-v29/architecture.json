@@ -1,0 +1,207 @@
+{
+  "native": {
+    "active_per_seed": [
+      2126926,
+      2340258
+    ],
+    "dense_connections": [
+      2023424,
+      2236416
+    ],
+    "embedding": 98304,
+    "inherited_buffers_per_seed": 1918,
+    "inherited_frozen_scalars_by_seed": {
+      "19": 16,
+      "36": 16,
+      "42": 20,
+      "7": 16,
+      "99": 20
+    },
+    "states_all_seeds": [
+      930,
+      950
+    ],
+    "tensor_blobs_all_seeds": [
+      88,
+      132
+    ],
+    "tensor_bytes_all_seeds": [
+      80974164,
+      127778804
+    ],
+    "tier_nodes_all_seeds": [
+      510,
+      585
+    ]
+  },
+  "optional_shared_frozen_qwen": 494032768,
+  "original": {
+    "coder_params": [
+      2124416,
+      2337536
+    ],
+    "layers": [
+      2,
+      2
+    ],
+    "step": [
+      388,
+      436
+    ],
+    "tier_rows": [
+      2976,
+      2992
+    ],
+    "width": [
+      832,
+      896
+    ]
+  },
+  "seeds": {
+    "7": {
+      "active_including_director": 2340258,
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 896,
+        "coder.input.weight": 516096,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 917504,
+        "coder.residual.bias": 896,
+        "coder.residual.weight": 802816,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2688,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 48,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 393,
+        "loss": 3.510641,
+        "windows": 1024
+      }
+    },
+    "19": {
+      "active_including_director": 2340258,
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 896,
+        "coder.input.weight": 516096,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 917504,
+        "coder.residual.bias": 896,
+        "coder.residual.weight": 802816,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2688,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 48,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 387,
+        "loss": 3.470019,
+        "windows": 1024
+      }
+    },
+    "36": {
+      "active_including_director": 2340258,
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 896,
+        "coder.input.weight": 516096,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 917504,
+        "coder.residual.bias": 896,
+        "coder.residual.weight": 802816,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2688,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 48,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 368,
+        "loss": 3.510247,
+        "windows": 1024
+      }
+    },
+    "42": {
+      "active_including_director": 2340258,
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 896,
+        "coder.input.weight": 516096,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 917504,
+        "coder.residual.bias": 896,
+        "coder.residual.weight": 802816,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2688,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 48,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 376,
+        "loss": 3.518934,
+        "windows": 1024
+      }
+    },
+    "99": {
+      "active_including_director": 2340258,
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 896,
+        "coder.input.weight": 516096,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 917504,
+        "coder.residual.bias": 896,
+        "coder.residual.weight": 802816,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2688,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 48,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 391,
+        "loss": 3.531299,
+        "windows": 1024
+      }
+    }
+  }
+}

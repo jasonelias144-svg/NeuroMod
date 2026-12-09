@@ -1,5 +1,7 @@
 # NeuroMod
 
+[NeuroMod2 v29 study and full download](study/neuromod2-v29/README.md) · December 9, 2026. The original uses live fixtures. Five native residents learn to choose an output repair from measured circuit behavior in Wayfarer.
+
 [NeuroMod2 v28 study and downloads](study/neuromod2-v28/README.md) · December 9, 2026. A wider local coder studies eight chapter repairs. Five Wayfarer residents learn how their homes interpret a commissioned circuit. The study also executes the first-candidate comparison proposed in the v27 living documentation.
 
 [NeuroMod2 v26 study and downloads](study/neuromod2-v26/README.md) · December 9, 2026. A frozen Qwen coder proposes circuits. The v25 director dispatches candidates after verification, then learns a component budget in Wayfarer.
