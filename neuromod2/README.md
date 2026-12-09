@@ -1,6 +1,6 @@
-# NeuroMod2 v26.0.0
+# NeuroMod2 v27.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v26/study/neuromod2-v26/README.md)
+The v27 release trains a growing PyTorch coder alongside a four-tier SQLite memory network. From the full download run `python -I -S audit.py` to verify the archive, then use `python use_coder.py next "def add(a, b): return "` after installing the included Python package. The full weight package includes the optional frozen Qwen coder. [Complete study and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v27/study/neuromod2-v27/README.md)
 
 Version 26 tests the Qwen coding office on reversible circuits and transfers the director into Wayfarer’s home circuit workshop. Run `python3 workbench_replay.py` in the full edition.
 

@@ -1,0 +1,108 @@
+{
+  "release": "NeuroMod v27.0.0",
+  "helm": "DualMemoryQwenHelm(NeuroMod-NeurogenicCoderNet-1.92M + Qwen2.5-Coder-0.5B-Contract)",
+  "mastery_rank": "Judan (10th Dan Blackbelt Coder)",
+  "architecture": "DualMemoryQwenHelm -> 4-Tier SQLiteMemoryNetwork + Growing Neurogenic Weights -> Order3 -> Order2 -> Order1(NeuroMod-v24.0.0)",
+  "certified": true,
+  "suites": {
+    "rung_144": {
+      "script": "self_prime_director_sim.py",
+      "sha256": "8e858152cc1f234c478964f268a1f0e5f1865af51c611da7724ddb7f6e696e56",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_145": {
+      "script": "qwen25_coder_command_module.py",
+      "sha256": "d7e6e51b3f28b1b5d01621e8be9f8057b4ad36b97b28cc7b832e722544b89142",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_146": {
+      "script": "sqlite_memory_network.py",
+      "sha256": "858b61939d952d49fa40bc0e3a85e94220b635c2ca7d1b7f675b42997e5e668d",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_147": {
+      "script": "neurogenic_coder_weights.py",
+      "sha256": "5c1d3d9a48e7459c42ab028676a27181961a1fd9f9dace5aa49afa8205448515",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_148": {
+      "script": "judan_coder_dojo_sim.py",
+      "sha256": "1d57d17e03665608321c7d461b03a61aa0d7b1b95e4a215e11c50670fa87df2c",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_149": {
+      "script": "dual_memory_qwen_helm_sim.py",
+      "sha256": "3a9ef2d0a787f16cf6fa53cecf1c24fd527c8e579a8895a08d2203f115c3b2b0",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_150": {
+      "script": "judan_coder_capstone_sim.py",
+      "sha256": "07bcc070effa6846428734e011868fb9ab7a2c61b04c82ea6701309c850f57fa",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "models/neuromod-coder-neurogenic/weights_judan_10dan.npz": {
+      "exists": true,
+      "bytes": 7679636,
+      "sha256": "762898311a9fa5f487c1b8f591b31f81c524d686be7413a667478e735abc717f"
+    },
+    "models/neuromod-coder-neurogenic/tokenizer.json": {
+      "exists": true,
+      "bytes": 13493,
+      "sha256": "80d760bbbe4d16fdd3d6d528abe4fe21964fdf5f5e56fec0fbcd068a55714e86"
+    },
+    "models/neuromod-coder-neurogenic/model_config.json": {
+      "exists": true,
+      "bytes": 1904,
+      "sha256": "1bc1fe48c1bf030cc20cd322ac106199572626588c9bd0dea9f3935257943412"
+    },
+    "models/neuromod-coder-neurogenic/training_history.json": {
+      "exists": true,
+      "bytes": 6930,
+      "sha256": "64c29b2bd0a864eb703a163fd0c9a419aee984a198ec38d6735d42f79a5fe986"
+    },
+    "models/qwen2.5-coder-0.5b-instruct/Qwen25-Coder-Quickstart.txt": {
+      "exists": true,
+      "bytes": 960,
+      "sha256": "ded465330e4f10c5526b626e9a094aff9feca36fbcefe28624c1fcd5574edb67"
+    },
+    "db_network/order1_substrate.db": {
+      "exists": true,
+      "bytes": 356352,
+      "sha256": "c573bd7ed1bd27a02aaaf49ce14e7f210f3d0463d36c387bc4b5e32ee5c062b5"
+    },
+    "db_network/order2_cascade.db": {
+      "exists": true,
+      "bytes": 700416,
+      "sha256": "fe10281170736b3e460ee56349694588a460496e697869ed489b769d3a4bc42f"
+    },
+    "db_network/order3_meta.db": {
+      "exists": true,
+      "bytes": 180224,
+      "sha256": "5534395d9b272f3f8579b9d02d91ad1d7a405c30433fadde2f630d8c70791a92"
+    },
+    "db_network/apex_command.db": {
+      "exists": true,
+      "bytes": 102400,
+      "sha256": "e52e555044af4c1c04db2c2d24b9e0c653bbb170ff883bff72b693e9ee3f14cb"
+    },
+    "genesis/013-17-17-GMNI-Quantum_AI.txt": {
+      "exists": true,
+      "bytes": 4128052,
+      "sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6"
+    },
+    "genesis/genesis_manifest.json": {
+      "exists": true,
+      "bytes": 13086,
+      "sha256": "7d7c17c2ded2ac37ee06d8e75ba19ad5d68d1f86dc6d9f3dfe167da206eac32f"
+    }
+  }
+}
