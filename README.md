@@ -92,3 +92,5 @@ A clock reader trained on Gemini’s TriNet delay examples learns separate bicyc
 A resident uses a metric learned from Gemini’s chemistry exercises to read rotated Wayfarer maps, calibrate its movement and arrive on time along unfamiliar paths. [Study and results](study/neuromod2-v21/README.md) · [Full offline model](packages/NeuroMod2-v21.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v21.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v21.0.0-colab.zip)
 
 December 9, 2026. [NeuroMod2 v27 and the original v27 package](study/neuromod2-v27/README.md) add a locally trained 1,919,488-parameter coder per seed and four-tier workshop memory. The two together completed 180/180 held-out circuit requests, with 120 installations within budget. The six-task quantum menu produced two correct selections per seed.
+
+The [optional v27 notebook](study/neuromod2-v27/NeuroMod2_v27_Colab.ipynb) loads the native edition or retrains it from scratch. Run `sh study/neuromod2-v27/check.sh` at the v27 checkout for independent verification.
