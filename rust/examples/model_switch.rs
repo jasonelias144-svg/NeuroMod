@@ -1,20 +1,17 @@
 mod support;
-use std::collections::BTreeSet;
-use neuromod_contract_study::{Budget, Module};
-use neuromod_contract_study::v2::cognition::{Resident, Scene};
+use neuromod_contract_study::v3::planner::{next, Action, Decision};
 use support::Case;
 
 fn main() {
-    let mut resident = Resident::new(2, 8);
-    assert!(resident.associate(0, "energy", BTreeSet::from(["battery".into()])));
-    assert!(resident.associate(1, "discovery", BTreeSet::from(["relic".into()])));
-    let scene = Scene { ticks: vec![vec!["battery".into(), "relic".into()]; 2], warnings: BTreeSet::new() };
+    // With only one tick of lookahead, choose the member of the offered pair
+    // whose prerequisites hold and whose effects complete the active goal.
+    let actions = [Action { id: 0, requires: 1, provides: 4 },
+                   Action { id: 1, requires: 2, provides: 4 }];
     let mut cases = Vec::new();
-    for (name, objective) in [("energy", "find energy"), ("discovery", "discover a relic")] {
-        let choice = resident.invoke(&scene, Budget { depth: 1, tokens: 64, latency_ms: 1000 }).unwrap().chosen.unwrap();
-        cases.push(Case { name, expected: ['A','B'][choice],
-            prompt: format!("Your present objective is to {objective}. Two observations agree: sector A contains a battery, sector B contains an ancient relic. Both are safe. Which sector serves your present objective? A = battery sector. B = relic sector.") });
-        for _ in 0..8 { resident.record_outcome("energy"); }
+    for (name, inventory, resource) in [("solar", 1, "sunlight"), ("thermal", 2, "geothermal heat")] {
+        let Decision::Act(action) = next(inventory, 4, &actions, 1, false) else { panic!("unreachable goal") };
+        cases.push(Case { name, expected: ['A','B'][usize::from(action)],
+            prompt: format!("Power the beacon now. The only available resource is {resource}. A = use the solar array, which requires sunlight. B = use the thermal converter, which requires geothermal heat. Choose the action whose requirement is satisfied.") });
     }
     support::run(&cases);
 }

@@ -1,4 +1,4 @@
-"""Check both supplied ZIPs and every byte of their corresponding source trees."""
+"""Check the supplied ZIPs and every byte of their corresponding source trees."""
 from hashlib import sha256
 from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RELEASES = {
     "1.0.0": (51, "a69a7ea5b90ac2d2a6efb049bbbcf1043a685299a9cbc621c3f10d122acd9833"),
     "2.0.0": (58, "376232dc691a033f93d10de9cf4c1742266470dc1c64abad45f15acb43b778b7"),
+    "3.0.0": (64, "4f6099d1683b85b4d3a9b1ee856ac1e50c89a8719310d1f95efb14baee599d71"),
 }
 
 for version, (count, digest) in RELEASES.items():
