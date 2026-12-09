@@ -1,0 +1,306 @@
+exchange	start_line	end_line	version_context	subject
+1	1	80	v1	Local specialists, coordinating role and single external interface
+2	81	213	v1	Topology taxonomy and failure modes
+3	214	300	v1	Repeated topology prompt with hybrid designs and shared data
+4	301	393	v1	Recursive orders with the same external module interface
+5	394	830	v1	Executable order-1, order-2 and order-3 contract
+6	831	897	v1	Criteria for emergence and the limits of nesting alone
+7	898	1019	v1	Downward priors and upward prediction errors
+8	1020	1540	v1	Assumption revision and trust-based rerouting
+9	1541	1788	v1	Replaceable order-1 backend and cost-aware routing
+10	1789	2033	v1	OpenAI-compatible external facade
+11	2034	2332	v1	Contract tests for budgets, errors, prior propagation and isolation
+12	2333	2614	v1	Resilience, concurrency and recovery probing
+13	2615	2877	v1	System vs component benchmark for quality, calibration and cost
+14	2878	3213	v1	Executable domain verifiers and domain-specific trust
+15	3214	3497	v1	WAL scratchpad, episodic full-text search and routing trust
+16	3498	3761	v1	Per-module SQLite experience, JSONL consolidation and backend upgrade
+17	3762	3992	v1	Retention, FTS cleanup and pruning priority
+18	3993	4263	v1	Lightweight raw-prompt domain classification
+19	4264	4481	v1	Offline or model-backed CLI with durable state and HTTP access
+20	4482	4572	v1	Single test entry point and local quickstart
+21	4573	4838	v1	Parallel verified race and strict consensus
+22	4839	5063	v1	Discovery registry and SQLite telemetry
+23	5064	5313	v1	Order promotion with pluggable topology
+24	5314	5339	v1	Candidate ideas from layered architectures
+25	5340	5733	v1	Immutable root intent, verified fast exit and per-order SQLite TTL cache
+26	5734	5914	v1	Fast reflex, deliberation and cooperative cancellation
+27	5915	6121	v1	Recursive JSON blueprint compiler and kernel registry
+28	6122	6556	v1	Telemetry-triggered structural mutation
+29	6557	6941	v1	Shadow evaluation and two-gate promotion
+30	6942	7422	v1	Persistent self-evolution controller, rollback and cooldown
+31	7423	7724	v1	Composite distribution, model card, substrate lockfile and digests
+32	7725	8148	v1	Neurogenesis, differentiation and pruning at multiple scales
+33	8149	8577	v1	Recursive colony growth with portable exports
+34	8578	8874	v1	Resolver registry and HTTP package loader
+35	8875	9108	v1	Standalone package CLI and verification
+36	9109	9509	v1	Developmental gym for skills, concepts and process sequences
+37	9510	9888	v1	Interactive trial-and-error policy in a changing environment
+38	9889	10376	v1	Escalate easy tests, sparse reward and failed first pass
+39	10377	10663	v1	Blind T-maze and working memory
+40	10664	11120	v1	Distractors and selective writing of cues
+41	11121	11845	v1	Hierarchical context on a 1-2-AX sequence
+42	11846	12408	v1	Rule reversal and reload of an exported executive
+43	12409	12850	v1	Project name, neuromodulation and the next challenge
+44	12851	13319	v1	NeuroMod name confirmed and partial-observation cart-pole
+45	13320	13761	v1	Continuous regime shift, bounded growth and pruning
+46	13762	14630	v1	Intrinsic purpose, learning progress and a noisy distractor
+47	14631	15420	v1	Learned causal world model, dreaming and self-escalating goals
+48	15421	16110	v1	Self-designed solvable curriculum and transferable skills
+49	16111	16141	v1	Freeze v1
+50	16142	16172	v2	Possible directions after v1
+51	16173	17463	v2	Choose multi-agent development, peer trust and skill transfer
+52	17464	18070	v2	Compositional communication, dialect shift and drop-in adapter
+53	18071	18812	v2	Division of labor, fatigue and sleep/wake consolidation
+54	18813	19426	v2	Internal rehearsal, monologue and idle recombination
+55	19427	19993	v2	Vague-cue associative retrieval and recombination
+56	19994	20429	v2	Spontaneous intuition and executive refusal
+57	20430	20813	v2	Purpose conditions which nudges reach the executive
+58	20814	20825	v2	Freeze v2 and introduce the need for specialized senses
+59	20826	21628	v3	Sensory modalities, thalamic routing and reliability
+60	21629	22213	v3	Output cortices and independent readback
+61	22214	22722	v3	Intrinsic continuous evolution through verified creation
+62	22723	23505	v3	Theory, practice, critique and varied creative forms
+63	23506	24017	v3	Fictional expansion and reality-tested contraction
+64	24018	24447	v3	Short-, mid- and long-term planning with deliberate memory review
+65	24448	24461	v3	Consider v3 scope and stopping point
+66	24462	24480	v3	Freeze v3
+67	24481	25619	v4	Embodied control in a physical simulation
+68	25620	27029	v4	Generalize navigation to logical states
+69	27030	28405	v4	Nonphysical 3D Commons and a sphere avatar
+70	28406	29570	v4	Manta world and revisable worldview
+71	29571	30194	v4	Portal switching with cross-world continuity
+72	30195	30202	v4	Freeze v4
+73	30203	31472	v5	Acorn-to-Oak growth, catalog, shard rollover and verified backup
+74	31473	32199	v5	Separate data, interpretation and perspective and revisit old evidence
+75	32200	32786	v5	Internal critic and constructive philosophical partner
+76	32787	33329	v5	Metaphysical inquiry under alternative hypotheses
+77	33330	33981	v5	Practical ethics in an interdependent world
+78	33982	34526	v5	Identity under change, self-criticism and encouragement
+79	34527	35107	v5	Taxonomy navigation, zoom and learned cross-references
+80	35108	35114	v5	Freeze v5
+81	35115	35141	v6	Gemini proposes an empirical inquiry and teaching course
+82	35142	36086	v6	Calibrate uncertainty, investigate or abstain
+83	36087	36885	v6	Causal interventions and falsification
+84	36886	37611	v6	Partial information and peer perspectives
+85	37612	38188	v6	Teaching with scaffolding and held-out transfer
+86	38189	38712	v6	Delayed effects and tipping points across time horizons
+87	38713	39526	v6	Integrate co-discovery and empirical inquiry
+88	39527	39533	v6	Freeze v6
+89	39534	40126	v7	Multi-value constellation, protected floors and polarity
+90	40127	40911	v7	Council with an empty chair and independent dissent
+91	40912	41456	v7	Scaffolding, removal of support and dependency test
+92	41457	41981	v7	Budgeted reasoning in an urgent situation
+93	41982	42408	v7	Cross-phase Living Codex capstone
+94	42409	42418	v7	Freeze v7
+95	42419	42957	v8	Situational reading and strategic simulation course
+96	42958	43538	v8	Timing, rhythm and repeated patterns
+97	43539	44130	v8	Change the configuration of a simulated situation
+98	44131	44599	v8	Recognize completion and release control
+99	44600	44972	v8	Strategic capstone
+100	44973	44979	v8	Freeze v8
+101	44980	45457	v9	Adaptive modes and graded mastery
+102	45458	46046	v9	Geometric grammar and composition of movement
+103	46047	46582	v9	Separate observation from inference and apply stopping rules
+104	46583	47038	v9	Spiral mastery and reversal of counterproductive patterns
+105	47039	47308	v9	Formless Way capstone
+106	47309	47319	v9	Freeze v9
+107	47320	47816	v10	Cognitive self-defense and protective sensing
+108	47817	48390	v10	Protective pause, timing and reframing
+109	48391	48938	v10	Adaptive recognition and defensive memory
+110	48939	49422	v10	Regulation and multiscale protection
+111	49423	49687	v10	Cognitive self-defense capstone
+112	49688	49697	v10	Freeze v10
+113	49698	50229	v11	Typed opposites and multirelease mathematical course
+114	50230	50956	v11	Hexagrams, ordered involutions and reciprocal geometry
+115	50957	51591	v11	Joint parity, typed triples and frustration
+116	51592	52212	v11	Coarse state, path lifting and belief memory
+117	52213	52604	v11	Opposites foundations capstone
+118	52605	52614	v11	Freeze v11
+119	52615	53196	v12	Delayed feedback, cycles and phase locking
+120	53197	53755	v12	Disturbance reserve and observation gaps
+121	53756	54380	v12	Different lattices for different logical settings
+122	54381	54995	v12	Scaling balance, dissipation and critical regimes
+123	54996	55389	v12	Opposites dynamics capstone
+124	55390	55399	v12	Freeze v12
+125	55400	56034	v13	Noncommuting musical and kinematic operations
+126	56035	56610	v13	Constrained repair, residuals and incentives
+127	56611	57214	v13	Typed composition and admissible contrast
+128	57215	57774	v13	Living inquiry, revision and scope
+129	57775	58167	v13	Opposites synthesis capstone
+130	58168	58177	v13	Freeze v13
+131	58178	58796	v14	Quotients and stochastic lumpability
+132	58797	59371	v14	Noise-robust effective dimension
+133	59372	59931	v14	Sparse capacity and metaplasticity
+134	59932	60550	v14	Path-dependent hysteresis and consensus
+135	60551	60944	v14	Patterns and brain capstone
+136	60945	60954	v14	Freeze v14
+137	60955	61466	v15	Separate exact, testable and speculative patterns, then model resonance
+138	61467	62208	v15	Typed pattern calculus and normal forms
+139	62209	62759	v15	Symmetry, topology and invariant checks
+140	62760	63327	v15	Optical and analog learning exercises
+141	63328	63765	v15	Resonance and pattern calculus capstone
+142	63766	63772	v15	Freeze v15
+143	63773	64354	v16	Compositional systems and circuit equations
+144	64355	64964	v16	Spiking networks and gated meta-learning
+145	64965	65664	v16	Constrained self-modification and allocation
+146	65665	66336	v16	Chemistry, resource competition and musical grammar exercises
+147	66337	66746	v16	Compositional systems capstone
+148	66747	66757	v16	Freeze v16
+149	66758	67346	v17	Purpose-guided control and a multi-domain course
+150	67347	68058	v17	Music listener and distinct pitch/interval grammars
+151	68059	68760	v17	Poetic revision and provenance
+152	68761	69439	v17	Multi-voice dialogue and federated passports
+153	69440	69834	v17	Practical poetics capstone
+154	69835	69845	v17	Freeze v17
+155	69846	70099	v18	Archive detour, component 83
+156	70100	71370	v18	Archive detour, plot-hosted subworlds
+157	71371	72548	v18	Archive detour, bilateral doors
+158	72549	73414	v18	Resume NeuroMod, canvas governance and refusal
+159	73415	74199	v18	Plot-hosted world lifecycle and protected commons
+160	74200	74972	v18	Bilateral consent, revocation and voluntary exit
+161	74973	75683	v18	Federated plaza routing
+162	75684	76088	v18	Sovereign multiverse capstone
+163	76089	76108	v18	Freeze v18
+164	76109	76160	v19	Clarify use of superseded source as historical patterns
+165	76161	77040	v19	Parent scope, child law and scoped governance
+166	77041	77871	v19	Coupled heterogeneous adapters and fair scheduling
+167	77872	78652	v19	Portable individual and compact ancestry
+168	78653	79378	v19	Curator, social habitat and personal home
+169	79379	79769	v19	Open Worlds multiverse capstone
+170	79770	79777	v19	Freeze v19
+171	79778	80603	v20	Sealed-room metadata, privacy and federated doors
+172	80604	81389	v20	Consent, constrained handoff and edition-bound library
+173	81390	82176	v20	Inquiry worlds and typed pattern composition
+174	82177	82885	v20	TriNet fast/base memory and fixed-point consolidation
+175	82886	83226	v20	TriNet multiverse capstone and freeze v20
+176	83227	84015	v21	Inverse-square-root phasing and exact comparisons
+177	84016	84835	v21	Finite-field tower and bilinear arithmetic
+178	84836	85594	v21	Reversible decoding and arithmetic structure
+179	85595	86346	v21	Chemistry gauge and subsystem checks
+180	86347	86691	v21	Quantum capstone and freeze v21
+181	86692	87510	v22	Switching-mode churn and coordination
+182	87511	88399	v22	Finite-capacity routing
+183	88400	89179	v22	Delayed control and resource allocation
+184	89180	90005	v22	Certified cleanup and Open Worlds constraints
+185	90006	90349	v22	Coordination capstone and freeze v22
+186	90350	90427	v23	v23 developmental review and R112–123 roadmap
+187	90428	90521	v23	v23 continuation roadmap R124–133
+188	90522	91172	v23	Graph ledger, gated memory, growth and critic probes
+189	91173	91734	v23	Shared trunk, action self-model and curiosity
+190	91735	92462	v23	Tri-modal planning, subfacades and event streaming
+191	92463	92912	v23	Timescale cascades, adapters, library abstractions and capstone
+192	92913	93364	v23	Auditory streams, multimodal alignment, live growth and persistent tools
+193	93365	93518	v23	Master certifier maps 22 named v23 rungs to 20 gates
+194	93519	93525	v23	Freeze v23
+195	93526	94256	v24	Ingest the creation record and index decision ancestry
+196	94257	94732	v24	Learn from prior failures and escalate challenges
+197	94733	95176	v24	Audit architectural invariants before self-modification
+198	95177	95575	v24	Use genesis precedents to propose and assess mutations
+199	95576	96073	v24	Reflexive self-evolution capstone
+200	96074	96080	v24	Freeze v24
+201	96081	96638	v25	Put the v24 backend in the original v1 order-1 socket
+202	96639	97029	v25	Order-2 trust routing over interchangeable v24 specialists
+203	97030	97427	v25	Order-3 nesting using the original hierarchy
+204	97428	97844	v25	Check external loopback HTTP interoperability
+205	97845	98251	v25	Fractal fixed-point capstone
+206	98252	98747	v25	Apex self, worldview, purpose and initiation of action
+207	98748	98754	v25	Freeze v25
+208	98755	98773	v26	Command backend request and v26 offline dry run
+209	98774	98787	v26	Correction that Qwen weights are absent and three alternative delivery paths
+210	98788	98814	v27	Choose original trained weights plus a four-tier synchronized SQLite network
+211	98815	98843	v28	Textbook, answer keys, blind first execution and fixed proposal hashes
+212	98844	98869	v29	Runtime execution, self-repair and consolidation
+213	98870	98892	v30	Multi-file dependency analysis, transactional changes and rollback
+214	98893	98915	v31	Codebase self-audit, isolated refactoring and polyglot contracts
+215	98916	98941	v32	Interactive developer sessions, CLI and telemetry
+216	98942	98980	v33	NumPy and ONNX parity, local web studio and hashed session snapshots
+217	98981	99023	v34	Quantized exports, four-specialist council and patch arena
+218	99024	99059	v35	Int8 completion, council-reviewed patch transaction and web endpoints
+219	99060	99096	v36	Dojo-generated rungs, guarded self-distillation and lineage audit
+220	99097	99131	v37	SQLite federation, weight merging and peer screening
+221	99132	99172	v38	Lossless BPE and a causal Transformer beside the MLP
+222	99173	99208	v39	Depth growth, quantization and autoregressive generation
+223	99209	99240	v40	Dual-core routing, council pipeline and grand manifest audit
+224	99241	99260	v41	KV cache, reference-checked speculative decoding and HTTP federation
+225	99261	99280	v42	RMS normalization and federated weight deltas
+226	99281	99300	v43	RoPE, SwiGLU and incremental SSE outputs
+227	99301	99320	v44	Grouped-query attention and local chat API
+228	99321	99323	v44	Continuation without a substantive release reply
+229	99324	99334	v47	Delivery failure and v47 slim resend retaining active weights
+230	99335	99341	v46	v46 slim resend, DPO alignment and verifier
+231	99342	99348	v45	v45 slim resend, multiple hot-swappable LoRAs
+232	99349	99371	v48	Shared experts, multi-token prediction and 150 MB transfer parts
+233	99372	99385	v48	v48 part 2 and project-history retention
+234	99386	99408	v49	Latent attention and SQLite BM25 history retrieval
+235	99409	99419	v49	v49 release part 2
+236	99420	99442	v50	Unified attention, experts, prediction and history search
+237	99443	99467	v50	v50 part 2 and three new project-history volumes
+238	99468	99483	v51	GRPO, best-of-N verification and history synthesis
+239	99484	99497	v51	v51 release part 2
+240	99498	99513	v52	Neural process reward, tree search and two-role research studio
+241	99514	99527	v52	v52 release part 2
+242	99528	99543	v53	Distill verified search into policy and add polyphonic synthesis
+243	99544	99557	v53	v53 release part 2
+244	99558	99574	v54	Adapter routing, iterative curriculum and cross-tier memory
+245	99575	99583	v54	v54 release part 2
+246	99584	99597	v54	v54 release part 3
+247	99598	99613	v55	Multi-draft verification, autonomous research loop and MoE growth
+248	99614	99622	v55	v55 release part 2
+249	99623	99636	v55	v55 release part 3
+250	99637	99652	v56	Hybrid lexical/dense retrieval, rank fusion and debate council
+251	99653	99661	v56	v56 release part 2
+252	99662	99679	v56	v56 release part 3
+253	99680	99705	v57	Three cognitive routes and an integrated orchestration benchmark
+254	99706	99712	v57	v57 release part 2
+255	99713	99723	v57	v57 release part 3
+256	99724	99749	v58	Distillation to durable procedural skills and verified multi-file patch
+257	99750	99756	v58	v58 release part 2
+258	99757	99767	v58	v58 release part 3
+259	99768	99796	v59	Quantum verifier exercise, cost optimization and source permissions
+260	99797	99803	v59	v59 release part 2
+261	99804	99810	v59	v59 release part 3
+262	99811	99821	v59	v59 release part 4
+263	99822	99848	v60	Quantum benchmark triad with decoding and chemistry exercises
+264	99849	99855	v60	v60 release part 2
+265	99856	99862	v60	v60 release part 3
+266	99863	99873	v60	v60 release part 4
+267	99874	99900	v61	Binary compiler and evolutionary circuit search
+268	99901	99907	v61	v61 release part 2
+269	99908	99914	v61	v61 release part 3
+270	99915	99925	v61	v61 release part 4
+271	99926	99952	v62	Bit-packed trajectories and learned error correction
+272	99953	99959	v62	v62 release part 2
+273	99960	99966	v62	v62 release part 3
+274	99967	99977	v62	v62 release part 4
+275	99978	100003	v63	Drift control, strategy exercises and historical corpus addition
+276	100004	100012	v63	v63 part 2 and explicit provenance for the author's own notes
+277	100013	100019	v63	v63 release part 3
+278	100020	100031	v63	v63 release part 4
+279	100032	100057	v64	Hybrid matching/learned decoder and timing exercises
+280	100058	100064	v64	v64 release part 2
+281	100065	100071	v64	v64 release part 3
+282	100072	100078	v64	v64 release part 4
+283	100079	100090	v64	v64 release part 5
+284	100091	100117	v65	Multi-step planning and adaptive error-correction thresholds
+285	100118	100127	v65	Explore direct storage as an alternative to split downloads
+286	100128	100149	v65	Transfer limits, external weights and a Colab rebuild workflow
+287	100150	100164	v65	Select a phone-operated notebook and Drive workflow
+288	100165	100177	v65	GitHub read access and limits of chat handoff
+289	100178	100213	v65	Technical-lead transition, attribution, evidence and review
+290	100214	100226	v65	Colab as a separately operated compute and repository bridge
+291	100227	100245	v66	Versioned Colab handoff and shared-victory strategy exercise
+292	100246	100260	v67	One ZIP and one independent notebook per version
+293	100261	100274	v68	TriNet adapter and information-probe exercise
+294	100275	100288	v69	Open Worlds adapter and SAIR proof-step screening
+295	100289	100302	v70	Lyceum adapter and four-bridge audit
+296	100303	100317	v71	New history supplement, Formless Way modes and pause restoration
+297	100318	100331	v72	Music and relational exercises in the history-driven studio
+298	100332	100347	v73	Account for small ZIPs and large materialized weights
+299	100348	100360	v73	Complete Hub export and distinction between smoke and longer training
+300	100361	100378	v74	Hub packager, local delivery and five-scale exercise
+301	100379	100396	v75	Weight manifest, artifact sizes and synthesis adapter
+302	100397	100410	v76	Specify current-source-only SQLite mirror and distinct author streams
+303	100411	100428	v76	First formally tagged inside helper, source mirror and proposal queue
+304	100429	100446	v77	Second inside helper and reported dual-stream certification
+305	100447	100458	v77	Unanswered continuation after v77
