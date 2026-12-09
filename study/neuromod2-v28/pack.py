@@ -37,6 +37,7 @@ def pack(edition):
             "use_coder.py",
             "check.sh",
             "source_zip.py",
+            "release-verification.json",
         ) and p.suffix in (".py", ".json", ".jsonl", ".md"):
             paths["study/" + p.name] = p
     for n in ("workbench_study.py", "workbench.mjs"):
