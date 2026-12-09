@@ -137,6 +137,14 @@ ROLES = (
         "resonance.ledgers",
         "resonance.combined",
     ),
+    (
+        "systems.amplifier",
+        "systems.growth",
+        "systems.calibration",
+        "systems.trials",
+        "systems.ledgers",
+        "systems.combined",
+    ),
 )
 
 
@@ -239,13 +247,19 @@ Open synth-demo.wav to hear the same four notes through the two wiring orders. T
         readme += f"""
 ## The v14 lantern and its SQLite records
 
-Run `python3 lantern_replay.py --seed 7 --pair 0` to follow two dial paths that end at the same setting. Use `python3 sqlite_audit.py` to identify the inherited and newly generated records. Add `--previous PATH_TO_V{level-1}_FULL_ZIP` for a direct byte comparison with your own saved release. Both commands work with standard Python. With the included native source installed, `python3 patterns_study.py --replay 7` reruns the five exercises using stored weights.
+Run `python3 lantern_replay.py --seed 7 --pair 0` to follow two dial paths that end at the same setting. Use `python3 sqlite_audit.py` to identify the inherited and newly generated records. Add `--previous PATH_TO_V{level - 1}_FULL_ZIP` for a direct byte comparison with your own saved release. Both commands work with standard Python. With the included native source installed, `python3 patterns_study.py --replay 7` reruns the five exercises using stored weights.
 """
     if level >= 15:
         readme += """
 ## V15 resonator listening study
 
 Play `resonators-demo.wav` to compare the two resonators at the midpoint and then at the quarter point. Use `python3 resonator_replay.py --seed 7 --pair 1` to reclassify an archived pair with standard Python. Run `python3 sqlite_audit.py` to identify this edition's new SQLite states. Supply the v14 full ZIP with `--previous` for a direct byte comparison. With native dependencies installed, `python3 resonance_study.py --replay 7` regenerates the measurements.
+"""
+    if level >= 16:
+        readme += """
+## V16 amplifier growth
+
+Run `python3 amplifier_replay.py --x 0.5` for inference directly from the SQLite weights using standard Python. Read architecture-comparison.json for per-seed statistics. With the native runtime installed, run `python3 systems_study.py --replay 7` or reproduce the census with `python3 architecture.py --previous PATH_TO_V15_FULL_ZIP`. At this edition sqlite_audit.py compares against v15.
 """
     contents = {
         "README.md": readme.encode(),
@@ -339,6 +353,21 @@ Play `resonators-demo.wav` to compare the two resonators at the midpoint and the
             "v14-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 16:
+        study = ROOT / "study/neuromod2-v16"
+        contents["resonance-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["systems_study.py"] = (study / "bench.py").read_bytes()
+        contents["architecture.py"] = (
+            Path(__file__).with_name("architecture.py").read_bytes()
+        )
+        for name in (
+            "amplifier_replay.py",
+            "compare_scratchpads.py",
+            "sqlite_audit.py",
+            "v15-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -365,6 +394,12 @@ Play `resonators-demo.wav` to compare the two resonators at the midpoint and the
                     for role in roles
                 }
                 provenance = {
+                    "systems.amplifier": "fitted_hinge_positions_and_coefficients",
+                    "systems.growth": "candidate_states_validation_decisions_and_linear_control",
+                    "systems.calibration": "training_and_validation_inputs_and_observations",
+                    "systems.trials": "independent_test_inputs_targets_and_predictions",
+                    "systems.ledgers": "bounded_native_decision_records",
+                    "systems.combined": "native_and_reference_scores",
                     "resonance.reader": "fitted_band_classifier",
                     "resonance.calibration": "generated_labeled_spectral_pairs",
                     "resonance.trials": "held_out_recordings_and_position_controls",
@@ -424,6 +459,7 @@ Play `resonators-demo.wav` to compare the two resonators at the midpoint and the
                 ("patch.json", "synthesis.patch"),
                 ("lantern.json", "patterns.lantern"),
                 ("resonator.json", "resonance.reader"),
+                ("amplifier.json", "systems.amplifier"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -495,6 +531,15 @@ Play `resonators-demo.wav` to compare the two resonators at the midpoint and the
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")
             assert db.execute("PRAGMA integrity_check").fetchone() == ("ok",)
+        if level >= 16:
+            from architecture import compare
+
+            comparison = compare(
+                PACKAGES / f"NeuroMod2-v{level - 1}.0.0-full.zip", dbpath
+            )
+            contents["architecture-comparison.json"] = (
+                json.dumps(comparison, indent=2, sort_keys=True) + "\n"
+            ).encode()
         contents["model.sqlite"] = dbpath.read_bytes()
     manifest = {
         "version": version,
