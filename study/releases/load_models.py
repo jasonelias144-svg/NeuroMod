@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role in ("canary.entry", "yard.grown"):
+        from neuromod2.promotion import PromotionGate
+
+        return PromotionGate(data).eval()
     if role in ("ear.entry", "counterpoint.grown"):
         from neuromod2.counterpoint import MotifEar
 

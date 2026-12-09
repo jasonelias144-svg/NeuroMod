@@ -1,6 +1,8 @@
-# NeuroMod2 v23.0.0
+# NeuroMod2 v24.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v23/study/neuromod2-v23/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v24/study/neuromod2-v24/README.md)
+
+Version 24 carries a learned proposal gate into two Wayfarer construction rooms. Run `python3 yard_replay.py` in the full edition to replay its decisions.
 
 Version 23 learns a second four-note contour through the Wayfarer music rooms. Run `python3 ensemble_replay.py` to verify all recorded responses offline.
 

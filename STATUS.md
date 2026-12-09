@@ -1,5 +1,7 @@
 # Status
 
+[NeuroMod2 v24 study and downloads](study/neuromod2-v24/README.md) · December 9, 2026. Five historical gates and the embedded creation record reproduced. The native model learned to check headroom when deciding whether to adopt a trial construction in Wayfarer.
+
 [NeuroMod2 v23 study and downloads](study/neuromod2-v23/README.md) · December 9, 2026. The original 20 developmental gates passed and its archived certificate was reproduced on Python 3.11. The rebuilt listener learned a second motif in the Wayfarer music rooms.
 
 [NeuroMod2 v22 study and downloads](study/neuromod2-v22/README.md) · December 9, 2026. The reference ladder reaches 121 rungs. The native learner tested timing transfer in Wayfarer’s two music rooms. This release is available from the review branch while NeuroMod merges are on hold.

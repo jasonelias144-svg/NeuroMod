@@ -88,6 +88,8 @@ def census(path):
                     "window.adapted",
                     "ear.entry",
                     "counterpoint.grown",
+                    "canary.entry",
+                    "yard.grown",
                 ):
                     counted[role]["graph"] = resident.architecture()
             by_seed[str(seed)] = {
