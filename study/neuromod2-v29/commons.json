@@ -1,0 +1,417 @@
+[
+  {
+    "after": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 32,
+      "outside_menu": 16,
+      "over_budget_correct": 32,
+      "tables_correct": 64,
+      "total": 80
+    },
+    "before": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 8,
+      "outside_menu": 16,
+      "over_budget_correct": 8,
+      "tables_correct": 16,
+      "total": 80
+    },
+    "lessons": [
+      [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "keep"
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "invert"
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_a"
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_b"
+      ]
+    ],
+    "seed": 7
+  },
+  {
+    "after": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 32,
+      "outside_menu": 16,
+      "over_budget_correct": 32,
+      "tables_correct": 64,
+      "total": 80
+    },
+    "before": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 8,
+      "outside_menu": 16,
+      "over_budget_correct": 8,
+      "tables_correct": 16,
+      "total": 80
+    },
+    "lessons": [
+      [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "keep"
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "invert"
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_a"
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_b"
+      ]
+    ],
+    "seed": 19
+  },
+  {
+    "after": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 32,
+      "outside_menu": 16,
+      "over_budget_correct": 32,
+      "tables_correct": 64,
+      "total": 80
+    },
+    "before": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 8,
+      "outside_menu": 16,
+      "over_budget_correct": 8,
+      "tables_correct": 16,
+      "total": 80
+    },
+    "lessons": [
+      [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "keep"
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "invert"
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_a"
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_b"
+      ]
+    ],
+    "seed": 36
+  },
+  {
+    "after": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 32,
+      "outside_menu": 16,
+      "over_budget_correct": 32,
+      "tables_correct": 64,
+      "total": 80
+    },
+    "before": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 8,
+      "outside_menu": 16,
+      "over_budget_correct": 8,
+      "tables_correct": 16,
+      "total": 80
+    },
+    "lessons": [
+      [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "keep"
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "invert"
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_a"
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_b"
+      ]
+    ],
+    "seed": 42
+  },
+  {
+    "after": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 32,
+      "outside_menu": 16,
+      "over_budget_correct": 32,
+      "tables_correct": 64,
+      "total": 80
+    },
+    "before": {
+      "bad_installs": 0,
+      "correctable": 64,
+      "installed": 8,
+      "outside_menu": 16,
+      "over_budget_correct": 8,
+      "tables_correct": 16,
+      "total": 80
+    },
+    "lessons": [
+      [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "keep"
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "invert"
+      ],
+      [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_a"
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        "xor_b"
+      ]
+    ],
+    "seed": 99
+  }
+]

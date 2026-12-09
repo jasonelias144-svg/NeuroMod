@@ -1,0 +1,96 @@
+{
+  "visible": {
+    "diagnosed": 5,
+    "drafts_and_retries": [
+      [
+        "empty_mean_zdiv_v1",
+        "18f2905f3f14c6881741748fb206cffded19e5df71be91e4f69948a0fa6d9209"
+      ],
+      [
+        "empty_mean_zdiv_v2",
+        "20b4e3ff0ddb660eb30ee0ee267e03fcfcfb93b45006e3516b9d45f91cd5f71d"
+      ],
+      [
+        "empty_last_index_v1",
+        "dfb9e6abbbc5ea71b7e9dcca69e16b877600a93c22cda58e53481df89f255d18"
+      ],
+      [
+        "empty_last_index_v2",
+        "ea0fd6c827f58ea53b860500a67e0f972114b63e11f0fa8fdfc731ceee3c046e"
+      ],
+      [
+        "missing_key_lookup_v1",
+        "dbb2e8d79b9544cea58e3b3cd0a0da49f57445abe4f80e1ed635a65c037ec366"
+      ],
+      [
+        "missing_key_lookup_v2",
+        "6c6f03bf49547705f2d949e5f5def5ef3195563e1d66d15648d0a4202dd804cb"
+      ],
+      [
+        "concat_type_error_v1",
+        "17d4bbbaee57fff119e8b8311f6edfd6ad7ed38a315b3541ea4788dd4d52c91a"
+      ],
+      [
+        "concat_type_error_v2",
+        "98b540d11e354d4761e07942c5fb20da5ce5ec938f014dd519b2ff50a492802c"
+      ],
+      [
+        "clamp_logic_assert_v1",
+        "dc61f6da9c3b43e1e6bd6017eed7583ea41b0b70665d62372cbcf9864b781b1b"
+      ],
+      [
+        "clamp_logic_assert_v2",
+        "d57f1cd12acb7d7fd86c3bc758c4ba09b2fa33da130f167ff0376c9cdc3d151f"
+      ]
+    ],
+    "passing_repairs": 5,
+    "static_passed_drafts": 5
+  },
+  "withheld": {
+    "diagnosed": 0,
+    "drafts_and_retries": [
+      [
+        "empty_mean_zdiv_v1",
+        "18f2905f3f14c6881741748fb206cffded19e5df71be91e4f69948a0fa6d9209"
+      ],
+      [
+        "empty_mean_zdiv_v2",
+        "20b4e3ff0ddb660eb30ee0ee267e03fcfcfb93b45006e3516b9d45f91cd5f71d"
+      ],
+      [
+        "empty_last_index_v1",
+        "dfb9e6abbbc5ea71b7e9dcca69e16b877600a93c22cda58e53481df89f255d18"
+      ],
+      [
+        "empty_last_index_v2",
+        "ea0fd6c827f58ea53b860500a67e0f972114b63e11f0fa8fdfc731ceee3c046e"
+      ],
+      [
+        "missing_key_lookup_v1",
+        "dbb2e8d79b9544cea58e3b3cd0a0da49f57445abe4f80e1ed635a65c037ec366"
+      ],
+      [
+        "missing_key_lookup_v2",
+        "6c6f03bf49547705f2d949e5f5def5ef3195563e1d66d15648d0a4202dd804cb"
+      ],
+      [
+        "concat_type_error_v1",
+        "17d4bbbaee57fff119e8b8311f6edfd6ad7ed38a315b3541ea4788dd4d52c91a"
+      ],
+      [
+        "concat_type_error_v2",
+        "98b540d11e354d4761e07942c5fb20da5ce5ec938f014dd519b2ff50a492802c"
+      ],
+      [
+        "clamp_logic_assert_v1",
+        "dc61f6da9c3b43e1e6bd6017eed7583ea41b0b70665d62372cbcf9864b781b1b"
+      ],
+      [
+        "clamp_logic_assert_v2",
+        "d57f1cd12acb7d7fd86c3bc758c4ba09b2fa33da130f167ff0376c9cdc3d151f"
+      ]
+    ],
+    "passing_repairs": 5,
+    "static_passed_drafts": 5
+  }
+}

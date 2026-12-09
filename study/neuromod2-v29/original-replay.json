@@ -1,0 +1,33 @@
+{
+  "experiment": {
+    "docker_spec_present": true,
+    "live_loss_after": 0.2237,
+    "live_loss_before": 5.0755,
+    "neural_hidden_dim": 896,
+    "neural_param_count": 2337536,
+    "neural_weights_bytes": 9351828,
+    "release": "NeuroMod v29.0.0",
+    "rung": 162,
+    "runtime_repairs_passed": 5,
+    "runtime_repairs_total": 5,
+    "self_play_passed": 6,
+    "self_play_total": 6,
+    "sqlite_total_bytes": 1368064,
+    "sqlite_total_nodes": 2992,
+    "sqlite_total_sync_edges": 327
+  },
+  "reproduced_arrays": {
+    "E": "036afc61f4d78a1f71cf39626f4366f0d6ff11cee85d78eccabdb511cc1aa763",
+    "W1": "60dcb799daf0bc70e7726d7044a884df1faa54cde99b9a1fb859dd4b114fac09",
+    "W2": "04e387290f99ba86d33c9e606638542fe3c68468a867f9b96363c987961299d9",
+    "W_out": "15485ff9d5d01b87e9603bc5117c1d5c277da12c95e04f5bead59840401b4848",
+    "b1": "4d8f614e711a0a88702c2d18f5bf7a2d06125c7c4761e1a5e10a496518f371e6",
+    "b2": "863f8a964d80d33d59d8cfb49c7bf62bfb6b5f86006169abdff5647e5829ac84",
+    "b_out": "4d938c7bfad18f06f4ad712bbc1809944a7f6cdb1e723bcf7e57d25f7b71abad"
+  },
+  "template_sources": {
+    "rung_156_symbolic_trace_sim.py": "36861125484e3eea2af3e3a477d4a4dcea6f9315789638f37057fc60489e4c62",
+    "rung_157_contract_proof_gate_sim.py": "36e421b3dcb7e13cd49f63e8466f9ab3129ec39f1c408a8c1315f233d14a3e54",
+    "rung_158_sandbox_bridge_spec_sim.py": "bee97c87449eb5fa11e8442e55cab5a18803ded46c006923d9f160e8b35e56d9"
+  }
+}

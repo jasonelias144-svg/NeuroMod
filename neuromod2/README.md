@@ -1,4 +1,8 @@
-# NeuroMod2 v28.0.0
+# NeuroMod2 v29.0.0
+
+Run `python use_coder.py repair 0001/0100` in the complete trained edition to ask a resident how to correct a four-reading circuit. [Study and offline instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v29/study/neuromod2-v29/README.md)
+
+## NeuroMod2 v28.0.0
 
 The local coder studies eight worked examples, then learns two house conventions in Wayfarer. To inspect a saved seed, run `python use_coder.py convention dawn --seed 7` from the extracted full download. [Study and offline instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v28/study/neuromod2-v28/README.md)
 

@@ -1,0 +1,96 @@
+{
+  "release": "NeuroMod v29.0.0",
+  "layer": "Live Execution Sandbox Layer (OS-Hardened rlimit + Docker-Ready, Rungs 156\u2013162)",
+  "certified": true,
+  "suites": {
+    "rung_156": {
+      "script": "rung_156_symbolic_trace_sim.py",
+      "sha256": "36861125484e3eea2af3e3a477d4a4dcea6f9315789638f37057fc60489e4c62",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_157": {
+      "script": "rung_157_contract_proof_gate_sim.py",
+      "sha256": "36e421b3dcb7e13cd49f63e8466f9ab3129ec39f1c408a8c1315f233d14a3e54",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_158": {
+      "script": "rung_158_sandbox_bridge_spec_sim.py",
+      "sha256": "bee97c87449eb5fa11e8442e55cab5a18803ded46c006923d9f160e8b35e56d9",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_159": {
+      "script": "live_execution_sandbox.py",
+      "sha256": "67d3bfe3c3121337df3fd02507ab97b281ecee0bd33b096f2066932e47f8cde9",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_160": {
+      "script": "runtime_error_self_repair_sim.py",
+      "sha256": "1907289ba24c36e278549bcfb2b2d940f5d4fee21934b50ee509d5f238d4e383",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_161": {
+      "script": "sandbox_self_play_arena_sim.py",
+      "sha256": "3eb729bd48a7a34f38e12e46f2d1743b08359c7fa554bc9421e838e68fb5c1fd",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_162": {
+      "script": "live_sandbox_capstone_sim.py",
+      "sha256": "a8b38b7bc2c192b52c4e926e01db266cffb31ef28f7e99ce75b616438100a272",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "sandbox_env/Dockerfile": {
+      "exists": true,
+      "bytes": 770,
+      "sha256": "4ae28f650174b643d3e9a7e5b36e7441594b12e1d49ef8d61eafb4dd7c117338"
+    },
+    "sandbox_env/v29_live_sandbox_report.json": {
+      "exists": true,
+      "bytes": 565,
+      "sha256": "31d42f664b391b22c988eb22d6290888dd840b258df96d26633eae33958713f7"
+    },
+    "models/neuromod-coder-neurogenic/weights_judan_10dan.npz": {
+      "exists": true,
+      "bytes": 9351828,
+      "sha256": "07615450bb91427f65848b56c70afe88bb5d2da5c3adfb461b1b59612b89f557"
+    },
+    "models/neuromod-coder-neurogenic/model_config.json": {
+      "exists": true,
+      "bytes": 2256,
+      "sha256": "c03be3ae9321da7752df716903eb2f8629d054ab6eeee84daab15eae995b5f30"
+    },
+    "db_network/order1_substrate.db": {
+      "exists": true,
+      "bytes": 364544,
+      "sha256": "8b6db1f47c5dfa9f5f3e14f0c0c3186e39436740d86d4cc75223e1129ff86554"
+    },
+    "db_network/order2_cascade.db": {
+      "exists": true,
+      "bytes": 708608,
+      "sha256": "f3996b97dd3bc909f85352c23bfe8932662b856e09ee47a88597fd43a5c11a48"
+    },
+    "db_network/order3_meta.db": {
+      "exists": true,
+      "bytes": 188416,
+      "sha256": "d8a5dba8962879e43864e1779ffc49fd6b6f3f594867f5251fe36335ee634202"
+    },
+    "db_network/apex_command.db": {
+      "exists": true,
+      "bytes": 106496,
+      "sha256": "a0d26fc4e37214f651fda223e65a9c82c4dd4b8fc0d00f56e13de70d954cf0bf"
+    },
+    "textbook/open_python_textbook.json": {
+      "exists": true,
+      "bytes": 6831,
+      "sha256": "484be6b23f439c43caec1616f0449d73da1ba5093d58dc1c2441bfa05aec62c3"
+    }
+  }
+}
