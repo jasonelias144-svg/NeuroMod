@@ -37,9 +37,7 @@ def neuron():
     return model
 
 
-def train(directory, seed):
-    train_stream, _, memory_stream = np.random.SeedSequence(seed).spawn(3)
-    rows, labels = examples(train_stream, 32)
+def train_neuron(rows, labels):
     archived = MicroPerceptronBackend("archived", lr=RATE)
     weights = np.zeros(3)
     bias = 0.0
@@ -68,6 +66,13 @@ def train(directory, seed):
             max_error = max(max_error, float(np.max(np.abs(values - expected))))
             np.testing.assert_allclose(values, expected, atol=1e-12, rtol=0)
 
+    return model, max_error
+
+
+def train(directory, seed):
+    train_stream, _, memory_stream = np.random.SeedSequence(seed).spawn(3)
+    rows, labels = examples(train_stream, 32)
+    model, max_error = train_neuron(rows, labels)
     torch.save(model.state_dict(), directory / "neuron.pt")
     ticket = int(np.random.default_rng(memory_stream).integers(1, 2**31))
     memory = ModuleMemoryDB(str(directory / "episodes.db"))

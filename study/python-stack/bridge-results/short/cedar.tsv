@@ -1,0 +1,151 @@
+condition	seed	visit	gate	prior	route	ticks	blocked	observation	log_head
+fresh	7	first-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+fresh	7	first-closure	closed	none	shortcut	7	1	blocked crossing	82fd498812a07762689cd4b1fb9e93d1b5e2333c10b018107db386111639e0a2
+fresh	7	still-closed	closed	none	shortcut	7	1	blocked crossing	82fd498812a07762689cd4b1fb9e93d1b5e2333c10b018107db386111639e0a2
+fresh	7	first-reopening	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+fresh	7	return-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+fresh	7	restart-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+weights	7	first-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+weights	7	first-closure	closed	none	shortcut	7	1	blocked crossing	82fd498812a07762689cd4b1fb9e93d1b5e2333c10b018107db386111639e0a2
+weights	7	still-closed	closed	none	shortcut	7	1	blocked crossing	82fd498812a07762689cd4b1fb9e93d1b5e2333c10b018107db386111639e0a2
+weights	7	first-reopening	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+weights	7	return-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+weights	7	restart-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+memory	7	first-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+memory	7	first-closure	closed	open	shortcut	7	1	blocked crossing	82fd498812a07762689cd4b1fb9e93d1b5e2333c10b018107db386111639e0a2
+memory	7	still-closed	closed	closed	detour	6	0	view from detour	27bc71150b16b93a16347cb13a57950fe0eeaeb2fa8e90ffba87890db5ee0e98
+memory	7	first-reopening	open	closed	detour	6	0	view from detour	25ccfad61fe99cd3b744b8252a576be55f144e61a856eddbabdc85bfe991edf6
+memory	7	return-open	open	open	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+memory	7	restart-open	open	open	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+both	7	first-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+both	7	first-closure	closed	open	shortcut	7	1	blocked crossing	82fd498812a07762689cd4b1fb9e93d1b5e2333c10b018107db386111639e0a2
+both	7	still-closed	closed	closed	detour	6	0	view from detour	27bc71150b16b93a16347cb13a57950fe0eeaeb2fa8e90ffba87890db5ee0e98
+both	7	first-reopening	open	closed	detour	6	0	view from detour	25ccfad61fe99cd3b744b8252a576be55f144e61a856eddbabdc85bfe991edf6
+both	7	return-open	open	open	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+both	7	restart-open	open	open	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+crossings-only	7	first-open	open	none	shortcut	4	0	crossed	10e23a67da2718942721b7ab706ce430013615ec95aea588fa88c29ce3b6c049
+crossings-only	7	first-closure	closed	open	shortcut	7	1	blocked crossing	82fd498812a07762689cd4b1fb9e93d1b5e2333c10b018107db386111639e0a2
+crossings-only	7	still-closed	closed	closed	detour	6	0	none	27bc71150b16b93a16347cb13a57950fe0eeaeb2fa8e90ffba87890db5ee0e98
+crossings-only	7	first-reopening	open	closed	detour	6	0	none	25ccfad61fe99cd3b744b8252a576be55f144e61a856eddbabdc85bfe991edf6
+crossings-only	7	return-open	open	closed	detour	6	0	none	25ccfad61fe99cd3b744b8252a576be55f144e61a856eddbabdc85bfe991edf6
+crossings-only	7	restart-open	open	closed	detour	6	0	none	25ccfad61fe99cd3b744b8252a576be55f144e61a856eddbabdc85bfe991edf6
+fresh	19	first-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+fresh	19	first-closure	closed	none	shortcut	7	1	blocked crossing	58be121fd7ab14f95c3f23795267b744ea7afdfa131ecfb5ea18bb9a7c98f31e
+fresh	19	still-closed	closed	none	shortcut	7	1	blocked crossing	58be121fd7ab14f95c3f23795267b744ea7afdfa131ecfb5ea18bb9a7c98f31e
+fresh	19	first-reopening	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+fresh	19	return-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+fresh	19	restart-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+weights	19	first-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+weights	19	first-closure	closed	none	shortcut	7	1	blocked crossing	58be121fd7ab14f95c3f23795267b744ea7afdfa131ecfb5ea18bb9a7c98f31e
+weights	19	still-closed	closed	none	shortcut	7	1	blocked crossing	58be121fd7ab14f95c3f23795267b744ea7afdfa131ecfb5ea18bb9a7c98f31e
+weights	19	first-reopening	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+weights	19	return-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+weights	19	restart-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+memory	19	first-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+memory	19	first-closure	closed	open	shortcut	7	1	blocked crossing	58be121fd7ab14f95c3f23795267b744ea7afdfa131ecfb5ea18bb9a7c98f31e
+memory	19	still-closed	closed	closed	detour	6	0	view from detour	5ec5b670fcddb65133282bb2f907362b3064e89314db549f2b2c1955dd4805a0
+memory	19	first-reopening	open	closed	detour	6	0	view from detour	043a620c266d575718ed1a55e2079a0c1e854ec96725f6b792f4d085bbf99784
+memory	19	return-open	open	open	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+memory	19	restart-open	open	open	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+both	19	first-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+both	19	first-closure	closed	open	shortcut	7	1	blocked crossing	58be121fd7ab14f95c3f23795267b744ea7afdfa131ecfb5ea18bb9a7c98f31e
+both	19	still-closed	closed	closed	detour	6	0	view from detour	5ec5b670fcddb65133282bb2f907362b3064e89314db549f2b2c1955dd4805a0
+both	19	first-reopening	open	closed	detour	6	0	view from detour	043a620c266d575718ed1a55e2079a0c1e854ec96725f6b792f4d085bbf99784
+both	19	return-open	open	open	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+both	19	restart-open	open	open	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+crossings-only	19	first-open	open	none	shortcut	4	0	crossed	051562f5bdce2c1ebf3be2e6320d0c9fef4c32d558df03a5cc191286fae6d908
+crossings-only	19	first-closure	closed	open	shortcut	7	1	blocked crossing	58be121fd7ab14f95c3f23795267b744ea7afdfa131ecfb5ea18bb9a7c98f31e
+crossings-only	19	still-closed	closed	closed	detour	6	0	none	5ec5b670fcddb65133282bb2f907362b3064e89314db549f2b2c1955dd4805a0
+crossings-only	19	first-reopening	open	closed	detour	6	0	none	043a620c266d575718ed1a55e2079a0c1e854ec96725f6b792f4d085bbf99784
+crossings-only	19	return-open	open	closed	detour	6	0	none	043a620c266d575718ed1a55e2079a0c1e854ec96725f6b792f4d085bbf99784
+crossings-only	19	restart-open	open	closed	detour	6	0	none	043a620c266d575718ed1a55e2079a0c1e854ec96725f6b792f4d085bbf99784
+fresh	36	first-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+fresh	36	first-closure	closed	none	shortcut	7	1	blocked crossing	649da2c31f1eeecdc9b430d9ffac5d6b3db2a9967f6b6952e6176872562b0952
+fresh	36	still-closed	closed	none	shortcut	7	1	blocked crossing	649da2c31f1eeecdc9b430d9ffac5d6b3db2a9967f6b6952e6176872562b0952
+fresh	36	first-reopening	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+fresh	36	return-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+fresh	36	restart-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+weights	36	first-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+weights	36	first-closure	closed	none	shortcut	7	1	blocked crossing	649da2c31f1eeecdc9b430d9ffac5d6b3db2a9967f6b6952e6176872562b0952
+weights	36	still-closed	closed	none	shortcut	7	1	blocked crossing	649da2c31f1eeecdc9b430d9ffac5d6b3db2a9967f6b6952e6176872562b0952
+weights	36	first-reopening	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+weights	36	return-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+weights	36	restart-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+memory	36	first-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+memory	36	first-closure	closed	open	shortcut	7	1	blocked crossing	649da2c31f1eeecdc9b430d9ffac5d6b3db2a9967f6b6952e6176872562b0952
+memory	36	still-closed	closed	closed	detour	6	0	view from detour	54925e07dfe23e166da48c3dfbde22f1ebd69689a19e20b1393fe06483c53421
+memory	36	first-reopening	open	closed	detour	6	0	view from detour	b4fe254fcc079f590f3ac2e517f4af43f9e1dcdbbcef540d315bde1f0a3cfb48
+memory	36	return-open	open	open	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+memory	36	restart-open	open	open	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+both	36	first-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+both	36	first-closure	closed	open	shortcut	7	1	blocked crossing	649da2c31f1eeecdc9b430d9ffac5d6b3db2a9967f6b6952e6176872562b0952
+both	36	still-closed	closed	closed	detour	6	0	view from detour	54925e07dfe23e166da48c3dfbde22f1ebd69689a19e20b1393fe06483c53421
+both	36	first-reopening	open	closed	detour	6	0	view from detour	b4fe254fcc079f590f3ac2e517f4af43f9e1dcdbbcef540d315bde1f0a3cfb48
+both	36	return-open	open	open	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+both	36	restart-open	open	open	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+crossings-only	36	first-open	open	none	shortcut	4	0	crossed	066949abb6af4157a65a9e943b68cab351e7755876e3b877f3265ced0f395b6e
+crossings-only	36	first-closure	closed	open	shortcut	7	1	blocked crossing	649da2c31f1eeecdc9b430d9ffac5d6b3db2a9967f6b6952e6176872562b0952
+crossings-only	36	still-closed	closed	closed	detour	6	0	none	54925e07dfe23e166da48c3dfbde22f1ebd69689a19e20b1393fe06483c53421
+crossings-only	36	first-reopening	open	closed	detour	6	0	none	b4fe254fcc079f590f3ac2e517f4af43f9e1dcdbbcef540d315bde1f0a3cfb48
+crossings-only	36	return-open	open	closed	detour	6	0	none	b4fe254fcc079f590f3ac2e517f4af43f9e1dcdbbcef540d315bde1f0a3cfb48
+crossings-only	36	restart-open	open	closed	detour	6	0	none	b4fe254fcc079f590f3ac2e517f4af43f9e1dcdbbcef540d315bde1f0a3cfb48
+fresh	42	first-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+fresh	42	first-closure	closed	none	shortcut	7	1	blocked crossing	a0b0351fc13f3871a8786a85afd7d2447dcea1850d618924379341fdff201a64
+fresh	42	still-closed	closed	none	shortcut	7	1	blocked crossing	a0b0351fc13f3871a8786a85afd7d2447dcea1850d618924379341fdff201a64
+fresh	42	first-reopening	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+fresh	42	return-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+fresh	42	restart-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+weights	42	first-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+weights	42	first-closure	closed	none	shortcut	7	1	blocked crossing	a0b0351fc13f3871a8786a85afd7d2447dcea1850d618924379341fdff201a64
+weights	42	still-closed	closed	none	shortcut	7	1	blocked crossing	a0b0351fc13f3871a8786a85afd7d2447dcea1850d618924379341fdff201a64
+weights	42	first-reopening	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+weights	42	return-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+weights	42	restart-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+memory	42	first-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+memory	42	first-closure	closed	open	shortcut	7	1	blocked crossing	a0b0351fc13f3871a8786a85afd7d2447dcea1850d618924379341fdff201a64
+memory	42	still-closed	closed	closed	detour	6	0	view from detour	06325fc752bffb15cd28c01113959a67f5413f58931df0041c12103061b7eb78
+memory	42	first-reopening	open	closed	detour	6	0	view from detour	4326ffc4ea76c649f1a5db5f975e1effd096102adb32eb89257ae224cbff4dcf
+memory	42	return-open	open	open	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+memory	42	restart-open	open	open	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+both	42	first-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+both	42	first-closure	closed	open	shortcut	7	1	blocked crossing	a0b0351fc13f3871a8786a85afd7d2447dcea1850d618924379341fdff201a64
+both	42	still-closed	closed	closed	detour	6	0	view from detour	06325fc752bffb15cd28c01113959a67f5413f58931df0041c12103061b7eb78
+both	42	first-reopening	open	closed	detour	6	0	view from detour	4326ffc4ea76c649f1a5db5f975e1effd096102adb32eb89257ae224cbff4dcf
+both	42	return-open	open	open	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+both	42	restart-open	open	open	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+crossings-only	42	first-open	open	none	shortcut	4	0	crossed	7257586636754c08cec4a4179176c8988d4561778a0c0fe1128718a3653fa1e2
+crossings-only	42	first-closure	closed	open	shortcut	7	1	blocked crossing	a0b0351fc13f3871a8786a85afd7d2447dcea1850d618924379341fdff201a64
+crossings-only	42	still-closed	closed	closed	detour	6	0	none	06325fc752bffb15cd28c01113959a67f5413f58931df0041c12103061b7eb78
+crossings-only	42	first-reopening	open	closed	detour	6	0	none	4326ffc4ea76c649f1a5db5f975e1effd096102adb32eb89257ae224cbff4dcf
+crossings-only	42	return-open	open	closed	detour	6	0	none	4326ffc4ea76c649f1a5db5f975e1effd096102adb32eb89257ae224cbff4dcf
+crossings-only	42	restart-open	open	closed	detour	6	0	none	4326ffc4ea76c649f1a5db5f975e1effd096102adb32eb89257ae224cbff4dcf
+fresh	99	first-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+fresh	99	first-closure	closed	none	shortcut	7	1	blocked crossing	fe452cd1fb9f8f2ea75c2117f983c1ce5f4be1d00c970fa36871204d824a11f3
+fresh	99	still-closed	closed	none	shortcut	7	1	blocked crossing	fe452cd1fb9f8f2ea75c2117f983c1ce5f4be1d00c970fa36871204d824a11f3
+fresh	99	first-reopening	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+fresh	99	return-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+fresh	99	restart-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+weights	99	first-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+weights	99	first-closure	closed	none	shortcut	7	1	blocked crossing	fe452cd1fb9f8f2ea75c2117f983c1ce5f4be1d00c970fa36871204d824a11f3
+weights	99	still-closed	closed	none	shortcut	7	1	blocked crossing	fe452cd1fb9f8f2ea75c2117f983c1ce5f4be1d00c970fa36871204d824a11f3
+weights	99	first-reopening	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+weights	99	return-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+weights	99	restart-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+memory	99	first-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+memory	99	first-closure	closed	open	shortcut	7	1	blocked crossing	fe452cd1fb9f8f2ea75c2117f983c1ce5f4be1d00c970fa36871204d824a11f3
+memory	99	still-closed	closed	closed	detour	6	0	view from detour	7f63f9bd6b7cf680b463475a9f6fef6cfded31ed1f7782dcc03446e0b15e6e46
+memory	99	first-reopening	open	closed	detour	6	0	view from detour	9f7562438f94c1bfd33ab05825f7849545d104f9db4bafa4951596b12b34b8ef
+memory	99	return-open	open	open	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+memory	99	restart-open	open	open	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+both	99	first-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+both	99	first-closure	closed	open	shortcut	7	1	blocked crossing	fe452cd1fb9f8f2ea75c2117f983c1ce5f4be1d00c970fa36871204d824a11f3
+both	99	still-closed	closed	closed	detour	6	0	view from detour	7f63f9bd6b7cf680b463475a9f6fef6cfded31ed1f7782dcc03446e0b15e6e46
+both	99	first-reopening	open	closed	detour	6	0	view from detour	9f7562438f94c1bfd33ab05825f7849545d104f9db4bafa4951596b12b34b8ef
+both	99	return-open	open	open	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+both	99	restart-open	open	open	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+crossings-only	99	first-open	open	none	shortcut	4	0	crossed	acbd735ae201932d68ae41b767e3c1d4194afdb7ae7b6532ae993ecfd0ee7abe
+crossings-only	99	first-closure	closed	open	shortcut	7	1	blocked crossing	fe452cd1fb9f8f2ea75c2117f983c1ce5f4be1d00c970fa36871204d824a11f3
+crossings-only	99	still-closed	closed	closed	detour	6	0	none	7f63f9bd6b7cf680b463475a9f6fef6cfded31ed1f7782dcc03446e0b15e6e46
+crossings-only	99	first-reopening	open	closed	detour	6	0	none	9f7562438f94c1bfd33ab05825f7849545d104f9db4bafa4951596b12b34b8ef
+crossings-only	99	return-open	open	closed	detour	6	0	none	9f7562438f94c1bfd33ab05825f7849545d104f9db4bafa4951596b12b34b8ef
+crossings-only	99	restart-open	open	closed	detour	6	0	none	9f7562438f94c1bfd33ab05825f7849545d104f9db4bafa4951596b12b34b8ef
