@@ -1,0 +1,32 @@
+{
+  "model_id": "NeuroMod-O3-v25.0.0",
+  "order": 3,
+  "schema": "fractal-ummi-v2",
+  "fractal_fixed_point": true,
+  "rungs_total": 144,
+  "apex_director": {
+    "id": "self-prime-director-r144",
+    "rung": 144,
+    "type": "PrimeDirectorSelfModule",
+    "operated_by": "NeuroMod-v24.0.0",
+    "genesis_archive": "genesis/013-17-17-GMNI-Quantum_AI.txt"
+  },
+  "hierarchy": [
+    {
+      "id": "o3-neuromod-exec",
+      "order": 3,
+      "type": "Order3AdaptiveMetaAgent"
+    },
+    {
+      "id": "o2-plastic-cascade",
+      "order": 2,
+      "type": "Order2PlasticCascade"
+    },
+    {
+      "id": "o1-neuromod-v24-backend",
+      "order": 1,
+      "type": "SwappableOrder1Module",
+      "backend": "NeuroMod-v24.0.0"
+    }
+  ]
+}

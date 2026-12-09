@@ -1,0 +1,39 @@
+diff --git a/src/neuromod2/director.py b/src/neuromod2/director.py
+index 99ef64a..cf8c16f 100644
+--- a/src/neuromod2/director.py
++++ b/src/neuromod2/director.py
+@@ -138,6 +138,8 @@ class DirectorSession:
+ 
+     def act(self, offers, seats=1, limits=DEFAULT_LIMITS):
+         purpose = self.history.recall("purpose")
++        if purpose not in self.purposes:
++            return None, Reply("abstained")
+         key, reply = self.model.choose(offers, purpose, seats, self.office, limits)
+         if key is not None:
+             self.history.record("chose/" + key, purpose, 1)
+diff --git a/tests/test_director.py b/tests/test_director.py
+index 1b1957c..7edfd71 100644
+--- a/tests/test_director.py
++++ b/tests/test_director.py
+@@ -73,3 +73,21 @@ def test_session_persists_purpose_and_source_after_noise(tmp_path):
+         assert s.act([Offer("loom", "weaving", 2)])[0] == "loom"
+         with pytest.raises(ValueError):
+             DirectorSession(model, mem, "source-two", ("writing", "weaving"))
++
++
++def test_shared_purpose_must_be_allowed_by_acting_session(tmp_path):
++    model = resident()
++    db = tmp_path / "director.sqlite"
++    with Memory(db) as first, Memory(db) as second:
++        broad = DirectorSession(model, first, "one", ("writing", "weaving"))
++        assert broad.direct("one", "weaving")
++        narrow = DirectorSession(model, second, "one", ("writing",))
++        loom = [Offer("loom", "weaving", 2)]
++        key, reply = narrow.act(loom)
++        assert key is None and reply.status == "abstained"
++        assert broad.act(loom)[0] == "loom"
++        assert narrow.direct("one", "writing")
++        assert narrow.act([Offer("pen", "writing", 2)])[0] == "pen"
++        assert broad.direct("one", "weaving")
++        key, reply = narrow.act(loom)
++        assert key is None and reply.status == "abstained"
