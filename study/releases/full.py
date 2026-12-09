@@ -219,6 +219,15 @@ ROLES = (
         "yard.trials",
         "yard.scores",
     ),
+    (
+        "director.entry",
+        "director.lessons",
+        "director.holdout",
+        "director.course",
+        "exchange.grown",
+        "exchange.trials",
+        "exchange.scores",
+    ),
 )
 
 
@@ -382,6 +391,12 @@ Run `python3 ensemble_replay.py` to play back the learner's decisions from the s
 ## V24 · Rehearsing a footbridge
 
 Run `python3 yard_replay.py` to verify the two construction policies, all committed and discarded designs, and the actual weight change. STUDY.md covers source provenance and the historical certification.
+"""
+    if level >= 25:
+        readme += """
+## V25 · A director for the Makers’ Exchange
+
+Run `python3 exchange_replay.py` to load the SQLite checkpoints and follow both residents to their shelves. STUDY.md explains the original six gates and the two-round native course.
 """
     contents = {
         "README.md": readme.encode(),
@@ -635,6 +650,24 @@ Run `python3 yard_replay.py` to verify the two construction policies, all commit
             "original-gates.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 25:
+        study = ROOT / "study/neuromod2-v25"
+        contents["yard-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["director_course.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "director_gateway.py",
+            "exchange_study.py",
+            "exchange_replay.py",
+            "exchange.mjs",
+            "exchange-receipts.jsonl",
+            "exchange-results.jsonl",
+            "sqlite_audit.py",
+            "v24-state-hashes.json",
+            "closure-certificate.json",
+            "closure-gates.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -661,6 +694,13 @@ Run `python3 yard_replay.py` to verify the two construction policies, all commit
                     for role in roles
                 }
                 provenance = {
+                    "director.entry": "inherited_v24_gate_and_fitted_pairwise_rank",
+                    "director.lessons": "pairwise_preferences_observed_from_original_director",
+                    "director.holdout": "original_choices_and_native_dispatch_paths",
+                    "director.course": "native_course_totals_and_loopback_receipt",
+                    "exchange.grown": "same_director_with_two_observed_edition_capacities",
+                    "exchange.trials": "paired_work_choices_and_shelf_counts",
+                    "exchange.scores": "matched_commissions_and_historical_retention",
                     "canary.entry": "thresholds_from_original_shadow_approval_gate",
                     "canary.examples": "controlled_legacy_boundary_probes",
                     "canary.holdout": "unmodified_original_blueprint_decisions",
@@ -793,6 +833,7 @@ Run `python3 yard_replay.py` to verify the two construction policies, all commit
                 ("window.json", "window.adapted"),
                 ("ear.json", "counterpoint.grown"),
                 ("promotion.json", "yard.grown"),
+                ("director.json", "exchange.grown"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)

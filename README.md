@@ -1,5 +1,7 @@
 # NeuroMod
 
+[NeuroMod2 v25 capstone and downloads](study/neuromod2-v25/README.md) · December 9, 2026. The v1 interface carries a v24 decision gate through three orders. In Wayfarer the director learns which works two residents can take home.
+
 [NeuroMod2 v24 study and downloads](study/neuromod2-v24/README.md) · December 9, 2026. Five historical gates and the embedded creation record reproduced. The native model learned to check headroom when deciding whether to adopt a trial construction in Wayfarer.
 
 [NeuroMod2 v23 study and downloads](study/neuromod2-v23/README.md) · December 9, 2026. The original 20 developmental gates passed and its archived certificate was reproduced on Python 3.11. The rebuilt listener learned a second motif in the Wayfarer music rooms.

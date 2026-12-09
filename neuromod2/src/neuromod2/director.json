@@ -1,0 +1,18 @@
+{
+  "capacity": {
+    "copies": 2.0,
+    "gift": 1.0
+  },
+  "gate": {
+    "minimums": {
+      "gain": 4.5,
+      "headroom": 1.5,
+      "in_budget": 0.5,
+      "intact": 0.5
+    },
+    "scopes": {
+      "headroom": "construction"
+    }
+  },
+  "rank": 1.8781575037147102
+}

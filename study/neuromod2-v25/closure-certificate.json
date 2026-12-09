@@ -1,0 +1,77 @@
+{
+  "release": "NeuroMod v25.0.0",
+  "rungs_covered": [
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
+  ],
+  "fractal_closure": "PrimeDirectorSelf(NeuroMod-v24) -> Order3 -> Order2 -> Order1(NeuroMod-v24)",
+  "certified": true,
+  "suites": {
+    "rung_139": {
+      "script": "neuromod_v24_order1_backend_sim.py",
+      "sha256": "1a117ab9f4ced9892c717aa87079e15fbeb4725cca36983274dabb94a5b8bd4a",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_140": {
+      "script": "order2_v24_cascade_routing_sim.py",
+      "sha256": "e83afb40733fffff971e2f38a3ca321831c233e518084bd4704f17f2d337d55c",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_141": {
+      "script": "order3_fractal_fixed_point_sim.py",
+      "sha256": "2b52f024a2eb1a55f91319bbafe883abf9987aca4c9155c3678dbba3f743b1d5",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_142": {
+      "script": "external_gateway_interop_sim.py",
+      "sha256": "b70cc43595855b798a03a0ec74fc8ddcb4b511accbf523149d14120077253b64",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_143": {
+      "script": "fractal_fixed_point_capstone_sim.py",
+      "sha256": "233b24a1c72e2ca8706ca1d708dbaa356fb518687855ea6e91e061d82f9b08ba",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_144": {
+      "script": "self_prime_director_sim.py",
+      "sha256": "8e858152cc1f234c478964f268a1f0e5f1865af51c611da7724ddb7f6e696e56",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "untouched_v1_substrate": {
+    "fractal_ummi_v2.py": {
+      "exists": true,
+      "sha256": "ecb43f97d4c29ac0cd1e3fe6d03aa334d7ccd459321bbd4113f12ac465abdfe0"
+    },
+    "order1_substrate.py": {
+      "exists": true,
+      "sha256": "42684048c75c12cae340c7ebbc9619f7aa72efee3ffb7aa2f55e13e99849b8af"
+    },
+    "ummi_gateway.py": {
+      "exists": true,
+      "sha256": "255177cc9041a76032b54553cc6370b17a5c83a5d6e849649c21dd64c5d3d297"
+    }
+  },
+  "genesis_assets": {
+    "genesis/013-17-17-GMNI-Quantum_AI.txt": {
+      "exists": true,
+      "bytes": 4128052,
+      "sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6"
+    },
+    "genesis/genesis_manifest.json": {
+      "exists": true,
+      "bytes": 13086,
+      "sha256": "7d7c17c2ded2ac37ee06d8e75ba19ad5d68d1f86dc6d9f3dfe167da206eac32f"
+    }
+  }
+}
