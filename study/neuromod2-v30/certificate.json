@@ -1,0 +1,94 @@
+{
+  "release": "NeuroMod v30.0.0",
+  "layer": "Autonomous Multi-File Repository Engineering & Transactional Rollback (Rungs 163\u2013167)",
+  "certified": true,
+  "suites": {
+    "rung_163": {
+      "script": "repo_dependency_graph_sim.py",
+      "sha256": "9661e32b01355e9d42140070c420fc03f193b42b9fd4a7a322692cb3a239f1cb",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_164": {
+      "script": "transactional_repo_patcher_sim.py",
+      "sha256": "4e38c16377b511e34c626313e9a278f2586a64a886f5e1738c2ba345cd3a7ea9",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_165": {
+      "script": "multi_file_refactor_agent_sim.py",
+      "sha256": "e0931ac38e102616af91015e4fbcf2bcbe19da0f3f1e93bd2ff96698d86e39f3",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_166": {
+      "script": "autonomous_repo_builder_sim.py",
+      "sha256": "a95cebb00e380d05741f4ef263cfdd731ef4b6ad46bad024f8309cb4a60548d4",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_167": {
+      "script": "repo_engineering_capstone_sim.py",
+      "sha256": "5381cd19d1646f9bd1294683917e82d4ea62565bfc6ce92f64ba4679ab6bf792",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "neuromod_micro_pkg/__init__.py": {
+      "exists": true,
+      "bytes": 66,
+      "sha256": "017394e0a186721c3ac80d423606dbd59b4e69ca8d012016e811fcf39cc0bcfe"
+    },
+    "neuromod_micro_pkg/kernel.py": {
+      "exists": true,
+      "bytes": 257,
+      "sha256": "8c2ed7ed59b51971f7966685dc7b7cb2f9a2eda0c87f6d9ebc1404f3476c3478"
+    },
+    "neuromod_micro_pkg/ledger.py": {
+      "exists": true,
+      "bytes": 530,
+      "sha256": "2577a28031ab9ea69ff7d62e14915658523f12f5660bc1b1261011392bf4ef64"
+    },
+    "neuromod_micro_pkg/test_micro_pkg.py": {
+      "exists": true,
+      "bytes": 514,
+      "sha256": "ea088e94690be19a64ab4356e36c8dc0253c187cd60ab3d925b291b455e630a9"
+    },
+    "sandbox_env/Dockerfile": {
+      "exists": true,
+      "bytes": 770,
+      "sha256": "4ae28f650174b643d3e9a7e5b36e7441594b12e1d49ef8d61eafb4dd7c117338"
+    },
+    "sandbox_env/v30_repo_engineering_report.json": {
+      "exists": true,
+      "bytes": 561,
+      "sha256": "8d3131e3867394bc87f22a402ed56642962724435a6697a42dcba80696be0ca4"
+    },
+    "models/neuromod-coder-neurogenic/weights_judan_10dan.npz": {
+      "exists": true,
+      "bytes": 10237076,
+      "sha256": "2d9cf93ec029c0552e1e0dd3a352d86bc5d86422d19d00b37b42130c5acb92bc"
+    },
+    "db_network/order1_substrate.db": {
+      "exists": true,
+      "bytes": 364544,
+      "sha256": "148064808eae0f7843d4cd26a33e10497cbe6300352884259b32901e5b3c1f95"
+    },
+    "db_network/order2_cascade.db": {
+      "exists": true,
+      "bytes": 708608,
+      "sha256": "73669e8caaa242f0c7471b5fecf5b58f0e8b7a5ba50695e8a5f3e7b9bd9c3818"
+    },
+    "db_network/order3_meta.db": {
+      "exists": true,
+      "bytes": 188416,
+      "sha256": "c6a8d9295159bf12fc997612a9b5ef2c824ae34c02ac3cd10cd3448e1ffbaa84"
+    },
+    "db_network/apex_command.db": {
+      "exists": true,
+      "bytes": 106496,
+      "sha256": "23609f20d9db6721537e456bee2473732fcb2bc24fbc6872bda970916e1194c5"
+    }
+  }
+}
