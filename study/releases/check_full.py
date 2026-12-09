@@ -495,6 +495,10 @@ def check(level, root):
             subprocess.run(
                 [sys.executable, "-I", "-S", str(d / "window_replay.py")], check=True
             )
+        if level >= 23:
+            subprocess.run(
+                [sys.executable, "-I", "-S", str(d / "ensemble_replay.py")], check=True
+            )
         if level >= 16:
             from architecture import compare
 
@@ -547,5 +551,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 23):
+        for edition in range(1, 24):
             check(edition, Path(tmp))

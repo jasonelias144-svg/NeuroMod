@@ -201,6 +201,15 @@ ROLES = (
         "window.trials",
         "window.scores",
     ),
+    (
+        "ear.entry",
+        "ear.examples",
+        "ear.holdout",
+        "ear.probes",
+        "counterpoint.grown",
+        "counterpoint.trials",
+        "counterpoint.scores",
+    ),
 )
 
 
@@ -352,6 +361,12 @@ Run `python3 survey_replay.py` to replay a trip from SQLite. Compare entry, pace
 ## V22 · A phrase before the window closes
 
 Run `python3 window_replay.py` for an offline replay of the two timing policies in the drum circle and ensemble studio.
+"""
+    if level >= 23:
+        readme += """
+## V23 · Hearing a subject through two voices
+
+Run `python3 ensemble_replay.py` to play back the learner's decisions from the supplied SQLite weights and verify the published room scores. The full package works offline. STUDY.md gives the experimental conditions and both historical certification hashes.
 """
     contents = {
         "README.md": readme.encode(),
@@ -570,6 +585,24 @@ Run `python3 window_replay.py` for an offline replay of the two timing policies 
             "v21-state-hashes.json",
         ):
             contents[name] = (study / name).read_bytes()
+    if level >= 23:
+        study = ROOT / "study/neuromod2-v23"
+        contents["window-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["developmental_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "ensemble_replay.py",
+            "ensemble_study.py",
+            "ensemble.mjs",
+            "ensemble-receipts.jsonl",
+            "ensemble-results.jsonl",
+            "sqlite_audit.py",
+            "v22-state-hashes.json",
+            "upstream-certificate.json",
+            "upstream-gates.json",
+            "upstream-gates-py311.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -596,6 +629,13 @@ Run `python3 window_replay.py` for an offline replay of the two timing policies 
                     for role in roles
                 }
                 provenance = {
+                    "ear.entry": "contour_from_historical_score_examples",
+                    "ear.examples": "three_historical_subject_demonstrations",
+                    "ear.holdout": "disjoint_transpositions_and_near_misses",
+                    "ear.probes": "tensor_kernel_results_in_reference_fixtures",
+                    "counterpoint.grown": "same_ear_with_second_contour_from_room_scores",
+                    "counterpoint.trials": "synthetic_world_scores_choices_and_replies",
+                    "counterpoint.scores": "matched_room_outcomes_and_retention",
                     "buffer.entry": "linear_head_fitted_to_verified_buffer_heights",
                     "buffer.examples": "original_buffer_measurements",
                     "buffer.holdout": "disjoint_buffer_inputs",
@@ -712,6 +752,7 @@ Run `python3 window_replay.py` for an offline replay of the two timing policies 
                 ("rendezvous.json", "rendezvous.consolidated"),
                 ("survey.json", "survey.mapped"),
                 ("window.json", "window.adapted"),
+                ("ear.json", "counterpoint.grown"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)

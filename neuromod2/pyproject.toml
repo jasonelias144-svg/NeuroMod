@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "neuromod2"
-version = "22.0.0"
+version = "23.0.0"
 description = "Small composable PyTorch learners with durable local memory"
 requires-python = ">=3.10"
 dependencies = ["torch>=2.6", "numpy>=1.24"]
@@ -17,4 +17,4 @@ neuromod2 = "neuromod2.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-neuromod2 = ["executive.json", "radio.json", "senses.json", "embodiment.json", "perspective.json", "triage.json", "council.json", "release.json", "camera.json", "alert.json", "bridge.json", "feedback.json", "patch.json", "lantern.json", "resonator.json", "amplifier.json", "duet.json", "errand.json", "greeting.json", "rendezvous.json", "survey.json", "window.json"]
+neuromod2 = ["executive.json", "radio.json", "senses.json", "embodiment.json", "perspective.json", "triage.json", "council.json", "release.json", "camera.json", "alert.json", "bridge.json", "feedback.json", "patch.json", "lantern.json", "resonator.json", "amplifier.json", "duet.json", "errand.json", "greeting.json", "rendezvous.json", "survey.json", "window.json", "ear.json"]

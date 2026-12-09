@@ -1,5 +1,7 @@
 # NeuroMod
 
+[NeuroMod2 v23 study and downloads](study/neuromod2-v23/README.md) · December 9, 2026. The original 20 developmental gates passed and its archived certificate was reproduced on Python 3.11. The rebuilt listener learned a second motif in the Wayfarer music rooms.
+
 [NeuroMod2 v22 study and downloads](study/neuromod2-v22/README.md) · December 9, 2026. The reference ladder reaches 121 rungs. The native learner tested timing transfer in Wayfarer’s two music rooms. This release is available from the review branch while NeuroMod merges are on hold.
 
 Can a group of locally runnable specialists present the same interface as one specialist? NeuroMod explores that question by building and testing successive versions. Gemini wrote the historical Python implementation. Codex first explored the design in Rust. The active NeuroMod2 line rebuilds it in Python and PyTorch, comparing observed behavior against each historical release.
