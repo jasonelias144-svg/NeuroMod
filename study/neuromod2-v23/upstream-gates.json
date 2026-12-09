@@ -1,0 +1,174 @@
+{
+  "neuromod_v23_rungs_112_115.py": {
+    "all_passed": true,
+    "gates": {
+      "Rung_112_Seam_and_GraphLedger": {
+        "bit_exact_resume": true,
+        "passed": true,
+        "scalar_reconciliation_err": 0.0,
+        "write_guard_triggered": true
+      },
+      "Rung_113_StateLocked_Memory_and_Anchor": {
+        "dual_anchor_mse_reduction_pct": 85.14,
+        "max_abs_reset_err": 0.00225,
+        "passed": true,
+        "salience_only_acc": 0.5,
+        "state_locked_acc": 1.0
+      },
+      "Rung_114_Mitosis_and_Plasticity": {
+        "aged_plasticity": 1.0733,
+        "max_split_diff": 0.0,
+        "newborn_plasticity": 5.0,
+        "passed": true,
+        "premature_freeze_blocked": true,
+        "ready_freeze_allowed": true
+      },
+      "Rung_115_Critic_Explore_and_MDL": {
+        "mdl_accepts_real_structure": true,
+        "mdl_rejects_pure_noise": true,
+        "mean_late_noise_births_20seeds": {
+          "critic_explore": 1.55,
+          "no_veto": 20.0,
+          "strict_critic": 0.0
+        },
+        "passed": true
+      }
+    }
+  },
+  "neuromod_v23_rungs_116_118.py": {
+    "all_passed": true,
+    "gates": {
+      "Rung_116_TwoTier_Compositional_Trunk": {
+        "isolated_fewshot_B_acc": 0.8875,
+        "passed": true,
+        "revisit_births": 0,
+        "total_specialists": 2,
+        "two_tier_fewshot_B_acc": 0.9,
+        "two_tier_revisit_A_acc": 0.97
+      },
+      "Rung_117_SelfModel_Silent_Swap_Recovery": {
+        "core_weight_drift": 0.0,
+        "detection_latency_ticks": 1,
+        "passed": true,
+        "post_swap_recovery_acc": 1.0
+      },
+      "Rung_118_Signed_LP_Probation_and_Dialectical": {
+        "dialectical_mean_probes": 1.67,
+        "dialectical_wrong_doors": 0,
+        "passed": true,
+        "raw_error_noisy_tv_frac": 0.9333,
+        "signed_lp_learn_arms_solved": true,
+        "signed_lp_noisy_tv_frac": 0.1333
+      }
+    }
+  },
+  "neuromod_v23_rungs_119_120_125_131_132.py": {
+    "all_passed": true,
+    "gates": {
+      "Rung_119_Auditory_Stream_Segregation": {
+        "merged_stream_tritone_matches": "0/3",
+        "passed": true,
+        "segregated_tritone_matches": "3/3"
+      },
+      "Rung_120_131_Causal_4Modality_Rosetta_Stone": {
+        "audit_blocked_missing_neural": true,
+        "future_leakage": 0.0,
+        "passed": true,
+        "sample_3axis_affect": {
+          "arousal_prosody": 0.75,
+          "form_divergence": 0.9,
+          "valence_pathos": 0.2
+        },
+        "zero_shot_cross_modal_retrieval_acc": 1.0
+      },
+      "Rung_125_Developmental_in_Fractal_SubFacade": {
+        "live_births_inside_subfacade": 1,
+        "noise_births": 0,
+        "passed": true,
+        "post_growth_probe_pred": 0,
+        "residency_peak": 2,
+        "total_children": 2
+      },
+      "Rung_132_Clone_Isolated_ScaffoldSpecialist": {
+        "bit_exact_scaffold_restore": true,
+        "eval_clone_zero_live_diff": true,
+        "passed": true,
+        "read_only_write_guard_triggered": true
+      }
+    }
+  },
+  "neuromod_v23_rungs_121_124.py": {
+    "all_passed": true,
+    "gates": {
+      "Rung_121_TriModal_Residency_Cache_Repair": {
+        "cascade_escalated": true,
+        "dag_parallel_ok": true,
+        "failure_subtree_skipped": true,
+        "passed": true,
+        "plan_cache_retargeted": true,
+        "residency_evictions": 2,
+        "residency_peak": 3
+      },
+      "Rung_122_124_Fractal_Depth3_Streaming_Cancel": {
+        "depth3_generate_stream_parity": true,
+        "depth4_guard_triggered": true,
+        "passed": true,
+        "recursive_subfacade_events_seen": true,
+        "zero_leaked_streams_on_cancel": true
+      },
+      "Rung_123_TwoLayer_Eval_and_9Class_Diagnosis": {
+        "all_9_root_cause_classes_verified": true,
+        "passed": true,
+        "safe_judge_returns_none_on_invalid": true
+      }
+    }
+  },
+  "neuromod_v23_rungs_126_133.py": {
+    "all_passed": true,
+    "gates": {
+      "Rung_126_BennaFusi_and_Homeostasis": {
+        "benna_fusi_mid_interference_weight": -1.5046,
+        "benna_fusi_rebound_weight": 0.9281,
+        "homeostatic_mean_rate": 0.5017,
+        "passed": true,
+        "single_timescale_weight": -2.0
+      },
+      "Rung_127_Interface_Adapter_WP_Inv": {
+        "max_adapter_invariance_err": 8.881784197001252e-16,
+        "max_unadapted_shift_err": 3.7107,
+        "passed": true
+      },
+      "Rung_128_WakeSleep_MDL_Compression": {
+        "mean_dag_len_reduction": "4.0 -> 3.0",
+        "noise_accepted_macro": null,
+        "passed": true,
+        "structured_accepted_macro": [
+          "op_0",
+          "op_1"
+        ],
+        "structured_delta_mdl_bits": -83.08
+      },
+      "Rung_129_Intrinsic_Empowerment": {
+        "empowerment_noisy_tv_bits": 0.0076,
+        "empowerment_trap_bits": 0.0,
+        "empowerment_workbench_bits": 1.9991,
+        "passed": true
+      },
+      "Rung_130_Asymmetric_MultiAgent_Clocks": {
+        "asymmetric_clocks_late_coord": 0.8767,
+        "passed": true,
+        "symmetric_clocks_late_coord": 0.8617
+      },
+      "Rung_133_Capstone_Certification": {
+        "manifest_sha256": "85aab9b2b1504bb01eab11c0e3739e3553535a2262c0c7ce93622afc78bbb01a",
+        "passed": true,
+        "sibling_suites_verified": {
+          "neuromod_v23_rungs_112_115.py": true,
+          "neuromod_v23_rungs_116_118.py": true,
+          "neuromod_v23_rungs_121_124.py": true
+        },
+        "version": "NeuroMod v23.0.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,3539 @@
+{
+  "current": {
+    "native_by_seed": {
+      "19": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "counterpoint.grown": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 6,
+              "specialist_width": 2
+            },
+            "trainable_scalars": 6
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "ear.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 3,
+              "specialist_width": 1
+            },
+            "trainable_scalars": 3
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 157,
+        "torch_roles": 42,
+        "trainable_scalars": 434
+      },
+      "36": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "counterpoint.grown": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 6,
+              "specialist_width": 2
+            },
+            "trainable_scalars": 6
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "ear.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 3,
+              "specialist_width": 1
+            },
+            "trainable_scalars": 3
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 157,
+        "torch_roles": 42,
+        "trainable_scalars": 433
+      },
+      "42": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "counterpoint.grown": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 6,
+              "specialist_width": 2
+            },
+            "trainable_scalars": 6
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "ear.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 3,
+              "specialist_width": 1
+            },
+            "trainable_scalars": 3
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 157,
+        "torch_roles": 42,
+        "trainable_scalars": 433
+      },
+      "7": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "counterpoint.grown": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 6,
+              "specialist_width": 2
+            },
+            "trainable_scalars": 6
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "ear.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 3,
+              "specialist_width": 1
+            },
+            "trainable_scalars": 3
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 157,
+        "torch_roles": 42,
+        "trainable_scalars": 434
+      },
+      "99": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "counterpoint.grown": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 6,
+              "specialist_width": 2
+            },
+            "trainable_scalars": 6
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "ear.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "history_per_voice": 4,
+              "input_intervals": 3,
+              "prototype_connections": 3,
+              "specialist_width": 1
+            },
+            "trainable_scalars": 3
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 157,
+        "torch_roles": 42,
+        "trainable_scalars": 434
+      }
+    },
+    "original": {
+      "gate_q_values": 32,
+      "order1_neurons": 244,
+      "order1_q_values": 976,
+      "orders": 3,
+      "rungs": 121
+    },
+    "sqlite_states": 785,
+    "version": "23.0.0"
+  },
+  "previous": {
+    "native_by_seed": {
+      "19": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 150,
+        "torch_roles": 40,
+        "trainable_scalars": 425
+      },
+      "36": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 150,
+        "torch_roles": 40,
+        "trainable_scalars": 424
+      },
+      "42": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 150,
+        "torch_roles": 40,
+        "trainable_scalars": 424
+      },
+      "7": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 150,
+        "torch_roles": 40,
+        "trainable_scalars": 425
+      },
+      "99": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "buffer.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          },
+          "commons.reader": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 3,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 3
+            },
+            "trainable_scalars": 3
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "errand.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "greeting.coarse": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "greeting.return": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "metric.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "plaza.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 2,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "poetics.foundation": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 1,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 1,
+              "output_scores_per_candidate": 1,
+              "trainable_scalars": 1
+            },
+            "trainable_scalars": 1
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "presence.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "fixed_action_choices": 3,
+              "hidden_layers": 0,
+              "hidden_width": 0,
+              "input_features": 2,
+              "thresholds": 2,
+              "trainable_scalars": 2
+            },
+            "trainable_scalars": 2
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "rendezvous.consolidated": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "rendezvous.warm": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "survey.mapped": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "survey.paced": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "form_paces": 4,
+              "hidden_layers": 0,
+              "metric_coefficients": 3,
+              "outputs": 1,
+              "planar_features": 3,
+              "shared_bend_coefficient": 1
+            },
+            "trainable_scalars": 8
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "timing.entry": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "clock_inputs": 2,
+              "clock_weights": 2,
+              "contexts": 4,
+              "delay_parameters_per_context": 2,
+              "hidden_layers": 0,
+              "output": "departure wait, milliseconds"
+            },
+            "trainable_scalars": 10
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "window.adapted": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "hidden_layers": 0,
+              "inputs": [
+                "existing load or scheduled wait",
+                "incoming load or beats"
+              ],
+              "linear_weights": 2,
+              "outputs": 1,
+              "room_specific_residuals": 2
+            },
+            "trainable_scalars": 4
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 150,
+        "torch_roles": 40,
+        "trainable_scalars": 425
+      }
+    },
+    "original": {
+      "gate_q_values": 32,
+      "order1_neurons": 244,
+      "order1_q_values": 976,
+      "orders": 3,
+      "rungs": 121
+    },
+    "sqlite_states": 750,
+    "version": "22.0.0"
+  },
+  "scope": "Each seed counted separately. Count PyTorch Parameters and registered buffers from public role loaders, including control and before/after snapshots. Separate historical executive. Plain-data records and non-PyTorch coefficients excluded. These totals describe saved checkpoints, not one active network."
+}

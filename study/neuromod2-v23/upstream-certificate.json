@@ -1,0 +1,67 @@
+{
+  "version": "NeuroMod v23.0.0",
+  "certified": true,
+  "rungs_covered": 22,
+  "rungs_expected": 22,
+  "missing_rungs": [],
+  "master_manifest_sha256": "00308e962dfdac3165a4ce5fa91874edff852dda934d56f0ca8e6a0f2350f29c",
+  "suites": {
+    "neuromod_v23_rungs_112_115.py": {
+      "passed": true,
+      "rungs": [
+        112,
+        113,
+        114,
+        115
+      ],
+      "gate_count": 4,
+      "source_sha256": "1d4b186413cf6eab256a36215d81515b523d61651b3a1a6bddc1a8c3139a8a9e"
+    },
+    "neuromod_v23_rungs_116_118.py": {
+      "passed": true,
+      "rungs": [
+        116,
+        117,
+        118
+      ],
+      "gate_count": 3,
+      "source_sha256": "622ed4ee500151ae34fbc069af7580c4769b372ece7ddb8e62eb7c679da297ed"
+    },
+    "neuromod_v23_rungs_119_120_125_131_132.py": {
+      "passed": true,
+      "rungs": [
+        119,
+        120,
+        125,
+        131,
+        132
+      ],
+      "gate_count": 4,
+      "source_sha256": "d77c3181ea63f8c3a5cadab248a0110abb73397731258463e4b064923cdc664a"
+    },
+    "neuromod_v23_rungs_121_124.py": {
+      "passed": true,
+      "rungs": [
+        121,
+        122,
+        123,
+        124
+      ],
+      "gate_count": 3,
+      "source_sha256": "3231527e14648d445a12d50a000d9be71020654fcce1854c7d5dea2aa9f618e8"
+    },
+    "neuromod_v23_rungs_126_133.py": {
+      "passed": true,
+      "rungs": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        133
+      ],
+      "gate_count": 6,
+      "source_sha256": "35e156d0975e6d4280727bc5675870b9de2400d4b28819f11491004662fbb2a1"
+    }
+  }
+}
