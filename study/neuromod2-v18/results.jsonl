@@ -1,0 +1,5 @@
+{"native": {"CANVAS_GOV": [512, 512], "HANDSHAKE": [512, 512], "PLAZA_RT": [512, 512], "SUBWORLDS": [512, 512], "combined": [512, 512], "combined_control": 0.271484375}, "route_examples": 96, "seed": 7}
+{"native": {"CANVAS_GOV": [512, 512], "HANDSHAKE": [512, 512], "PLAZA_RT": [512, 512], "SUBWORLDS": [512, 512], "combined": [512, 512], "combined_control": 0.2421875}, "route_examples": 94, "seed": 19}
+{"native": {"CANVAS_GOV": [512, 512], "HANDSHAKE": [512, 512], "PLAZA_RT": [512, 512], "SUBWORLDS": [512, 512], "combined": [512, 512], "combined_control": 0.251953125}, "route_examples": 90, "seed": 36}
+{"native": {"CANVAS_GOV": [512, 512], "HANDSHAKE": [512, 512], "PLAZA_RT": [512, 512], "SUBWORLDS": [512, 512], "combined": [512, 512], "combined_control": 0.26953125}, "route_examples": 94, "seed": 42}
+{"native": {"CANVAS_GOV": [512, 512], "HANDSHAKE": [512, 512], "PLAZA_RT": [512, 512], "SUBWORLDS": [512, 512], "combined": [512, 512], "combined_control": 0.28125}, "route_examples": 100, "seed": 99}

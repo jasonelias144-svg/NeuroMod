@@ -1,0 +1,35 @@
+{"result": {"archive": 144, "archive_root": 41, "hot": 70, "hot_root": 5, "restored": true, "roots": 41, "total": 144}, "rung": "oak", "seed": 7}
+{"result": {"first": 24, "forward": 77, "future": 80, "past": 48, "revisited": 46, "surface_forward": 40}, "rung": "spiral", "seed": 7}
+{"result": {"critic_only": 5, "problems": 20, "with_partner": 20}, "rung": "dialectic", "seed": 7}
+{"result": {"no_revisit": {"horizon": 3, "mean_depth": 0.994404, "revisited": false}, "revisit": {"horizon": 3, "mean_depth": 0.996371, "revisited": true}}, "rung": "contemplation", "seed": 7}
+{"result": {"always_contribute": {"actions": {"CONTRIBUTE_FAIR": 40}, "collapses": 4, "score": 0.0}, "responsive": {"actions": {"CONTRIBUTE_FAIR": 27, "ENFORCE_BOUNDARY": 10, "MUTUAL_AID": 3}, "collapses": 0, "score": 1.0}}, "rung": "commons", "seed": 7}
+{"result": {"no_recall": {"alignment": 0.974882, "citations": 0, "growth": 0.641285, "morale": 0, "replaced": 10}, "recall": {"alignment": 0.974882, "citations": 6, "growth": 1, "morale": 0.298446, "replaced": 10}}, "rung": "identity", "seed": 7}
+{"result": {"bridge": 54, "bridge_inspections": 1542, "cross": 30, "cross_bridge": 24, "cross_plain": 0, "plain": 30, "plain_inspections": 2040, "total": 60}, "rung": "library", "seed": 7}
+{"result": {"archive": 144, "archive_root": 56, "hot": 66, "hot_root": 6, "restored": true, "roots": 56, "total": 144}, "rung": "oak", "seed": 19}
+{"result": {"first": 22, "forward": 80, "future": 80, "past": 48, "revisited": 47, "surface_forward": 32}, "rung": "spiral", "seed": 19}
+{"result": {"critic_only": 5, "problems": 20, "with_partner": 20}, "rung": "dialectic", "seed": 19}
+{"result": {"no_revisit": {"horizon": 3, "mean_depth": 0.983552, "revisited": false}, "revisit": {"horizon": 3, "mean_depth": 0.995633, "revisited": true}}, "rung": "contemplation", "seed": 19}
+{"result": {"always_contribute": {"actions": {"CONTRIBUTE_FAIR": 40}, "collapses": 4, "score": 0.0}, "responsive": {"actions": {"CONTRIBUTE_FAIR": 27, "ENFORCE_BOUNDARY": 10, "MUTUAL_AID": 3}, "collapses": 0, "score": 1.0}}, "rung": "commons", "seed": 19}
+{"result": {"no_recall": {"alignment": 0.977385, "citations": 0, "growth": 0.635687, "morale": 0, "replaced": 10}, "recall": {"alignment": 0.977385, "citations": 6, "growth": 1, "morale": 0.231232, "replaced": 10}}, "rung": "identity", "seed": 19}
+{"result": {"bridge": 54, "bridge_inspections": 1542, "cross": 30, "cross_bridge": 24, "cross_plain": 0, "plain": 30, "plain_inspections": 2040, "total": 60}, "rung": "library", "seed": 19}
+{"result": {"archive": 144, "archive_root": 40, "hot": 75, "hot_root": 5, "restored": true, "roots": 40, "total": 144}, "rung": "oak", "seed": 36}
+{"result": {"first": 16, "forward": 79, "future": 80, "past": 48, "revisited": 48, "surface_forward": 31}, "rung": "spiral", "seed": 36}
+{"result": {"critic_only": 4, "problems": 20, "with_partner": 20}, "rung": "dialectic", "seed": 36}
+{"result": {"no_revisit": {"horizon": 3, "mean_depth": 1.0, "revisited": false}, "revisit": {"horizon": 3, "mean_depth": 1.0, "revisited": true}}, "rung": "contemplation", "seed": 36}
+{"result": {"always_contribute": {"actions": {"CONTRIBUTE_FAIR": 40}, "collapses": 4, "score": 0.0}, "responsive": {"actions": {"CONTRIBUTE_FAIR": 27, "ENFORCE_BOUNDARY": 10, "MUTUAL_AID": 3}, "collapses": 0, "score": 1.0}}, "rung": "commons", "seed": 36}
+{"result": {"no_recall": {"alignment": 0.961813, "citations": 0, "growth": 0.596847, "morale": 0, "replaced": 10}, "recall": {"alignment": 0.961813, "citations": 6, "growth": 1, "morale": 0.301881, "replaced": 10}}, "rung": "identity", "seed": 36}
+{"result": {"bridge": 54, "bridge_inspections": 1542, "cross": 30, "cross_bridge": 24, "cross_plain": 0, "plain": 30, "plain_inspections": 2040, "total": 60}, "rung": "library", "seed": 36}
+{"result": {"archive": 144, "archive_root": 47, "hot": 80, "hot_root": 7, "restored": true, "roots": 47, "total": 144}, "rung": "oak", "seed": 42}
+{"result": {"first": 22, "forward": 78, "future": 80, "past": 48, "revisited": 47, "surface_forward": 39}, "rung": "spiral", "seed": 42}
+{"result": {"critic_only": 5, "problems": 20, "with_partner": 19}, "rung": "dialectic", "seed": 42}
+{"result": {"no_revisit": {"horizon": 4, "mean_depth": 0.995287, "revisited": false}, "revisit": {"horizon": 4, "mean_depth": 1.0, "revisited": true}}, "rung": "contemplation", "seed": 42}
+{"result": {"always_contribute": {"actions": {"CONTRIBUTE_FAIR": 40}, "collapses": 4, "score": 0.0}, "responsive": {"actions": {"CONTRIBUTE_FAIR": 27, "ENFORCE_BOUNDARY": 10, "MUTUAL_AID": 3}, "collapses": 0, "score": 1.0}}, "rung": "commons", "seed": 42}
+{"result": {"no_recall": {"alignment": 0.975695, "citations": 0, "growth": 0.599214, "morale": 0, "replaced": 10}, "recall": {"alignment": 0.975695, "citations": 6, "growth": 1, "morale": 0.216606, "replaced": 10}}, "rung": "identity", "seed": 42}
+{"result": {"bridge": 54, "bridge_inspections": 1542, "cross": 30, "cross_bridge": 24, "cross_plain": 0, "plain": 30, "plain_inspections": 2040, "total": 60}, "rung": "library", "seed": 42}
+{"result": {"archive": 144, "archive_root": 50, "hot": 67, "hot_root": 9, "restored": true, "roots": 50, "total": 144}, "rung": "oak", "seed": 99}
+{"result": {"first": 33, "forward": 79, "future": 80, "past": 48, "revisited": 46, "surface_forward": 36}, "rung": "spiral", "seed": 99}
+{"result": {"critic_only": 4, "problems": 20, "with_partner": 20}, "rung": "dialectic", "seed": 99}
+{"result": {"no_revisit": {"horizon": 3, "mean_depth": 0.998884, "revisited": false}, "revisit": {"horizon": 3, "mean_depth": 1.0, "revisited": true}}, "rung": "contemplation", "seed": 99}
+{"result": {"always_contribute": {"actions": {"CONTRIBUTE_FAIR": 40}, "collapses": 4, "score": 0.0}, "responsive": {"actions": {"CONTRIBUTE_FAIR": 27, "ENFORCE_BOUNDARY": 10, "MUTUAL_AID": 3}, "collapses": 0, "score": 1.0}}, "rung": "commons", "seed": 99}
+{"result": {"no_recall": {"alignment": 0.978308, "citations": 0, "growth": 0.647616, "morale": 0, "replaced": 10}, "recall": {"alignment": 0.978308, "citations": 6, "growth": 1, "morale": 0.264769, "replaced": 10}}, "rung": "identity", "seed": 99}
+{"result": {"bridge": 54, "bridge_inspections": 1542, "cross": 30, "cross_bridge": 24, "cross_plain": 0, "plain": 30, "plain_inspections": 2040, "total": 60}, "rung": "library", "seed": 99}

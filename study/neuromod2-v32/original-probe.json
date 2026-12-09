@@ -1,0 +1,30 @@
+{
+  "expected": 6,
+  "independent_passed": false,
+  "original_passed": true,
+  "recipe": "default",
+  "request": "maximum([2,4,6])",
+  "returned_value": 4.0,
+  "synthetic_contraction": {
+    "chronological_monotonic": false,
+    "dated_widths": [
+      1152,
+      224,
+      256,
+      320,
+      384,
+      448,
+      512,
+      576,
+      640,
+      768,
+      768,
+      832,
+      896,
+      960,
+      1024,
+      1088
+    ],
+    "original_report_monotonic": true
+  }
+}

@@ -1,0 +1,878 @@
+{
+  "model_type": "NeuroMod-NeurogenicCoderNet",
+  "vocab_size": 1024,
+  "embed_dim": 96,
+  "context_len": 6,
+  "hidden_dim": 14784,
+  "param_count": 242349952,
+  "step_count": 4965,
+  "weights_file": "weights_judan_10dan.npz",
+  "weights_bytes": 969401492,
+  "weights_sha256": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733",
+  "growth_events": [
+    {
+      "grew": true,
+      "old_h": 1408,
+      "new_h": 1472,
+      "added_neurons": 64,
+      "param_count": 4624256,
+      "reason": "v38_transformer_bpe_H1472"
+    },
+    {
+      "grew": true,
+      "old_h": 1472,
+      "new_h": 1536,
+      "added_neurons": 64,
+      "param_count": 4919296,
+      "reason": "v39_deep_transformer_H1536"
+    },
+    {
+      "grew": true,
+      "old_h": 1536,
+      "new_h": 1600,
+      "added_neurons": 64,
+      "param_count": 5222528,
+      "reason": "v40_grand_unified_H1600"
+    },
+    {
+      "grew": true,
+      "old_h": 1600,
+      "new_h": 1664,
+      "added_neurons": 64,
+      "param_count": 5533952,
+      "reason": "v41_speculative_mesh_H1664"
+    },
+    {
+      "grew": true,
+      "old_h": 1664,
+      "new_h": 1728,
+      "added_neurons": 64,
+      "param_count": 5853568,
+      "reason": "v42_rmsnorm_federated_H1728"
+    },
+    {
+      "grew": true,
+      "old_h": 1728,
+      "new_h": 1792,
+      "added_neurons": 64,
+      "param_count": 6181376,
+      "reason": "v43_rope_swiglu_H1792"
+    },
+    {
+      "grew": true,
+      "old_h": 1792,
+      "new_h": 1920,
+      "added_neurons": 128,
+      "param_count": 6861568,
+      "reason": "v44_10m_milestone_H1920"
+    },
+    {
+      "grew": true,
+      "old_h": 1920,
+      "new_h": 2048,
+      "added_neurons": 128,
+      "param_count": 7574528,
+      "reason": "v45_2k_neurons_H2048"
+    },
+    {
+      "grew": true,
+      "old_h": 2048,
+      "new_h": 2176,
+      "added_neurons": 128,
+      "param_count": 8320256,
+      "reason": "v46_dpo_constitutional_H2176"
+    },
+    {
+      "grew": true,
+      "old_h": 2176,
+      "new_h": 2304,
+      "added_neurons": 128,
+      "param_count": 9098752,
+      "reason": "v47_quarter_millennium_moe_H2304"
+    },
+    {
+      "grew": true,
+      "old_h": 2304,
+      "new_h": 2432,
+      "added_neurons": 128,
+      "param_count": 9910016,
+      "reason": "v48_deepseek_mtp_H2432"
+    },
+    {
+      "grew": true,
+      "old_h": 2432,
+      "new_h": 2560,
+      "added_neurons": 128,
+      "param_count": 10754048,
+      "reason": "v49_genesis_mla_H2560"
+    },
+    {
+      "grew": true,
+      "old_h": 2560,
+      "new_h": 2688,
+      "added_neurons": 128,
+      "param_count": 11630848,
+      "reason": "v50_golden_jubilee_20m_H2688"
+    },
+    {
+      "grew": true,
+      "old_h": 2688,
+      "new_h": 2816,
+      "added_neurons": 128,
+      "param_count": 12540416,
+      "reason": "v51_grpo_ttc_22m_H2816"
+    },
+    {
+      "grew": true,
+      "old_h": 2816,
+      "new_h": 2944,
+      "added_neurons": 128,
+      "param_count": 13482752,
+      "reason": "v52_tot_studio_24m_H2944"
+    },
+    {
+      "grew": true,
+      "old_h": 2944,
+      "new_h": 3072,
+      "added_neurons": 128,
+      "param_count": 14457856,
+      "reason": "v53_polyphonic_selfplay_26m_H3072"
+    },
+    {
+      "grew": true,
+      "old_h": 3072,
+      "new_h": 3200,
+      "added_neurons": 128,
+      "param_count": 15465728,
+      "reason": "v54_12l_metarouter_28m_H3200"
+    },
+    {
+      "grew": true,
+      "old_h": 3200,
+      "new_h": 3328,
+      "added_neurons": 128,
+      "param_count": 16506368,
+      "reason": "v55_30m_milestone_H3328"
+    },
+    {
+      "grew": true,
+      "old_h": 3328,
+      "new_h": 3456,
+      "added_neurons": 128,
+      "param_count": 17579776,
+      "reason": "v56_33m_hybrid_council_H3456"
+    },
+    {
+      "grew": true,
+      "old_h": 3456,
+      "new_h": 3584,
+      "added_neurons": 128,
+      "param_count": 18685952,
+      "reason": "v57_36m_tricentennial_H3584"
+    },
+    {
+      "grew": true,
+      "old_h": 3584,
+      "new_h": 3712,
+      "added_neurons": 128,
+      "param_count": 19824896,
+      "reason": "v58_39m_nonet_procedural_H3712"
+    },
+    {
+      "grew": true,
+      "old_h": 3712,
+      "new_h": 3840,
+      "added_neurons": 128,
+      "param_count": 20996608,
+      "reason": "v59_42m_decet_quantum_H3840"
+    },
+    {
+      "grew": true,
+      "old_h": 3840,
+      "new_h": 3968,
+      "added_neurons": 128,
+      "param_count": 22201088,
+      "reason": "v60_45m_diamond_jubilee_H3968"
+    },
+    {
+      "grew": true,
+      "old_h": 3968,
+      "new_h": 4096,
+      "added_neurons": 128,
+      "param_count": 23438336,
+      "reason": "v61_48m_duodecet_4K_H4096"
+    },
+    {
+      "grew": true,
+      "old_h": 4096,
+      "new_h": 4224,
+      "added_neurons": 128,
+      "param_count": 24708352,
+      "reason": "v62_50m_milestone_H4224"
+    },
+    {
+      "grew": true,
+      "old_h": 4224,
+      "new_h": 4352,
+      "added_neurons": 128,
+      "param_count": 26011136,
+      "reason": "v63_quattuordecet_strategy_H4352"
+    },
+    {
+      "grew": true,
+      "old_h": 4352,
+      "new_h": 4480,
+      "added_neurons": 128,
+      "param_count": 27346688,
+      "reason": "v64_quindecet_27principles_H4480"
+    },
+    {
+      "grew": true,
+      "old_h": 4480,
+      "new_h": 4608,
+      "added_neurons": 128,
+      "param_count": 28715008,
+      "reason": "v65_60m_milestone_H4608"
+    },
+    {
+      "grew": true,
+      "old_h": 4608,
+      "new_h": 4736,
+      "added_neurons": 128,
+      "param_count": 30116096,
+      "reason": "v66_septendecet_collab_H4736"
+    },
+    {
+      "grew": true,
+      "old_h": 4736,
+      "new_h": 4864,
+      "added_neurons": 128,
+      "param_count": 31549952,
+      "reason": "v67_5x_sparsity_octodecet_H4864"
+    },
+    {
+      "grew": true,
+      "old_h": 4864,
+      "new_h": 4992,
+      "added_neurons": 128,
+      "param_count": 33016576,
+      "reason": "v68_70m_milestone_H4992"
+    },
+    {
+      "grew": true,
+      "old_h": 4992,
+      "new_h": 5120,
+      "added_neurons": 128,
+      "param_count": 34515968,
+      "reason": "v69_vigintet_milestone_H5120"
+    },
+    {
+      "grew": true,
+      "old_h": 5120,
+      "new_h": 5248,
+      "added_neurons": 128,
+      "param_count": 36048128,
+      "reason": "v70_platinum_milestone_H5248"
+    },
+    {
+      "grew": true,
+      "old_h": 5248,
+      "new_h": 5376,
+      "added_neurons": 128,
+      "param_count": 37613056,
+      "reason": "v71_80m_milestone_H5376"
+    },
+    {
+      "grew": true,
+      "old_h": 5376,
+      "new_h": 5504,
+      "added_neurons": 128,
+      "param_count": 39210752,
+      "reason": "v72_trevigintet_milestone_H5504"
+    },
+    {
+      "grew": true,
+      "old_h": 5504,
+      "new_h": 5632,
+      "added_neurons": 128,
+      "param_count": 40841216,
+      "reason": "v73_quattuorvigintet_milestone_H5632"
+    },
+    {
+      "grew": true,
+      "old_h": 5632,
+      "new_h": 5760,
+      "added_neurons": 128,
+      "param_count": 42504448,
+      "reason": "v74_90m_milestone_H5760"
+    },
+    {
+      "grew": true,
+      "old_h": 5760,
+      "new_h": 5888,
+      "added_neurons": 128,
+      "param_count": 44200448,
+      "reason": "v75_diamond_75_milestone_H5888"
+    },
+    {
+      "grew": true,
+      "old_h": 5888,
+      "new_h": 6016,
+      "added_neurons": 128,
+      "param_count": 45929216,
+      "reason": "v76_dual_stream_H6016"
+    },
+    {
+      "grew": true,
+      "old_h": 6016,
+      "new_h": 6144,
+      "added_neurons": 128,
+      "param_count": 47690752,
+      "reason": "v77_centennial_100m_H6144"
+    },
+    {
+      "grew": true,
+      "old_h": 6144,
+      "new_h": 6272,
+      "added_neurons": 128,
+      "param_count": 49485056,
+      "reason": "v78_novemvigintet_H6272"
+    },
+    {
+      "grew": true,
+      "old_h": 6272,
+      "new_h": 6400,
+      "added_neurons": 128,
+      "param_count": 51312128,
+      "reason": "v79_trigintet_H6400"
+    },
+    {
+      "grew": true,
+      "old_h": 6400,
+      "new_h": 6528,
+      "added_neurons": 128,
+      "param_count": 53171968,
+      "reason": "v80_octoginta_H6528"
+    },
+    {
+      "grew": true,
+      "old_h": 6528,
+      "new_h": 6656,
+      "added_neurons": 128,
+      "param_count": 55064576,
+      "reason": "v81_duotrigintet_H6656"
+    },
+    {
+      "grew": true,
+      "old_h": 6656,
+      "new_h": 6784,
+      "added_neurons": 128,
+      "param_count": 56989952,
+      "reason": "v82_trestrigintet_H6784"
+    },
+    {
+      "grew": true,
+      "old_h": 6784,
+      "new_h": 6912,
+      "added_neurons": 128,
+      "param_count": 58948096,
+      "reason": "v83_quattuortrigintet_H6912"
+    },
+    {
+      "grew": true,
+      "old_h": 6912,
+      "new_h": 7040,
+      "added_neurons": 128,
+      "param_count": 60939008,
+      "reason": "v84_quintrigintet_H7040"
+    },
+    {
+      "grew": true,
+      "old_h": 7040,
+      "new_h": 7168,
+      "added_neurons": 128,
+      "param_count": 62962688,
+      "reason": "v85_sextrigintet_H7168"
+    },
+    {
+      "grew": true,
+      "old_h": 7168,
+      "new_h": 7296,
+      "added_neurons": 128,
+      "param_count": 65019136,
+      "reason": "v86_septentrigintet_H7296"
+    },
+    {
+      "grew": true,
+      "old_h": 7296,
+      "new_h": 7424,
+      "added_neurons": 128,
+      "param_count": 67108352,
+      "reason": "v87_octotrigintet_H7424"
+    },
+    {
+      "grew": true,
+      "old_h": 7424,
+      "new_h": 7552,
+      "added_neurons": 128,
+      "param_count": 69230336,
+      "reason": "v88_novemtrigintet_H7552"
+    },
+    {
+      "grew": true,
+      "old_h": 7552,
+      "new_h": 7680,
+      "added_neurons": 128,
+      "param_count": 71385088,
+      "reason": "v89_quadragintet_H7680"
+    },
+    {
+      "grew": true,
+      "old_h": 7680,
+      "new_h": 7808,
+      "added_neurons": 128,
+      "param_count": 73572608,
+      "reason": "v90_nonaginta_H7808_150M"
+    },
+    {
+      "grew": true,
+      "old_h": 7808,
+      "new_h": 7936,
+      "added_neurons": 128,
+      "param_count": 75792896,
+      "reason": "v91_duoquadragintet_H7936"
+    },
+    {
+      "grew": true,
+      "old_h": 7936,
+      "new_h": 8064,
+      "added_neurons": 128,
+      "param_count": 78045952,
+      "reason": "v92_tresquadragintet_H8064"
+    },
+    {
+      "grew": true,
+      "old_h": 8064,
+      "new_h": 8192,
+      "added_neurons": 128,
+      "param_count": 80331776,
+      "reason": "v93_quattuorquadragintet_H8192_8K"
+    },
+    {
+      "grew": true,
+      "old_h": 8192,
+      "new_h": 8320,
+      "added_neurons": 128,
+      "param_count": 82650368,
+      "reason": "v94_quinquadragintet_H8320"
+    },
+    {
+      "grew": true,
+      "old_h": 8320,
+      "new_h": 8448,
+      "added_neurons": 128,
+      "param_count": 85001728,
+      "reason": "v95_sexquadragintet_H8448_170M"
+    },
+    {
+      "grew": true,
+      "old_h": 8448,
+      "new_h": 8576,
+      "added_neurons": 128,
+      "param_count": 87385856,
+      "reason": "v96_septemquadragintet_H8576_12x"
+    },
+    {
+      "grew": true,
+      "old_h": 8576,
+      "new_h": 8704,
+      "added_neurons": 128,
+      "param_count": 89802752,
+      "reason": "v97_octoquadragintet_H8704_500rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 8704,
+      "new_h": 8832,
+      "added_neurons": 128,
+      "param_count": 92252416,
+      "reason": "v98_novemquadragintet_H8832_180m_40adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 8832,
+      "new_h": 8960,
+      "added_neurons": 128,
+      "param_count": 94734848,
+      "reason": "v99_quinquagintet_H8960_50e_512rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 8960,
+      "new_h": 9088,
+      "added_neurons": 128,
+      "param_count": 97250048,
+      "reason": "v100_centennial_living_codex_H9088_51e_517rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9088,
+      "new_h": 9216,
+      "added_neurons": 128,
+      "param_count": 99798016,
+      "reason": "v101_symbolic_codex_grammar_H9216_52e_522rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9216,
+      "new_h": 9344,
+      "added_neurons": 128,
+      "param_count": 102378752,
+      "reason": "v102_200m_milestone_nested_field_H9344_53e_527rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9344,
+      "new_h": 9472,
+      "added_neurons": 128,
+      "param_count": 104992256,
+      "reason": "v103_antidogma_sacred_pause_H9472_54e_532rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9472,
+      "new_h": 9600,
+      "added_neurons": 128,
+      "param_count": 107638528,
+      "reason": "v104_living_seal_synthesis_H9600_55e_537rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9600,
+      "new_h": 9728,
+      "added_neurons": 128,
+      "param_count": 110317568,
+      "reason": "v105_thirty_inside_meta_fusion_H9728_56e_542rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9728,
+      "new_h": 9856,
+      "added_neurons": 128,
+      "param_count": 113029376,
+      "reason": "v106_harmonic_consensus_H9856_57e_547rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9856,
+      "new_h": 9984,
+      "added_neurons": 128,
+      "param_count": 115773952,
+      "reason": "v107_resonant_compaction_H9984_58e_552rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 9984,
+      "new_h": 10112,
+      "added_neurons": 128,
+      "param_count": 118551296,
+      "reason": "v108_triple_landmark_H10112_59e_557rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 10112,
+      "new_h": 10240,
+      "added_neurons": 128,
+      "param_count": 121361408,
+      "reason": "v109_hexa_decade_H10240_60e_562rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 10240,
+      "new_h": 10368,
+      "added_neurons": 128,
+      "param_count": 124204288,
+      "reason": "v110_decennial_spiral_H10368_61e_567rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 10368,
+      "new_h": 10496,
+      "added_neurons": 128,
+      "param_count": 127079936,
+      "reason": "v111_harmonic_triple_one_H10496_62e_572rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 10496,
+      "new_h": 10624,
+      "added_neurons": 128,
+      "param_count": 129988352,
+      "reason": "v112_sparsity_horizon_H10624_63e_577rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 10624,
+      "new_h": 10752,
+      "added_neurons": 128,
+      "param_count": 132929536,
+      "reason": "v113_power_of_two_H10752_64e_quarter_billion_582rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 10752,
+      "new_h": 10880,
+      "added_neurons": 128,
+      "param_count": 135903488,
+      "reason": "v114_beyond_quarter_billion_H10880_65e_587rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 10880,
+      "new_h": 11008,
+      "added_neurons": 128,
+      "param_count": 138910208,
+      "reason": "v115_forty_inside_H11008_66e_592rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11008,
+      "new_h": 11136,
+      "added_neurons": 128,
+      "param_count": 141949696,
+      "reason": "v116_seventeen_sparsity_H11136_67e_597rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11136,
+      "new_h": 11264,
+      "added_neurons": 128,
+      "param_count": 145021952,
+      "reason": "v117_sexcentennial_H11264_68e_602rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11264,
+      "new_h": 11392,
+      "added_neurons": 128,
+      "param_count": 148126976,
+      "reason": "v118_sixty_adapter_H11392_69e_607rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11392,
+      "new_h": 11520,
+      "added_neurons": 128,
+      "param_count": 151264768,
+      "reason": "v119_septuagint_H11520_70e_612rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11520,
+      "new_h": 11648,
+      "added_neurons": 128,
+      "param_count": 154435328,
+      "reason": "v120_fifty_suite_H11648_71e_617rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11648,
+      "new_h": 11776,
+      "added_neurons": 128,
+      "param_count": 157638656,
+      "reason": "v121_eighteen_sparsity_H11776_72e_622rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11776,
+      "new_h": 11904,
+      "added_neurons": 128,
+      "param_count": 160874752,
+      "reason": "v122_scale_294m_H11904_73e_627rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 11904,
+      "new_h": 12032,
+      "added_neurons": 128,
+      "param_count": 164143616,
+      "reason": "v123_approach_300m_H12032_74e_632rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 12032,
+      "new_h": 12160,
+      "added_neurons": 128,
+      "param_count": 167445248,
+      "reason": "v124_landmark_300m_H12160_75e_637rungs"
+    },
+    {
+      "grew": true,
+      "old_h": 12160,
+      "new_h": 12288,
+      "added_neurons": 128,
+      "param_count": 170779648,
+      "reason": "v125_quarter_millennium_H12288_76e_642rungs_50inside"
+    },
+    {
+      "grew": true,
+      "old_h": 12288,
+      "new_h": 12416,
+      "added_neurons": 128,
+      "param_count": 174146816,
+      "reason": "v126_delayed_choice_progenitor_H12416_77e_647rungs_51inside"
+    },
+    {
+      "grew": true,
+      "old_h": 12416,
+      "new_h": 12544,
+      "added_neurons": 128,
+      "param_count": 177546752,
+      "reason": "v127_mersenne127_H12544_78e_652rungs_52inside"
+    },
+    {
+      "grew": true,
+      "old_h": 12544,
+      "new_h": 12672,
+      "added_neurons": 128,
+      "param_count": 180979456,
+      "reason": "v128_octuple128_H12672_79e_657rungs_53inside"
+    },
+    {
+      "grew": true,
+      "old_h": 12672,
+      "new_h": 12800,
+      "added_neurons": 128,
+      "param_count": 184444928,
+      "reason": "v129_twentyx20_H12800_80e_662rungs_54inside"
+    },
+    {
+      "grew": true,
+      "old_h": 12800,
+      "new_h": 12928,
+      "added_neurons": 128,
+      "param_count": 187943168,
+      "reason": "v130_decennial130_H12928_81e_667rungs_55inside"
+    },
+    {
+      "grew": true,
+      "old_h": 12928,
+      "new_h": 13056,
+      "added_neurons": 128,
+      "param_count": 191474176,
+      "reason": "v131_prime131_H13056_82e_672rungs_56inside"
+    },
+    {
+      "grew": true,
+      "old_h": 13056,
+      "new_h": 13184,
+      "added_neurons": 128,
+      "param_count": 195037952,
+      "reason": "v132_full_circle_rosetta_H13184_83e_677rungs_57inside"
+    },
+    {
+      "grew": true,
+      "old_h": 13184,
+      "new_h": 13312,
+      "added_neurons": 128,
+      "param_count": 198634496,
+      "reason": "v133_repeated_bach_observatory_H13312_84e_682rungs_58inside"
+    },
+    {
+      "grew": true,
+      "old_h": 13312,
+      "new_h": 13440,
+      "added_neurons": 128,
+      "param_count": 202263808,
+      "reason": "v134_polyrhythmic_polyphony_H13440_85e_687rungs_59inside"
+    },
+    {
+      "grew": true,
+      "old_h": 13440,
+      "new_h": 13568,
+      "added_neurons": 128,
+      "param_count": 205925888,
+      "reason": "v135_role_routing_cleanup_H13568_86e_692rungs_60inside"
+    },
+    {
+      "grew": true,
+      "old_h": 13568,
+      "new_h": 13696,
+      "added_neurons": 128,
+      "param_count": 209620736,
+      "reason": "v136_filtration_polymatroid_delay_H13696_87e_697rungs_61inside"
+    },
+    {
+      "grew": true,
+      "old_h": 13696,
+      "new_h": 13824,
+      "added_neurons": 128,
+      "param_count": 213348352,
+      "reason": "v137_coupled_rounding_harmonic_minimax_H13824_88e_702rungs_62inside"
+    },
+    {
+      "grew": true,
+      "old_h": 13824,
+      "new_h": 13952,
+      "added_neurons": 128,
+      "param_count": 217108736,
+      "reason": "v138_bipolar_bilinear_lagrange_H13952_89e_707rungs_63inside_80adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 13952,
+      "new_h": 14080,
+      "added_neurons": 128,
+      "param_count": 220901888,
+      "reason": "v139_exact_residual_dual_norm_H14080_90e_712rungs_64inside_81adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 14080,
+      "new_h": 14208,
+      "added_neurons": 128,
+      "param_count": 224727808,
+      "reason": "v140_decennial_block_schur_H14208_91e_717rungs_65inside_82adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 14208,
+      "new_h": 14336,
+      "added_neurons": 128,
+      "param_count": 228586496,
+      "reason": "v141_critic_crt42_gauge_polar_H14336_92e_722rungs_66inside_83adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 14336,
+      "new_h": 14464,
+      "added_neurons": 128,
+      "param_count": 232477952,
+      "reason": "v141_critic_crt42_gauge_polar_H14464_92e_727rungs_66inside_83adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 14464,
+      "new_h": 14528,
+      "added_neurons": 64,
+      "param_count": 234435968,
+      "reason": "v142_deferred_done_forney42_concavity_H14528_93e_727rungs_67inside_84adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 14528,
+      "new_h": 14656,
+      "added_neurons": 128,
+      "param_count": 238376576,
+      "reason": "v143_genesis_fractal_trimodal_temporal_H14656_94e_732rungs_68inside_85adapters"
+    },
+    {
+      "grew": true,
+      "old_h": 14656,
+      "new_h": 14784,
+      "added_neurons": 128,
+      "param_count": 242349952,
+      "reason": "v144_full_spiral_origin_H14784_95e_737rungs_69inside_86adapters"
+    }
+  ]
+}

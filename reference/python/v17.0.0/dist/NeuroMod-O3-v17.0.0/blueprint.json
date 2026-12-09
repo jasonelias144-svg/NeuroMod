@@ -1,0 +1,22 @@
+{
+  "hierarchy": [
+    {
+      "id": "exec-o3",
+      "order": 3,
+      "type": "ExecutiveContextOrder3"
+    },
+    {
+      "id": "inner-o2",
+      "order": 2,
+      "type": "InnerWorkingMemoryOrder2"
+    },
+    {
+      "id": "cls-neurogenic-rl",
+      "order": 1,
+      "type": "BinaryActionNeurogenicPolicy"
+    }
+  ],
+  "model_id": "NeuroMod-O3",
+  "order": 3,
+  "schema": "fractal-ummi-v2"
+}

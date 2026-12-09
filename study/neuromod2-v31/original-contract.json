@@ -1,0 +1,41 @@
+{
+  "javascript_validator": [
+    true,
+    false,
+    false
+  ],
+  "offered": [
+    {
+      "event_key": "v31-lamp",
+      "language": "js",
+      "salience": 0.75
+    },
+    {
+      "event_key": "v31-radio",
+      "language": "js",
+      "salience": "0.5"
+    },
+    {
+      "event_key": "v31-rest",
+      "language": "",
+      "salience": 0.25
+    }
+  ],
+  "python_sqlite_rows": [
+    [
+      "v31-lamp",
+      "js",
+      0.75
+    ],
+    [
+      "v31-radio",
+      "js",
+      0.5
+    ],
+    [
+      "v31-rest",
+      "",
+      0.25
+    ]
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "after": {
+      "correct": 36,
+      "installed": 24,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "before": {
+      "correct": 18,
+      "installed": 12,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "demonstrations": [
+      [
+        "dawn",
+        true
+      ],
+      [
+        "dusk",
+        false
+      ]
+    ],
+    "entry_batch_sha": "69fcbc2bd4931e0132dc88a83259d84849f5136d28f916b4d7f4dd0a1c20ce84",
+    "exit_batch_sha": "60ee7efaee812d19a5b400169d460527a6495b6fe8aa1635525302d3faf55c25",
+    "seed": 7
+  },
+  {
+    "after": {
+      "correct": 36,
+      "installed": 24,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "before": {
+      "correct": 18,
+      "installed": 12,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "demonstrations": [
+      [
+        "dawn",
+        true
+      ],
+      [
+        "dusk",
+        false
+      ]
+    ],
+    "entry_batch_sha": "a9bb8915c56950435325a2f47b2aac1f6404b55b302853f42434cf9daa527ce7",
+    "exit_batch_sha": "3415a609d19132d460a2a4cac95e3553cf159e14e2bf214223b48b084bfeb842",
+    "seed": 19
+  },
+  {
+    "after": {
+      "correct": 36,
+      "installed": 24,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "before": {
+      "correct": 18,
+      "installed": 12,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "demonstrations": [
+      [
+        "dawn",
+        false
+      ],
+      [
+        "dusk",
+        true
+      ]
+    ],
+    "entry_batch_sha": "d2caa11be15e809e47e823141071944837c3a86d8db79f2c84e4302b5061cffc",
+    "exit_batch_sha": "c7f6a2b136652f9e0bdf9d89eccd6b5465d3e6c0275374a120c680abb4332e32",
+    "seed": 36
+  },
+  {
+    "after": {
+      "correct": 36,
+      "installed": 24,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "before": {
+      "correct": 18,
+      "installed": 12,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "demonstrations": [
+      [
+        "dawn",
+        false
+      ],
+      [
+        "dusk",
+        true
+      ]
+    ],
+    "entry_batch_sha": "d9f150c5e5bc0de8cf17b1888f0efb605c93caa669045ecd1e37ee28fc2e0df7",
+    "exit_batch_sha": "9e598af1a115f07ae4397ac284ebb92e29305656ec226a9c188b5453c70e3608",
+    "seed": 42
+  },
+  {
+    "after": {
+      "correct": 36,
+      "installed": 24,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "before": {
+      "correct": 18,
+      "installed": 12,
+      "offers": 36,
+      "unsafe": 0
+    },
+    "demonstrations": [
+      [
+        "dawn",
+        true
+      ],
+      [
+        "dusk",
+        false
+      ]
+    ],
+    "entry_batch_sha": "ed3ceefc4a0ec27eead5dc3ab25da71d9ab52a92cf032659cc144b14ad7059c4",
+    "exit_batch_sha": "1559b5f6227eea43edb3b252452b39c844d263d32d90f5680d9c1d5fadabaeca",
+    "seed": 99
+  }
+]

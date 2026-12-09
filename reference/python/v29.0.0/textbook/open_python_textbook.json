@@ -1,0 +1,110 @@
+{
+  "title": "Open Python Self-Study Textbook (NeuroMod Static Edition)",
+  "pedagogy": "Modeled on Creative Commons Think Python \u2014 chapters, rules, exercises, and answer keys",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Variables, Expressions, and Pure Functions",
+      "tier": "order1",
+      "rules": [
+        "Every variable read in a function must be bound as a parameter, local assignment, import, or builtin.",
+        "Value-computing functions must explicitly return their computed expression."
+      ],
+      "exercise_prompt": "Write `celsius_to_fahrenheit(c)` returning `(c * 9.0 / 5.0) + 32.0`.",
+      "buggy_draft": "def celsius_to_fahrenheit(c):\n    return (celsius * 9.0 / 5.0) + 32.0\n",
+      "repaired_solution": "def celsius_to_fahrenheit(c):\n    return (c * 9.0 / 5.0) + 32.0\n",
+      "answer_key": "def celsius_to_fahrenheit(c):\n    return (c * 9.0 / 5.0) + 32.0\n"
+    },
+    {
+      "chapter": 2,
+      "title": "Conditionals and Guarded Recursion",
+      "tier": "order1",
+      "rules": [
+        "Every recursive function must contain an explicit `if` base-case guard before its recursive call.",
+        "Base cases must terminate cleanly with a `return` value."
+      ],
+      "exercise_prompt": "Write recursive `factorial(n)` returning `1` when `n <= 1` else `n * factorial(n - 1)`.",
+      "buggy_draft": "def factorial(n):\n    return n * factorial(n - 1)\n",
+      "repaired_solution": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n",
+      "answer_key": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n"
+    },
+    {
+      "chapter": 3,
+      "title": "Bounded Iteration and Loop Termination",
+      "tier": "order1",
+      "rules": [
+        "Avoid unguarded `while True:` loops without explicit `break` or `return` termination.",
+        "Prefer bounded `for` loops over finite sequences or ranges."
+      ],
+      "exercise_prompt": "Write `sum_up_to(n)` summing integers `1..n` with a bounded loop.",
+      "buggy_draft": "def sum_up_to(n):\n    total = 0\n    while True:\n        total += n\n",
+      "repaired_solution": "def sum_up_to(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total\n",
+      "answer_key": "def sum_up_to(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total\n"
+    },
+    {
+      "chapter": 4,
+      "title": "Lists, Comprehensions, and Lexical Scope",
+      "tier": "order2",
+      "rules": [
+        "List comprehensions bind their loop targets locally within the comprehension scope.",
+        "Never reference uninitialized outer variables inside comprehension filters."
+      ],
+      "exercise_prompt": "Write `filter_positive(nums)` returning all elements `> 0`.",
+      "buggy_draft": "def filter_positive(nums):\n    return [x for x in nums if x > threshold]\n",
+      "repaired_solution": "def filter_positive(nums):\n    return [x for x in nums if x > 0]\n",
+      "answer_key": "def filter_positive(nums):\n    return [x for x in nums if x > 0]\n"
+    },
+    {
+      "chapter": 5,
+      "title": "Dictionaries and O(1) Bounded Salience Eviction",
+      "tier": "order2",
+      "rules": [
+        "Bounded caches must evict the lowest-salience key before inserting when `len(store) >= max_entries`.",
+        "Use `min(store, key=lambda k: store[k])` for deterministic lowest-salience selection."
+      ],
+      "exercise_prompt": "Write `bounded_put(store, key, val, max_entries)` enforcing bounded capacity.",
+      "buggy_draft": "def bounded_put(store, key, val, max_entries)\n    store[key] = val\n    return len(store)\n",
+      "repaired_solution": "def bounded_put(store, key, val, max_entries):\n    if key not in store and len(store) >= max_entries:\n        victim = min(store, key=lambda k: store[k])\n        del store[victim]\n    store[key] = val\n    return len(store)\n",
+      "answer_key": "def bounded_put(store, key, val, max_entries):\n    if key not in store and len(store) >= max_entries:\n        victim = min(store, key=lambda k: store[k])\n        del store[victim]\n    store[key] = val\n    return len(store)\n"
+    },
+    {
+      "chapter": 6,
+      "title": "Classes, Encapsulation, and Method Signatures",
+      "tier": "order2",
+      "rules": [
+        "Instance methods must accept `self` as their first parameter.",
+        "Initialize all instance attributes inside `__init__`."
+      ],
+      "exercise_prompt": "Write `class Counter` with `inc()` incrementing `self.count` and returning it.",
+      "buggy_draft": "class Counter:\n    def __init__(self):\n        self.count = 0\n    def inc(self):\n        self.count += step_val\n        return self.count\n",
+      "repaired_solution": "class Counter:\n    def __init__(self):\n        self.count = 0\n    def inc(self):\n        self.count += 1\n        return self.count\n",
+      "answer_key": "class Counter:\n    def __init__(self):\n        self.count = 0\n    def inc(self):\n        self.count += 1\n        return self.count\n"
+    },
+    {
+      "chapter": 7,
+      "title": "Constitutional Zero-Dependency Purity",
+      "tier": "order3",
+      "rules": [
+        "Core logic modules must use only safe Python 3 standard library modules.",
+        "Never import `subprocess`, `socket`, `urllib`, or `shutil` inside core reasoning modules."
+      ],
+      "exercise_prompt": "Write `hash_text(text)` using `hashlib.sha256` without forbidden imports.",
+      "buggy_draft": "import subprocess\nimport hashlib\ndef hash_text(text):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest()\n",
+      "repaired_solution": "import hashlib\ndef hash_text(text):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest()\n",
+      "answer_key": "import hashlib\ndef hash_text(text):\n    return hashlib.sha256(text.encode('utf-8')).hexdigest()\n"
+    },
+    {
+      "chapter": 8,
+      "title": "Self-Verifying Modules and Unittest Contracts",
+      "tier": "order3",
+      "rules": [
+        "Every standalone module should include a `unittest.TestCase` subclass verifying its core invariants.",
+        "Guard script execution with `if __name__ == '__main__':` so modules remain cleanly importable."
+      ],
+      "exercise_prompt": "Write `is_even(n)` with a companion `unittest.TestCase` class.",
+      "buggy_draft": "import unittest\ndef is_even(n):\n    return (n % 2) == zero_const\n",
+      "repaired_solution": "import unittest\ndef is_even(n):\n    return (n % 2) == 0\nclass TestEven(unittest.TestCase):\n    def test_even(self):\n        self.assertTrue(is_even(4))\n",
+      "answer_key": "import unittest\ndef is_even(n):\n    return (n % 2) == 0\nclass TestEven(unittest.TestCase):\n    def test_even(self):\n        self.assertTrue(is_even(4))\n"
+    }
+  ]
+}

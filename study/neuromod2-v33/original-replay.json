@@ -1,0 +1,62 @@
+{
+  "array_comparison": {
+    "E": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "W1": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "W2": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "W_out": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "b1": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "b2": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "b_out": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    }
+  },
+  "original_array_digests": {
+    "E": "b581e51c568d8cc1e5e1d7130ce9a2d1ebc4d782b38c92173161816532f926ec",
+    "W1": "2bda921a20a6d6638962723741466b0f596fd2c382a5678c4cb12de615fd3c5d",
+    "W2": "c88aad0a50104e52ea1fe4d9c46f58ae42b7cb75d5a198138b18a3b127624e0d",
+    "W_out": "ca6cdd9ba9f68fb5db5400a1e5d2bd545060b59cf9b231bf7d9f1efe772f0ca4",
+    "b1": "c040a3b99c87d289dab79aa20246aaa8817d5e53c844868191d394efb17c9beb",
+    "b2": "8f61fd94957ef01f7fa48c8fd02ca15132205a50f8070c851356b9e99fbab0da",
+    "b_out": "86f3d9f2671913ab5318b382692880090e3c050f9c5aa148c3bebd72a49b5fab"
+  },
+  "passes": [
+    {
+      "neural_hidden_dim": 1152,
+      "neural_param_count": 3271936,
+      "npz_bytes": 13089428,
+      "onnx_archive_exact": true,
+      "onnx_bytes": 13088447,
+      "onnx_sha256": "a035ee5e15aa7145cf6ade40612f8c21899df6e405d423b0033ea484762ebc65",
+      "ort_argmax_agreement_pct": 100.0,
+      "ort_max_abs_diff": 2.1e-05,
+      "ort_parity_passed": true,
+      "ort_version": "1.31.1",
+      "release": "NeuroMod v33.0.0",
+      "rung": 182,
+      "sqlite_total_nodes": 3008,
+      "step": 724,
+      "v33_loss_after": 0.464,
+      "v33_loss_before": 6.5958,
+      "web_studio_all_endpoints_passed": true
+    }
+  ]
+}

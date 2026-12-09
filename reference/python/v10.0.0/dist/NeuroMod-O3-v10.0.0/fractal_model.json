@@ -1,0 +1,13 @@
+{
+  "checksums": {
+    "README.md": "298b95eb9148e08508d10f6cbcf0627b04c0a728bf475f13bdc0947994b7a8f3",
+    "benchmarks.json": "74b34c61a68f278122ed818437c1d79fade93780d63422e834d2f1e549ca20fd",
+    "blueprint.json": "b1aecd44a7277cb30e9f73caae38f551c7f5c7d3be2cd765105db77519ab268f",
+    "executive_weights.json": "1f1d6a8071d6934db9b2d04dd038cdf8b453342abb5634c8874d806c33ed6a60"
+  },
+  "format_version": "1.0",
+  "model_id": "NeuroMod-O3",
+  "order": 3,
+  "suite_version": "NeuroModLadder-v10.0.0",
+  "version": "10.0.0"
+}

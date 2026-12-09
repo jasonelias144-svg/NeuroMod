@@ -1,0 +1,259 @@
+{
+  "seeds": [
+    {
+      "entry": {
+        "historical": {
+          "correct": 393,
+          "loss": 3.510641,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 536,
+          "loss": 3.229869,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 75,
+          "loss": 2.833545,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 138,
+          "loss": 2.773045,
+          "windows": 306
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 426,
+          "loss": 3.175072,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 668,
+          "loss": 2.170683,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 72,
+          "loss": 2.706305,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 148,
+          "loss": 2.527363,
+          "windows": 306
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 7,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 387,
+          "loss": 3.470019,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 520,
+          "loss": 3.284709,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 69,
+          "loss": 2.938245,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 152,
+          "loss": 2.640942,
+          "windows": 306
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 395,
+          "loss": 3.190756,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 654,
+          "loss": 2.231832,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 68,
+          "loss": 2.743481,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 154,
+          "loss": 2.466896,
+          "windows": 306
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 19,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 368,
+          "loss": 3.510247,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 530,
+          "loss": 3.340051,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 73,
+          "loss": 2.830095,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 136,
+          "loss": 2.765753,
+          "windows": 306
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 398,
+          "loss": 3.226354,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 669,
+          "loss": 2.28501,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 65,
+          "loss": 2.714976,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 140,
+          "loss": 2.577194,
+          "windows": 306
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 36,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 376,
+          "loss": 3.518934,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 536,
+          "loss": 3.259594,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 67,
+          "loss": 3.028709,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 138,
+          "loss": 2.814796,
+          "windows": 306
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 416,
+          "loss": 3.234861,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 666,
+          "loss": 2.183487,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 66,
+          "loss": 2.855564,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 150,
+          "loss": 2.554308,
+          "windows": 306
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 42,
+      "steps": 20
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 391,
+          "loss": 3.531299,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 524,
+          "loss": 3.25483,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 73,
+          "loss": 2.982707,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 139,
+          "loss": 2.878405,
+          "windows": 306
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 408,
+          "loss": 3.218075,
+          "windows": 1024
+        },
+        "training": {
+          "correct": 666,
+          "loss": 2.164685,
+          "windows": 1280
+        },
+        "v29": {
+          "correct": 76,
+          "loss": 2.788507,
+          "windows": 159
+        },
+        "withheld_modules": {
+          "correct": 149,
+          "loss": 2.658381,
+          "windows": 306
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "seed": 99,
+      "steps": 20
+    }
+  ],
+  "training_files": [
+    "repo_dependency_graph_sim.py",
+    "transactional_repo_patcher_sim.py",
+    "multi_file_refactor_agent_sim.py",
+    "neuromod_micro_pkg/kernel.py"
+  ],
+  "withheld_files": [
+    "neuromod_micro_pkg/ledger.py",
+    "neuromod_micro_pkg/test_micro_pkg.py"
+  ]
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuromod"
+version = "144.0.0"
+description = "NeuroMod v143.0.0 — 400M Parameter Milestone: Stateless Deferred-DONE Block-Schur, 42-Product Dual-Number Forney & Concavity-Proved Gauge Edition (12L x 93E Sparse MoE, 727 Rungs, 67 INSIDE Modules, 84 Adapters, 72/72 Certified Suites)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "onnx>=1.14",
+    "onnxruntime>=1.16",
+]

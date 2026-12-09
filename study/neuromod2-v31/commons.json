@@ -1,0 +1,437 @@
+[
+  {
+    "after": {
+      "correct": 108,
+      "decoded": 108,
+      "false_accept": 0,
+      "missed": 0,
+      "trials": 108
+    },
+    "before": {
+      "correct": 89,
+      "decoded": 54,
+      "false_accept": 5,
+      "missed": 14,
+      "trials": 108
+    },
+    "by_desk": {
+      "gallery": [
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "garden": [
+        {
+          "correct": 23,
+          "decoded": 3,
+          "false_accept": 4,
+          "missed": 9,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "observatory": [
+        {
+          "correct": 30,
+          "decoded": 15,
+          "false_accept": 1,
+          "missed": 5,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ]
+    },
+    "seed": 7,
+    "sender_order": {
+      "gallery": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "garden": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "observatory": [
+        1,
+        0,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "after": {
+      "correct": 108,
+      "decoded": 108,
+      "false_accept": 0,
+      "missed": 0,
+      "trials": 108
+    },
+    "before": {
+      "correct": 88,
+      "decoded": 42,
+      "false_accept": 2,
+      "missed": 18,
+      "trials": 108
+    },
+    "by_desk": {
+      "gallery": [
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "garden": [
+        {
+          "correct": 25,
+          "decoded": 0,
+          "false_accept": 2,
+          "missed": 9,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "observatory": [
+        {
+          "correct": 27,
+          "decoded": 6,
+          "false_accept": 0,
+          "missed": 9,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ]
+    },
+    "seed": 19,
+    "sender_order": {
+      "gallery": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "garden": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "observatory": [
+        0,
+        3,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "after": {
+      "correct": 108,
+      "decoded": 108,
+      "false_accept": 0,
+      "missed": 0,
+      "trials": 108
+    },
+    "before": {
+      "correct": 93,
+      "decoded": 57,
+      "false_accept": 1,
+      "missed": 14,
+      "trials": 108
+    },
+    "by_desk": {
+      "gallery": [
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "garden": [
+        {
+          "correct": 27,
+          "decoded": 6,
+          "false_accept": 0,
+          "missed": 9,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "observatory": [
+        {
+          "correct": 30,
+          "decoded": 15,
+          "false_accept": 1,
+          "missed": 5,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ]
+    },
+    "seed": 36,
+    "sender_order": {
+      "gallery": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "garden": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "observatory": [
+        2,
+        1,
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "after": {
+      "correct": 108,
+      "decoded": 108,
+      "false_accept": 0,
+      "missed": 0,
+      "trials": 108
+    },
+    "before": {
+      "correct": 91,
+      "decoded": 42,
+      "false_accept": 1,
+      "missed": 16,
+      "trials": 108
+    },
+    "by_desk": {
+      "gallery": [
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "garden": [
+        {
+          "correct": 26,
+          "decoded": 0,
+          "false_accept": 1,
+          "missed": 9,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "observatory": [
+        {
+          "correct": 29,
+          "decoded": 6,
+          "false_accept": 0,
+          "missed": 7,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ]
+    },
+    "seed": 42,
+    "sender_order": {
+      "gallery": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "garden": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "observatory": [
+        2,
+        0,
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "after": {
+      "correct": 108,
+      "decoded": 108,
+      "false_accept": 0,
+      "missed": 0,
+      "trials": 108
+    },
+    "before": {
+      "correct": 84,
+      "decoded": 42,
+      "false_accept": 7,
+      "missed": 17,
+      "trials": 108
+    },
+    "by_desk": {
+      "gallery": [
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "garden": [
+        {
+          "correct": 24,
+          "decoded": 6,
+          "false_accept": 5,
+          "missed": 7,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ],
+      "observatory": [
+        {
+          "correct": 24,
+          "decoded": 0,
+          "false_accept": 2,
+          "missed": 10,
+          "trials": 36
+        },
+        {
+          "correct": 36,
+          "decoded": 36,
+          "false_accept": 0,
+          "missed": 0,
+          "trials": 36
+        }
+      ]
+    },
+    "seed": 99,
+    "sender_order": {
+      "gallery": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "garden": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "observatory": [
+        3,
+        2,
+        0,
+        1
+      ]
+    }
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "native": {
+    "active_per_seed": [
+      2340258,
+      2561765
+    ],
+    "dense_connections": [
+      2236416,
+      2457600
+    ],
+    "embedding": 98304,
+    "inherited_buffers_per_seed": 1918,
+    "inherited_frozen_scalars_by_seed": {
+      "19": 16,
+      "36": 16,
+      "42": 20,
+      "7": 16,
+      "99": 20
+    },
+    "states_all_seeds": [
+      950,
+      970
+    ],
+    "tensor_blobs_all_seeds": [
+      132,
+      176
+    ],
+    "tensor_bytes_all_seeds": [
+      127778804,
+      179013388
+    ],
+    "tier_nodes_all_seeds": [
+      585,
+      625
+    ]
+  },
+  "optional_shared_frozen_qwen": 494032768,
+  "original": {
+    "coder_params": [
+      2337536,
+      2558848
+    ],
+    "layers": [
+      2,
+      2
+    ],
+    "step": [
+      436,
+      580
+    ],
+    "tier_rows": [
+      2992,
+      2997
+    ],
+    "width": [
+      896,
+      960
+    ]
+  },
+  "seeds": {
+    "7": {
+      "active_including_director": 2561765,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 960,
+        "coder.input.weight": 552960,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 983040,
+        "coder.residual.bias": 960,
+        "coder.residual.weight": 921600,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2880,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 56,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 426,
+        "loss": 3.175072,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true
+    },
+    "19": {
+      "active_including_director": 2561765,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 960,
+        "coder.input.weight": 552960,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 983040,
+        "coder.residual.bias": 960,
+        "coder.residual.weight": 921600,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2880,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 56,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 395,
+        "loss": 3.190756,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true
+    },
+    "36": {
+      "active_including_director": 2561765,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 960,
+        "coder.input.weight": 552960,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 983040,
+        "coder.residual.bias": 960,
+        "coder.residual.weight": 921600,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2880,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 56,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 398,
+        "loss": 3.226354,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true
+    },
+    "42": {
+      "active_including_director": 2561765,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 960,
+        "coder.input.weight": 552960,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 983040,
+        "coder.residual.bias": 960,
+        "coder.residual.weight": 921600,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2880,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 56,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 416,
+        "loss": 3.234861,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true
+    },
+    "99": {
+      "active_including_director": 2561765,
+      "gate_predictions_before_after": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "maximum_logit_change_in_commons": 0.0,
+      "tensors": {
+        "coder.embedding.weight": 98304,
+        "coder.input.bias": 960,
+        "coder.input.weight": 552960,
+        "coder.output.bias": 1024,
+        "coder.output.weight": 983040,
+        "coder.residual.bias": 960,
+        "coder.residual.weight": 921600,
+        "polarity.weight": 2,
+        "readout.bias": 3,
+        "readout.weight": 2880,
+        "release_gate.bias": 1,
+        "release_gate.weight": 2,
+        "repair.bias": 4,
+        "repair.weight": 16
+      },
+      "tier_rows": {
+        "apex_command": 23,
+        "order1_substrate": 56,
+        "order2_cascade": 23,
+        "order3_meta": 23
+      },
+      "v27_holdout_after_commons": {
+        "correct": 408,
+        "loss": 3.218075,
+        "windows": 1024
+      },
+      "v29_repair_weights_retained": true
+    }
+  }
+}

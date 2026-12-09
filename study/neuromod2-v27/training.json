@@ -1,0 +1,873 @@
+{
+  "holdout_files": [
+    "adversarial_dialectic_escalator_sim.py",
+    "architecture_canary.py",
+    "causal_science_sim.py",
+    "coarse_fiber_lifting_sim.py",
+    "continuous_evolution_engine.py",
+    "delayed_feedback_phase_sim.py",
+    "domain_classifier.py",
+    "fractal_serve.py",
+    "genesis_canary_evolution_sim.py",
+    "gf_tower_bilinear_sim.py",
+    "hierarchical_12ax_challenge.py",
+    "hydrate_qwen25_coder_weights.py",
+    "joint_sufficiency_lumpability_sim.py",
+    "mna_circuit_newton_sim.py",
+    "neurogenic_kernel.py",
+    "neuromod_v23_rungs_119_120_125_131_132.py",
+    "neuromod_v24_order1_backend_sim.py",
+    "neuromod_v25_certify_all.py",
+    "optical_analog_learning_sim.py",
+    "peace_transformation_sim.py",
+    "physics_locomotion_sim.py",
+    "polyphony_multiverse_passport_sim.py",
+    "qwen25_coder_command_module.py",
+    "reflexive_control_defense_sim.py",
+    "reflexive_self_evolution_capstone_sim.py",
+    "spiking_gated_metalearn_sim.py",
+    "sqlite_memory_network.py",
+    "subsumption_kernel.py",
+    "ummi_gateway.py",
+    "worldview_manta_sim.py"
+  ],
+  "training_windows": 4096,
+  "parity_max_abs": 1.71661376953125e-05,
+  "seeds": [
+    {
+      "seed": 7,
+      "start": {
+        "loss": 6.960961,
+        "correct": 1,
+        "windows": 1024
+      },
+      "end": {
+        "loss": 3.536103,
+        "correct": 411,
+        "windows": 1024
+      },
+      "promotions": [
+        {
+          "dan": 1,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 192,
+          "steps": 34,
+          "params": 443776,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 2,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 224,
+          "steps": 34,
+          "params": 508352,
+          "widen_logit_drift": 4.76837158203125e-06
+        },
+        {
+          "dan": 3,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 256,
+          "steps": 33,
+          "params": 574976,
+          "widen_logit_drift": 4.76837158203125e-06
+        },
+        {
+          "dan": 4,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 320,
+          "steps": 34,
+          "params": 714368,
+          "widen_logit_drift": 4.76837158203125e-06
+        },
+        {
+          "dan": 5,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 384,
+          "steps": 34,
+          "params": 861952,
+          "widen_logit_drift": 6.67572021484375e-06
+        },
+        {
+          "dan": 6,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 448,
+          "steps": 33,
+          "params": 1017728,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 7,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 512,
+          "steps": 33,
+          "params": 1181696,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 8,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 576,
+          "steps": 33,
+          "params": 1353856,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 9,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 640,
+          "steps": 33,
+          "params": 1534208,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 10,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 768,
+          "steps": 33,
+          "params": 1919488,
+          "widen_logit_drift": 0.0
+        }
+      ],
+      "kata_passes": 10,
+      "supplied_utilities": 10
+    },
+    {
+      "seed": 19,
+      "start": {
+        "loss": 6.908693,
+        "correct": 1,
+        "windows": 1024
+      },
+      "end": {
+        "loss": 3.578786,
+        "correct": 384,
+        "windows": 1024
+      },
+      "promotions": [
+        {
+          "dan": 1,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 192,
+          "steps": 34,
+          "params": 443776,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 2,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 224,
+          "steps": 34,
+          "params": 508352,
+          "widen_logit_drift": 4.76837158203125e-06
+        },
+        {
+          "dan": 3,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 256,
+          "steps": 33,
+          "params": 574976,
+          "widen_logit_drift": 3.337860107421875e-06
+        },
+        {
+          "dan": 4,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 320,
+          "steps": 34,
+          "params": 714368,
+          "widen_logit_drift": 5.7220458984375e-06
+        },
+        {
+          "dan": 5,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 384,
+          "steps": 34,
+          "params": 861952,
+          "widen_logit_drift": 6.67572021484375e-06
+        },
+        {
+          "dan": 6,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 448,
+          "steps": 33,
+          "params": 1017728,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 7,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 512,
+          "steps": 33,
+          "params": 1181696,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 8,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 576,
+          "steps": 33,
+          "params": 1353856,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 9,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 640,
+          "steps": 33,
+          "params": 1534208,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 10,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 768,
+          "steps": 33,
+          "params": 1919488,
+          "widen_logit_drift": 0.0
+        }
+      ],
+      "kata_passes": 10,
+      "supplied_utilities": 10
+    },
+    {
+      "seed": 36,
+      "start": {
+        "loss": 6.951019,
+        "correct": 2,
+        "windows": 1024
+      },
+      "end": {
+        "loss": 3.657643,
+        "correct": 404,
+        "windows": 1024
+      },
+      "promotions": [
+        {
+          "dan": 1,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 192,
+          "steps": 34,
+          "params": 443776,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 2,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 224,
+          "steps": 34,
+          "params": 508352,
+          "widen_logit_drift": 5.245208740234375e-06
+        },
+        {
+          "dan": 3,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 256,
+          "steps": 33,
+          "params": 574976,
+          "widen_logit_drift": 3.814697265625e-06
+        },
+        {
+          "dan": 4,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 320,
+          "steps": 34,
+          "params": 714368,
+          "widen_logit_drift": 5.7220458984375e-06
+        },
+        {
+          "dan": 5,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 384,
+          "steps": 34,
+          "params": 861952,
+          "widen_logit_drift": 6.67572021484375e-06
+        },
+        {
+          "dan": 6,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 448,
+          "steps": 33,
+          "params": 1017728,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 7,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 512,
+          "steps": 33,
+          "params": 1181696,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 8,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 576,
+          "steps": 33,
+          "params": 1353856,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 9,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 640,
+          "steps": 33,
+          "params": 1534208,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 10,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 768,
+          "steps": 33,
+          "params": 1919488,
+          "widen_logit_drift": 0.0
+        }
+      ],
+      "kata_passes": 10,
+      "supplied_utilities": 10
+    },
+    {
+      "seed": 42,
+      "start": {
+        "loss": 7.002542,
+        "correct": 0,
+        "windows": 1024
+      },
+      "end": {
+        "loss": 3.666547,
+        "correct": 402,
+        "windows": 1024
+      },
+      "promotions": [
+        {
+          "dan": 1,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 192,
+          "steps": 34,
+          "params": 443776,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 2,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 224,
+          "steps": 34,
+          "params": 508352,
+          "widen_logit_drift": 4.76837158203125e-06
+        },
+        {
+          "dan": 3,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 256,
+          "steps": 33,
+          "params": 574976,
+          "widen_logit_drift": 3.337860107421875e-06
+        },
+        {
+          "dan": 4,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 320,
+          "steps": 34,
+          "params": 714368,
+          "widen_logit_drift": 6.67572021484375e-06
+        },
+        {
+          "dan": 5,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 384,
+          "steps": 34,
+          "params": 861952,
+          "widen_logit_drift": 6.67572021484375e-06
+        },
+        {
+          "dan": 6,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 448,
+          "steps": 33,
+          "params": 1017728,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 7,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 512,
+          "steps": 33,
+          "params": 1181696,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 8,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 576,
+          "steps": 33,
+          "params": 1353856,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 9,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 640,
+          "steps": 33,
+          "params": 1534208,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 10,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 768,
+          "steps": 33,
+          "params": 1919488,
+          "widen_logit_drift": 0.0
+        }
+      ],
+      "kata_passes": 10,
+      "supplied_utilities": 10
+    },
+    {
+      "seed": 99,
+      "start": {
+        "loss": 6.980045,
+        "correct": 0,
+        "windows": 1024
+      },
+      "end": {
+        "loss": 3.728445,
+        "correct": 393,
+        "windows": 1024
+      },
+      "promotions": [
+        {
+          "dan": 1,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 192,
+          "steps": 34,
+          "params": 443776,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 2,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 224,
+          "steps": 34,
+          "params": 508352,
+          "widen_logit_drift": 4.291534423828125e-06
+        },
+        {
+          "dan": 3,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 256,
+          "steps": 33,
+          "params": 574976,
+          "widen_logit_drift": 3.337860107421875e-06
+        },
+        {
+          "dan": 4,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 320,
+          "steps": 34,
+          "params": 714368,
+          "widen_logit_drift": 6.67572021484375e-06
+        },
+        {
+          "dan": 5,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 384,
+          "steps": 34,
+          "params": 861952,
+          "widen_logit_drift": 6.67572021484375e-06
+        },
+        {
+          "dan": 6,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 448,
+          "steps": 33,
+          "params": 1017728,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 7,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 512,
+          "steps": 33,
+          "params": 1181696,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 8,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 576,
+          "steps": 33,
+          "params": 1353856,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 9,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 640,
+          "steps": 33,
+          "params": 1534208,
+          "widen_logit_drift": 0.0
+        },
+        {
+          "dan": 10,
+          "director_routes": [
+            [
+              "order3",
+              "order2",
+              "order1"
+            ],
+            []
+          ],
+          "width": 768,
+          "steps": 33,
+          "params": 1919488,
+          "widen_logit_drift": 0.0
+        }
+      ],
+      "kata_passes": 10,
+      "supplied_utilities": 10
+    }
+  ]
+}

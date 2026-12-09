@@ -1,0 +1,5 @@
+{"bench": {"COMMONS_HR": [384, 384], "COUPLED_DRR": [384, 384], "INDIVIDUAL": [384, 384], "WORLD_HIER": [384, 384], "combined": [384, 384], "combined_control": 0.23177083333333334}, "examples": 70, "seed": 7}
+{"bench": {"COMMONS_HR": [384, 384], "COUPLED_DRR": [384, 384], "INDIVIDUAL": [384, 384], "WORLD_HIER": [384, 384], "combined": [384, 384], "combined_control": 0.2864583333333333}, "examples": 65, "seed": 19}
+{"bench": {"COMMONS_HR": [384, 384], "COUPLED_DRR": [384, 384], "INDIVIDUAL": [384, 384], "WORLD_HIER": [384, 384], "combined": [384, 384], "combined_control": 0.21875}, "examples": 66, "seed": 36}
+{"bench": {"COMMONS_HR": [384, 384], "COUPLED_DRR": [384, 384], "INDIVIDUAL": [384, 384], "WORLD_HIER": [384, 384], "combined": [384, 384], "combined_control": 0.28125}, "examples": 60, "seed": 42}
+{"bench": {"COMMONS_HR": [384, 384], "COUPLED_DRR": [384, 384], "INDIVIDUAL": [384, 384], "WORLD_HIER": [384, 384], "combined": [384, 384], "combined_control": 0.265625}, "examples": 65, "seed": 99}

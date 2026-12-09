@@ -1,0 +1,82 @@
+{
+  "experiment": {
+    "all_static_verified_before_run": true,
+    "blind_first_run": {
+      "all_first_try_passed": true,
+      "first_try_pass_count": 3,
+      "first_try_pass_rate": 100.0,
+      "phase": "blind_first_run_ground_truth",
+      "proposed_count": 3,
+      "results": [
+        {
+          "benchmark_scores": {
+            "AlwaysComplete": 66.67,
+            "AlwaysIncomplete": 33.33,
+            "LineCountHeuristic": 100.0,
+            "SymbolicPathTracer": 100.0
+          },
+          "file": "rung_156_symbolic_trace_sim.py",
+          "first_try_passed": true,
+          "first_try_returncode": 0,
+          "rung": 156,
+          "sha256_verified_before_run": true,
+          "title": "Static Symbolic Path-Condition Tracer"
+        },
+        {
+          "benchmark_scores": {
+            "AlwaysFailGate": 66.67,
+            "AlwaysPassGate": 33.33,
+            "ContractProofGate": 100.0,
+            "DocstringOnlyGate": 66.67
+          },
+          "file": "rung_157_contract_proof_gate_sim.py",
+          "first_try_passed": true,
+          "first_try_returncode": 0,
+          "rung": 157,
+          "sha256_verified_before_run": true,
+          "title": "Pre/Post-Condition & Bounded-Memory Static Proof Gate"
+        },
+        {
+          "benchmark_scores": {
+            "AlwaysApprove": 25.0,
+            "AlwaysReject": 75.0,
+            "NetworkOnlyCheck": 50.0,
+            "SandboxReadinessAuditor": 100.0
+          },
+          "file": "rung_158_sandbox_bridge_spec_sim.py",
+          "first_try_passed": true,
+          "first_try_returncode": 0,
+          "rung": 158,
+          "sha256_verified_before_run": true,
+          "title": "Container / VM Sandbox Readiness & Dry-Run Manifesto"
+        }
+      ],
+      "rung": 155
+    },
+    "genesis_lines_read": 93529,
+    "neural_hidden_dim": 832,
+    "neural_param_count": 2124416,
+    "neural_study_loss_after": 0.6292,
+    "neural_study_loss_before": 3.8903,
+    "neural_weights_bytes": 8499348,
+    "release": "NeuroMod v28.0.0",
+    "sqlite_total_bytes": 1355776,
+    "sqlite_total_nodes": 2976,
+    "textbook_bugs_caught_statically": 8,
+    "textbook_solutions_verified_statically": 8
+  },
+  "reproduced_arrays": {
+    "E": "e12e756b3cd39a664be6e21fc1aafe1e483d1f737190589109a0cfa65910e0c8",
+    "W1": "850629108a9e325102f5446c176b3d53fb4b8549140ed903e6ea745efde74644",
+    "W2": "c17f148ff85b4dd3935f91bfb5b3ac8787aa189aaf9bd14fe77cf22929397cd2",
+    "W_out": "60a33cabe7d602a7a849e4408e39c4236623f4a5800a3bb9b422aea0b7558a3e",
+    "b1": "40892a1230c85de365b377965fc59a8aebef3cf33cc1b3749b7e6614334d9000",
+    "b2": "7e015fc4848fc642c381be10ce636de4e174c15ccea42e96319531cb8ef6a6e0",
+    "b_out": "db9d60f4fcb468c02dbffe10f798606082747e73da4e4f3e3c4b2af2512b2e2f"
+  },
+  "template_sources": {
+    "rung_156_symbolic_trace_sim.py": "36861125484e3eea2af3e3a477d4a4dcea6f9315789638f37057fc60489e4c62",
+    "rung_157_contract_proof_gate_sim.py": "36e421b3dcb7e13cd49f63e8466f9ab3129ec39f1c408a8c1315f233d14a3e54",
+    "rung_158_sandbox_bridge_spec_sim.py": "bee97c87449eb5fa11e8442e55cab5a18803ded46c006923d9f160e8b35e56d9"
+  }
+}

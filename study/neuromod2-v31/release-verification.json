@@ -1,0 +1,55 @@
+{
+  "bytes": 1038411809,
+  "changed_python_sources_passed_ruff": true,
+  "cold_retrain_matched_state_and_tensor_bytes": true,
+  "external_colab_service_tested": false,
+  "github_asset_digests_matched_local_builds": true,
+  "historical_tests_with_metadata_adapter": 368,
+  "historical_unmodified_discovery_entries": 366,
+  "historical_unmodified_discovery_errors": 2,
+  "inherited_workbench_lint": "Four B023 diagnostics for the existing immediately-called hold() closure in v26 workbench_study.py.",
+  "name": "NeuroMod2-v31.0.0-with-Qwen-full.zip",
+  "native_only_download": {
+    "bytes": 250116561,
+    "name": "NeuroMod2-v31.0.0-full.zip",
+    "sha256": "a9415abe206d734ecf09fdb89fa46cc2778b57bd919b1d2b7979f3dc8a9b6c75",
+    "unauthenticated_download": true,
+    "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v31.0.0-study/NeuroMod2-v31.0.0-full.zip"
+  },
+  "native_source_tests_passed": 131,
+  "notebook_default_and_retrain_cells_executed_locally": true,
+  "offline_restoration": {
+    "audit": {
+      "inherited": 970,
+      "qwen_files_verified": true,
+      "states": 990,
+      "tensor_blobs": 224,
+      "tier_files": 20
+    },
+    "qwen": {
+      "accepted": false,
+      "attempt": 1,
+      "basis_inputs": 4,
+      "response": "[[\"X\", 0]]",
+      "route": [],
+      "well_formed": true
+    },
+    "world_choices_matched": true
+  },
+  "original_capstone_replay_steps": [
+    580,
+    628
+  ],
+  "original_unmodified_files": 241,
+  "original_version_suites_passed": 5,
+  "original_weight_arrays_compared": 7,
+  "original_weight_arrays_reproduced_at_step_628": 7,
+  "original_zip_sha256": "2401e535494339cef7078e9479568bd5142b149b58e6041e7ef5a1d6579050d5",
+  "runner_url": "https://github.com/jasonelias144-svg/NeuroMod/actions/runs/48248141044",
+  "sha256": "93e913d902b9d1cb4fd8119be4b66ceed0ab1ff0caf61e8470196fd740d906bd",
+  "unauthenticated_download": true,
+  "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v31.0.0-study/NeuroMod2-v31.0.0-with-Qwen-full.zip",
+  "v1_regression_and_rust_reference_passed": true,
+  "wayfarer_request_response_pairs_per_run": 2220,
+  "wayfarer_runs_with_byte_identical_receipts": 2
+}

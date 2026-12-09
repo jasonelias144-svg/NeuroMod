@@ -1,0 +1,34 @@
+{
+  "model_id": "NeuroMod-O3-v26.0.0",
+  "order": 3,
+  "schema": "fractal-ummi-v2",
+  "rungs_total": 145,
+  "apex_director": {
+    "id": "self-prime-director-v26",
+    "rung": 145,
+    "type": "SelfCodingPrimeDirectorV26",
+    "operated_by": "Qwen2.5-Coder-0.5B-Instruct",
+    "weights_local_dir": "models/qwen2.5-coder-0.5b-instruct",
+    "weights_kaggle_dir": "/kaggle/input/qwen2.5-coder/transformers/0.5b-instruct/1",
+    "kaggle_source_url": "https://www.kaggle.com/models/qwen-lm/qwen2.5-coder",
+    "genesis_archive": "genesis/013-17-17-GMNI-Quantum_AI.txt"
+  },
+  "hierarchy": [
+    {
+      "id": "o3-v26-exec",
+      "order": 3,
+      "type": "Order3AdaptiveMetaAgent"
+    },
+    {
+      "id": "o2-v26-cascade",
+      "order": 2,
+      "type": "Order2PlasticCascade"
+    },
+    {
+      "id": "o1-neuromod-v24-backend",
+      "order": 1,
+      "type": "SwappableOrder1Module",
+      "backend": "NeuroMod-v24.0.0"
+    }
+  ]
+}

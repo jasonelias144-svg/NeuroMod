@@ -1,0 +1,67 @@
+{
+  "array_comparison": {
+    "E": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "W1": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "W2": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "W_out": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "b1": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "b2": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    },
+    "b_out": {
+      "exact": true,
+      "max_abs_difference": 0.0
+    }
+  },
+  "original_array_digests": {
+    "E": "d5487c320abd424d6ed95c1612c9224cd70b7ad9d68a1e5ff8519233fa5f73c0",
+    "W1": "07fb764f3b25c750d43b750e80381955f1933b9d41298658af2b835c874196c5",
+    "W2": "321fe217d637d7300415fd9464ce36fa8847391f530df70d13d7459ea5a47b91",
+    "W_out": "1b22d33210f476fa9700d9f9d02e16a5ef68322f68b8b6e229a1d95634d9401b",
+    "b1": "82dd697dfc3135a6db28974fd9055db288b0f12caf3fa40eaadfc632aa773334",
+    "b2": "b782f2b2946857f2e171cda56b3475bb63bcf449650ba95a746a8675929744ff",
+    "b_out": "bcbd6788c1ce6f683f6674625479442d8e5499a37c663a2d950d8e65d85cca58"
+  },
+  "passes": [
+    {
+      "has_import_cycles": false,
+      "modules_audited": 207,
+      "neural_hidden_dim": 1024,
+      "neural_param_count": 2788352,
+      "neural_weights_bytes": 11155092,
+      "polyglot_bridge_passed": true,
+      "polyglot_loss_after": 0.5754,
+      "polyglot_loss_before": 5.2817,
+      "release": "NeuroMod v31.0.0",
+      "rung": 172,
+      "self_refactor_succeeded": true,
+      "sqlite_total_bytes": 1368064,
+      "sqlite_total_nodes": 3007,
+      "sqlite_total_sync_edges": 337,
+      "step": 628,
+      "syntax_health_pct": 100.0
+    }
+  ],
+  "template_sources": {
+    "bridge.py": "100ed398edb8f03e5e6bc3066556b2ee8f04ffcc9991658b73db37374148229e",
+    "contract.js": "3de1f575c2a60c90ab81fa7cabf0db1b84d4e20789a62b085029c4a39d836916",
+    "schema.sql": "47bc52df9c8a084324d98a2090507dceab43655b93662350ce058f2d1b7a71b7",
+    "test_bridge.py": "3618a28a36a6cf7fa160ec1713f2ad742d1cbfc96f6cb91c4412129c2c1c645b"
+  }
+}

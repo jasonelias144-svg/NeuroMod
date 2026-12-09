@@ -1,0 +1,42 @@
+name: Build the v27 offline model
+on:
+  push:
+    branches: [codex/neuromod2-v27]
+    paths:
+      - .github/workflows/neuromod2-v27-offline.yml
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: github.repository == 'jasonelias144-svg/NeuroMod'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      TAG: neuromod2-v27.0.0-study
+    steps:
+      - name: Check out only the pinned release inputs
+        run: |
+          set -eu
+          git init -q .
+          git remote add origin "https://github.com/$REPO.git"
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone '/study/neuromod2-v26/' '/packages/NeuroMod2-v27.0.0-full.zip'
+          git fetch -q --filter=blob:none --depth=1 origin "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+      - name: Reconstruct the Kaggle snapshot and verify every model file
+        run: |
+          set -eu
+          mkdir weights
+          unzip -q study/neuromod2-v26/kaggle-model-metadata.zip -d weights
+          curl --fail --location --retry 3 --silent --show-error \
+            'https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct/resolve/ea3f2471cf1b1f0db85067f1ef93848e38e88c25/model.safetensors?download=true' \
+            -o weights/model.safetensors
+          python3 study/neuromod2-v26/bundle_qwen.py packages/NeuroMod2-v27.0.0-full.zip weights NeuroMod2-v27.0.0-with-Qwen-full.zip
+          unzip -tq NeuroMod2-v27.0.0-with-Qwen-full.zip
+          sha256sum NeuroMod2-v27.0.0-with-Qwen-full.zip
+      - name: Attach the complete download to the existing study prerelease
+        run: |
+          set -eu
+          gh release upload "$TAG" NeuroMod2-v27.0.0-with-Qwen-full.zip --repo "$REPO"

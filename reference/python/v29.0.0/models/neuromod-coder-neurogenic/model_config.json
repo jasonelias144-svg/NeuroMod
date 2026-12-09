@@ -1,0 +1,102 @@
+{
+  "model_type": "NeuroMod-NeurogenicCoderNet",
+  "vocab_size": 1024,
+  "embed_dim": 96,
+  "context_len": 6,
+  "hidden_dim": 896,
+  "param_count": 2337536,
+  "step_count": 436,
+  "weights_file": "weights_judan_10dan.npz",
+  "weights_bytes": 9351828,
+  "weights_sha256": "07615450bb91427f65848b56c70afe88bb5d2da5c3adfb461b1b59612b89f557",
+  "growth_events": [
+    {
+      "grew": true,
+      "old_h": 192,
+      "new_h": 224,
+      "added_neurons": 32,
+      "param_count": 508352,
+      "reason": "dan_2_Nidan (2nd Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 224,
+      "new_h": 256,
+      "added_neurons": 32,
+      "param_count": 574976,
+      "reason": "dan_3_Sandan (3rd Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 256,
+      "new_h": 320,
+      "added_neurons": 64,
+      "param_count": 714368,
+      "reason": "dan_4_Yondan (4th Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 320,
+      "new_h": 384,
+      "added_neurons": 64,
+      "param_count": 861952,
+      "reason": "dan_5_Godan (5th Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 384,
+      "new_h": 448,
+      "added_neurons": 64,
+      "param_count": 1017728,
+      "reason": "dan_6_Rokudan (6th Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 448,
+      "new_h": 512,
+      "added_neurons": 64,
+      "param_count": 1181696,
+      "reason": "dan_7_Shichidan (7th Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 512,
+      "new_h": 576,
+      "added_neurons": 64,
+      "param_count": 1353856,
+      "reason": "dan_8_Hachidan (8th Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 576,
+      "new_h": 640,
+      "added_neurons": 64,
+      "param_count": 1534208,
+      "reason": "dan_9_Kudan (9th Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 640,
+      "new_h": 768,
+      "added_neurons": 128,
+      "param_count": 1919488,
+      "reason": "dan_10_Judan (10th Dan)"
+    },
+    {
+      "grew": true,
+      "old_h": 768,
+      "new_h": 832,
+      "added_neurons": 64,
+      "param_count": 2124416,
+      "reason": "v28_zero_exec_textbook_mastery"
+    },
+    {
+      "grew": true,
+      "old_h": 832,
+      "new_h": 896,
+      "added_neurons": 64,
+      "param_count": 2337536,
+      "reason": "v29_live_sandbox_mastery"
+    }
+  ]
+}

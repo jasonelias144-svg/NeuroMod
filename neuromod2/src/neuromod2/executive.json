@@ -1,0 +1,168 @@
+{
+  "capacity": 128,
+  "cells": [
+    {
+      "context": [
+        "2",
+        "B",
+        "Z"
+      ],
+      "logit": -1.9171150922775269,
+      "observations": 7
+    },
+    {
+      "context": [
+        "2",
+        "B",
+        "Y"
+      ],
+      "logit": -4.75199556350708,
+      "observations": 254
+    },
+    {
+      "context": [
+        "2",
+        "A",
+        "Y"
+      ],
+      "logit": -4.6763410568237305,
+      "observations": 109
+    },
+    {
+      "context": [
+        "2",
+        "A",
+        "X"
+      ],
+      "logit": 4.692258834838867,
+      "observations": 218
+    },
+    {
+      "context": [
+        "1",
+        "A",
+        "X"
+      ],
+      "logit": -4.948550701141357,
+      "observations": 250
+    },
+    {
+      "context": [
+        "1",
+        "B",
+        "Y"
+      ],
+      "logit": 4.685024261474609,
+      "observations": 198
+    },
+    {
+      "context": [
+        "2",
+        "C",
+        "Z"
+      ],
+      "logit": -2.0452988147735596,
+      "observations": 8
+    },
+    {
+      "context": [
+        "1",
+        "A",
+        "Z"
+      ],
+      "logit": -1.9171150922775269,
+      "observations": 7
+    },
+    {
+      "context": [
+        "1",
+        "C",
+        "X"
+      ],
+      "logit": -4.747889518737793,
+      "observations": 117
+    },
+    {
+      "context": [
+        "1",
+        "B",
+        "X"
+      ],
+      "logit": -4.747889518737793,
+      "observations": 117
+    },
+    {
+      "context": [
+        "2",
+        "C",
+        "Y"
+      ],
+      "logit": -4.599304676055908,
+      "observations": 101
+    },
+    {
+      "context": [
+        "2",
+        "A",
+        "Z"
+      ],
+      "logit": -1.6044330596923828,
+      "observations": 5
+    },
+    {
+      "context": [
+        "2",
+        "B",
+        "X"
+      ],
+      "logit": -2.4439315795898438,
+      "observations": 12
+    },
+    {
+      "context": [
+        "1",
+        "B",
+        "Z"
+      ],
+      "logit": -2.1598269939422607,
+      "observations": 9
+    },
+    {
+      "context": [
+        "1",
+        "C",
+        "Z"
+      ],
+      "logit": -1.4078614711761475,
+      "observations": 4
+    },
+    {
+      "context": [
+        "1",
+        "C",
+        "Y"
+      ],
+      "logit": -1.6044330596923828,
+      "observations": 5
+    },
+    {
+      "context": [
+        "2",
+        "C",
+        "X"
+      ],
+      "logit": -2.2632434368133545,
+      "observations": 10
+    },
+    {
+      "context": [
+        "1",
+        "A",
+        "Y"
+      ],
+      "logit": -2.1598269939422607,
+      "observations": 9
+    }
+  ],
+  "format": "neuromod2.context-logits.v1"
+}

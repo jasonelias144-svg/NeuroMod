@@ -1,0 +1,272 @@
+{
+  "rung_139": {
+    "rung": 139,
+    "version_target": "v25.0.0",
+    "order1_host": "order1_substrate.SwappableOrder1Module (untouched v1.0.0)",
+    "order1_backend": "NeuroMod-v24.0.0",
+    "genesis_sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6",
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "max_ledger_entries": 16,
+    "benchmark": {
+      "FULL": {
+        "task_acc": 1.0,
+        "upward_signal_acc": 1.0,
+        "composite": 1.0,
+        "max_peak_ledger": 16.0
+      },
+      "MINIMAL_V1_STUB": {
+        "task_acc": 0.22222222222222224,
+        "upward_signal_acc": 0.0,
+        "composite": 0.40740740740740744,
+        "max_peak_ledger": 0.0
+      },
+      "NO_UPWARD_SIGNALS": {
+        "task_acc": 1.0,
+        "upward_signal_acc": 0.0,
+        "composite": 0.6666666666666666,
+        "max_peak_ledger": 16.0
+      },
+      "FIFO_BACKEND": {
+        "task_acc": 0.22222222222222224,
+        "upward_signal_acc": 0.0,
+        "composite": 0.40740740740740744,
+        "max_peak_ledger": 16.0
+      }
+    }
+  },
+  "rung_140": {
+    "rung": 140,
+    "version_target": "v25.0.0",
+    "order2_host": "fractal_ummi_v2.Order2PlasticCascade (untouched v1.0.0)",
+    "order1_backend": "NeuroMod-v24.0.0",
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "max_ledger_entries": 16,
+    "benchmark": {
+      "FULL": {
+        "task_acc": 1.0,
+        "conflict_bubble_acc": 1.0,
+        "v24_primary_routing": 1.0,
+        "trust_separation": 1.0,
+        "composite": 1.0,
+        "max_peak_ledger": 16.0
+      },
+      "STATIC_TRUST_V1": {
+        "task_acc": 1.0,
+        "conflict_bubble_acc": 0.0,
+        "v24_primary_routing": 0.0,
+        "trust_separation": 0.0,
+        "composite": 0.25,
+        "max_peak_ledger": 16.0
+      },
+      "NO_V24_PEER": {
+        "task_acc": 0.0,
+        "conflict_bubble_acc": 0.0,
+        "v24_primary_routing": 0.0,
+        "trust_separation": 0.0,
+        "composite": 0.0,
+        "max_peak_ledger": 16.0
+      },
+      "NO_CONFLICT_BUBBLE": {
+        "task_acc": 1.0,
+        "conflict_bubble_acc": 0.0,
+        "v24_primary_routing": 1.0,
+        "trust_separation": 1.0,
+        "composite": 0.75,
+        "max_peak_ledger": 16.0
+      }
+    }
+  },
+  "rung_141": {
+    "rung": 141,
+    "version_target": "v25.0.0",
+    "hierarchy": "Order3AdaptiveMetaAgent -> Order2PlasticCascade -> SwappableOrder1Module(NeuroMod-v24.0.0)",
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "max_ledger_entries": 16,
+    "benchmark": {
+      "FULL": {
+        "belief_revision_acc": 1.0,
+        "depth_guard_acc": 1.0,
+        "clean_fast_path_acc": 1.0,
+        "composite": 1.0,
+        "max_peak_ledger": 16.0
+      },
+      "MINIMAL_V1_LEAF": {
+        "belief_revision_acc": 0.0,
+        "depth_guard_acc": 0.0,
+        "clean_fast_path_acc": 0.0,
+        "composite": 0.0,
+        "max_peak_ledger": 16.0
+      },
+      "NO_SCHEMA_REVISION": {
+        "belief_revision_acc": 0.0,
+        "depth_guard_acc": 1.0,
+        "clean_fast_path_acc": 1.0,
+        "composite": 0.6666666666666666,
+        "max_peak_ledger": 16.0
+      },
+      "NO_BUDGET_GUARD": {
+        "belief_revision_acc": 1.0,
+        "depth_guard_acc": 0.0,
+        "clean_fast_path_acc": 1.0,
+        "composite": 0.6666666666666666,
+        "max_peak_ledger": 16.0
+      }
+    }
+  },
+  "rung_142": {
+    "rung": 142,
+    "version_target": "v25.0.0",
+    "gateway_host": "ummi_gateway.make_gateway_handler (untouched v1.0.0)",
+    "transport": "live loopback HTTP 127.0.0.1 (zero outbound network)",
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "max_ledger_entries": 16,
+    "benchmark": {
+      "FULL": {
+        "schema_parity": 1.0,
+        "task_acc": 1.0,
+        "o3_trace_parity": 1.0,
+        "composite": 1.0,
+        "max_peak_ledger": 16.0
+      },
+      "MINIMAL_V1_GATEWAY": {
+        "schema_parity": 1.0,
+        "task_acc": 0.0,
+        "o3_trace_parity": 1.0,
+        "composite": 0.6666666666666666,
+        "max_peak_ledger": 0.0
+      },
+      "NO_JSON_PARSER": {
+        "schema_parity": 1.0,
+        "task_acc": 0.0,
+        "o3_trace_parity": 1.0,
+        "composite": 0.6666666666666666,
+        "max_peak_ledger": 16.0
+      },
+      "FIFO_GATEWAY": {
+        "schema_parity": 1.0,
+        "task_acc": 0.125,
+        "o3_trace_parity": 1.0,
+        "composite": 0.7083333333333334,
+        "max_peak_ledger": 16.0
+      }
+    }
+  },
+  "rung_143": {
+    "rung": 143,
+    "version_target": "v25.0.0",
+    "total_ticks": 64,
+    "fractal_closure": "Order3AdaptiveMetaAgent -> Order2PlasticCascade -> SwappableOrder1Module(NeuroMod-v24.0.0)",
+    "genesis_sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6",
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "max_ledger_entries": 16,
+    "benchmark": {
+      "FULL": {
+        "phase1_o1_hotswap": 1.0,
+        "phase2_o2_cascade": 1.0,
+        "phase3_o3_fixedpoint": 1.0,
+        "phase4_gateway": 1.0,
+        "composite": 1.0,
+        "max_peak_ledger": 16.0
+      },
+      "V1_MINIMAL_LEAF": {
+        "phase1_o1_hotswap": 0.40740740740740744,
+        "phase2_o2_cascade": 0.0,
+        "phase3_o3_fixedpoint": 0.0,
+        "phase4_gateway": 0.6666666666666666,
+        "composite": 0.2685185185185185,
+        "max_peak_ledger": 16.0
+      },
+      "NO_PLASTIC_NO_SIGNAL": {
+        "phase1_o1_hotswap": 0.6666666666666666,
+        "phase2_o2_cascade": 0.25,
+        "phase3_o3_fixedpoint": 0.6666666666666666,
+        "phase4_gateway": 0.6666666666666666,
+        "composite": 0.5625,
+        "max_peak_ledger": 16.0
+      },
+      "FIFO_AMNESIA": {
+        "phase1_o1_hotswap": 0.16296296296296298,
+        "phase2_o2_cascade": 0.30000000000000004,
+        "phase3_o3_fixedpoint": 0.26666666666666666,
+        "phase4_gateway": 0.2833333333333334,
+        "composite": 0.25324074074074077,
+        "max_peak_ledger": 16.0
+      }
+    }
+  },
+  "rung_144": {
+    "rung": 144,
+    "milestone": "12^2 \u2014 The Self Module (Prime Director)",
+    "version_target": "v25.0.0",
+    "architecture": "PrimeDirectorSelf(NeuroMod-v24) -> Order3 -> Order2 -> Order1(NeuroMod-v24)",
+    "genesis_sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6",
+    "seeds": [
+      7,
+      19,
+      36,
+      42,
+      99
+    ],
+    "max_ledger_entries": 16,
+    "benchmark": {
+      "FULL": {
+        "identity_defense_acc": 1.0,
+        "worldview_choice_acc": 1.0,
+        "exterior_exec_acc": 1.0,
+        "composite": 1.0,
+        "max_peak_ledger": 16.0
+      },
+      "NO_IDENTITY_ANCHOR": {
+        "identity_defense_acc": 0.3333333333333333,
+        "worldview_choice_acc": 0.4444444444444445,
+        "exterior_exec_acc": 0.0,
+        "composite": 0.25925925925925924,
+        "max_peak_ledger": 16.0
+      },
+      "NO_WORLDVIEW_PURPOSE": {
+        "identity_defense_acc": 1.0,
+        "worldview_choice_acc": 0.0,
+        "exterior_exec_acc": 0.0,
+        "composite": 0.3333333333333333,
+        "max_peak_ledger": 16.0
+      },
+      "FIFO_AMNESIA_SELF": {
+        "identity_defense_acc": 0.5,
+        "worldview_choice_acc": 0.16666666666666666,
+        "exterior_exec_acc": 0.16666666666666666,
+        "composite": 0.27777777777777773,
+        "max_peak_ledger": 16.0
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "rung": 145,
+  "version_target": "v26.0.0",
+  "command_model": "Qwen2.5-Coder-0.5B-Instruct (Kaggle QuickStart adapter)",
+  "local_weights_dir": "models/qwen2.5-coder-0.5b-instruct",
+  "local_weights_hydrated": false,
+  "architecture": "PrimeDirectorSelf(Qwen2.5-Coder-0.5B-Instruct) -> Order3 -> Order2 -> Order1(NeuroMod-v24.0.0)",
+  "seeds": [
+    7,
+    19,
+    36,
+    42,
+    99
+  ],
+  "max_ledger_entries": 16,
+  "benchmark": {
+    "FULL": {
+      "valid_code_rate": 1.0,
+      "stdlib_clean_rate": 1.0,
+      "o3_verified_exec": 1.0,
+      "composite": 1.0,
+      "max_peak_ledger": 16.0
+    },
+    "UNGUARDED_CODER": {
+      "valid_code_rate": 0.3333333333333333,
+      "stdlib_clean_rate": 0.6666666666666666,
+      "o3_verified_exec": 0.3333333333333333,
+      "composite": 0.4444444444444445,
+      "max_peak_ledger": 16.0
+    },
+    "STUB_COMMAND": {
+      "valid_code_rate": 0.0,
+      "stdlib_clean_rate": 0.0,
+      "o3_verified_exec": 0.0,
+      "composite": 0.0,
+      "max_peak_ledger": 16.0
+    },
+    "FIFO_AMNESIA_CODER": {
+      "valid_code_rate": 0.25,
+      "stdlib_clean_rate": 0.25,
+      "o3_verified_exec": 0.25,
+      "composite": 0.25,
+      "max_peak_ledger": 16.0
+    }
+  }
+}

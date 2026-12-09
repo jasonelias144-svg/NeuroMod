@@ -1,0 +1,19 @@
+{
+  "release": "NeuroMod v31.0.0",
+  "rung": 172,
+  "elapsed_seconds": 5.63,
+  "modules_audited": 207,
+  "syntax_health_pct": 100.0,
+  "has_import_cycles": false,
+  "self_refactor_succeeded": true,
+  "polyglot_bridge_passed": true,
+  "neural_hidden_dim": 1024,
+  "neural_param_count": 2788352,
+  "neural_weights_bytes": 11155092,
+  "neural_weights_sha256": "e1631d1870ac380bd350a755476cb7dea56c068897dfc8dbdd3f3e7d437ac454",
+  "polyglot_loss_before": 5.2817,
+  "polyglot_loss_after": 0.5754,
+  "sqlite_total_bytes": 1368064,
+  "sqlite_total_nodes": 3007,
+  "sqlite_total_sync_edges": 337
+}

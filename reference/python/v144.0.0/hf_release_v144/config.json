@@ -1,0 +1,25 @@
+{
+  "model_type": "neuromod_unified_sparse_moe",
+  "version": "144.0.0",
+  "combined_trained_neural_params": 414720579,
+  "transformer": {
+    "n_layers": 12,
+    "n_routed_experts": 95,
+    "top_k": 2,
+    "d_model": 192,
+    "n_heads": 8,
+    "d_latent": 48,
+    "sparsity_ratio": 23.722,
+    "weights_file": "golden_94m_v75_weights.npz",
+    "onnx_fp32_file": "neuromod_94m_v75.onnx",
+    "onnx_int8_file": "neuromod_94m_v75_int8.onnx"
+  },
+  "mlp": {
+    "hidden_dim": 14784,
+    "weights_file": "weights_judan_10dan.npz",
+    "onnx_int8_file": "neuromod_coder_judan_int8.onnx"
+  },
+  "evidence_status": "measured on samples",
+  "milestone": "Diamond 75th Release \u2014 26-Expert Sexvigintet (7.00x) + H=5888 MLP",
+  "adapters_count": 86
+}

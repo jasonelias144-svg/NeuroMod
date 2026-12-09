@@ -1,0 +1,274 @@
+{
+  "held_from_gradient_updates": [
+    "sp_02_rle_codec",
+    "sp_06_trust_cascade"
+  ],
+  "seeds": [
+    {
+      "entry": {
+        "historical": {
+          "correct": 415,
+          "loss": 3.34668,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 260,
+          "loss": 3.226193,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 63,
+          "loss": 3.234903,
+          "windows": 159
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 393,
+          "loss": 3.510641,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 412,
+          "loss": 1.367815,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 75,
+          "loss": 2.833545,
+          "windows": 159
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "previous_gates": [
+        0,
+        1,
+        2
+      ],
+      "seed": 7,
+      "steps": 30
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 404,
+          "loss": 3.327781,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 263,
+          "loss": 3.214209,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 66,
+          "loss": 3.229014,
+          "windows": 159
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 387,
+          "loss": 3.470019,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 423,
+          "loss": 1.28909,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 69,
+          "loss": 2.938245,
+          "windows": 159
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "previous_gates": [
+        0,
+        1,
+        2
+      ],
+      "seed": 19,
+      "steps": 30
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 406,
+          "loss": 3.414961,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 266,
+          "loss": 3.14921,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 66,
+          "loss": 3.1241,
+          "windows": 159
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 368,
+          "loss": 3.510247,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 426,
+          "loss": 1.281268,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 73,
+          "loss": 2.830095,
+          "windows": 159
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "previous_gates": [
+        0,
+        1,
+        2
+      ],
+      "seed": 36,
+      "steps": 30
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 414,
+          "loss": 3.415773,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 263,
+          "loss": 3.283958,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 66,
+          "loss": 3.299086,
+          "windows": 159
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 376,
+          "loss": 3.518934,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 422,
+          "loss": 1.327452,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 67,
+          "loss": 3.028709,
+          "windows": 159
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "previous_gates": [
+        0,
+        1,
+        2
+      ],
+      "seed": 42,
+      "steps": 30
+    },
+    {
+      "entry": {
+        "historical": {
+          "correct": 410,
+          "loss": 3.390868,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 256,
+          "loss": 3.195117,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 74,
+          "loss": 3.212436,
+          "windows": 159
+        }
+      },
+      "exit": {
+        "historical": {
+          "correct": 391,
+          "loss": 3.531299,
+          "windows": 1024
+        },
+        "trained": {
+          "correct": 414,
+          "loss": 1.259645,
+          "windows": 608
+        },
+        "two_withheld_programs": {
+          "correct": 73,
+          "loss": 2.982707,
+          "windows": 159
+        }
+      },
+      "growth_logit_drift": 0.0,
+      "previous_gates": [
+        0,
+        1,
+        2
+      ],
+      "seed": 99,
+      "steps": 30
+    }
+  ],
+  "trusted_fixtures": [
+    [
+      "empty_mean_zdiv",
+      "ZeroDivisionError"
+    ],
+    [
+      "empty_last_index",
+      "IndexError"
+    ],
+    [
+      "missing_key_lookup",
+      "KeyError"
+    ],
+    [
+      "concat_type_error",
+      "TypeError"
+    ],
+    [
+      "clamp_logic_assert",
+      "AssertionError"
+    ],
+    [
+      "sp_01_merge_sorted",
+      "passed"
+    ],
+    [
+      "sp_02_rle_codec",
+      "passed"
+    ],
+    [
+      "sp_03_lru_bounded_16",
+      "passed"
+    ],
+    [
+      "sp_04_topo_sort",
+      "passed"
+    ],
+    [
+      "sp_05_ast_complexity",
+      "passed"
+    ],
+    [
+      "sp_06_trust_cascade",
+      "passed"
+    ]
+  ]
+}

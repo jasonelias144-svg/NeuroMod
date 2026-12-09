@@ -1,0 +1,94 @@
+{
+  "bad_batch_preserved_previous_rows": true,
+  "change_accepted": true,
+  "forwarded_by_node": 24,
+  "native_functions_audited": [
+    "ingest",
+    "valid_event"
+  ],
+  "persisted_after_reopen": [
+    [
+      "lamp-22",
+      "js",
+      0.9166666666666666
+    ],
+    [
+      "lamp-23",
+      "js",
+      0.9166666666666666
+    ],
+    [
+      "lamp-20",
+      "js",
+      0.8333333333333334
+    ],
+    [
+      "lamp-21",
+      "js",
+      0.8333333333333334
+    ],
+    [
+      "lamp-18",
+      "js",
+      0.75
+    ],
+    [
+      "lamp-19",
+      "js",
+      0.75
+    ],
+    [
+      "lamp-16",
+      "js",
+      0.6666666666666666
+    ],
+    [
+      "lamp-17",
+      "js",
+      0.6666666666666666
+    ],
+    [
+      "lamp-14",
+      "js",
+      0.5833333333333334
+    ],
+    [
+      "lamp-15",
+      "js",
+      0.5833333333333334
+    ],
+    [
+      "lamp-12",
+      "js",
+      0.5
+    ],
+    [
+      "lamp-13",
+      "js",
+      0.5
+    ],
+    [
+      "lamp-10",
+      "js",
+      0.4166666666666667
+    ],
+    [
+      "lamp-11",
+      "js",
+      0.4166666666666667
+    ],
+    [
+      "lamp-08",
+      "js",
+      0.3333333333333333
+    ],
+    [
+      "lamp-09",
+      "js",
+      0.3333333333333333
+    ]
+  ],
+  "regression_rejected": true,
+  "sent": 27,
+  "unchanged_source_sha256": "d80cc5eff79bfc33a3701fce3df2ccf9e058ce34d547fc54d3494680652f26f5"
+}

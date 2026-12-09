@@ -1,0 +1,5 @@
+{"calibration_examples": 36, "scores": {"capstone": [512, 512], "consent_lib": [512, 512], "inquiry_pattern": [512, 512], "naive_capstone": [113, 512], "sealed_doors": [512, 512], "trinet_bicameral": [512, 512]}, "seed": 7}
+{"calibration_examples": 29, "scores": {"capstone": [512, 512], "consent_lib": [512, 512], "inquiry_pattern": [512, 512], "naive_capstone": [117, 512], "sealed_doors": [512, 512], "trinet_bicameral": [512, 512]}, "seed": 19}
+{"calibration_examples": 32, "scores": {"capstone": [512, 512], "consent_lib": [512, 512], "inquiry_pattern": [512, 512], "naive_capstone": [111, 512], "sealed_doors": [512, 512], "trinet_bicameral": [512, 512]}, "seed": 36}
+{"calibration_examples": 29, "scores": {"capstone": [512, 512], "consent_lib": [512, 512], "inquiry_pattern": [512, 512], "naive_capstone": [127, 512], "sealed_doors": [512, 512], "trinet_bicameral": [512, 512]}, "seed": 42}
+{"calibration_examples": 32, "scores": {"capstone": [512, 512], "consent_lib": [512, 512], "inquiry_pattern": [512, 512], "naive_capstone": [125, 512], "sealed_doors": [512, 512], "trinet_bicameral": [512, 512]}, "seed": 99}

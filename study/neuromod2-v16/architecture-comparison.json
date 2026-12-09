@@ -1,0 +1,1374 @@
+{
+  "current": {
+    "native_by_seed": {
+      "19": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 106,
+        "torch_roles": 25,
+        "trainable_scalars": 349
+      },
+      "36": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 106,
+        "torch_roles": 25,
+        "trainable_scalars": 348
+      },
+      "42": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 106,
+        "torch_roles": 25,
+        "trainable_scalars": 348
+      },
+      "7": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 106,
+        "torch_roles": 25,
+        "trainable_scalars": 349
+      },
+      "99": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "systems.amplifier": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "graph": {
+              "connections": 5,
+              "hidden_layers": 1,
+              "hidden_width": 2,
+              "trainable_scalars": 6
+            },
+            "trainable_scalars": 6
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 106,
+        "torch_roles": 25,
+        "trainable_scalars": 349
+      }
+    },
+    "original": {
+      "gate_q_values": 32,
+      "order1_neurons": 244,
+      "order1_q_values": 976,
+      "orders": 3,
+      "rungs": 91
+    },
+    "sqlite_states": 530,
+    "version": "16.0.0"
+  },
+  "previous": {
+    "native_by_seed": {
+      "19": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 100,
+        "torch_roles": 24,
+        "trainable_scalars": 343
+      },
+      "36": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 100,
+        "torch_roles": 24,
+        "trainable_scalars": 342
+      },
+      "42": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 17
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 100,
+        "torch_roles": 24,
+        "trainable_scalars": 342
+      },
+      "7": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 12,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 16,
+        "roles": 100,
+        "torch_roles": 24,
+        "trainable_scalars": 343
+      },
+      "99": {
+        "buffer_scalars": 1918,
+        "by_role": {
+          "balance": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 16,
+            "trainable_scalars": 0
+          },
+          "council": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "cue": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "decoy": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 33
+          },
+          "dynamics.feedback": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "embodiment": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 44
+          },
+          "executive.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "executive.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 18
+          },
+          "field": {
+            "buffer_scalars": 19,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "flat_control": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 9
+          },
+          "mind.alert": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "opposites.bridge": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 4,
+            "trainable_scalars": 0
+          },
+          "patterns.lantern": {
+            "buffer_scalars": 15,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "perspective": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 40
+          },
+          "practice.senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "radio.after": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "radio.before": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 72
+          },
+          "release": {
+            "buffer_scalars": 7,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "resonance.reader": {
+            "buffer_scalars": 1,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "senses": {
+            "buffer_scalars": 816,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "sign": {
+            "buffer_scalars": 0,
+            "frozen_scalars": 0,
+            "trainable_scalars": 4
+          },
+          "synthesis.patch": {
+            "buffer_scalars": 4,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "triage": {
+            "buffer_scalars": 208,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          },
+          "way.evidence": {
+            "buffer_scalars": 2,
+            "frozen_scalars": 0,
+            "trainable_scalars": 0
+          }
+        },
+        "frozen_scalars": 20,
+        "roles": 100,
+        "torch_roles": 24,
+        "trainable_scalars": 343
+      }
+    },
+    "original": {
+      "gate_q_values": 32,
+      "order1_neurons": 244,
+      "order1_q_values": 976,
+      "orders": 3,
+      "rungs": 86
+    },
+    "sqlite_states": 500,
+    "version": "15.0.0"
+  },
+  "scope": "Each seed counted separately. Count PyTorch Parameters and registered buffers from public role loaders, including control and before/after snapshots. Separate historical executive. Plain-data records and non-PyTorch coefficients excluded. These totals describe saved checkpoints, not one active network."
+}
