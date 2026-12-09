@@ -13,3 +13,7 @@ Run the current stage checks with Python 3.10+ and Rust/Cargo on PATH. Python 3.
 ```sh
 sh study/v01/check.sh
 ```
+
+## NeuroMod2
+
+[NeuroMod2 v1.0.0](neuromod2/README.md) begins a separate Python/PyTorch line using the original v1 package as its reference. The [five-seed study](study/neuromod2-v1/README.md) covers the ten historical challenge topics, numerical and SQLite compatibility, and the reversed-rule executive included in the [installable source ZIP](packages/NeuroMod2-v1.0.0.zip).

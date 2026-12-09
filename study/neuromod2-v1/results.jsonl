@@ -1,0 +1,35 @@
+{"seed": 7, "probe": "key_door", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 7, "probe": "cues", "result": {"blind": 40, "decoy": 40, "stateless": 20, "last_cue": 0, "per_test": 40}}
+{"seed": 7, "probe": "ax", "result": {"flat": [218, 320], "nested": [320, 320], "shock": [122, 320], "recovery": [320, 320], "active_cells": 18}}
+{"seed": 7, "probe": "cart", "result": {"regimes": [{"occupant": 0, "mean_steps": 200.0}, {"occupant": 1, "mean_steps": 200.0}, {"occupant": 0, "mean_steps": 200.0}], "stateless_mean": 48.4}}
+{"seed": 7, "probe": "sandbox", "result": {"last_20": 20, "variable_channels": ["tv_channel"]}}
+{"seed": 7, "probe": "causal", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 7, "probe": "curriculum", "result": {"generations": 3, "practice_episodes": 9, "holdout_solved": true, "holdout_steps": 36}}
+{"seed": 19, "probe": "key_door", "result": {"last_20_each": [20, 20], "revisions": 2}}
+{"seed": 19, "probe": "cues", "result": {"blind": 40, "decoy": 40, "stateless": 20, "last_cue": 0, "per_test": 40}}
+{"seed": 19, "probe": "ax", "result": {"flat": [222, 320], "nested": [320, 320], "shock": [104, 320], "recovery": [320, 320], "active_cells": 18}}
+{"seed": 19, "probe": "cart", "result": {"regimes": [{"occupant": 0, "mean_steps": 200.0}, {"occupant": 1, "mean_steps": 200.0}, {"occupant": 0, "mean_steps": 200.0}], "stateless_mean": 43.5}}
+{"seed": 19, "probe": "sandbox", "result": {"last_20": 20, "variable_channels": ["tv_channel"]}}
+{"seed": 19, "probe": "causal", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 19, "probe": "curriculum", "result": {"generations": 3, "practice_episodes": 9, "holdout_solved": true, "holdout_steps": 36}}
+{"seed": 36, "probe": "key_door", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 36, "probe": "cues", "result": {"blind": 40, "decoy": 40, "stateless": 20, "last_cue": 0, "per_test": 40}}
+{"seed": 36, "probe": "ax", "result": {"flat": [190, 320], "nested": [320, 320], "shock": [90, 320], "recovery": [320, 320], "active_cells": 18}}
+{"seed": 36, "probe": "cart", "result": {"regimes": [{"occupant": 0, "mean_steps": 169.2}, {"occupant": 1, "mean_steps": 157.7}, {"occupant": 0, "mean_steps": 169.2}], "stateless_mean": 43.0}}
+{"seed": 36, "probe": "sandbox", "result": {"last_20": 20, "variable_channels": ["tv_channel"]}}
+{"seed": 36, "probe": "causal", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 36, "probe": "curriculum", "result": {"generations": 3, "practice_episodes": 9, "holdout_solved": true, "holdout_steps": 36}}
+{"seed": 42, "probe": "key_door", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 42, "probe": "cues", "result": {"blind": 40, "decoy": 40, "stateless": 20, "last_cue": 0, "per_test": 40}}
+{"seed": 42, "probe": "ax", "result": {"flat": [208, 320], "nested": [320, 320], "shock": [108, 320], "recovery": [320, 320], "active_cells": 18}}
+{"seed": 42, "probe": "cart", "result": {"regimes": [{"occupant": 0, "mean_steps": 113.1}, {"occupant": 1, "mean_steps": 199.8}, {"occupant": 2, "mean_steps": 200.0}], "stateless_mean": 43.9}}
+{"seed": 42, "probe": "sandbox", "result": {"last_20": 20, "variable_channels": ["tv_channel"]}}
+{"seed": 42, "probe": "causal", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 42, "probe": "curriculum", "result": {"generations": 3, "practice_episodes": 9, "holdout_solved": true, "holdout_steps": 36}}
+{"seed": 99, "probe": "key_door", "result": {"last_20_each": [20, 20], "revisions": 2}}
+{"seed": 99, "probe": "cues", "result": {"blind": 40, "decoy": 40, "stateless": 20, "last_cue": 0, "per_test": 40}}
+{"seed": 99, "probe": "ax", "result": {"flat": [221, 320], "nested": [320, 320], "shock": [110, 320], "recovery": [320, 320], "active_cells": 18}}
+{"seed": 99, "probe": "cart", "result": {"regimes": [{"occupant": 0, "mean_steps": 188.8}, {"occupant": 1, "mean_steps": 200.0}, {"occupant": 2, "mean_steps": 200.0}], "stateless_mean": 46.4}}
+{"seed": 99, "probe": "sandbox", "result": {"last_20": 20, "variable_channels": ["tv_channel"]}}
+{"seed": 99, "probe": "causal", "result": {"last_20_each": [20, 20], "revisions": 1}}
+{"seed": 99, "probe": "curriculum", "result": {"generations": 3, "practice_episodes": 9, "holdout_solved": true, "holdout_steps": 36}}
