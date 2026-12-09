@@ -1,0 +1,100 @@
+{
+  "array_comparison": {
+    "E": {
+      "exact": false,
+      "max_abs_difference": 0.15974365174770355
+    },
+    "W1": {
+      "exact": false,
+      "max_abs_difference": 0.17994995415210724
+    },
+    "W2": {
+      "exact": false,
+      "max_abs_difference": 0.21455127000808716
+    },
+    "W_out": {
+      "exact": false,
+      "max_abs_difference": 0.1751335859298706
+    },
+    "b1": {
+      "exact": false,
+      "max_abs_difference": 0.12710773944854736
+    },
+    "b2": {
+      "exact": false,
+      "max_abs_difference": 0.16359910368919373
+    },
+    "b_out": {
+      "exact": false,
+      "max_abs_difference": 0.2041335105895996
+    }
+  },
+  "original_array_digests": {
+    "E": "dc8331c8ff3918cfad92cefe08b4ebc3f3eaee9622d8cc239f5321bea54c1bc0",
+    "W1": "304270ffae6c14ecd28ab658be1799f16e1fe95b58013ee851078145b5999caa",
+    "W2": "f7514d46d90de6f6a1c14e3f3b6dad6641cb09e6ce315bed5a78ea305b3670ed",
+    "W_out": "ab0f8c6822c79dadd352cf0ebd8e6e28c3ee6f2420fc166151ac1798e32d7679",
+    "b1": "297efbc6877815a8f514fdb626e4e59a51040fdc5c0840cc021f797460902c50",
+    "b2": "c320db34eb4287d63ad8446e1799414e5c479d7686d31536dfac2a425bd54d5f",
+    "b_out": "a2e4895c3841552f4ac3d79d4c470eb4fb53a4ef70118329f931d080416cb431"
+  },
+  "passes": [
+    {
+      "neural_hidden_dim": 960,
+      "neural_param_count": 2558848,
+      "neural_weights_bytes": 10237076,
+      "refactor_all_succeeded": true,
+      "release": "NeuroMod v30.0.0",
+      "repo_loss_after": 0.2501,
+      "repo_loss_before": 6.1598,
+      "rung": 167,
+      "sqlite_total_bytes": 1368064,
+      "sqlite_total_nodes": 2997,
+      "sqlite_total_sync_edges": 330,
+      "step": 484,
+      "synthesized_pkg_acyclic": true,
+      "synthesized_pkg_committed": true,
+      "synthesized_pkg_files": 4
+    },
+    {
+      "neural_hidden_dim": 960,
+      "neural_param_count": 2558848,
+      "neural_weights_bytes": 10237076,
+      "refactor_all_succeeded": true,
+      "release": "NeuroMod v30.0.0",
+      "repo_loss_after": 0.1194,
+      "repo_loss_before": 0.2501,
+      "rung": 167,
+      "sqlite_total_bytes": 1368064,
+      "sqlite_total_nodes": 2997,
+      "sqlite_total_sync_edges": 330,
+      "step": 532,
+      "synthesized_pkg_acyclic": true,
+      "synthesized_pkg_committed": true,
+      "synthesized_pkg_files": 4
+    },
+    {
+      "neural_hidden_dim": 960,
+      "neural_param_count": 2558848,
+      "neural_weights_bytes": 10237076,
+      "refactor_all_succeeded": true,
+      "release": "NeuroMod v30.0.0",
+      "repo_loss_after": 0.1778,
+      "repo_loss_before": 0.1194,
+      "rung": 167,
+      "sqlite_total_bytes": 1368064,
+      "sqlite_total_nodes": 2997,
+      "sqlite_total_sync_edges": 330,
+      "step": 580,
+      "synthesized_pkg_acyclic": true,
+      "synthesized_pkg_committed": true,
+      "synthesized_pkg_files": 4
+    }
+  ],
+  "template_sources": {
+    "__init__.py": "017394e0a186721c3ac80d423606dbd59b4e69ca8d012016e811fcf39cc0bcfe",
+    "kernel.py": "8c2ed7ed59b51971f7966685dc7b7cb2f9a2eda0c87f6d9ebc1404f3476c3478",
+    "ledger.py": "2577a28031ab9ea69ff7d62e14915658523f12f5660bc1b1261011392bf4ef64",
+    "test_micro_pkg.py": "ea088e94690be19a64ab4356e36c8dc0253c187cd60ab3d925b291b455e630a9"
+  }
+}

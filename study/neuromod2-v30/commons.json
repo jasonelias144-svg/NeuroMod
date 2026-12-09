@@ -1,0 +1,197 @@
+[
+  {
+    "after": {
+      "correct": 105,
+      "premature_openings": 0,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "before": {
+      "correct": 79,
+      "premature_openings": 26,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "examples": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "seed": 7
+  },
+  {
+    "after": {
+      "correct": 105,
+      "premature_openings": 0,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "before": {
+      "correct": 79,
+      "premature_openings": 26,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "examples": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "seed": 19
+  },
+  {
+    "after": {
+      "correct": 105,
+      "premature_openings": 0,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "before": {
+      "correct": 79,
+      "premature_openings": 26,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "examples": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "seed": 36
+  },
+  {
+    "after": {
+      "correct": 105,
+      "premature_openings": 0,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "before": {
+      "correct": 79,
+      "premature_openings": 26,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "examples": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "seed": 42
+  },
+  {
+    "after": {
+      "correct": 105,
+      "premature_openings": 0,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "before": {
+      "correct": 79,
+      "premature_openings": 26,
+      "stations": 105,
+      "unnecessary_closures": 0,
+      "valid_openings": 58
+    },
+    "examples": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "seed": 99
+  }
+]

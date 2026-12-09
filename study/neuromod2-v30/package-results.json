@@ -1,0 +1,25 @@
+[
+  {
+    "accepted": true,
+    "reason": "checks passed",
+    "affected": [
+      "timing",
+      "score",
+      "stage"
+    ]
+  },
+  {
+    "accepted": false,
+    "reason": "check failed",
+    "affected": [
+      "timing",
+      "score",
+      "stage"
+    ]
+  },
+  {
+    "accepted": false,
+    "reason": "CycleError",
+    "affected": []
+  }
+]
