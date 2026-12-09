@@ -92,6 +92,8 @@ def census(path):
                     "yard.grown",
                     "director.entry",
                     "exchange.grown",
+                    "coder.entry",
+                    "bench.grown",
                 ):
                     counted[role]["graph"] = resident.architecture()
             by_seed[str(seed)] = {

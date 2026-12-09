@@ -1,0 +1,42 @@
+{
+  "release": "NeuroMod v26.0.0",
+  "command_model": "Qwen2.5-Coder-0.5B-Instruct",
+  "architecture": "PrimeDirectorSelf(Qwen2.5-Coder-0.5B-Instruct) -> Order3 -> Order2 -> Order1(NeuroMod-v24.0.0)",
+  "certified": true,
+  "suites": {
+    "rung_144": {
+      "script": "self_prime_director_sim.py",
+      "sha256": "8e858152cc1f234c478964f268a1f0e5f1865af51c611da7724ddb7f6e696e56",
+      "passed": true,
+      "returncode": 0
+    },
+    "rung_145": {
+      "script": "qwen25_coder_command_module.py",
+      "sha256": "d7e6e51b3f28b1b5d01621e8be9f8057b4ad36b97b28cc7b832e722544b89142",
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "assets": {
+    "hydrate_qwen25_coder_weights.py": {
+      "exists": true,
+      "bytes": 2807,
+      "sha256": "2c70b41863406700277987e936f1c0441f18a5476456fda6c9858034cdd15944"
+    },
+    "models/qwen2.5-coder-0.5b-instruct/Qwen25-Coder-Quickstart.txt": {
+      "exists": true,
+      "bytes": 960,
+      "sha256": "ded465330e4f10c5526b626e9a094aff9feca36fbcefe28624c1fcd5574edb67"
+    },
+    "genesis/013-17-17-GMNI-Quantum_AI.txt": {
+      "exists": true,
+      "bytes": 4128052,
+      "sha256": "d83fed870bae1b61705a24d7425d777033e2f5e0dca88f8ab89b2c950386d5c6"
+    },
+    "genesis/genesis_manifest.json": {
+      "exists": true,
+      "bytes": 13086,
+      "sha256": "7d7c17c2ded2ac37ee06d8e75ba19ad5d68d1f86dc6d9f3dfe167da206eac32f"
+    }
+  }
+}

@@ -1,6 +1,8 @@
-# NeuroMod2 v25.0.0
+# NeuroMod2 v26.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v25/study/neuromod2-v25/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v26/study/neuromod2-v26/README.md)
+
+Version 26 tests the Qwen coding office on reversible circuits and transfers the director into Wayfarer’s home circuit workshop. Run `python3 workbench_replay.py` in the full edition.
 
 Version 25 routes eligible actions from a director to the first-edition office and learns from the shelves in Wayfarer’s Makers’ Exchange. Run `python3 exchange_replay.py` in the full edition.
 

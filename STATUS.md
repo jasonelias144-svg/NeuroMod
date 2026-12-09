@@ -1,5 +1,7 @@
 # Status
 
+[NeuroMod2 v26 study and downloads](study/neuromod2-v26/README.md) · December 9, 2026. A frozen Qwen coder proposes circuits. The v25 director dispatches candidates after verification, then learns a component budget in Wayfarer.
+
 [NeuroMod2 v25 capstone and downloads](study/neuromod2-v25/README.md) · December 9, 2026. The v1 interface carries a v24 decision gate through three orders. In Wayfarer the director learns which works two residents can take home.
 
 [NeuroMod2 v24 study and downloads](study/neuromod2-v24/README.md) · December 9, 2026. Five historical gates and the embedded creation record reproduced. The native model learned to check headroom when deciding whether to adopt a trial construction in Wayfarer.

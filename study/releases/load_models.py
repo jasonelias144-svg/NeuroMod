@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role in ("coder.entry", "bench.grown"):
+        from neuromod2.command import CommandPolicy
+
+        return CommandPolicy(**data).eval()
     if role in ("director.entry", "exchange.grown"):
         from neuromod2.director import Director
 
