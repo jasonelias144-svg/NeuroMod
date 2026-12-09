@@ -1,0 +1,5 @@
+{"calibration_examples": 32, "scores": {"capstone": [512, 512], "chem_qis": [512, 512], "dqi_bm": [512, 512], "gf_tower": [512, 512], "invsqrt_phase": [512, 512], "naive_capstone": [133, 512]}, "seed": 7}
+{"calibration_examples": 30, "scores": {"capstone": [512, 512], "chem_qis": [512, 512], "dqi_bm": [512, 512], "gf_tower": [512, 512], "invsqrt_phase": [512, 512], "naive_capstone": [115, 512]}, "seed": 19}
+{"calibration_examples": 26, "scores": {"capstone": [512, 512], "chem_qis": [512, 512], "dqi_bm": [512, 512], "gf_tower": [512, 512], "invsqrt_phase": [512, 512], "naive_capstone": [141, 512]}, "seed": 36}
+{"calibration_examples": 22, "scores": {"capstone": [512, 512], "chem_qis": [512, 512], "dqi_bm": [512, 512], "gf_tower": [512, 512], "invsqrt_phase": [512, 512], "naive_capstone": [115, 512]}, "seed": 42}
+{"calibration_examples": 39, "scores": {"capstone": [512, 512], "chem_qis": [512, 512], "dqi_bm": [512, 512], "gf_tower": [512, 512], "invsqrt_phase": [512, 512], "naive_capstone": [135, 512]}, "seed": 99}
