@@ -116,8 +116,8 @@ class SparseTransformer(nn.Module):
                                   ('rms_h','W_proj','W_gate','W_up','W_down')}) for i in range(mtp)])
 
     def forward(self, token_ids):
-        if token_ids.ndim != 1 or not 0 < token_ids.numel() <= self.context_len:
-            raise ValueError(f'Expected one sequence of 1 to {self.context_len} token IDs')
+        if token_ids.ndim != 1 or token_ids.numel() == 0:
+            raise ValueError('Expected one nonempty sequence of token IDs')
         if token_ids.dtype != torch.long or torch.any(token_ids < 0) or torch.any(token_ids >= len(self.W_tok)):
             raise ValueError('Invalid input token IDs')
         x = self.W_tok[token_ids]

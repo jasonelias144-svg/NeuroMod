@@ -61,6 +61,7 @@ def verify_stage(stage, all_tokens):
     # Multiple positions exercise the mask and rotary phases. Repeats include
     # supported sequences even in editions with few available expert rows.
     probes += [[i,i] for i in range(0,512,17)] + [[1,2,3],[5,7],[48,49],[41,42,43]]
+    probes += [[0]*17, [1]*20, [i % 5 for i in range(19)]]
     for ids in probes:
         native_missing = None
         try:

@@ -15,7 +15,7 @@ OPENBLAS_NUM_THREADS=1 python study/judan/verify.py --all-tokens
 python study/judan/restore.py 6 my-round-6-source
 ```
 
-The tokens command accepts original BPE IDs and returns the model’s greedy main and auxiliary IDs. When an expert is missing, it reports the layer and expert. The head command accepts the archived numeric feature vectors. A checkout can also use the installed `python -m neuromod2.judan` entry point from the repository root. To build the ZIP offline from Git, run `python study/judan/package.py Judan-PyTorch-all-seven.zip`.
+The tokens command accepts original BPE IDs and returns the model’s greedy main and auxiliary IDs. When an expert is missing, it reports the layer and expert. The head command accepts the archived numeric feature vectors. A checkout can also use the installed `python -m neuromod2.judan` entry point from the repository root. Building the ZIP uses Python 3.11+ with SQLite serialization support (`sqlite3.Connection.serialize`). To build it offline from Git, run `python study/judan/package.py Judan-PyTorch-all-seven.zip`.
 
 ## What was preserved
 
@@ -31,7 +31,7 @@ The PyTorch code implements all twelve transformer layers, stable top-two routin
 
 The six named round heads have 8,418 parameters in total. Five heads reproduced the archived validation percentages. With the Round 1 harmony head the saved weights score 37/120; its manifest claims 95%. Three perfect router scores concern synthetic numeric clusters. The [previous head 91 experiment](head91-prior-experiment.json) documents a separately trained copy; none of that copy’s weights enter these historical ports. No new Wayfarer training or autonomous goal selection is claimed.
 
-[PyTorch versus NumPy replay](pytorch-replay.json) records classified and abstained inputs and the maximum absolute difference in all main and auxiliary logits. Both implementations use the same preserved NPZ bytes, different numerical libraries, and the original 16-token context. Available parameters count only tensors actually instantiated in PyTorch. Reported full-family totals include weights that are absent.
+[PyTorch versus NumPy replay](pytorch-replay.json) records classified and abstained inputs and the maximum absolute difference in all main and auxiliary logits. Both implementations use the same preserved NPZ bytes, different numerical libraries, and the original 16-token training context. At inference the rotary positions extend to longer prompts, as in the archived forward function. Available parameters count only tensors actually instantiated in PyTorch. Reported full-family totals include weights that are absent.
 
 ## Per-edition replay
 
@@ -45,4 +45,4 @@ The six named round heads have 8,418 parameters in total. Five heads reproduced 
 | 5 | 100 | 423,586,654 | 26,767,152 | 7,135 | 453 / 59 |
 | 6 | 101 | 428,924,589 | 28,686,396 | 8,418 | 385 / 127 |
 
-Each edition was tested on all 512 single-token inputs and 35 multi-token inputs. All main next-token choices and all supported/abstained decisions matched in the recorded run. For Round 6 input token 48, the first auxiliary prediction differed. NumPy selected 42 and PyTorch selected 427; the reference logit gap was 0.000000715. All tested main and auxiliary logits agreed within 0.000018 absolute error on this CPU. Hardware and library versions can affect near-ties. Success on these small probes does not imply that an arbitrary prompt can run.
+Each edition was tested on all 512 single-token inputs and 38 multi-token inputs, including lengths 17, 19 and 20. All main next-token choices and all supported/abstained decisions matched in the recorded run. For Round 6 input token 48, the first auxiliary prediction differed. NumPy selected 42 and PyTorch selected 427; the reference logit gap was 0.000000715. All tested main and auxiliary logits agreed within 0.000018 absolute error on this CPU. Hardware and library versions can affect near-ties. Success on these small probes does not imply that an arbitrary prompt can run.
