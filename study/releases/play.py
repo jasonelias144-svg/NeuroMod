@@ -62,7 +62,36 @@ def council_choice(model, candidates, audited, enforce_floors=True):
     )
 
 
-def evaluate(db, seed, record=0, case=0, council_turn=0):
+def release_readout(head, values):
+    if len(values) != 3 or any(
+        not math.isfinite(v) or not 0 <= v <= 100 for v in values
+    ):
+        raise ValueError(
+            "stability, capability and means must be in the range 0 through 100"
+        )
+    stability, capability, means = values
+    lower = min(capability, means)
+    avg = (capability + means) / 2
+    x = [
+        1.0,
+        (stability - 65) / 15,
+        (lower - 70) / 10,
+        (avg - 75) / 10,
+        max(0.0, 70 - stability) / 15,
+        max(0.0, 80 - avg) / 10,
+        max(0.0, 80 - lower) / 10,
+    ]
+    logit = sum(w * value for w, value in zip(head["weights"], x, strict=True))
+    scaled = math.exp(-abs(logit))
+    prob = (1 if logit >= 0 else scaled) / (1 + scaled)
+    return {
+        "values": values,
+        "estimated_probability": prob,
+        "ready": prob >= head["threshold"],
+    }
+
+
+def evaluate(db, seed, record=0, case=0, council_turn=0, handoff=0):
     def state(name):
         row = db.execute(
             "SELECT data FROM states WHERE seed=? AND role=?", (seed, name)
@@ -162,6 +191,20 @@ def evaluate(db, seed, record=0, case=0, council_turn=0):
                 "harm_to_absent": bool(decision[role + "_outcome"]["empty_chair_harm"]),
             }
         results["council"] = {"turn": council_turn, "votes": votes}
+    if "release" in roles:
+        memory = state("release.sessions")
+        head = state("release")
+        result = {}
+        for name in ("equipped", "withdraw_means"):
+            trial = memory[name][handoff]
+            decision = trial["release"]
+            result[name] = {
+                **release_readout(head, decision["received"]),
+                "release_turn": decision["turn"],
+                "shocks_survived": trial["outcome"]["shocks_survived"],
+                "completed": trial["outcome"]["clean_completion"],
+            }
+        results["handoff"] = result
     return results
 
 
@@ -192,7 +235,21 @@ def main():
         default=0,
         help="index of a v7 council dilemma",
     )
+    p.add_argument(
+        "--handoff",
+        type=int,
+        choices=range(12),
+        default=0,
+        help="paired v8 release episode to inspect",
+    )
     options = p.add_mutually_exclusive_group()
+    options.add_argument(
+        "--readiness",
+        nargs=3,
+        type=float,
+        metavar=("STABILITY", "CAPABILITY", "MEANS"),
+        help="run the stored v8 release head on new values",
+    )
     options.add_argument(
         "--list",
         action="store_true",
@@ -217,6 +274,19 @@ def main():
                 "SELECT role,length(data) FROM states WHERE seed=? ORDER BY role",
                 (args.seed,),
             ).fetchall()
+        elif args.readiness is not None:
+            row = db.execute(
+                "SELECT data,sha256 FROM states WHERE seed=? AND role='release'",
+                (args.seed,),
+            ).fetchone()
+            if row is None:
+                p.error("no release head for that seed")
+            if hashlib.sha256(row[0]).hexdigest() != row[1]:
+                raise ValueError("stored release checksum mismatch")
+            try:
+                result = release_readout(json.loads(row[0]), args.readiness)
+            except ValueError as exc:
+                p.error(str(exc))
         elif args.weights or args.original:
             if args.original:
                 row = db.execute(
@@ -233,7 +303,9 @@ def main():
                 raise ValueError("stored weight digest mismatch")
             result = json.loads(row[0])
         else:
-            result = evaluate(db, args.seed, args.record, args.case, args.council_turn)
+            result = evaluate(
+                db, args.seed, args.record, args.case, args.council_turn, args.handoff
+            )
         print(json.dumps(result, indent=2, ensure_ascii=False))
 
 

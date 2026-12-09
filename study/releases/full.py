@@ -67,6 +67,18 @@ ROLES = (
         "codex.missions",
         "codex.calibration",
     ),
+    (
+        "release",
+        "peace.table",
+        "strategy.calibration",
+        "peace.sessions",
+        "rhythm.sessions",
+        "field.sessions",
+        "release.sessions",
+        "release.probes",
+        "strategy.missions",
+        "strategy.memory",
+    ),
 )
 
 
@@ -127,6 +139,14 @@ Use `python3 discovery.py --replay 7` to replay all six v6 experiments with the 
 
 Run `python3 play.py --council-turn 0` to seat both councils at an archived decision. Each seed contains 180 dilemmas. The portable player computes the choices directly from the SQLite weights and displays the recorded outcomes. Use `python3 codex_study.py --replay 7` with native dependencies for the five-study replay. STUDY.md gives the measured results and the assumptions in the simulator.
 """
+    if level >= 8:
+        readme += """
+## The v8 stewardship study
+
+Run `python3 play.py --handoff 0` to see the same simulated handoff with and without the resources the incoming team needs. The player computes readiness directly from the SQLite model. To try your own numbers, use `python3 play.py --readiness 72 87 90` (stability, capability, means on scales of 0–100).
+
+With the native CPU dependencies installed, `python3 strategy_study.py --replay 7` replays all five v8 studies. The evidence and assumptions are in STUDY.md. The optional Colab kit can rebuild this full download.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -159,6 +179,11 @@ Run `python3 play.py --council-turn 0` to seat both councils at an archived deci
         contents["discovery-study.md"] = contents["STUDY.md"]
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["codex_study.py"] = (study / "bench.py").read_bytes()
+    if level >= 8:
+        study = ROOT / "study/neuromod2-v8"
+        contents["codex-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["strategy_study.py"] = (study / "bench.py").read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -202,6 +227,7 @@ Run `python3 play.py --council-turn 0` to seat both councils at an archived deci
                 ("perspective.json", "perspective"),
                 ("triage.json", "triage"),
                 ("council.json", "council"),
+                ("release.json", "release"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)
@@ -257,6 +283,8 @@ Run `python3 play.py --council-turn 0` to seat both councils at an archived deci
                 )
             if level >= 7:
                 mem.put("codex", "lessons", selected[7, "codex.missions"]["salient"])
+            if level >= 8:
+                mem.put("strategy", "phase_ledgers", selected[7, "strategy.memory"])
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             db.execute("PRAGMA journal_mode=DELETE")
             db.execute("VACUUM")

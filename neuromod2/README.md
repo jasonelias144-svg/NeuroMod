@@ -1,4 +1,4 @@
-# NeuroMod2 v5.0.0
+# NeuroMod2 v8.0.0
 
 The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v5/study/neuromod2-v5/README.md)
 
@@ -69,3 +69,7 @@ When installing from the ZIP, unzip it and run `python -m pip install .` inside 
 ## The Living Codex in v7
 
 The `neuromod2.governance` module supplies a learned constellation of values, a PyTorch council with an optional empty-chair audit, a tutor that adjusts assistance, and a decision-time budget. The full edition includes a recorded meeting you can replay with `python3 play.py --seed 7 --council-turn 11`. With the native runtime installed, run `python3 codex_study.py --replay 7` to reproduce all five Living Codex experiments from the shipped weights.
+
+## Stewardship in v8
+
+From the unpacked full edition, run `python3 play.py --seed 7 --handoff 0` to inspect two teams that reached the same handoff. The output includes the release turn, a prediction computed from the stored weights, and the recorded outcome after the steward left. Try `python3 play.py --readiness 72 87 90`, then change the final number to 18 to see how resources change the estimate. Both commands use standard Python and SQLite. With the native dependencies installed, run `python3 strategy_study.py --replay 7` to rerun all five experiments in the original game environments.
