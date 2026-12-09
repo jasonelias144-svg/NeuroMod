@@ -123,6 +123,13 @@ ROLES = (
         "synthesis.ledgers",
         "synthesis.combined",
     ),
+    (
+        "patterns.lantern",
+        "patterns.calibration",
+        "patterns.trials",
+        "patterns.ledgers",
+        "patterns.combined",
+    ),
 )
 
 
@@ -221,6 +228,12 @@ Run `python3 play.py --rehearsal 1 --noise noisy` to compare two fitted timing d
 
 Open synth-demo.wav to hear the same four notes through the two wiring orders. The first phrase filters before modulation, and the second filters afterward. Run `python3 play.py --seed 7 --patch-case 4` to replay a measured patch, or `python3 synthesis_study.py --replay 7` with the native dependencies to reproduce five studies. See STUDY.md for the trials and the bypass control.
 """
+    if level >= 14:
+        readme += """
+## The v14 lantern and its SQLite records
+
+Run `python3 lantern_replay.py --seed 7 --pair 0` to follow two dial paths that end at the same setting. Use `python3 sqlite_audit.py` to identify the inherited and newly generated records. Add `--previous PATH_TO_V13_FULL_ZIP` for a direct byte comparison with your own saved release. Both commands work with standard Python. With the included native source installed, `python3 patterns_study.py --replay 7` reruns the five exercises using stored weights.
+"""
     contents = {
         "README.md": readme.encode(),
         "play.py": Path(__file__).with_name("play.py").read_bytes(),
@@ -286,6 +299,18 @@ Open synth-demo.wav to hear the same four notes through the two wiring orders. T
         contents["STUDY.md"] = (study / "README.md").read_bytes()
         contents["synthesis_study.py"] = (study / "bench.py").read_bytes()
         contents["synth-demo.wav"] = audio_example()
+    if level >= 14:
+        study = ROOT / "study/neuromod2-v14"
+        contents["synthesis-study.md"] = contents["STUDY.md"]
+        contents["STUDY.md"] = (study / "README.md").read_bytes()
+        contents["patterns_study.py"] = (study / "bench.py").read_bytes()
+        for name in (
+            "sqlite_audit.py",
+            "lantern_replay.py",
+            "compare_scratchpads.py",
+            "v13-state-hashes.json",
+        ):
+            contents[name] = (study / name).read_bytes()
     for i in range(1, level + 1):
         path = ROOT / f"study/neuromod2-v{i}/results.jsonl"
         contents[f"evidence/v{i}-results.jsonl"] = path.read_bytes()
@@ -304,6 +329,35 @@ Open synth-demo.wav to hear the same four notes through the two wiring orders. T
                 db.execute(
                     "INSERT INTO states VALUES(?,?,?,?)",
                     (seed, role, data, digest(data)),
+                )
+            if level >= 14:
+                first_release = {
+                    role: stage
+                    for stage, roles in enumerate(ROLES[:level], 1)
+                    for role in roles
+                }
+                provenance = {
+                    "patterns.lantern": "fitted_coefficients",
+                    "patterns.calibration": "generated_instrument_and_noisy_readings",
+                    "patterns.trials": "held_out_paths_outcomes_and_predictions",
+                    "patterns.ledgers": "native_decisions_on_reference_questions",
+                    "patterns.combined": "paired_native_and_reference_scores",
+                }
+                db.execute("""CREATE TABLE state_provenance (
+                    seed INTEGER NOT NULL, role TEXT NOT NULL, first_release INTEGER NOT NULL,
+                    origin TEXT NOT NULL, PRIMARY KEY(seed,role),
+                    FOREIGN KEY(seed,role) REFERENCES states(seed,role))""")
+                db.executemany(
+                    "INSERT INTO state_provenance VALUES(?,?,?,?)",
+                    (
+                        (
+                            seed,
+                            role,
+                            first_release[role],
+                            provenance.get(role, "inherited_checkpoint"),
+                        )
+                        for seed, role in sorted(selected)
+                    ),
                 )
             with zipfile.ZipFile(original) as z:
                 docs = {
@@ -335,6 +389,7 @@ Open synth-demo.wav to hear the same four notes through the two wiring orders. T
                 ("bridge.json", "opposites.bridge"),
                 ("feedback.json", "dynamics.feedback"),
                 ("patch.json", "synthesis.patch"),
+                ("lantern.json", "patterns.lantern"),
             ]
             for name, role in checks[:level]:
                 assert json.loads(native[name]) == selected[7, role], (level, role)

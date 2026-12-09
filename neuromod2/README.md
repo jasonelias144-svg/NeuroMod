@@ -1,6 +1,8 @@
-# NeuroMod2 v13.0.0
+# NeuroMod2 v14.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v13/study/neuromod2-v13/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v14/study/neuromod2-v14/README.md)
+
+Version 14 includes a fitted lantern reader, paired dial histories and a verifiable record of which SQLite states were generated or inherited. Run `python3 lantern_replay.py --seed 7 --pair 0` and `python3 sqlite_audit.py` from the full package.
 
 Version 5 ships sharded SQLite memory, the trained perspective models, and agents for five inquiry worlds. Run `python3 play.py --record 12` from the full ZIP to see how four successive models interpret one observation. With the native runtime installed, use `python3 inquiry.py --replay 7` for the seven-world study.
 

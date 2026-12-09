@@ -48,3 +48,7 @@ The [dynamics study](study/neuromod2-v12/README.md) follows the Theory of Opposi
 ## NeuroMod2 v13.0.0
 
 The [synthesis study](study/neuromod2-v13/README.md) concludes the v11–v13 Theory of Opposites sequence and tests whether a model can identify synth wiring from measured waveforms. The offline ZIP includes an audible A/B example. [Full offline model](packages/NeuroMod2-v13.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v13.0.0-colab.zip) · [Gemini’s original ZIP](packages/NeuroMod-v13.0.0.zip) · [Frozen original](reference/python/v13.0.0)
+
+## NeuroMod2 v14.0.0
+
+The [v14 study](study/neuromod2-v14/README.md) tests what a dial reading can tell you about a lamp with memory. Its SQLite audit identifies the inherited states, original exports, fitted coefficients and new trials. [Full offline model](packages/NeuroMod2-v14.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v14.0.0-colab.zip) · [Original ZIP](packages/NeuroMod-v14.0.0.zip) · [Frozen original files](reference/python/v14.0.0)
