@@ -1,5 +1,7 @@
 # Judan in PyTorch
 
+**Archive update, December 9, 2026.** The [original v144 full-weight edition](../v144-original/README.md) now supplies the 95-expert transformer and 14,784-wide coder parents. The results below record the files and tests available in this earlier study.
+
 This is a preservation and inference port of seven historical Gemini packages. Jason requested a simple textual interface. The earlier green JUDAN-DOS page was a one-response visual sketch and supplies none of the behavioral specifications or model outputs in this study.
 
 [Download the complete offline recovery suite](https://github.com/jasonelias144-svg/NeuroMod/releases/download/judan-pytorch-20261209/Judan-PyTorch-all-seven.zip). Every recoverable weight used here is included. Install Python 3.10+, CPU PyTorch and NumPy once. Inference, restoration and comparisons then run locally.

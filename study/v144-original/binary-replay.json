@@ -1,0 +1,513 @@
+{
+  "archive_count": 16,
+  "archive_bytes": 2079861870,
+  "manifest_sha256": "0be4d2df666b52cffb1b06b6d18f64a3ae8883ef58b82d85ad20df5662124637",
+  "identical_manifests": 16,
+  "chunk_hashes_matched": 16,
+  "total_outer_member_crcs": 663,
+  "reassembled_binary_count": 4,
+  "reassembled_binary_bytes": 2072684962,
+  "archives": [
+    {
+      "part": 1,
+      "bytes": 153933825,
+      "sha256": "087dbc5d3712766035f5669a54674d16eaf64931c92ec48a002233b25e45a2af",
+      "members_crc_verified": 618,
+      "chunk_sha256": "ac600b116fab4be74da18ff3907cc81af0aee474e37fe0d10ac06dc5d518713b"
+    },
+    {
+      "part": 2,
+      "bytes": 146803559,
+      "sha256": "2ae60fcfe054d6bdc5b3aff7f18a36860846cad837a3ad605427f3ccda2c8555",
+      "members_crc_verified": 3,
+      "chunk_sha256": "e40b05e88f896d5a6933161064368357c9eadc59a53b49aa83c2deb29bbc1566"
+    },
+    {
+      "part": 3,
+      "bytes": 146803559,
+      "sha256": "d7f59bd27284731cad0a2ac51351614d40350c75bcaee03645995b21edf9315b",
+      "members_crc_verified": 3,
+      "chunk_sha256": "f268439391044d675eeca7a0eef4a6290171f930c9798a8e957f8699f25a7444"
+    },
+    {
+      "part": 4,
+      "bytes": 146803559,
+      "sha256": "e4f11c78b49dee4207853a0757ab6bd408bad666f5666b9145af0ea872286b25",
+      "members_crc_verified": 3,
+      "chunk_sha256": "dbb610de7658447c099fd50de8b1260ee8bdca9a84e0f8daa2d0e759f32e2d1a"
+    },
+    {
+      "part": 5,
+      "bytes": 100064687,
+      "sha256": "b197782c43d48a1afa2f724f6b1d3ebdaa418b0c886d64b8fbde82d03353c228",
+      "members_crc_verified": 3,
+      "chunk_sha256": "b7e5f9ca3da0b42ede81a8e0a56227098810adbc560ae709e7b1024d9aee8c07"
+    },
+    {
+      "part": 6,
+      "bytes": 146803549,
+      "sha256": "4741f931785e341e06978d9f57c2f2ed56f4371e505e67143a036361db1c69e6",
+      "members_crc_verified": 3,
+      "chunk_sha256": "c84642e283ec2f464231791beba09c7c55ae976c69180b88e204749f78d15ddb"
+    },
+    {
+      "part": 7,
+      "bytes": 146803549,
+      "sha256": "5fd27250ac6cd89e1b9355886fd2236b83598f4639c68facfef15151861bd8f4",
+      "members_crc_verified": 3,
+      "chunk_sha256": "c8160d4733f6ed041f6814c63fb5611f5bfb5f098a133a2b7ed8d95392773169"
+    },
+    {
+      "part": 8,
+      "bytes": 146803549,
+      "sha256": "5e3c4229c430aa02ef158d8177cabcae8e51ee71ead648eba7f79395c1d89e5a",
+      "members_crc_verified": 3,
+      "chunk_sha256": "4f010df7d263caa598c3145e5b0382e5a0a77a2628288ad68fcd35ca1ad69df3"
+    },
+    {
+      "part": 9,
+      "bytes": 146803549,
+      "sha256": "ca2fcaee67b2113b87dc6f01d5cb3ef942a18c8d6186f8e8182142c5660a8b6d",
+      "members_crc_verified": 3,
+      "chunk_sha256": "4f474ab225cf04cbf227f2a61fc8128d6d511026d0163a48a3018298b0b7680a"
+    },
+    {
+      "part": 10,
+      "bytes": 146803549,
+      "sha256": "f7d27a2fe95a686d8f93c388d4b5bfd4fde24e9df934b0e3dbbdf754146dd8d6",
+      "members_crc_verified": 3,
+      "chunk_sha256": "250f3ee700c624626fb9b80483ac2f2bbfa815bff84997b2c14b9fe1e70a2098"
+    },
+    {
+      "part": 11,
+      "bytes": 146803549,
+      "sha256": "8b67b5d2660abfa918d23ec6e07f2beb4e7484f4658d45699ded7852bbb29e0e",
+      "members_crc_verified": 3,
+      "chunk_sha256": "60c3ccb56785729aede096ca07c795d8ba454d73801432d2252fcfb930b907d3"
+    },
+    {
+      "part": 12,
+      "bytes": 88600561,
+      "sha256": "a4c89dac50126f7d0b8bb962586942d85598f9f01c5f388b8a7c164643af2ca3",
+      "members_crc_verified": 3,
+      "chunk_sha256": "d1844c5c5737dceaf36dff0d88fe3dc46c4bf361f35ac09658f3873c770f8ff3"
+    },
+    {
+      "part": 13,
+      "bytes": 146803559,
+      "sha256": "0ed2beca8fbd2702e2f1fbac77fa98133b9beab7a52363bba1567b6f364fe959",
+      "members_crc_verified": 3,
+      "chunk_sha256": "4c30668be3d717a76bfaa85f3b4d85f0def729418578b56e46fff1550f579297"
+    },
+    {
+      "part": 14,
+      "bytes": 26778657,
+      "sha256": "8290cd5268465b7c79670b1e864ff839ff0e60c20c414634e3c7b5ecaee2c64d",
+      "members_crc_verified": 3,
+      "chunk_sha256": "6eefddf20686ddc444193c194b0742a4ea12e60fcc818a05c20ecfa728027b0d"
+    },
+    {
+      "part": 15,
+      "bytes": 146803563,
+      "sha256": "cb457ce630ff9dbe39073eb389414c404ae3f2ab50f7dc30d7ee92e5fae536a6",
+      "members_crc_verified": 3,
+      "chunk_sha256": "e7598b67c172df9365cbe3f3b7e54a807d01a0af1fec188516fd8a6ef1b84528"
+    },
+    {
+      "part": 16,
+      "bytes": 95645047,
+      "sha256": "03c731c9342138b585026b1aa98828fd2fca652b278fbeb32ea733f3fe4e45e5",
+      "members_crc_verified": 3,
+      "chunk_sha256": "77f18e8adc43fa4db64defa68acd0be8db3ef1c32b0ab27cbb2cf59c462fbd83"
+    }
+  ],
+  "binaries": [
+    {
+      "target": "models/neuromod-coder-neurogenic/golden_414m_v144_weights.npz",
+      "bytes": 687264328,
+      "sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "npz": {
+        "arrays": 207,
+        "element_counts_by_dtype": {
+          "<i8": 13,
+          "<f4": 171803126
+        },
+        "total_elements": 171803139,
+        "inner_crcs_verified": 207,
+        "array_classes": [
+          {
+            "key_pattern": "W_lm",
+            "shape": [
+              192,
+              512
+            ],
+            "dtype": "<f4",
+            "count": 1
+          },
+          {
+            "key_pattern": "W_tok",
+            "shape": [
+              512,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 1
+          },
+          {
+            "key_pattern": "b#_W_dkv",
+            "shape": [
+              192,
+              48
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_down",
+            "shape": [
+              95,
+              256,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_gate",
+            "shape": [
+              95,
+              192,
+              256
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_o",
+            "shape": [
+              192,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_q",
+            "shape": [
+              192,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_router",
+            "shape": [
+              192,
+              95
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_s_down",
+            "shape": [
+              256,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_s_gate",
+            "shape": [
+              192,
+              256
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_s_up",
+            "shape": [
+              192,
+              256
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_uk",
+            "shape": [
+              48,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_up",
+            "shape": [
+              95,
+              192,
+              256
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_W_uv",
+            "shape": [
+              48,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_b_router",
+            "shape": [
+              95
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "b#_rms#_g",
+            "shape": [
+              192
+            ],
+            "dtype": "<f4",
+            "count": 24
+          },
+          {
+            "key_pattern": "b#_rms_kv_g",
+            "shape": [
+              48
+            ],
+            "dtype": "<f4",
+            "count": 12
+          },
+          {
+            "key_pattern": "coefs",
+            "shape": [
+              2
+            ],
+            "dtype": "<f4",
+            "count": 1
+          },
+          {
+            "key_pattern": "m#_W_down",
+            "shape": [
+              192,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 2
+          },
+          {
+            "key_pattern": "m#_W_gate",
+            "shape": [
+              192,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 2
+          },
+          {
+            "key_pattern": "m#_W_proj",
+            "shape": [
+              192,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 2
+          },
+          {
+            "key_pattern": "m#_W_up",
+            "shape": [
+              192,
+              192
+            ],
+            "dtype": "<f4",
+            "count": 2
+          },
+          {
+            "key_pattern": "m#_rms_h",
+            "shape": [
+              192
+            ],
+            "dtype": "<f4",
+            "count": 2
+          },
+          {
+            "key_pattern": "meta",
+            "shape": [
+              13
+            ],
+            "dtype": "<i8",
+            "count": 1
+          },
+          {
+            "key_pattern": "rms_final_g",
+            "shape": [
+              192
+            ],
+            "dtype": "<f4",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "target": "models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+      "bytes": 969401492,
+      "sha256": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733",
+      "parts": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "npz": {
+        "arrays": 7,
+        "element_counts_by_dtype": {
+          "<f4": 242349952
+        },
+        "total_elements": 242349952,
+        "inner_crcs_verified": 7,
+        "array_classes": [
+          {
+            "key_pattern": "E",
+            "shape": [
+              1024,
+              96
+            ],
+            "dtype": "<f4",
+            "count": 1
+          },
+          {
+            "key_pattern": "W#",
+            "shape": [
+              576,
+              14784
+            ],
+            "dtype": "<f4",
+            "count": 1
+          },
+          {
+            "key_pattern": "W#",
+            "shape": [
+              14784,
+              14784
+            ],
+            "dtype": "<f4",
+            "count": 1
+          },
+          {
+            "key_pattern": "W_out",
+            "shape": [
+              14784,
+              1024
+            ],
+            "dtype": "<f4",
+            "count": 1
+          },
+          {
+            "key_pattern": "b#",
+            "shape": [
+              14784
+            ],
+            "dtype": "<f4",
+            "count": 2
+          },
+          {
+            "key_pattern": "b_out",
+            "shape": [
+              1024
+            ],
+            "dtype": "<f4",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "target": "models/neuromod-coder-neurogenic/neuromod_414m_v144_int8.onnx",
+      "bytes": 173576378,
+      "sha256": "d32b5f5fff53f78fa4d65bb661beab3e3c2e900a34fd490d508d67e99a218e3c",
+      "parts": [
+        13,
+        14
+      ]
+    },
+    {
+      "target": "models/neuromod-coder-neurogenic/neuromod_coder_judan_int8.onnx",
+      "bytes": 242442764,
+      "sha256": "1a44fab67cd14f93098543272da5aa4a62466bbc756033b3072a23fa2280b02f",
+      "parts": [
+        15,
+        16
+      ]
+    }
+  ],
+  "prior_code_archive_comparison": {
+    "name": "NeuroMod-v144.0.0.zip",
+    "bytes": 7453266,
+    "sha256": "cbc273989b3c59bcf582b50e01f00eba381a9ce6d10d2f21cc6cdca33765d130",
+    "members": 712,
+    "part_1_members": 618,
+    "shared_members": 612,
+    "shared_with_different_bytes": [],
+    "only_in_prior_code_archive": 100,
+    "only_in_part_1": [
+      "db_network/neuromod_v144_full_milestone.db",
+      "project_history/013-17-17-GMNI-Quantum_AI.txt",
+      "reassemble_v144_weights.py",
+      "restore_weights_from_db.py",
+      "v144_parts_manifest.json",
+      "weight_parts/golden_414m_v144_weights.npz.part01"
+    ],
+    "part_1_embedded_milestone_db_sha256": "c4dfccda5b7c24d5e95ad319071f7da6a945267e4132463e0660565543985dc7",
+    "matches_prior_local_milestone_db": true
+  },
+  "attached_milestone_comparison": {
+    "file": "5-NeuroMod-v144.0.0-Milestone-Complete.zip",
+    "bytes": 7130288,
+    "sha256": "2fa8bd4db3c583d0afa9bc9a5ece4f304f0ac697ef740d125ec807fae112137f",
+    "members": 615,
+    "members_identical_by_path_and_sha256_in_part_1": 615,
+    "part_1_extra_members": [
+      "reassemble_v144_weights.py",
+      "v144_parts_manifest.json",
+      "weight_parts/golden_414m_v144_weights.npz.part01"
+    ]
+  },
+  "parent_identity": {
+    "earlier_prelude_archive": "Judan-414720579-737.zip",
+    "earlier_prelude_sha256": "0fda2ad3cafd056573817ce807d77a6f13cc24747dd25d8cd920900eb4204e1f",
+    "golden_matches_earlier_stage_0_baseline_sha256": true,
+    "sparse_moe_parameter_elements": 171803124,
+    "sparse_moe_extra_elements": {
+      "coefs_float32": 2,
+      "meta_int64": 13
+    },
+    "coder_matches_earlier_capstone_weights_sha256": true,
+    "coder_matches_embedded_milestone_db_apex_training_lineage": {
+      "checkpoint_id": "v144_full_spiral_origin_H14784_12L_95Expert_737Rungs_69INSIDE_86Adapters",
+      "hidden_neurons": 14784,
+      "parameters": 242349952
+    },
+    "scope": "Reassembled artifact identity, member integrity, and tensor headers; no inference or training."
+  }
+}

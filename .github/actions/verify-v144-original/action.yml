@@ -1,0 +1,46 @@
+name: Verify the original v144 archives
+description: Check the 21 original files and replay the hashes of all four restored binaries.
+outputs:
+  source:
+    description: Published release or temporary transfer used for verification.
+    value: ${{ steps.input.outputs.source }}
+runs:
+  using: composite
+  steps:
+    - name: Select source
+      id: input
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        set -eu
+        if gh release view v144-original-20261209 --json isDraft --jq .isDraft 2>/dev/null | grep -qx false; then
+          echo 'source=release' >> "$GITHUB_OUTPUT"
+        else
+          sha=$(cat study/v144-original/transfer-commit.txt)
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "ref=$sha" >> "$GITHUB_OUTPUT"
+          echo 'source=transfer' >> "$GITHUB_OUTPUT"
+        fi
+    - uses: actions/checkout@v4
+      if: steps.input.outputs.source == 'transfer'
+      with:
+        ref: ${{ steps.input.outputs.ref }}
+        path: original-data
+        persist-credentials: false
+    - name: Rebuild the original files and combined download
+      shell: bash
+      if: steps.input.outputs.source == 'transfer'
+      run: python study/v144-original/bundle.py --staged original-data --output release
+    - name: Recheck published files
+      shell: bash
+      if: steps.input.outputs.source == 'release'
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        set -eu
+        mkdir release
+        while IFS= read -r name; do
+          gh release download v144-original-20261209 --dir release --pattern "$name"
+        done < <(jq -r '.[].name' study/v144-original/artifacts.json)
+        python study/v144-original/bundle.py --verify-directory release
