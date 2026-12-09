@@ -27,6 +27,10 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role in ("presence.entry", "greeting.coarse", "greeting.return"):
+        from neuromod2.greeting import Greeting
+
+        return Greeting(data).eval()
     if role in ("plaza.entry", "errand.return"):
         from neuromod2.errands import RouteCost
 

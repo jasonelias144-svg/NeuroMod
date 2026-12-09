@@ -445,6 +445,18 @@ def check(level, root):
                                 models[role].choose(trial["options"], trial["stop"])
                                 == trial[field]
                             )
+            if level >= 19:
+                for trial in models["greeting.trials"]:
+                    if trial["phase"] == "return":
+                        for role, field in (
+                            ("presence.entry", "entry"),
+                            ("greeting.coarse", "coarse"),
+                            ("greeting.return", "adapted"),
+                        ):
+                            assert (
+                                models[role].choose(trial["slack"], trial["distance"])
+                                == trial[field]
+                            )
         if level >= 16:
             from architecture import compare
 
@@ -497,5 +509,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 19):
+        for edition in range(1, 20):
             check(edition, Path(tmp))

@@ -68,3 +68,7 @@ The [resonance study](study/neuromod2-v15/README.md) compares two resonators tha
 ## NeuroMod2 v18.0.0
 
 The same route-cost model learns from Gemini's plaza exercises and then takes errands through Wayfarer Commons. The release includes the entry and adapted weights for all five seeds, the actual movement receipts, and an offline replay. [Study](study/neuromod2-v18/README.md) · [Full model](packages/NeuroMod2-v18.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v18.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v18.0.0-colab.zip)
+
+## NeuroMod2 v19.0.0
+
+A resident carries an expiry rule learned from Gemini's HomeRoom into Wayfarer Commons and uses a series of sound checks to learn the reach of a chime. [Study and scope](study/neuromod2-v19/README.md) · [Full offline model](packages/NeuroMod2-v19.0.0-full.zip) · [Original ZIP](packages/NeuroMod-v19.0.0.zip) · [Optional Colab kit](packages/NeuroMod2-v19.0.0-colab.zip)
