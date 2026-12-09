@@ -43,4 +43,5 @@ runs:
         while IFS= read -r name; do
           gh release download v144-original-20261209 --dir release --pattern "$name"
         done < <(jq -r '.[].name' study/v144-original/artifacts.json)
+        gh release download v144-original-20261209 --dir release --pattern NeuroMod-v144-Complete-Original-Edition.zip
         python study/v144-original/bundle.py --verify-directory release
