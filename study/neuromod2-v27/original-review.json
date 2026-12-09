@@ -1,0 +1,66 @@
+{
+  "original_zip_sha256": "9d536b923df11d4a7d2934a30f3c69361c3e9523505fdf4bf62bc38d81d6a839",
+  "members": 197,
+  "stored": {
+    "corpus_files": 180,
+    "corpus_training_samples": 4096,
+    "initial_val_loss": 6.9404,
+    "final_val_loss": 0.528,
+    "final_dan": 10,
+    "weight_sha256": "762898311a9fa5f487c1b8f591b31f81c524d686be7413a667478e735abc717f",
+    "weights": 1919488,
+    "nodes": 2924,
+    "edges": 294
+  },
+  "original_retrained_as_shipped": {
+    "corpus_files": 181,
+    "corpus_training_samples": 4096,
+    "initial_val_loss": 6.9404,
+    "final_val_loss": 0.5781,
+    "final_dan": 10,
+    "weight_sha256": "b15a6ed79e4976a93f465c9de3e211275d423e86ff924fb13c7d3a7b3a723dd8",
+    "weights": 1919488,
+    "nodes": 2930,
+    "edges": 296
+  },
+  "sensitivity_excluding_v27_certifier": {
+    "corpus_files": 180,
+    "corpus_training_samples": 4096,
+    "initial_val_loss": 6.9411,
+    "final_val_loss": 0.4884,
+    "final_dan": 10,
+    "weight_sha256": "096d464985650fa7ba171da7d0dc5a153e9c9e8cb8f7ab9774fb1e691f816def",
+    "weights": 1919488,
+    "nodes": 2923,
+    "edges": 294
+  },
+  "unmodified_legacy_suite": {
+    "tests_reported": 366,
+    "successful": 364,
+    "failed_imports": [
+      "fractal_benchmark_suite",
+      "neuromod_cli"
+    ],
+    "first_missing_name": "BENCHMARK_SUITE_VERSION"
+  },
+  "certificate_rungs": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "compatibility_suite": {
+    "tests_passed": 368,
+    "release_name": "NeuroMod",
+    "injected_metadata": [
+      "BENCHMARK_SUITE_VERSION",
+      "RELEASE_TAG",
+      "PROTOCOL_VERSION",
+      "LICENSE_SPDX"
+    ],
+    "changed_files_in_original": 0
+  }
+}

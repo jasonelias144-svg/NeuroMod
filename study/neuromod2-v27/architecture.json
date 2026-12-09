@@ -1,0 +1,87 @@
+{
+  "seeds": {
+    "19": {
+      "v26_native_snapshot_scalars": 470,
+      "v27_unique_trainable_scalars_across_snapshots": 1922265,
+      "v26_checkpoint_roles": 48,
+      "v27_checkpoint_roles": 50,
+      "inherited_frozen_native_scalars": 16,
+      "inherited_buffer_scalars": 1918
+    },
+    "36": {
+      "v26_native_snapshot_scalars": 469,
+      "v27_unique_trainable_scalars_across_snapshots": 1922264,
+      "v26_checkpoint_roles": 48,
+      "v27_checkpoint_roles": 50,
+      "inherited_frozen_native_scalars": 16,
+      "inherited_buffer_scalars": 1918
+    },
+    "42": {
+      "v26_native_snapshot_scalars": 469,
+      "v27_unique_trainable_scalars_across_snapshots": 1922264,
+      "v26_checkpoint_roles": 48,
+      "v27_checkpoint_roles": 50,
+      "inherited_frozen_native_scalars": 20,
+      "inherited_buffer_scalars": 1918
+    },
+    "7": {
+      "v26_native_snapshot_scalars": 470,
+      "v27_unique_trainable_scalars_across_snapshots": 1922265,
+      "v26_checkpoint_roles": 48,
+      "v27_checkpoint_roles": 50,
+      "inherited_frozen_native_scalars": 16,
+      "inherited_buffer_scalars": 1918
+    },
+    "99": {
+      "v26_native_snapshot_scalars": 470,
+      "v27_unique_trainable_scalars_across_snapshots": 1922265,
+      "v26_checkpoint_roles": 48,
+      "v27_checkpoint_roles": 50,
+      "inherited_frozen_native_scalars": 20,
+      "inherited_buffer_scalars": 1918
+    }
+  },
+  "executive_orders": 3,
+  "base_neurons": 244,
+  "q_values": [
+    976,
+    32
+  ],
+  "v26_active_native": 9,
+  "v27_active_after_workshop": 1921804,
+  "coder": {
+    "context": 6,
+    "vocab": 1024,
+    "embedding": 96,
+    "widths": [
+      192,
+      224,
+      256,
+      320,
+      384,
+      448,
+      512,
+      576,
+      640,
+      768
+    ],
+    "hidden_layers": 2,
+    "embeddings": 98304,
+    "dense_weight_connections": 1818624,
+    "biases": 2560,
+    "trainable_final": 1919488
+  },
+  "original_stored_numpy_parameters": 1919488,
+  "workshop_readout": {
+    "weights": 2304,
+    "bias": 3
+  },
+  "shared_optional_frozen_qwen_parameters": 494032768,
+  "native_sqlite": {
+    "previous_states": 890,
+    "current_states": 910,
+    "tensor_blobs": 45,
+    "tensor_payload_bytes": 38435900,
+    "additional_tier_files": 20
+  }
+}

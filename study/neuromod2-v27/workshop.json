@@ -1,0 +1,232 @@
+[
+  {
+    "seed": 7,
+    "entry": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "memory_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "weights_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "both": {
+      "correct_gate": 36,
+      "installed": 24,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "retained_workbench": 40,
+    "retained_language": {
+      "loss": 3.536103,
+      "correct": 411,
+      "windows": 1024
+    },
+    "aliases": {
+      "ribbon": "return left and right",
+      "lantern": "return left or right",
+      "pebble": "return left != right"
+    },
+    "sync_transfers": {
+      "order1->order2": 3,
+      "order2->order3": 3,
+      "order3->apex": 4,
+      "apex->order3": 0,
+      "order3->order2": 0,
+      "order2->order1": 0
+    }
+  },
+  {
+    "seed": 19,
+    "entry": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "memory_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "weights_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "both": {
+      "correct_gate": 36,
+      "installed": 24,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "retained_workbench": 40,
+    "retained_language": {
+      "loss": 3.578786,
+      "correct": 384,
+      "windows": 1024
+    },
+    "aliases": {
+      "pebble": "return left and right",
+      "lantern": "return left or right",
+      "ribbon": "return left != right"
+    },
+    "sync_transfers": {
+      "order1->order2": 3,
+      "order2->order3": 3,
+      "order3->apex": 4,
+      "apex->order3": 0,
+      "order3->order2": 0,
+      "order2->order1": 0
+    }
+  },
+  {
+    "seed": 36,
+    "entry": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "memory_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "weights_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "both": {
+      "correct_gate": 36,
+      "installed": 24,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "retained_workbench": 40,
+    "retained_language": {
+      "loss": 3.657643,
+      "correct": 404,
+      "windows": 1024
+    },
+    "aliases": {
+      "ribbon": "return left and right",
+      "lantern": "return left or right",
+      "pebble": "return left != right"
+    },
+    "sync_transfers": {
+      "order1->order2": 3,
+      "order2->order3": 3,
+      "order3->apex": 4,
+      "apex->order3": 0,
+      "order3->order2": 0,
+      "order2->order1": 0
+    }
+  },
+  {
+    "seed": 42,
+    "entry": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "memory_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "weights_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "both": {
+      "correct_gate": 36,
+      "installed": 24,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "retained_workbench": 40,
+    "retained_language": {
+      "loss": 3.666547,
+      "correct": 402,
+      "windows": 1024
+    },
+    "aliases": {
+      "pebble": "return left and right",
+      "lantern": "return left or right",
+      "ribbon": "return left != right"
+    },
+    "sync_transfers": {
+      "order1->order2": 3,
+      "order2->order3": 3,
+      "order3->apex": 4,
+      "apex->order3": 0,
+      "order3->order2": 0,
+      "order2->order1": 0
+    }
+  },
+  {
+    "seed": 99,
+    "entry": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "memory_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "weights_only": {
+      "correct_gate": 12,
+      "installed": 8,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "both": {
+      "correct_gate": 36,
+      "installed": 24,
+      "unsafe_installs": 0,
+      "offers": 36
+    },
+    "retained_workbench": 40,
+    "retained_language": {
+      "loss": 3.728445,
+      "correct": 393,
+      "windows": 1024
+    },
+    "aliases": {
+      "lantern": "return left and right",
+      "ribbon": "return left or right",
+      "pebble": "return left != right"
+    },
+    "sync_transfers": {
+      "order1->order2": 3,
+      "order2->order3": 3,
+      "order3->apex": 4,
+      "apex->order3": 0,
+      "order3->order2": 0,
+      "order2->order1": 0
+    }
+  }
+]
