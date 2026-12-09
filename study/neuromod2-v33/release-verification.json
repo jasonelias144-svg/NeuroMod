@@ -1,0 +1,70 @@
+{
+  "circuit_comparisons_per_population_per_evaluation": 240,
+  "cold_native_states_and_tensor_bytes_reproduced": true,
+  "complete_download": {
+    "bytes": 1233407680,
+    "name": "NeuroMod2-v33.0.0-with-Qwen-full.zip",
+    "sha256": "49e4602c8d3615f5d9644a8c20163bd5bc97690124fa144f1c9be71d3bb38867",
+    "unauthenticated_download": true,
+    "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v33.0.0-study/NeuroMod2-v33.0.0-with-Qwen-full.zip"
+  },
+  "github_actions_run": "https://github.com/jasonelias144-svg/NeuroMod/actions/runs/48253184101",
+  "historical_discovery_tests": 366,
+  "historical_import_errors": 2,
+  "historical_tests_passing_with_metadata_adapter": 368,
+  "hosted_colab_executed": false,
+  "independent_builds_match_both_asset_hashes": true,
+  "live_world": "two local matched runs against the pinned Wayfarer code",
+  "mobile_browser_test": {
+    "available_residents": 5,
+    "residents_tested": [
+      7,
+      19
+    ],
+    "viewport_css_pixels": [
+      390,
+      844
+    ]
+  },
+  "native_only_download": {
+    "bytes": 445112432,
+    "name": "NeuroMod2-v33.0.0-full.zip",
+    "sha256": "ccd4505496c6aab85ccd4188229250e36ccda9a8764cfd25bb2ab44b3dacd10e",
+    "unauthenticated_download": true,
+    "url": "https://github.com/jasonelias144-svg/NeuroMod/releases/download/neuromod2-v33.0.0-study/NeuroMod2-v33.0.0-full.zip"
+  },
+  "native_tests_passing": 134,
+  "notebook_replay_and_optional_training_executed_locally": true,
+  "offline_restoration": {
+    "audit": {
+      "inherited": 1010,
+      "onnx_graphs": 5,
+      "qwen_files_verified": true,
+      "states": 1030,
+      "tensor_blobs": 312,
+      "tier_files": 20
+    },
+    "qwen": {
+      "accepted": false,
+      "attempt": 1,
+      "basis_inputs": 4,
+      "response": "[[\"X\", 0]]",
+      "route": [],
+      "well_formed": true
+    },
+    "world_choices_matched": true
+  },
+  "onnx_predictions_compared": 5315,
+  "original_files": 257,
+  "original_onnx_reproduced_byte_for_byte": true,
+  "original_release_suites_passed": 5,
+  "original_sha256": "632a1e830ebc7077fc7a8dec7c6b7173516b900b1e4e27d103af11d4585542e3",
+  "original_snapshot_file_bindings_verified": 8,
+  "original_tensors_matching_byte_for_byte": 7,
+  "original_training_steps": [
+    676,
+    724
+  ],
+  "v1_and_rust_regressions_passed": true,
+  "world_requests_and_responses_per_run": 5508
+}
