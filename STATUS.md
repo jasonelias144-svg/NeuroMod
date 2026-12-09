@@ -25,3 +25,5 @@ December 7, 2026. NeuroMod2 v9 preserves the 97-file original and adds five Form
 December 7, 2026. NeuroMod2 v10 preserves the 102-file original. Under stable conventions, carrying memory finished all 40 rooms and saved 160 inspections. After a reshuffle, keeping old meanings unchanged finished 4/40, while selective revision and a fresh start each finished 40/40. [Study, scores, and offline replay](study/neuromod2-v10/README.md). P4 review is pending.
 
 December 7, 2026. NeuroMod2 v11.0.0 preserves all 107 original files, independently rebuilds the five Theory of Opposites rungs, and ships the cumulative offline release. The learned two-door comparison correctly distinguished the members of all 640 synthetic pairs. See the [study and scope](study/neuromod2-v11/README.md). P4 review is pending.
+
+December 7, 2026. NeuroMod2 v12.0.0 preserves 112 original files and rebuilds rungs 67–71. Fitting the whole six-reading phrase settled 291 of 320 noisy delayed rehearsals, compared with 165 for adjacent changes and 320 for a fixed gentle correction. [Study and offline replay](study/neuromod2-v12/README.md). P4 review is pending.

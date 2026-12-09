@@ -117,6 +117,27 @@ def bridge_probability(logits, ports):
     return 1.0 / (1.0 + math.exp(-strongest))
 
 
+def feedback_choice(weights, history, gain, whole_phrase):
+    errors = []
+    for past, now in weights:
+        if whole_phrase:
+            shape = [1.0, 1.0]
+            for _ in history[2:]:
+                shape.append(shape[-1] + gain * (past * shape[-2] + now * shape[-1]))
+            amplitude = sum(s * x for s, x in zip(shape, history)) / sum(
+                s * s for s in shape
+            )
+            residuals = [x - amplitude * s for s, x in zip(shape, history)]
+        else:
+            residuals = [
+                c - b - gain * (past * a + now * b)
+                for a, b, c in zip(history, history[1:], history[2:])
+            ]
+        errors.append(sum(x * x for x in residuals) / len(residuals))
+    regime = min(range(2), key=errors.__getitem__)
+    return {"regime": regime, "gain": (1.25, 0.30)[regime], "errors": errors}
+
+
 def evaluate(
     db,
     seed,
@@ -128,6 +149,8 @@ def evaluate(
     alert_case=0,
     room_pair=0,
     bridge_case=0,
+    rehearsal=0,
+    noise="quiet",
 ):
     def state(name):
         row = db.execute(
@@ -297,6 +320,24 @@ def evaluate(
             "score": prob,
             "traversal": item["witness"],
         }
+    if "dynamics.feedback" in roles:
+        head = state("dynamics.feedback")
+        room = state("dynamics.rehearsals")[rehearsal]
+        history = room["decisions"][noise]["history"]
+        choices = {}
+        for policy in ("adjacent", "phrase"):
+            choice = feedback_choice(
+                head, history, room["probe_gain"], policy == "phrase"
+            )
+            trace = room["paths"]["gentle" if choice["regime"] else "brisk"]
+            choices[policy] = {**choice, "timing_errors": trace}
+        results["rehearsal"] = {
+            "index": rehearsal,
+            "noise": noise,
+            "observed": history,
+            "actual_delay_beats": room["lag"],
+            "choices": choices,
+        }
     return results
 
 
@@ -361,6 +402,19 @@ def main():
         choices=range(256),
         default=0,
         help="v11 two-door world to replay",
+    )
+    p.add_argument(
+        "--rehearsal",
+        type=int,
+        choices=range(128),
+        default=0,
+        help="v12 rehearsal room",
+    )
+    p.add_argument(
+        "--noise",
+        choices=("quiet", "noisy"),
+        default="quiet",
+        help="v12 observation track",
     )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
@@ -434,6 +488,8 @@ def main():
                 args.alert_case,
                 args.room_pair,
                 args.bridge_case,
+                args.rehearsal,
+                args.noise,
             )
         print(json.dumps(result, indent=2, ensure_ascii=False))
 

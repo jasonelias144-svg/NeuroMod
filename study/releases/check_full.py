@@ -281,6 +281,41 @@ def check(level, root):
                     ]
                     == cases[-1]["witness"]
                 )
+            if level >= 12:
+                from play import feedback_choice
+
+                head = models["dynamics.feedback"]
+                rooms = models["dynamics.rehearsals"]
+                assert len(rooms) == 128
+                for room in rooms:
+                    for observed in room["decisions"].values():
+                        history = observed["history"]
+                        for method in ("adjacent", "phrase"):
+                            params = (history, room["probe_gain"], method == "phrase")
+                            native = head.choose(*params)
+                            portable = feedback_choice(head.snapshot(), *params)
+                            assert (
+                                native["gain"]
+                                == portable["gain"]
+                                == observed[method]["gain"]
+                            )
+                            for vals in zip(
+                                native["errors"],
+                                portable["errors"],
+                                observed[method]["errors"],
+                            ):
+                                assert all(
+                                    math.isclose(vals[0], v, abs_tol=1e-12)
+                                    for v in vals
+                                )
+                last = play(
+                    "--seed", str(seed), "--rehearsal", "127", "--noise", "noisy"
+                )["rehearsal"]
+                assert (
+                    last["choices"]["phrase"]["gain"]
+                    == rooms[-1]["decisions"]["noisy"]["phrase"]["gain"]
+                )
+                assert all(len(v) <= 16 for v in models["dynamics.ledgers"].values())
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -315,5 +350,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 12):
+        for edition in range(1, 13):
             check(edition, Path(tmp))

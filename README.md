@@ -40,3 +40,7 @@ The [v10 Sovereign Mind study](study/neuromod2-v10/README.md) tests the cost of 
 ## NeuroMod2 v11.0.0
 
 The [Theory of Opposites study](study/neuromod2-v11/README.md) compares four finite solvers and tests whether a resident can traverse two doors that meet on a public map. [Full offline model](packages/NeuroMod2-v11.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v11.0.0-colab.zip) · [Gemini’s original ZIP](packages/NeuroMod-v11.0.0.zip) · [Frozen original files](reference/python/v11.0.0)
+
+## NeuroMod2 v12.0.0
+
+The [dynamics study](study/neuromod2-v12/README.md) follows the Theory of Opposites into feedback, handover, logic and scaling. Its five-seed rehearsal compares immediate and one-beat-late corrections. [Full offline model](packages/NeuroMod2-v12.0.0-full.zip) · [Optional Colab kit](packages/NeuroMod2-v12.0.0-colab.zip) · [Gemini’s original ZIP](packages/NeuroMod-v12.0.0.zip) · [Frozen original files](reference/python/v12.0.0)

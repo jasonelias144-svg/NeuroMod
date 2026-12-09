@@ -1,6 +1,6 @@
-# NeuroMod2 v11.0.0
+# NeuroMod2 v12.0.0
 
-The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v11/study/neuromod2-v11/README.md)
+The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v12/study/neuromod2-v12/README.md)
 
 Version 5 ships sharded SQLite memory, the trained perspective models, and agents for five inquiry worlds. Run `python3 play.py --record 12` from the full ZIP to see how four successive models interpret one observation. With the native runtime installed, use `python3 inquiry.py --replay 7` for the seven-world study.
 
@@ -85,3 +85,7 @@ Unzip the full release and run `python3 play.py --seed 19 --alert-case 195` to r
 ## The Theory of Opposites in v11
 
 Compare `python3 play.py --bridge-case 0` with `python3 play.py --bridge-case 1` in the extracted full edition. Both room maps show A → B → C. Check the arrival and departure ports to see who can finish. The package contains five fitted PyTorch decision tables and 1,280 recorded trials, along with the finite predicate, transformation, joint constraint and trajectory solvers. With native dependencies installed, `python3 opposites_study.py --replay 7` uses the archived weights to reproduce that seed’s results.
+
+## Delayed feedback in v12
+
+From the full download run `python3 play.py --seed 7 --rehearsal 1 --noise noisy`. It replays a simulated rehearsal where two uses of the same measurements lead to different corrections. Switch the noise setting to `quiet` to read the same timing sensors with less jitter. The offline player uses standard Python and SQLite. With PyTorch and NumPy installed, `python3 dynamics_study.py --replay 7` also reruns the feedback, support transfer, lattice, scaling and combined arenas.
