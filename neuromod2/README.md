@@ -1,4 +1,4 @@
-# NeuroMod2 v8.0.0
+# NeuroMod2 v9.0.0
 
 The full edition ships a populated SQLite model, the native sources, the original release, and offline inference. Unzip the full package and run `python3 play.py` or `python3 play.py --weights sign`. The complete installed runtime uses PyTorch and NumPy. The portable player only requires standard Python with SQLite. [Full edition and reproduction instructions](https://github.com/jasonelias144-svg/NeuroMod/blob/codex/neuromod2-v5/study/neuromod2-v5/README.md)
 
@@ -73,3 +73,7 @@ The `neuromod2.governance` module supplies a learned constellation of values, a 
 ## Stewardship in v8
 
 From the unpacked full edition, run `python3 play.py --seed 7 --handoff 0` to inspect two teams that reached the same handoff. The output includes the release turn, a prediction computed from the stored weights, and the recorded outcome after the steward left. Try `python3 play.py --readiness 72 87 90`, then change the final number to 18 to see how resources change the estimate. Both commands use standard Python and SQLite. With the native dependencies installed, run `python3 strategy_study.py --replay 7` to rerun all five experiments in the original game environments.
+
+## The Formless Way in v9
+
+Run `python3 play.py --seed 7 --camera-case 7` inside the full download. The standard-library player recomputes the model’s estimates from the stored weights and readings. It shows the initial narrative, the branch selected after observation and the later outcome. Use `python3 way_study.py --replay 7` with the native dependencies installed to rerun the threshold, geometry, revision, mastery and combined studies.

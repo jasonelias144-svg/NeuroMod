@@ -91,7 +91,21 @@ def release_readout(head, values):
     }
 
 
-def evaluate(db, seed, record=0, case=0, council_turn=0, handoff=0):
+def camera_readout(head, story, readings, counts):
+    story_weight, camera_weight = head["weights"]
+    lead = max(range(4), key=story.__getitem__)
+    scores = [
+        math.log(counts[i])
+        + story_weight * (i == lead)
+        + camera_weight * sum(frame[i] for frame in readings)
+        for i in range(4)
+    ]
+    top = max(scores)
+    terms = [math.exp(value - top) for value in scores]
+    return [term / sum(terms) for term in terms]
+
+
+def evaluate(db, seed, record=0, case=0, council_turn=0, handoff=0, camera_case=0):
     def state(name):
         row = db.execute(
             "SELECT data FROM states WHERE seed=? AND role=?", (seed, name)
@@ -205,6 +219,26 @@ def evaluate(db, seed, record=0, case=0, council_turn=0, handoff=0):
                 "completed": trial["outcome"]["clean_completion"],
             }
         results["handoff"] = result
+    if "way.evidence" in roles:
+        item = state("way.cases")[camera_case]
+        head = state("way.evidence")
+        estimates = [
+            camera_readout(head, item["story"], item["readings"][:n], item["prior"])
+            for n in range(item["reads"] + 1)
+        ]
+        choice = max(range(4), key=estimates[-1].__getitem__)
+        if choice != item["choice"]:
+            raise ValueError("camera replay differs from the recorded decision")
+        results["camera_case"] = {
+            "case": camera_case,
+            "situation": item["situation"],
+            "prior": item["prior"],
+            "story_choice": item["before"],
+            "observations": item["readings"][: item["reads"]],
+            "estimates": estimates,
+            "choice": choice,
+            "observed_outcome": item["truth"],
+        }
     return results
 
 
@@ -241,6 +275,13 @@ def main():
         choices=range(12),
         default=0,
         help="paired v8 release episode to inspect",
+    )
+    p.add_argument(
+        "--camera-case",
+        type=int,
+        choices=range(144),
+        default=0,
+        help="paired v9 decision to replay from the archived readings",
     )
     options = p.add_mutually_exclusive_group()
     options.add_argument(
@@ -304,7 +345,13 @@ def main():
             result = json.loads(row[0])
         else:
             result = evaluate(
-                db, args.seed, args.record, args.case, args.council_turn, args.handoff
+                db,
+                args.seed,
+                args.record,
+                args.case,
+                args.council_turn,
+                args.handoff,
+                args.camera_case,
             )
         print(json.dumps(result, indent=2, ensure_ascii=False))
 

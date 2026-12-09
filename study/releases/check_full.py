@@ -220,6 +220,32 @@ def check(level, root):
                 assert all(
                     len(ledger) == 16 for ledger in models["strategy.memory"].values()
                 )
+            if level >= 9:
+                from play import camera_readout
+
+                head = models["way.evidence"]
+                cases = models["way.cases"]
+                assert len(cases) == 144
+                for item in cases:
+                    evidence = item["readings"][: item["reads"]]
+                    native = head.posterior(item["story"], evidence, item["prior"])
+                    portable = camera_readout(
+                        head.snapshot(), item["story"], evidence, item["prior"]
+                    )
+                    assert all(
+                        math.isclose(p, n, abs_tol=1e-12)
+                        and math.isclose(n, r, abs_tol=1e-12)
+                        for p, n, r in zip(
+                            portable, native, item["posterior"], strict=True
+                        )
+                    )
+                    assert max(range(4), key=portable.__getitem__) == item["choice"]
+                assert (
+                    play("--seed", str(seed), "--camera-case", "143")["camera_case"][
+                        "choice"
+                    ]
+                    == cases[-1]["choice"]
+                )
         for name, expected in manifest["documents"].items():
             assert (
                 digest(
@@ -254,5 +280,5 @@ def check(level, root):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        for edition in range(1, 9):
+        for edition in range(1, 10):
             check(edition, Path(tmp))

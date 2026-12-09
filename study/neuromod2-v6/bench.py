@@ -26,6 +26,8 @@ if (HERE / "NeuroMod-v7.0.0.zip").is_file():
     original = HERE / "NeuroMod-v7.0.0.zip"
 if (HERE / "NeuroMod-v8.0.0.zip").is_file():
     original = HERE / "NeuroMod-v8.0.0.zip"
+if (HERE / "NeuroMod-v9.0.0.zip").is_file():
+    original = HERE / "NeuroMod-v9.0.0.zip"
 sys.path.insert(
     0,
     str(

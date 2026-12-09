@@ -27,6 +27,14 @@ def load(role, seed=7, database=None):
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError("checkpoint is corrupt")
     data = json.loads(raw)
+    if role == "way.evidence":
+        from neuromod2.formless import CameraModel
+
+        return CameraModel(data).eval()
+    if role == "way.geometry":
+        from neuromod2.formless import Geometry
+
+        return Geometry(data)
     if role == "release":
         from neuromod2.stewardship import ReleaseHead
 
