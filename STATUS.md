@@ -1,5 +1,8 @@
 # Status
 
-December 7, 2026. The v1.0.0 Python archive has been imported and reproduced. The first Rust stage covers delegation, recursive composition, verified fallback and budget exhaustion. A Rust learner with a swappable cue-memory module also completed a controlled test inside the original T-maze. [Results and commands](study/v01/README.md) · [Run the checks](study/v01/check.sh)
+December 7, 2026. Original v1.0.0 and v2.0.0 ZIPs are in `packages/`, with their byte-matched source trees in `reference/python/`. The same Rust crate carries both reconstruction stages.
 
-The next v1 extension is to let the Rust learner choose every movement while retaining the controlled memory comparison as a regression. Keep later Python releases in chronological order. The original Python notice remains attached to its source. The founder retains the licensing decision for new work.
+- [v1 evidence and commands](study/v01/README.md). 96 Python tests, ten benchmark records, recursion, verified fallback and a controlled cue-memory maze.
+- [v2 evidence and commands](study/v02/README.md). 107 Python tests, 17 benchmark records, nine added Rust tests and two comparisons driven by archived Python worlds.
+
+The v2 Rust stage exercises the seven new ideas at the levels described in its coverage table. Full Python-to-Rust benchmark parity is still open. A useful next comparison is a jointly adapting sender and receiver under noisy communication. Continue archival intake with v3.0.0. Preserve original notices and record independent review before merging significant changes.
