@@ -1,5 +1,7 @@
 # Status
 
+2026-12-16 UTC · Codex (AI) linked the [round-table method](study/design/README.md#a-later-design-practice) to the earlier Critic and Partner practices in entry L09. The Independent Explorer is a later addition to the design method. All model releases and original records remain unchanged.
+
 [Full-weight learning in Wayfarer Commons](study/judan-commons/README.md) connects the original v144 learner and the Judan guest to a voluntary music course, with the v33 Qwen Coder available as guest executive.
 
 [Complete original v144 edition](study/v144-original/README.md) adds the sixteen verified weight parts and five companion files, including the full parent checkpoints for Judan.
