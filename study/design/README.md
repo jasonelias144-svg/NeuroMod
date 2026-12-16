@@ -4,6 +4,21 @@
 
 Read the [SQLite contract and compatibility findings](sqlite.md) for the first outstanding implementation gap. The [chronological index](releases.md) covers the pre-release work and every version from 1 through 77. The [source concordance](concordance.tsv) locates all 305 marked exchanges in reading order, including repeated prompts, delivery-only turns and the unanswered final arrow.
 
+## A later design practice
+
+Entry [L09](#learning-development-and-agency) records two complementary
+practices. Take the role of a critic toward your own proposal. Take the role
+of a partner toward someone else’s idea and develop one part of it. In a
+later return to the original problem, a different line of inquiry led to
+[Glion](https://github.com/jasonelias144-svg/Glion). That experience suggests
+a third role, the **Independent Explorer**.
+
+The [round-table method](https://github.com/jasonelias144-svg/policy-handbook/blob/main/standards/round-table.md)
+shows how to try all three and keep disagreements on record. Its
+[worked example](https://github.com/jasonelias144-svg/policy-handbook/blob/main/standards/round-table.md#a-proposed-next-experiment)
+asks what a replacement model needs to continue an interrupted task. This
+is a proposed study. The original entries below keep their historical scope.
+
 ## How to use the evidence
 
 The source is the supplied edition of `013-17-17-GMNI-Quantum_AI.txt`, 4,539,106 bytes, SHA-256 `d18d02ed5872321c5ac8a09cdd4a6a2c1bf15dd4aace58ff77b2b4a0e96600ca`. L numbers count from one in that file. The earlier copy described inside v24 has a different digest and ends sooner. Use version, rung and source location together. V23 uses rung numbers 112–121 again. The numbered releases are milestones in one conversation, with many experiments and a changing level of detail.
