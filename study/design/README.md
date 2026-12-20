@@ -62,6 +62,8 @@ The source is the supplied edition of `013-17-17-GMNI-Quantum_AI.txt`, 4,539,106
 
 ## Evaluation, governance and delivery
 
+**Current review route.** E09 records the arrangement when Jason and Gemini spoke. Send new handoffs to Claude under [decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md). The evidence and attribution requirements still apply.
+
 | ID | Origin and decision | Consequence for the rebuild |
 | --- | --- | --- |
 | E01 | **Jason and Gemini**, L2034–3213, L9109–10376. Build invariant tests before expanding. Replace superficial answer matching with executable domain checks. Benchmark the assembled system against components on quality, calibration and cost. Escalate easy challenges and retain the failed pass. | Alongside each successful fixture keep an input that the simpler mechanism fails and the verifier rejects. Trace the fallback actually selected. |
