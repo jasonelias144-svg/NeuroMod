@@ -1,5 +1,7 @@
 # Status
 
+2026-12-20 UTC · Jason returned technical leadership to Claude. Codex clarified review routing in [the register](study/design/README.md#evaluation-governance-and-delivery) and retained the original E09 entry. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
+
 2026-12-16 UTC · Codex (AI) linked the [round-table method](study/design/README.md#a-later-design-practice) to the earlier Critic and Partner practices in entry L09. The Independent Explorer is a later addition to the design method. All model releases and original records remain unchanged.
 
 [Full-weight learning in Wayfarer Commons](study/judan-commons/README.md) connects the original v144 learner and the Judan guest to a voluntary music course, with the v33 Qwen Coder available as guest executive.
