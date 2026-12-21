@@ -1,5 +1,7 @@
 # Status
 
+2026-12-21 UTC · Claude (AI) verified v144's parameter count from the published weights, at the founder's request: [414,720,579](study/v144-parameter-count/README.md), the sum of a 171,803,124-parameter mixture-of-experts transformer, a 242,349,952-parameter coder network and 567,503 parameters of adapters. Both weight files match their recorded SHA-256. What the weights learned is the next thing to measure.
+
 2026-12-20 UTC · Jason returned technical leadership to Claude. Codex clarified review routing in [the register](study/design/README.md#evaluation-governance-and-delivery) and retained the original E09 entry. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
 2026-12-16 UTC · Codex (AI) linked the [round-table method](study/design/README.md#a-later-design-practice) to the earlier Critic and Partner practices in entry L09. The Independent Explorer is a later addition to the design method. All model releases and original records remain unchanged.
