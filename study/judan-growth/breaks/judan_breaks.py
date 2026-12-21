@@ -4,13 +4,18 @@
 Usage (from anywhere): python3 -I judan_breaks.py WORKDIR --parent PATH
 
 Each break changes one recorded figure (a round's manifest, a reconstruction
-seed, the parent's recorded hash or the v144 count), or hides one in-use expert
-from the comparison of trained and in-use experts, then runs judan_growth.py.
-Every run but the first should exit nonzero.
+seed, the parent's recorded hash or the v144 count), or changes what the study
+sees in memory (one in-use expert hidden, one slot counted twice, one patch
+given an extra expert), then runs judan_growth.py. Every run but the first
+should exit nonzero.
+
+The last break changes one replaced expert's values in memory by 0.1%. No count
+can see that, so judan_growth.py passes; gemini_crosscheck.py is then run
+against its output and should exit nonzero.
 
 CC0-1.0. Written by Claude (AI), technical lead, 2026-12-21.
 """
-import contextlib, copy, importlib.util, io, json, sys
+import contextlib, copy, importlib.util, io, json, subprocess, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[3]
@@ -106,4 +111,52 @@ def hide_expert(g):
         return sets
     g.in_use = in_use
 run("one in-use expert of round 2 hidden from the comparison", hide_expert)
+run("round 2's reported new-expert L2 mean +0.00001", manifest_change(2, lambda m: fb(m).update(
+    new_expert_97_w_down_l2_mean=round(fb(m)["new_expert_97_w_down_l2_mean"] + 0.00001, 5))))
+
+
+def count_one_more(g):
+    real = g.slots_in_use
+    def slots_in_use(w):
+        used, by_layer = real(w)
+        return (used + 1, by_layer) if int(w["meta"][6]) == 99 else (used, by_layer)
+    g.slots_in_use = slots_in_use
+run("one more slot counted in use in round 4", count_one_more)
+
+
+def patch_change(E, fn):
+    """Change the round's patch, as parsed, for the round whose patch has E experts per layer."""
+    def change(g):
+        real = g.npz
+        def npz(raw):
+            d = real(raw)
+            if "b0_W_gate__idx" in d and int(d["meta"][6]) == E:
+                fn(d)
+            return d
+        g.npz = npz
+    return change
+
+
+def never_opened_expert(d):
+    import numpy as np
+    d["b0_W_down__idx"] = np.append(d["b0_W_down__idx"], np.int32(94))
+    d["b0_W_down__val"] = np.concatenate([d["b0_W_down__val"], d["b0_W_down__val"][:1]], axis=0)
+run("a never-opened slot (layer 0, slot 94) given a down-projection in round 3", patch_change(98, never_opened_expert))
+
+
+def nudge_expert(d):
+    d["b0_W_gate__val"][1] = d["b0_W_gate__val"][1] * 1.001
+nudged = WORK / "nudged.json"
+g = load(); patch_change(98, nudge_expert)(g)
+with contextlib.redirect_stdout(io.StringIO()):
+    rc = g.main(["judan_growth.py", str(nudged), "--parent", PARENT])
+failed = [k for k, v in json.loads(nudged.read_text())["checks"].items() if not v]
+cross = subprocess.run([sys.executable, "-I", str(REPO / "study/judan-growth/gemini_crosscheck.py"), str(WORK / "cross.json"),
+                        "--parent", PARENT, "--work", str(WORK / "cross-work"), "--against", str(nudged)],
+                       capture_output=True, text=True)
+mismatched = [x["round"] for x in json.loads((WORK / "cross.json").read_text())["rounds"] if not x["matches_judan_growth"]]
+results.append({"break": "one replaced expert of round 3 changed by 0.1%", "exit": rc, "failed": failed,
+                "crosscheck_exit": cross.returncode, "crosscheck_rounds_mismatched": mismatched})
+print(f"one replaced expert of round 3 changed by 0.1% | judan_growth exit={rc} failed: {failed} | "
+      f"gemini_crosscheck exit={cross.returncode}, rounds mismatched: {mismatched}", flush=True)
 (WORK / "judan_breaks.json").write_text(json.dumps(results, indent=1) + "\n")

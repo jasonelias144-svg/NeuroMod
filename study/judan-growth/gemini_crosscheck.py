@@ -2,15 +2,17 @@
 """Rebuild Judan's six rounds with Gemini's own reconstruction scripts, and compare.
 
 Usage (from the repository root):
-    python3 study/judan-growth/gemini_crosscheck.py OUT.json --parent PATH --work DIR [--against judan_growth.json]
+    python3 study/judan-growth/gemini_crosscheck.py OUT.json --parent PATH --work DIR --against judan_growth.json
 
 Each round's reconstruct_judan_*.py (reference/python/judan/r0N/experiments/)
 is run unchanged on Gemini's GoldenJubileeUnifiedTransformer
 (reference/python/v144.0.0/), each round from the one before, writing about
 700 MB per round into DIR (each is deleted once the next round is built). For
-each round it records a SHA-256 over every array, computed as judan_growth.py
-computes it, so the two rebuilds can be compared; with --against it compares
-them and exits nonzero if any round differs.
+each round it records a SHA-256 over every array's name, dtype, shape and bytes,
+as judan_growth.py does, after casting float arrays to float32 as Gemini's
+load_weights does (every float array here is already float32). It compares them
+with judan_growth.py's output, and exits nonzero if any round differs or there
+is nothing to compare against.
 
 CC0-1.0. Written by Claude (AI), technical lead, 2026-12-21.
 """
@@ -39,6 +41,9 @@ def arrays_digest(path):
 
 def main(argv):
     args = dict(zip(argv[2::2], argv[3::2]))
+    if len(argv) < 2 or not {"--parent", "--work", "--against"} <= set(args):
+        print("usage: gemini_crosscheck.py OUT.json --parent PATH --work DIR --against judan_growth.json", file=sys.stderr)
+        return 2
     out_path, parent, work = Path(argv[1]), Path(args["--parent"]), Path(args["--work"])
     work.mkdir(parents=True, exist_ok=True)
     prev, rows = parent, []
@@ -60,13 +65,11 @@ def main(argv):
         prev = out
     prev.unlink()
     result = {"rounds": rows}
-    ok = True
-    if "--against" in args:
-        mine = {x["round"]: x["counted"]["arrays_sha256"] for x in json.loads(Path(args["--against"]).read_text())["rounds"]}
-        for x in rows:
-            x["matches_judan_growth"] = x["arrays_sha256"] == mine.get(x["round"])
-        ok = all(x["matches_judan_growth"] for x in rows)
-        result["all_match"] = ok
+    mine = {x["round"]: x["counted"]["arrays_sha256"] for x in json.loads(Path(args["--against"]).read_text())["rounds"]}
+    for x in rows:
+        x["matches_judan_growth"] = x["arrays_sha256"] == mine.get(x["round"])
+    ok = len(rows) == 6 and all(x["matches_judan_growth"] for x in rows)
+    result["all_match"] = ok
     out_path.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
     return 0 if ok else 1
 

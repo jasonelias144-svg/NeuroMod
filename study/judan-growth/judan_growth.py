@@ -209,6 +209,7 @@ def main(argv):
     coder = V144["coder"]["parameters"]
     adapters_total, adapters_count = V144["adapters"]["counted_parameters_in_manifest_figure"], V144["adapters"]["adapters_in_manifest_figure"]
     prev_combined = V144["counted_total_86_adapters"]
+    stage_used = stage0["slots_in_use"]
     for r in range(1, 7):
         m = manifest(r)
         rep = round_figures(r, m)
@@ -227,12 +228,14 @@ def main(argv):
         born = {}  # expert index -> the round that added it
         for rr in rounds:
             born[rr["counted"]["experts_per_layer"] - 1] = rr["round"]
+        bias_before = [w[f"b{i}_b_router"].copy() for i in range(int(w["meta"][8]))]
         add_zero_routed_expert(w, step["seed"], step["init_bias"])
         L, E = int(w["meta"][8]), int(w["meta"][6]) + 1
         new_e = E - 1
         seeded_new = {f"b{i}_{n}": w[f"b{i}_{n}"][new_e].copy() for i in range(L) for n in ("W_gate", "W_up")}
         # Each of the three expert arrays names its own replaced experts.
-        replaced, differ, expert_rel, by_array = [], 0, [], {n: 0 for n in EXPERT_ARRAYS}
+        replaced, differ, by_array = [], 0, {n: 0 for n in EXPERT_ARRAYS}
+        array_rel = {n: [] for n in EXPERT_ARRAYS}  # per array, over replaced experts whose array wasn't all zero
         for i in range(L):
             layer = set()
             for n in EXPERT_ARRAYS:
@@ -243,14 +246,19 @@ def main(argv):
                     if not np.array_equal(w[f"b{i}_{n}"][e], val[k]):
                         layer.add(e)
                     if e != new_e and np.any(w[f"b{i}_{n}"][e] != 0):
-                        expert_rel.append(rel_change(val[k], w[f"b{i}_{n}"][e]))
+                        array_rel[n].append(rel_change(val[k], w[f"b{i}_{n}"][e]))
                 w[f"b{i}_{n}"][idx] = val
             replaced.append(sorted({int(e) for n in EXPERT_ARRAYS for e in patch[f"b{i}_{n}__idx"]}))
             differ += len(layer)
         dense_keys = [k for k in patch if not (k.endswith("__idx") or k.endswith("__val"))]
         for k in dense_keys:
             w[k] = patch[k]
-        # What the round changed.
+        # What the round changed. Before training, each round's script opens the new expert and the first
+        # dormant slot of each layer (router bias below -1): it sets their bias to 0 and draws a small router
+        # column. Opened here means a slot whose bias was below -1 before the round and isn't after it.
+        opened = [{int(e) for e in range(new_e + 1)
+                   if (bias_before[i][e] < -1.0 if e < new_e else True) and w[f"b{i}_b_router"][e] >= -1.0}
+                  for i in range(L)]
         groups = {}
         for g, names in DENSE_GROUPS.items():
             keys = [f"b{i}_{n}" for i in range(L) for n in names]
@@ -259,6 +267,11 @@ def main(argv):
             else:
                 new = np.concatenate([w[k].ravel() for k in keys]); old = np.concatenate([before[k].ravel() for k in keys])
             groups[g] = {"relative_change": rel_change(new, old), "corr_with_previous": corr(new, old)}
+        # The router's old columns and biases without the slots opened this round.
+        keep = [[e for e in range(new_e) if e not in opened[i]] for i in range(L)]
+        new = np.concatenate([np.concatenate([w[f"b{i}_W_router"][:, keep[i]].ravel(), w[f"b{i}_b_router"][keep[i]]]) for i in range(L)])
+        old = np.concatenate([np.concatenate([before[f"b{i}_W_router"][:, keep[i]].ravel(), before[f"b{i}_b_router"][keep[i]]]) for i in range(L)])
+        groups["router_without_opened_slots"] = {"relative_change": rel_change(new, old), "corr_with_previous": corr(new, old)}
         for g, keys in (("embeddings_and_output", ("W_tok", "W_lm", "rms_final_g")),
                         ("prediction_heads", [k for k in w if re.match(r"m\d+_", k)])):
             new = np.concatenate([w[k].ravel() for k in keys]); old = np.concatenate([before[k].ravel() for k in keys])
@@ -268,11 +281,23 @@ def main(argv):
         new_gate_up_rel = float(np.mean([rel_change(w[k][new_e], seeded_new[k]) for k in seeded_new]))
         used, used_by_layer = slots_in_use(w)
         used_after = in_use(w)
-        woke = {"v144_slot": 0, "earlier_round": 0, "this_round": 0}
+        woke = {"new_expert_opened_this_round": 0, "v144_slot_opened_this_round": 0,
+                "earlier_new_expert_opened_earlier": 0, "v144_slot_opened_earlier": 0, "never_opened": 0}
         for i in range(L):
             for e in used_after[i] - used_before[i]:
-                woke["this_round" if e == new_e else "earlier_round" if e in born else "v144_slot"] += 1
+                if e in opened[i]:
+                    woke["new_expert_opened_this_round" if e == new_e else "v144_slot_opened_this_round"] += 1
+                elif bias_before[i][e] >= -1.0 if e < new_e else False:
+                    woke["earlier_new_expert_opened_earlier" if e in born else "v144_slot_opened_earlier"] += 1
+                else:
+                    woke["never_opened"] += 1
         stopped = sum(len(used_before[i] - used_after[i]) for i in range(L))
+        opened_count = {"new_experts": sum(new_e in o for o in opened), "older_slots": sum(len(o - {new_e}) for o in opened),
+                        "older_slots_from_v144": sum(1 for o in opened for e in o - {new_e} if e not in born)}
+        # Gemini's own rule for a slot in use: the down-projection's L2 norm above 1e-6.
+        norms = [np.linalg.norm(w[f"b{i}_W_down"].reshape(E, -1), axis=1) for i in range(L)]
+        used_gemini = sum(int((n > 1e-6).sum()) for n in norms)
+        smallest_in_use = float(min(n[n > 0].min() for n in norms))
         included = [(i, n) for i in range(L) for n in ("W_gate", "W_up") if new_e in patch[f"b{i}_{n}__idx"].tolist()]
         seeded_equal = all(np.array_equal(w[f"b{i}_{n}"][new_e], seeded_new[f"b{i}_{n}"]) for i, n in included)
         # Where training updated the new expert's gate and up projections, how far they moved from the seeded draw:
@@ -285,9 +310,10 @@ def main(argv):
         row["what_training_changed"] = {
             "experts_replaced_by_layer": replaced, "experts_replaced": sum(len(x) for x in replaced),
             "expert_arrays_replaced": by_array, "experts_replaced_that_differ": differ,
-            "newly_in_use": woke, "stopped_being_in_use": stopped,
+            "slots_opened": opened_count, "newly_in_use": woke, "stopped_being_in_use": stopped,
+            "slots_in_use_gemini_rule": used_gemini, "smallest_in_use_w_down_l2": smallest_in_use,
             "replaced_equals_in_use": all(set(replaced[i]) == used_after[i] for i in range(L)),
-            "old_experts_relative_change_median": float(np.median(expert_rel)) if expert_rel else None,
+            "replaced_experts_relative_change_median": {n: (float(np.median(v)) if v else None) for n, v in array_rel.items()},
             "dense": groups,
             "new_expert": {"w_down_nonzero_layers": int(np.count_nonzero(np.any(new_down != 0, axis=(1, 2)))),
                            "w_down_l2_by_layer": new_l2, "w_down_l2_mean": float(np.mean(new_l2)),
@@ -313,6 +339,9 @@ def main(argv):
             delta = npz(draw)
             float_arrays = {k: a for k, a in delta.items() if a.dtype.kind == "f"}
             added = sum(int(a.size) for a in float_arrays.values())
+            old_h = int(delta["old_h"][0])
+            unread = delta["W2_bottom"][:, :old_h]  # Gemini's loader reads only W2_bottom[:, old_h:]
+            coder_row.update({"w2_bottom_unread_block": {"parameters": int(unread.size), "all_zero": bool(not np.any(unread))}})
             coder_row.update({"delta_file_sha256": sha256(draw), "delta_file_bytes": len(draw),
                               "delta_sha256_matches_manifest": sha256(draw) == c["delta_patch_sha256"],
                               "delta_bytes_match_manifest": len(draw) == c["delta_patch_bytes"],
@@ -336,6 +365,10 @@ def main(argv):
             "total": total == rep["combined"],
             "trained_experts_are_the_in_use_ones": row["what_training_changed"]["replaced_equals_in_use"],
             "new_expert_starts_from_its_seed": bool(included) and seeded_rel < 0.01,
+            "only_opened_slots_come_into_use": woke["never_opened"] == 0,
+            "in_use_counts_add_up": used == stage_used + sum(woke.values()) - stopped,
+            "in_use_rules_agree": used_gemini == used,
+            "new_expert_w_down_l2_mean": round(float(np.mean(new_l2)), 5) == rep["new_expert_w_down_l2_mean"],
         }
         if rep["coder_v2"]:
             rows_checks["coder_growth_counted"] = coder_row["counted_added"] == rep["coder_v2"]["total_param_delta"]
@@ -344,6 +377,7 @@ def main(argv):
         for k, ok in rows_checks.items():
             checks[f"round{r}_{k}"] = ok
         prev_combined = total
+        stage_used = used
         rounds.append(row)
         print(f"round {r}: transformer {counted['transformer']:,} (reported {rep['transformer']:,}), "
               f"slots in use {used}/{E * L} (reported {rep['slots_in_use']}), total {total:,} (reported {rep['combined']:,}); "

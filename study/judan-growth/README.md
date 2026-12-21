@@ -16,11 +16,19 @@ patch holds the dense arrays in full and only the routed experts that training
 changed. Gemini's reconstruction script for each round rebuilds it from the
 round before:
 1. add a routed expert to every layer, from a fixed seed (145 to 150), with
-   its down-projection at zero and its router bias at −12;
+   its down-projection at zero;
 2. overlay the patch.
 
 Round 1 starts from v144's stage-0 weights, whose 414,720,579 parameters
 `study/v144-parameter-count` verified.
+
+**Before training, each round opened slots for it.** Gemini's round scripts
+(`round_0N_*_capstone.py` in each round's `experiments/`) take two slots in
+every layer: the new expert and the first dormant slot, one whose router bias
+is below −1. They set both biases to 0 and draw a small router column for each,
+then train. So 24 slots are opened in each round. The patch carries the result:
+its router arrays replace the rebuilt ones, so the new expert's starting bias of
+−12, which the reconstruction script sets, never reaches the rebuilt weights.
 
 **Measured: the rebuild is exact.**
 - `judan_growth.py` rebuilds the rounds this way.
@@ -54,48 +62,71 @@ Round 1 starts from v144's stage-0 weights, whose 414,720,579 parameters
 - **The adapters** go from v144's 86 (567,503 parameters) to 92 (575,921). Each
   round's new one is counted under the rule used for v144's, and matches its
   recorded SHA-256.
-- A slot is **in use** when its down-projection isn't all zero. Gemini's
-  "active expert slots" are the same count.
+- **Slots in use** are counted as the next section defines them, and equal
+  Gemini's "active expert slots" every round.
 
 ## Measured: what each round's training changed
 
-**Training changed the experts in use, and only those.** In every layer of
-every round, the experts the patch replaced are exactly the ones in use after
-it. None stopped being in use.
+**Only opened slots came into use, and training changed exactly the experts in
+use.**
+- No slot that was never opened came into use.
+- In every layer of every round, the experts the patch replaced are exactly
+  the ones in use after it.
+- None stopped being in use.
 
-**The experts in use grew from 53 to 175.** Each round, some of v144's dormant
-slots woke, and so did some experts added in earlier rounds:
+A slot is **in use** when its down-projection isn't all zero. Gemini's scripts
+count a slot when that projection's L2 norm is above 10⁻⁶. The two rules give
+the same count every round; the smallest norm in use is 1.8 × 10⁻⁶, in round 6.
 
-| Round | v144 slots woken | Earlier rounds' experts woken | This round's new experts learning | In use after |
-| --- | ---: | ---: | ---: | ---: |
-| 1 | 12 | 0 | 12 of 12 | 77 |
-| 2 | 12 | 0 | 11 of 12 | 100 |
-| 3 | 10 | 0 | 9 of 12 | 119 |
-| 4 | 6 | 2 | 8 of 12 | 135 |
-| 5 | 13 | 4 | 7 of 12 | 159 |
-| 6 | 7 | 4 | 5 of 12 | 175 |
+**The experts in use grew from 53 to 175, all from opened slots.** Each round
+opened 12 new experts and 12 older slots. Most came into use in the round they
+were opened; some did one or two rounds later:
 
-A new expert "learns" when its down-projection leaves its zero start.
-
-**The new experts learn less each round.** The mean L2 norm of a new expert's
-down-projection is 0.00336 in round 1, then 0.00209, 0.00138, 0.00089 and
-0.00079, and 0.00004 in round 6. These equal the reported figures. Its gate and
-up projections barely move from their seeded start, by at most 2 × 10⁻⁶.
-
-**The rest changes a little each round**, as continued training does. The
-relative change since the round before:
-
-| Round | Attention | Shared expert | Router (old columns) | Embeddings and output | Prediction heads | Replaced experts, median |
+| Round | Opened | New expert, opened this round | Older slot, opened this round | Earlier new expert, opened before | v144 slot, opened before | In use after |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 0.28% | 0.16% | 3.2% | 0.47% | 0.08% | 3.1 × 10⁻⁴ |
-| 2 | 0.28% | 0.17% | 3.2% | 0.49% | 0.10% | 2.2 × 10⁻⁴ |
-| 3 | 0.26% | 0.17% | 3.2% | 0.51% | 0.11% | 3.6 × 10⁻⁶ |
-| 4 | 0.25% | 0.16% | 7.3% | 0.54% | 0.10% | 3.0 × 10⁻⁶ |
-| 5 | 0.24% | 0.16% | 10.7% | 0.53% | 0.10% | 2.1 × 10⁻⁶ |
-| 6 | 0.03% | 0.02% | 10.8% | 0.07% | 0.02% | 1.7 × 10⁻⁷ |
+| 1 | 24 | 12 | 12 | 0 | 0 | 77 |
+| 2 | 24 | 11 | 12 | 0 | 0 | 100 |
+| 3 | 24 | 9 | 10 | 0 | 0 | 119 |
+| 4 | 24 | 8 | 6 | 2 | 0 | 135 |
+| 5 | 24 | 7 | 7 | 4 | 6 | 159 |
+| 6 | 24 | 5 | 4 | 4 | 3 | 175 |
 
-The last column is the median over the replaced experts' arrays that weren't
-all zero before. Every group correlates above 0.99 with the round before.
+The numbers in the middle columns are the slots that came into use in that
+round: 122 in all, of which 60 were v144's slots.
+
+**The new experts move less from their zero start each round.** The mean L2
+norm of a new expert's down-projection is 0.00336 in round 1, then 0.00209,
+0.00138, 0.00089 and 0.00079, and 0.00004 in round 6. These equal the reported
+figures, and the study checks that they do. Its gate and up projections barely
+move from their seeded start, by at most 2 × 10⁻⁶.
+
+**Training changes the experts in use mostly in their down-projections.** The
+median relative change of each replaced expert's arrays, over those that
+weren't all zero before:
+
+| Round | Gate | Up | Down |
+| --- | ---: | ---: | ---: |
+| 1 | 2.1 × 10⁻⁶ | 2.4 × 10⁻⁶ | 1.6 × 10⁻³ |
+| 2 | 1.7 × 10⁻⁶ | 1.7 × 10⁻⁶ | 0.095 |
+| 3 | 7.2 × 10⁻⁷ | 7.1 × 10⁻⁷ | 0.14 |
+| 4 | 6.7 × 10⁻⁷ | 6.0 × 10⁻⁷ | 0.54 |
+| 5 | 5.6 × 10⁻⁷ | 5.2 × 10⁻⁷ | 0.48 |
+| 6 | 3.9 × 10⁻⁸ | 3.2 × 10⁻⁸ | 0.048 |
+
+**The rest of the network changes little.** The relative change since the
+round before:
+
+| Round | Attention | Shared expert | Router, without the opened slots | Router, all old columns | Embeddings and output | Prediction heads |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 0.28% | 0.16% | 0.012% | 3.2% | 0.47% | 0.08% |
+| 2 | 0.28% | 0.17% | 0.007% | 3.2% | 0.49% | 0.10% |
+| 3 | 0.26% | 0.17% | 0.005% | 3.2% | 0.51% | 0.11% |
+| 4 | 0.25% | 0.16% | 0.005% | 7.3% | 0.54% | 0.10% |
+| 5 | 0.24% | 0.16% | 0.005% | 10.7% | 0.53% | 0.10% |
+| 6 | 0.03% | 0.02% | 0.017% | 10.8% | 0.07% | 0.02% |
+
+The router's larger figure is the opening itself: the opened slots' biases go
+from −12 to 0. Every group correlates above 0.99 with the round before.
 
 ## Measured: one mismatch
 
@@ -105,6 +136,9 @@ all zero before. Every group correlates above 0.99 with the round before.
 - **The manifest records:** 9,461,901 bytes, SHA-256
   `f3eb6db26aa706b827402faacf4b7ee4aa574f6389bbbc8c4e1a233a2da88509`.
 - **Its arrays still count to the reported growth exactly** (3,564,864).
+- **946,176 of those parameters are an all-zero block** (`W2_bottom[:, :14784]`)
+  that Gemini's own loader, `reconstruct_judan_coder_r06.py`, never reads. The
+  study counts them, as the manifest does.
 - Codex's [Judan in PyTorch](../judan/README.md) study noted the same
   difference on December 9.
 
@@ -117,13 +151,20 @@ give validation losses. None of these are checked here.
 
 - **Each round lowers the loss on its own record,** for example from 5.84 to
   5.47 in round 2 and from 5.23 to 5.07 in round 5.
-- **Earlier records keep improving, rather than being forgotten.** The loss on
-  round 1's record is 5.54 after round 1, then 5.24, 5.07, 4.97, 4.86 and 4.81.
-  The loss on the code set goes from 6.15 to 5.84.
+- **Two earlier sets improve every round:** round 1's record, from 5.54 after
+  round 1 to 4.81 after round 6, and the code set, from 6.15 to 5.84.
+- **Not every earlier record does.** Round 2's record goes from 5.06 after
+  round 4 to 5.22 after round 5, and round 3's from 5.10 after round 5 to 5.20
+  after round 6.
+- **From round 5 on, the figures don't join up.** Each round reports a loss
+  before its training and after it. In rounds 2 to 4, a round's "before" equals
+  the previous round's "after", to four decimals. From round 5 they differ: for
+  round 2's record, 5.0648 after round 4 but 5.2777 before round 5.
 - **In round 1, training without the new expert did slightly better:** 5.52
-  for the fixed 95-expert control, against 5.54 with the new expert.
-- **Each new expert's share of the routing falls** from 10.07% in round 1 to
-  0.16% in round 6.
+  for the fixed 95-expert control, compared with 5.54 with the new expert.
+- **Each new expert's share of the routing falls overall,** from 10.07% in
+  round 1 to 0.16% in round 6, though not every round: 1.28% in round 4, then
+  1.84% in round 5.
 
 For scale, an even guess over the 512 tokens has a loss of 6.24.
 
@@ -137,7 +178,7 @@ For scale, an even guess over the 512 tokens has a loss of 6.24.
   as above.
 - **What the round heads and adapters learned.** Codex's study reran the
   heads: five reproduced their archived validation figures, and round 1's
-  scored 37/120 against a claimed 95%.
+  scored 37/120, compared with a claimed 95%.
 
 ## How it was checked
 
@@ -148,8 +189,9 @@ python3 study/judan-growth/gemini_crosscheck.py study/judan-growth/gemini_crossc
 ```
 
 **Each check was broken on purpose** by `breaks/judan_breaks.py`. Each break
-changes one recorded figure and runs the study again; every break failed only
-the check it was aimed at:
+changes one recorded figure, or what the study sees in memory, and runs the
+study again. Every break made it exit nonzero. Most failed only the check they
+were aimed at; the last three fail several, because those checks overlap:
 
 | Break | Check that failed |
 | --- | --- |
@@ -166,7 +208,15 @@ the check it was aimed at:
 | round 3's seed 148 instead of 147 | `round3_new_expert_starts_from_its_seed` |
 | the parent's recorded hash zeroed | `parent_sha256_matches_record` |
 | v144's counted transformer +1 | `parent_counts_match_v144_count` |
-| one in-use expert of round 2 hidden from the comparison | `round2_trained_experts_are_the_in_use_ones` |
+| round 2's reported new-expert L2 mean +0.00001 | `round2_new_expert_w_down_l2_mean` |
+| one in-use expert of round 2 hidden from the comparison | `round2_trained_experts_are_the_in_use_ones`, and `in_use_counts_add_up` in rounds 2 and 3 |
+| one more slot counted in use in round 4 | `round4_slots_in_use`, `round4_in_use_rules_agree`, and `in_use_counts_add_up` in rounds 4 and 5 |
+| a never-opened slot (layer 0, slot 94) given a down-projection in round 3 | `round3_only_opened_slots_come_into_use`, and the slots in use in rounds 3 to 6 and the trained-experts check in rounds 4 to 6 |
+
+**The cross-check was broken too.** A change of 0.1% to one replaced expert of
+round 3, made in memory, changes no count, so `judan_growth.py` passes it.
+`gemini_crosscheck.py`, run against that output, exits nonzero and names round
+3. The rebuild's exactness rests on the cross-check, not on the counts.
 
 `judan_growth.json` and `gemini_crosscheck.json` are the outputs of the
 commands above. The first records the commit and tool versions of its run.
