@@ -1,6 +1,6 @@
 {
  "run": {
-  "commit": "ac99526f816a3bfebe620af6859bce71dd1efc9c",
+  "commit": "73fff66ed171e31fc8add7dfca7959db8f757545",
   "python": "3.11.18",
   "curl": "8.5.0"
  },
@@ -18,7 +18,8 @@
   "transformer_sha256_matches_record": true,
   "coder_sha256_matches_record": true,
   "top_k_matches_config": true,
-  "active_per_token_matches_manifest": true
+  "active_per_token_matches_manifest": true,
+  "slots_in_use_match_ledger": true
  },
  "transformer": {
   "file": "golden_414m_v144_weights.npz",
