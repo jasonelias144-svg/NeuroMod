@@ -1,5 +1,5 @@
 # NeuroMod sizes as Gemini reported them, from the 014-01 record (014-01-00-GMNI-NeuroMod.txt), one row per version.
-# Record SHA-256 d3b8c75f947d931ede278c2c8d2bcd7e6745a22c79ca77ee3a03f34638431793, 101860 lines. It isn't in this repository yet.
+# Record SHA-256 d3b8c75f947d931ede278c2c8d2bcd7e6745a22c79ca77ee3a03f34638431793, 101859 lines. It isn't in this repository yet.
 # Reported, not measured: only v27 to v33 and v144 have weights in this repository (growth.py checks those).
 # line: the record line of the figure; turn: the exchange (each founder turn starts one).
 # combined: the combined trained-parameter figure (rounded: given as, for example, 4.34M); empty where the extractor found none.

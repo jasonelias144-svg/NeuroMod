@@ -97,7 +97,7 @@ def main(src, out):
     rows = list(found.values())
     with open(out, "w", encoding="utf-8") as f:
         f.write("# NeuroMod sizes as Gemini reported them, from the 014-01 record (014-01-00-GMNI-NeuroMod.txt), one row per version.\n")
-        f.write(f"# Record SHA-256 {digest}, {len(lines)} lines. It isn't in this repository yet.\n")
+        f.write(f"# Record SHA-256 {digest}, {len(raw.splitlines())} lines. It isn't in this repository yet.\n")
         f.write("# Reported, not measured: only v27 to v33 and v144 have weights in this repository (growth.py checks those).\n")
         f.write("# line: the record line of the figure; turn: the exchange (each founder turn starts one).\n")
         f.write("# combined: the combined trained-parameter figure (rounded: given as, for example, 4.34M); empty where the extractor found none.\n")

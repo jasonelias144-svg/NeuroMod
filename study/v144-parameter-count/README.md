@@ -27,7 +27,9 @@ founder asked for Qwen2.5-Coder-0.5B at the helm, but Gemini's sandbox couldn't
 download its weights. Of the options Gemini offered, he chose the one that
 trained NeuroMod's own coder, with "growing neurons", and v27 became the first
 version with trained weights. This repository holds no weights for v1 to v26,
-which agrees with that.
+which agrees with that. **Measured:** v27's first 192 neurons still match the
+random starting weights Gemini's code draws with its default seed (see below),
+so v27's coder did begin from that start.
 
 The 014-01 record (Gemini's NeuroMod conversation) isn't in this repository
 yet. The copy used here has SHA-256
@@ -41,35 +43,44 @@ The coder's weights for these seven versions are in
 file's SHA-256 against its `model_config.json`, and compares each version with
 the one before.
 
-| Version | Hidden width | Parameters | Old columns' correlation with the previous version | The same with columns shuffled (null) |
+**A shared start is not descent.** Gemini's code
+(`reference/python/v27.0.0/neurogenic_coder_weights.py`, lines 132 to 152)
+draws the coder's starting embeddings (E) and the first 192 columns of its
+first weight matrix (W1) from a fixed seed, 42. Any coder started from that
+seed shares them, even with no training in common. So `growth.py` compares E
+as its change since that start, and W1's columns from 192 onwards, which were
+grown after the start. With columns shuffled, each correlation drops to about
+0 (the null), which is what no shared weights look like.
+
+| Version | Hidden width | Parameters | W1's grown columns: correlation with the previous version (null) | E's change since the start (null) |
 | --- | ---: | ---: | ---: | ---: |
 | v27 | 768 | 1,919,488 | (the earliest held) | |
-| v28 | 832 | 2,124,416 | 0.888 | −0.004 |
-| v29 | 896 | 2,337,536 | 0.894 | 0.000 |
-| v30 | 960 | 2,558,848 | 0.838 | −0.002 |
-| v31 | 1,024 | 2,788,352 | 0.917 | 0.003 |
-| v32 | 1,088 | 3,026,048 | 0.920 | 0.003 |
-| v33 | 1,152 | 3,271,936 | 0.924 | −0.001 |
+| v28 | 832 | 2,124,416 | 0.795 (0.001) | 0.983 (0.003) |
+| v29 | 896 | 2,337,536 | 0.831 (−0.002) | 0.991 (0.003) |
+| v30 | 960 | 2,558,848 | 0.777 (0.004) | 0.943 (0.005) |
+| v31 | 1,024 | 2,788,352 | 0.893 (−0.002) | 0.977 (0.007) |
+| v32 | 1,088 | 3,026,048 | 0.901 (0.001) | 0.975 (0.007) |
+| v33 | 1,152 | 3,271,936 | 0.909 (0.003) | 0.978 (0.007) |
 
 - **Each version is wider by 64 neurons.** The coder's size follows from its
   width H: H² + 1,602 H + 99,328 parameters (a 1,024-token vocabulary, 96-wide
   embeddings over a 6-token window, two hidden layers of width H, 1,024 outputs).
   Every count here fits that exactly.
-- **Each version was grown from the previous one.** The columns of the first
-  weight matrix (W1) that existed before the growth correlate 0.84 to 0.92 with
-  the previous version's. With the previous version's columns shuffled, the
-  same correlation is about 0 (the null), and so is the new columns'
-  correlation with the old ones (the control). A network started again from
-  random weights would look like the null.
+- **Each version was grown from the previous one.** The grown columns of W1
+  correlate 0.78 to 0.91 with the previous version's, and E's change since the
+  start 0.94 to 0.99, each against a null of about 0. All the old columns
+  together correlate 0.84 to 0.92. A network started again from random weights
+  would look like the null. As a control, each version's new columns compared
+  position by position with its old ones also give about 0, so a correlation
+  this high doesn't come from the weights' general statistics.
 - **The best match is always the version just before.** Each version's old
   columns match every earlier version, but less the further back it is: v33
   correlates 0.924 with v32, falling to 0.568 with v27. That is what growth
   from one version to the next looks like.
-- **Each version kept training what it had grown from.** The old weights
-  changed by 42% to 68% from the previous version, so none is an untouched
-  copy.
-- **The embeddings carry over too:** E correlates 0.97 to 0.99 between
-  neighbouring versions, against a null of about 0.
+- **None is an untouched copy.** The old weights changed by 42% to 68% from
+  the previous version.
+- **v27 began from the seed-42 start:** its first 192 columns correlate 0.50
+  with the starting weights (null 0.00). v144's still correlate 0.11.
 - **Within v27,** Gemini's record of the training run (`model_config.json`,
   `growth_events`) lists nine widenings, from 192 to 768 neurons. That was
   recorded by Gemini, not checked here.
@@ -79,10 +90,12 @@ the one before.
 Gemini reported each version's size in the 014-01 record.
 `growth_reported.tsv` lists them, one row per version, with the record line
 each comes from; `extract_reported_sizes.py` made it from the record. It has
-an exact combined total and a coder figure for 110 of the 113 versions from
-v32 to v144. v45 to v47 are missing: the record delivers them late, as
-repackaged archives, without an exact count (v45's title gives "11.3M+"). The weights of v34 to v143 aren't in this repository, so their figures
-haven't been verified, but they hang together:
+an exact combined total for 110 of the 113 versions from v32 to v144, and a
+coder figure for 109 (v73 gives only the coder's width). v45 to v47 are
+missing: the record delivers them late, as repackaged archives, without an
+exact count (v45's title gives "11.3M+"). The weights of v34 to v143 aren't in
+this repository, so their figures haven't been verified, but they hang
+together:
 - **Where both exist, the reported figures equal the measured ones:** v32 and
   v33 here, and v144 from the release.
 - **The coder widths implied by the reported figures follow one schedule:**
@@ -91,10 +104,10 @@ haven't been verified, but they hang together:
   measured steps (1,216 = 1,152 + 64), and the schedule ends at 14,784 at v144,
   which is the measured width.
 - **Other networks joined.** A small transformer first appears in the total at
-  v38 (544,960 parameters). Its reported depth changes from version to version:
-  3 layers at v39, 12 at v49, 8 at v50 and 12 again at v54. It later gains
-  routed experts: 32 per block at v81, and 95 by v144. Adapters are added along
-  the way.
+  v38 (544,960 parameters). The transformers the record describes vary in
+  depth from version to version, and at v48 to v50 they are different
+  networks (6, 12 and 8 layers). Routed experts come later: 32 per block at
+  v81, and 95 by v144. Adapters are added along the way.
 - **The combined total never shrinks in the reported figures:** from 3,026,048
   at v32 (the coder alone) to 414,720,579 at v144. It grows by about 10% per
   version at first and about 1.5% per version near the end.
@@ -104,15 +117,17 @@ haven't been verified, but they hang together:
 `growth.py --v144` reads v144's coder from the release and compares it with
 v33's, the last version we hold before it:
 
-| Comparison with v33 | Correlation | Null (v33's columns or rows shuffled) |
+| Comparison with v33 | Correlation | Null (v33's columns shuffled) |
 | --- | ---: | ---: |
-| The old 1,152 columns of W1 | 0.251 | 0.002 |
-| The embeddings, E | 0.673 | 0.010 |
+| W1's columns grown after the start (192 to 1,151) | 0.227 | −0.001 |
+| E's change since the seed-42 start | 0.600 | 0.012 |
 | Control: v144's new columns against v33's | −0.001 | |
 
 After 111 versions of widening and training, the weights v33 had are much
-changed (by about five times their size), but they are still there. That fits
-continuous growth from v27 to v144 rather than a network made afresh.
+changed (by about five times their size), but what v33 had learned is still
+there. That fits continuous growth from v27 to v144 rather than a network made
+afresh. For comparison, the raw embeddings correlate 0.673, of which an
+untrained coder with the same seed already gives 0.591: the shared start.
 
 The output biases (b_out) also agree, at 0.955, but that isn't evidence: any
 trained coder's output biases follow how often each token occurs, so they
@@ -202,7 +217,7 @@ the networks grew. Neither says what the weights learned.
   6.28 on three held-out sets
   (`reference/python/judan/r00/experiments/judan_developmental/stage_01_protocol_and_results.json`).
   Guessing evenly over 512 tokens gives ln 512 = 6.24, so the baseline predicts
-  about as well as an even guess. Gemini reports 5.54 after the next stage.
+  about as well as an even guess. Gemini reports 5.55 after the next stage.
   Recorded by Gemini, not checked here.
 
 What the weights learned is the next thing to measure, with the same care as
@@ -244,7 +259,10 @@ made the run fail on that check alone:
   shrinks; v144's reported total; v33's reported width; v34's width off the
   measured steps; v30's recorded hash; v31's recorded count; v29's W1 replaced
   by random weights, as if it had been started again, and by an untouched copy
-  of v28's; and v31 grown from v29, skipping v30.
+  of v28's; v31 grown from v29, skipping v30 (ten breaks in copied trees);
+  and, on the arrays themselves, an untrained seed-42 E, E as the seed-42
+  start plus a little noise, grown columns replaced by random weights, and
+  v27's first columns replaced by random weights (four more).
 
 `results.json` and `growth.json` here are the outputs of the two commands
 above. Each records the commit and the versions of the tools its run used.

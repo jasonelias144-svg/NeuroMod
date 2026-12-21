@@ -8,9 +8,9 @@ Measured, from the weights in reference/python/v27.0.0 to v33.0.0:
 - each version's coder (NeurogenicCoderNet) size and hidden width, and its
   SHA-256 against the one its model_config.json records;
 - whether each version was grown from the one before: the part of its first
-  weight matrix (W1) that has the old width is compared with the previous
-  version's W1. A fresh start would correlate near zero; the new columns are
-  compared too, as a control.
+  weight matrix (W1) that has the old width, and its embeddings (E), are
+  compared with the previous version's. A fresh start would correlate near
+  zero; the new columns are compared too, as a control.
 With --v144 it reads v144's coder E, W1 and b_out from the release (about 35 MB,
 by range requests) and compares them with v27 and v33 the same way.
 
@@ -21,8 +21,10 @@ Reported, from growth_reported.tsv (Gemini's figures for v32 to v144):
   here; v144 from results.json, which count_v144_parameters.py measured).
 
 Each correlation comes with a null: the same correlation with the older
-matrix's columns (or E's rows) shuffled, which is what no shared weights look
-like. The output biases agree between any two trained coders, because they
+matrix's columns shuffled, which is what no shared weights look like. Every
+coder that starts from the default seed (42) shares its starting E and the
+first 192 columns of W1, so those are compared as changes since that start,
+and the rest of W1 as the columns grown after it. The output biases agree between any two trained coders, because they
 follow token frequency, so they are recorded but not used as evidence.
 
 The coder has a 1,024-token vocabulary, 96-wide embeddings over a 6-token
@@ -55,7 +57,8 @@ def coder_params(h):
 
 
 def corr(a, b):
-    return float(np.corrcoef(np.asarray(a, dtype=np.float64).ravel(), np.asarray(b, dtype=np.float64).ravel())[0, 1])
+    with np.errstate(invalid="ignore", divide="ignore"):
+        return float(np.corrcoef(np.asarray(a, dtype=np.float64).ravel(), np.asarray(b, dtype=np.float64).ravel())[0, 1])
 
 
 def held(v):
@@ -69,24 +72,57 @@ def held(v):
             "recorded_growth_events": len(cfg.get("growth_events", [])), "arrays": arrays}
 
 
+def seed42_start():
+    """The coder's starting E and W1, as NeurogenicCoderNet draws them with its default seed, 42.
+
+    Gemini's code (reference/python/v27.0.0/neurogenic_coder_weights.py, lines 132 to 152) draws
+    E (1024 x 96, scale 0.08) and then W1 (576 x 192, Glorot scale) first from
+    numpy.random.default_rng(42). Every coder that starts from that seed shares them, so
+    correlations of raw E or of W1's first 192 columns partly measure the shared seed, not
+    descent. The checks below use what changed after the start instead.
+    """
+    rng = np.random.default_rng(42)
+    E0 = (rng.standard_normal((1024, 96)) * 0.08).astype(np.float32)
+    W1_0 = (rng.standard_normal((576, 192)) * math.sqrt(2.0 / (576 + 192))).astype(np.float32)
+    return E0, W1_0
+
+
+E0, W1_0 = seed42_start()
+START_WIDTH = W1_0.shape[1]
+
+
 def shuffled_null(new_block, old, seed=144):
-    """The same correlation with the old matrix's columns (or rows, for E) shuffled: what no shared weights look like."""
+    """The same correlation with the old matrix's columns shuffled: what no shared weights look like."""
     rng = np.random.default_rng(seed)
     axis = 1 if old.ndim == 2 and old.shape[1] > 1 else 0
     perm = rng.permutation(old.shape[axis])
-    return corr(new_block, np.take(old, perm, axis=axis))
+    return corr0(new_block, np.take(old, perm, axis=axis))
+
+
+def corr0(a, b):
+    """corr, with 0 where it is undefined (a matrix that didn't change at all)."""
+    c = corr(a, b)
+    return 0.0 if c != c else c
 
 
 def lineage(new, old):
     h = old["W1"].shape[1]
     k = min(h, new["W1"].shape[1] - h)  # how many new columns there are to compare
     block = new["W1"][:, :h]
+    s = START_WIDTH
+    E_new, E_old = new["E"] - E0, old["E"] - E0
     return {"old_width": h, "new_width": new["W1"].shape[1],
             "W1_old_columns_corr": corr(block, old["W1"]),
             "W1_old_columns_null": shuffled_null(block, old["W1"]),
+            # The columns grown after the start (192 onwards) share nothing with the seed-42 start.
+            "W1_grown_columns_corr": corr(block[:, s:], old["W1"][:, s:]),
+            "W1_grown_columns_null": shuffled_null(block[:, s:], old["W1"][:, s:]),
+            # The first 192 columns, as changes since the seed-42 start.
+            "W1_start_columns_change_corr": corr0(block[:, :s] - W1_0, old["W1"][:, :s] - W1_0),
             "W1_new_columns_corr_control": corr(new["W1"][:, h:h + k], old["W1"][:, :k]),
             "W1_old_columns_relative_change": float(np.linalg.norm(block - old["W1"]) / np.linalg.norm(old["W1"])),
-            "E_corr": corr(new["E"], old["E"]), "E_null": shuffled_null(new["E"], old["E"]),
+            "E_corr_raw_includes_shared_seed": corr(new["E"], old["E"]),
+            "E_change_since_start_corr": corr0(E_new, E_old), "E_change_since_start_null": shuffled_null(E_new, E_old),
             # Any trained coder's output biases follow token frequency, so b_out agrees between unrelated
             # coders too: recorded, but not used as evidence of descent.
             "b_out_corr_not_evidence": corr(new["b_out"], old["b_out"])}
@@ -143,8 +179,15 @@ def main(argv):
     # so it uses the first 64 old columns); a fresh start would look like the control.
     checks["held_versions_grown_from_previous"] = all(
         l["W1_old_columns_corr"] > 0.5 and abs(l["W1_new_columns_corr_control"]) < 0.05 and abs(l["W1_old_columns_null"]) < 0.05
-        and l["W1_old_columns_relative_change"] > 0.05  # trained after growing, not an untouched copy
+        and l["W1_grown_columns_corr"] > 0.5 and abs(l["W1_grown_columns_null"]) < 0.05
+        and l["E_change_since_start_corr"] > 0.5 and abs(l["E_change_since_start_null"]) < 0.05
+        and l["W1_old_columns_relative_change"] > 0.05  # changed since the previous version, not an untouched copy
         for l in links)
+    # v27, the earliest held version, began from the seed-42 start: its first 192 columns still match it.
+    start_match = corr(all_held[27]["W1"][:, :START_WIDTH], W1_0)
+    checks["v27_began_from_seed42_start"] = start_match > 0.3
+    result_start = {"v27_first_192_columns_corr_with_seed42_start": start_match,
+                    "null": shuffled_null(all_held[27]["W1"][:, :START_WIDTH], W1_0)}
     checks["held_best_match_is_previous_version"] = all(
         max(r["old_columns_corr_by_earlier_version"], key=r["old_columns_corr_by_earlier_version"].get) == str(r["version"] - 1)
         for r in measured if "old_columns_corr_by_earlier_version" in r)
@@ -180,20 +223,22 @@ def main(argv):
         except (OSError, subprocess.CalledProcessError):
             return None
     result = {"run": {"commit": git_head(), "python": platform.python_version(), "numpy": np.__version__},
+              "seed42_start": result_start,
               "measured_v27_to_v33": measured, "reported": {"versions": len(reported), "with_coder_figure": len(widths),
               "with_total": len(totals), "width_steps_per_version": steps, "totals_that_shrink": shrinks,
               "first": reported[0], "last": reported[-1]}, "checks": checks}
     if do_v144:
         a144, pieces_ok = v144_arrays()
         result["v144"] = {"width": a144["W1"].shape[1], "pieces_match_parts_manifest": pieces_ok,
+                          "first_192_columns_corr_with_seed42_start": corr(a144["W1"][:, :START_WIDTH], W1_0),
                           "grown_from_v33": lineage(a144, held(33)["arrays"]),
                           "grown_from_v27": lineage(a144, held(27)["arrays"])}
         g = result["v144"]["grown_from_v33"]
         checks["v144_pieces_match_parts_manifest"] = pieces_ok
         checks["v144_width_matches_reported"] = result["v144"]["width"] == rep[144]["coder_width_implied"]
-        checks["v144_carries_v33_weights"] = (g["W1_old_columns_corr"] > 0.1 and abs(g["W1_old_columns_null"]) < 0.05
+        checks["v144_carries_v33_weights"] = (g["W1_grown_columns_corr"] > 0.1 and abs(g["W1_grown_columns_null"]) < 0.05
                                               and abs(g["W1_new_columns_corr_control"]) < 0.05
-                                              and g["E_corr"] > 0.3 and abs(g["E_null"]) < 0.05)
+                                              and g["E_change_since_start_corr"] > 0.3 and abs(g["E_change_since_start_null"]) < 0.05)
     out_path.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({"checks": checks, "width_steps_per_version": steps, "totals_that_shrink": shrinks}, indent=1))
     return 0 if all(checks.values()) else 1
