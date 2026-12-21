@@ -1,0 +1,41 @@
+{
+ "rounds": [
+  {
+   "round": 1,
+   "script": "reference/python/judan/r01/experiments/judan_developmental/reconstruct_judan_416493459_weights.py",
+   "arrays_sha256": "0231ea496d9fd4486ac2a9d19a40cb8b70de6ae63d6cd15c060a5b71bff7413e",
+   "matches_judan_growth": true
+  },
+  {
+   "round": 2,
+   "script": "reference/python/judan/r02/experiments/judan_developmental/reconstruct_judan_418266725_weights.py",
+   "arrays_sha256": "6dd2ffb01d4d6ca6583f22ce7dca93685987a5fed1b69462bbfd3f7288462fcf",
+   "matches_judan_growth": true
+  },
+  {
+   "round": 3,
+   "script": "reference/python/judan/r03/experiments/judan_developmental/reconstruct_judan_420040446_weights.py",
+   "arrays_sha256": "fc2fb2ead4a9f8b88021747dd5d63c257d6bacf7504e3fd85fba6ba367c7c090",
+   "matches_judan_growth": true
+  },
+  {
+   "round": 4,
+   "script": "reference/python/judan/r04/experiments/judan_developmental/reconstruct_judan_421813583_weights.py",
+   "arrays_sha256": "5ccb820ed8a7c00d4c784d132410bb762ca0b96c060ca0b3fb7d7b55826faf8c",
+   "matches_judan_growth": true
+  },
+  {
+   "round": 5,
+   "script": "reference/python/judan/r05/experiments/judan_developmental/reconstruct_judan_423586654_weights.py",
+   "arrays_sha256": "a1d6dce31a41806412aa6fa6446119203ba42cd0ee368395fc156556aa6fe0c2",
+   "matches_judan_growth": true
+  },
+  {
+   "round": 6,
+   "script": "reference/python/judan/r06/experiments/judan_developmental/reconstruct_judan_428924589.py",
+   "arrays_sha256": "e33851bf96b830db485f09c62854256e49d4d37ce1b9cbe9ea3291e2576b0a15",
+   "matches_judan_growth": true
+  }
+ ],
+ "all_match": true
+}
