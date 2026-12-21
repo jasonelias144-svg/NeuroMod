@@ -1,6 +1,6 @@
 {
  "run": {
-  "commit": "0719871a4a1d4a93f92ed0d8c2435a7a97235d41",
+  "commit": "a24a6a222760b7e1087d2d98ba3ce9475398a5a2",
   "python": "3.11.18",
   "numpy": "2.4.6"
  },
@@ -166,9 +166,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
-    "opened_older_slots_bias_before": [
-     -12.0
-    ],
+    "opened_older_slots_bias_before": {
+     "-12.0": 12
+    },
+    "opened_slots_bias_after_max_abs": 0.022479061037302017,
     "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 12,
@@ -316,6 +317,10 @@
     "new_expert_starts_from_its_seed": true,
     "two_slots_opened_per_layer": true,
     "dormant_router_biases_unchanged": true,
+    "first_dormant_slot_opened": true,
+    "open_slots_stay_open": true,
+    "opened_biases_end_near_zero": true,
+    "dormant_router_columns_near_zero": true,
     "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
     "in_use_rules_agree": true,
@@ -498,9 +503,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
-    "opened_older_slots_bias_before": [
-     -12.0
-    ],
+    "opened_older_slots_bias_before": {
+     "-12.0": 12
+    },
+    "opened_slots_bias_after_max_abs": 0.015186281874775887,
     "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 11,
@@ -648,6 +654,10 @@
     "new_expert_starts_from_its_seed": true,
     "two_slots_opened_per_layer": true,
     "dormant_router_biases_unchanged": true,
+    "first_dormant_slot_opened": true,
+    "open_slots_stay_open": true,
+    "opened_biases_end_near_zero": true,
+    "dormant_router_columns_near_zero": true,
     "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
     "in_use_rules_agree": true,
@@ -849,9 +859,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
-    "opened_older_slots_bias_before": [
-     -12.0
-    ],
+    "opened_older_slots_bias_before": {
+     "-12.0": 12
+    },
+    "opened_slots_bias_after_max_abs": 0.003845773870125413,
     "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 9,
@@ -999,6 +1010,10 @@
     "new_expert_starts_from_its_seed": true,
     "two_slots_opened_per_layer": true,
     "dormant_router_biases_unchanged": true,
+    "first_dormant_slot_opened": true,
+    "open_slots_stay_open": true,
+    "opened_biases_end_near_zero": true,
+    "dormant_router_columns_near_zero": true,
     "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
     "in_use_rules_agree": true,
@@ -1216,10 +1231,11 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
-    "opened_older_slots_bias_before": [
-     -40.0,
-     -12.0
-    ],
+    "opened_older_slots_bias_before": {
+     "-40.0": 5,
+     "-12.0": 7
+    },
+    "opened_slots_bias_after_max_abs": 0.0027141610626131296,
     "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 8,
@@ -1367,6 +1383,10 @@
     "new_expert_starts_from_its_seed": true,
     "two_slots_opened_per_layer": true,
     "dormant_router_biases_unchanged": true,
+    "first_dormant_slot_opened": true,
+    "open_slots_stay_open": true,
+    "opened_biases_end_near_zero": true,
+    "dormant_router_columns_near_zero": true,
     "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
     "in_use_rules_agree": true,
@@ -1608,9 +1628,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
-    "opened_older_slots_bias_before": [
-     -40.0
-    ],
+    "opened_older_slots_bias_before": {
+     "-40.0": 12
+    },
+    "opened_slots_bias_after_max_abs": 0.004670858848839998,
     "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 7,
@@ -1758,6 +1779,10 @@
     "new_expert_starts_from_its_seed": true,
     "two_slots_opened_per_layer": true,
     "dormant_router_biases_unchanged": true,
+    "first_dormant_slot_opened": true,
+    "open_slots_stay_open": true,
+    "opened_biases_end_near_zero": true,
+    "dormant_router_columns_near_zero": true,
     "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
     "in_use_rules_agree": true,
@@ -2015,9 +2040,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
-    "opened_older_slots_bias_before": [
-     -40.0
-    ],
+    "opened_older_slots_bias_before": {
+     "-40.0": 12
+    },
+    "opened_slots_bias_after_max_abs": 0.015013843774795532,
     "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 5,
@@ -2284,6 +2310,10 @@
     "new_expert_starts_from_its_seed": true,
     "two_slots_opened_per_layer": true,
     "dormant_router_biases_unchanged": true,
+    "first_dormant_slot_opened": true,
+    "open_slots_stay_open": true,
+    "opened_biases_end_near_zero": true,
+    "dormant_router_columns_near_zero": true,
     "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
     "in_use_rules_agree": true,
@@ -2309,6 +2339,10 @@
   "round1_new_expert_starts_from_its_seed": true,
   "round1_two_slots_opened_per_layer": true,
   "round1_dormant_router_biases_unchanged": true,
+  "round1_first_dormant_slot_opened": true,
+  "round1_open_slots_stay_open": true,
+  "round1_opened_biases_end_near_zero": true,
+  "round1_dormant_router_columns_near_zero": true,
   "round1_replaced_experts_all_differ": true,
   "round1_only_opened_slots_come_into_use": true,
   "round1_in_use_rules_agree": true,
@@ -2325,6 +2359,10 @@
   "round2_new_expert_starts_from_its_seed": true,
   "round2_two_slots_opened_per_layer": true,
   "round2_dormant_router_biases_unchanged": true,
+  "round2_first_dormant_slot_opened": true,
+  "round2_open_slots_stay_open": true,
+  "round2_opened_biases_end_near_zero": true,
+  "round2_dormant_router_columns_near_zero": true,
   "round2_replaced_experts_all_differ": true,
   "round2_only_opened_slots_come_into_use": true,
   "round2_in_use_rules_agree": true,
@@ -2341,6 +2379,10 @@
   "round3_new_expert_starts_from_its_seed": true,
   "round3_two_slots_opened_per_layer": true,
   "round3_dormant_router_biases_unchanged": true,
+  "round3_first_dormant_slot_opened": true,
+  "round3_open_slots_stay_open": true,
+  "round3_opened_biases_end_near_zero": true,
+  "round3_dormant_router_columns_near_zero": true,
   "round3_replaced_experts_all_differ": true,
   "round3_only_opened_slots_come_into_use": true,
   "round3_in_use_rules_agree": true,
@@ -2357,6 +2399,10 @@
   "round4_new_expert_starts_from_its_seed": true,
   "round4_two_slots_opened_per_layer": true,
   "round4_dormant_router_biases_unchanged": true,
+  "round4_first_dormant_slot_opened": true,
+  "round4_open_slots_stay_open": true,
+  "round4_opened_biases_end_near_zero": true,
+  "round4_dormant_router_columns_near_zero": true,
   "round4_replaced_experts_all_differ": true,
   "round4_only_opened_slots_come_into_use": true,
   "round4_in_use_rules_agree": true,
@@ -2373,6 +2419,10 @@
   "round5_new_expert_starts_from_its_seed": true,
   "round5_two_slots_opened_per_layer": true,
   "round5_dormant_router_biases_unchanged": true,
+  "round5_first_dormant_slot_opened": true,
+  "round5_open_slots_stay_open": true,
+  "round5_opened_biases_end_near_zero": true,
+  "round5_dormant_router_columns_near_zero": true,
   "round5_replaced_experts_all_differ": true,
   "round5_only_opened_slots_come_into_use": true,
   "round5_in_use_rules_agree": true,
@@ -2389,6 +2439,10 @@
   "round6_new_expert_starts_from_its_seed": true,
   "round6_two_slots_opened_per_layer": true,
   "round6_dormant_router_biases_unchanged": true,
+  "round6_first_dormant_slot_opened": true,
+  "round6_open_slots_stay_open": true,
+  "round6_opened_biases_end_near_zero": true,
+  "round6_dormant_router_columns_near_zero": true,
   "round6_replaced_experts_all_differ": true,
   "round6_only_opened_slots_come_into_use": true,
   "round6_in_use_rules_agree": true,
