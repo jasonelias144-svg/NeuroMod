@@ -52,6 +52,13 @@ as its change since that start, and W1's columns from 192 onwards, which were
 grown after the start. With columns shuffled, each correlation drops to about
 0 (the null), which is what no shared weights look like.
 
+Each growth step also draws its new columns from a generator restarted at seed
+42, so a new column's starting values depend only on the width. Trained
+versions keep less and less of that draw: each block of 64 columns correlates
+0.17 to 0.26 with it in the version that grew it, 0.09 to 0.18 in v33, and
+0.01 to 0.03 in v144. Taking the draw out changes v144's figure for those
+columns from 0.189 to 0.188, so the figures here are not adjusted for it.
+
 | Version | Hidden width | Parameters | W1's grown columns: correlation with the previous version (null) | E's change since the start (null) |
 | --- | ---: | ---: | ---: | ---: |
 | v27 | 768 | 1,919,488 | (the earliest held) | |
@@ -128,6 +135,14 @@ changed (by about five times their size), but what v33 had learned is still
 there. That fits continuous growth from v27 to v144 rather than a network made
 afresh. For comparison, the raw embeddings correlate 0.673, of which an
 untrained coder with the same seed already gives 0.591: the shared start.
+
+**It is v33's weights in particular.** Compared the same way with each version
+we hold, v144 matches v33 best, and the match rises steadily from v27: W1's
+grown columns from 0.103 to 0.227, E's change since the start from 0.486 to
+0.600. What changed between v27 and v33 is still there too: v144's change since
+v27 correlates with v33's change since v27, 0.405 in E (null 0.012) and 0.229
+in v27's 768 columns of W1 (null 0.001). A coder that carried only an earlier
+version's weights would match that version best. `growth.py` checks both.
 
 The output biases (b_out) also agree, at 0.955, but that isn't evidence: any
 trained coder's output biases follow how often each token occurs, so they
@@ -249,20 +264,52 @@ python3 study/v144-parameter-count/count_v144_parameters.py study/v144-parameter
 python3 study/v144-parameter-count/growth.py study/v144-parameter-count/growth.json --v144                            # about a minute
 ```
 
-**Each check was broken once on purpose,** in a copied tree, and each break
-made the run fail on that check alone:
-- for the count: the manifest's total, and its adapter figure; one adapter's
-  recorded hash, and one adapter's recorded size; one piece's recorded size;
-  the configured top-k; the ledger's slots in use; the transformer's recorded
-  SHA-256;
-- for the growth: a reported width that shrinks, and a reported total that
-  shrinks; v144's reported total; v33's reported width; v34's width off the
-  measured steps; v30's recorded hash; v31's recorded count; v29's W1 replaced
-  by random weights, as if it had been started again, and by an untouched copy
-  of v28's; v31 grown from v29, skipping v30 (ten breaks in copied trees);
-  and, on the arrays themselves, an untrained seed-42 E, E as the seed-42
-  start plus a little noise, grown columns replaced by random weights, and
-  v27's first columns replaced by random weights (four more).
+**Each check was broken on purpose,** in a copied tree or on copies of the
+arrays, and each break made the run exit nonzero. For the count, each break
+failed only the check it was aimed at:
+
+| Break (count) | Check that failed |
+| --- | --- |
+| the manifest's total +1 | `total_matches_manifest` |
+| its transformer figure +1 | `transformer_matches_manifest` |
+| its coder figure +1 | `coder_matches_manifest` |
+| its adapter figure −1 | `adapters_match_manifest` |
+| its active-per-token figure +1 (`--experts`) | `active_per_token_matches_manifest` |
+| one adapter's recorded hash zeroed | `adapter_payload_hashes_match_record` |
+| one left-out adapter's recorded size +1 | `adapter_counts_match_record` |
+| one piece's recorded size +1 | `pieces_match_parts_manifest` |
+| the configured top-k set to 3 (`--experts`) | `top_k_matches_config` |
+| the ledger's slots in use set to 54/1140 (`--experts`) | `slots_in_use_match_ledger` |
+| the transformer's recorded SHA-256 zeroed (`--hash`) | `transformer_sha256_matches_record` |
+| the coder's recorded SHA-256 zeroed (`--hash`) | `coder_sha256_matches_record` |
+
+For the growth, some breaks fail more than one check, because the checks
+overlap on purpose:
+
+| Break (growth) | Checks that failed |
+| --- | --- |
+| v100's reported width set below v99's | `reported_widths_never_shrink` |
+| v100's reported total set below v99's | `reported_totals_never_shrink` |
+| v144's reported total +1 | `reported_v144_matches_measured` |
+| v33's reported width +64 | `reported_v32_v33_match_measured` |
+| v34's reported width +64 | `reported_v34_continues_held_steps` |
+| v144's reported width +128 | `v144_width_matches_reported` |
+| one piece of v144's coder: recorded size +1 | `v144_pieces_match_parts_manifest` |
+| v30's recorded SHA-256 zeroed | `held_hashes_match_record` |
+| v31's recorded count +1 | `held_counts_match_record` |
+| v30 the same as v29 (no growth) | `held_widths_grow`, `held_versions_grown_from_previous`, `held_best_match_is_previous_version` |
+| v29's W1 replaced by random weights, as if started again | `held_versions_grown_from_previous`, `held_best_match_is_previous_version` |
+| v29's old columns an untouched copy of v28's | `held_versions_grown_from_previous`, `held_best_match_is_previous_version` |
+| v31 grown from v29, skipping v30 | `held_best_match_is_previous_version` |
+| v27's first 192 columns replaced by random weights | `held_versions_grown_from_previous`, `v27_began_from_seed42_start` |
+| v144's E an untrained seed-42 E | `v144_best_match_is_v33`, `v144_carries_what_v33_learned_after_v27`, `v144_carries_v33_weights` |
+| v144's E the seed-42 start plus a little noise | the same three |
+| v144's grown columns replaced by random weights | the same three |
+| v144 carrying only v27 (v27's E and W1, random columns from 768) | the same three |
+| v144 with v27's E | `v144_best_match_is_v33`, `v144_carries_what_v33_learned_after_v27` |
+| v144 with v30's E | `v144_best_match_is_v33` |
+
+The scripts that make these breaks are in `breaks/`.
 
 `results.json` and `growth.json` here are the outputs of the two commands
 above. Each records the commit and the versions of the tools its run used.
@@ -276,8 +323,9 @@ above. Each records the commit and the versions of the tools its run used.
 - **The founder, Jason,** directed the growth, and asked for the count to be
   verified and for the growth to be read as the measure.
 - **Claude (AI)** counted the parameters, checked the growth and wrote this
-  note. Two independent reviews (P4) found, among other things, that the
+  note. The independent reviews (P4) found, among other things, that the
   adapter figure was taken from the record rather than counted, that the
   script didn't fail on every mismatch, that most routed experts are not yet in
-  use, and that the output biases can't show descent. All of their blocking
-  findings are fixed here.
+  use, that the output biases can't show descent, that a shared random start
+  isn't descent, and that the check of v144 couldn't tell v33 from earlier
+  versions. All of their blocking findings are fixed here.

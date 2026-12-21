@@ -24,8 +24,14 @@ Each correlation comes with a null: the same correlation with the older
 matrix's columns shuffled, which is what no shared weights look like. Every
 coder that starts from the default seed (42) shares its starting E and the
 first 192 columns of W1, so those are compared as changes since that start,
-and the rest of W1 as the columns grown after it. The output biases agree between any two trained coders, because they
-follow token frequency, so they are recorded but not used as evidence.
+and the rest of W1 as the columns grown after it. The output biases agree
+between any two trained coders, because they follow token frequency, so they
+are recorded but not used as evidence.
+
+v144 is also compared with each held version in turn: it must match v33, the
+latest, best of all, and what changed between v27 and v33 must still be there.
+A coder that carried only an earlier version's weights would match that
+version best.
 
 The coder has a 1,024-token vocabulary, 96-wide embeddings over a 6-token
 window (576 inputs), two hidden layers of width H and 1,024 outputs, so it has
@@ -114,7 +120,9 @@ def lineage(new, old):
     return {"old_width": h, "new_width": new["W1"].shape[1],
             "W1_old_columns_corr": corr(block, old["W1"]),
             "W1_old_columns_null": shuffled_null(block, old["W1"]),
-            # The columns grown after the start (192 onwards) share nothing with the seed-42 start.
+            # The columns grown after the start (192 onwards). Each growth step draws its new columns from a
+            # generator restarted at seed 42, so their starting values depend only on the width; trained
+            # versions keep little of that draw (v144 about 0.01 to 0.03), so it is not taken out here.
             "W1_grown_columns_corr": corr(block[:, s:], old["W1"][:, s:]),
             "W1_grown_columns_null": shuffled_null(block[:, s:], old["W1"][:, s:]),
             # The first 192 columns, as changes since the seed-42 start.
@@ -185,9 +193,11 @@ def main(argv):
         for l in links)
     # v27, the earliest held version, began from the seed-42 start: its first 192 columns still match it.
     start_match = corr(all_held[27]["W1"][:, :START_WIDTH], W1_0)
-    checks["v27_began_from_seed42_start"] = start_match > 0.3
-    result_start = {"v27_first_192_columns_corr_with_seed42_start": start_match,
-                    "null": shuffled_null(all_held[27]["W1"][:, :START_WIDTH], W1_0)}
+    start_null = shuffled_null(all_held[27]["W1"][:, :START_WIDTH], W1_0)
+    checks["v27_began_from_seed42_start"] = start_match > 0.3 and abs(start_null) < 0.05
+    result_start = {"v27_first_192_columns_corr_with_seed42_start": start_match, "null": start_null,
+                    # How much raw E agreement the shared start alone gives: an untrained seed-42 E against v33's.
+                    "E_raw_corr_untrained_seed42_with_v33": corr(E0, all_held[33]["E"])}
     checks["held_best_match_is_previous_version"] = all(
         max(r["old_columns_corr_by_earlier_version"], key=r["old_columns_corr_by_earlier_version"].get) == str(r["version"] - 1)
         for r in measured if "old_columns_corr_by_earlier_version" in r)
@@ -233,6 +243,23 @@ def main(argv):
                           "first_192_columns_corr_with_seed42_start": corr(a144["W1"][:, :START_WIDTH], W1_0),
                           "grown_from_v33": lineage(a144, held(33)["arrays"]),
                           "grown_from_v27": lineage(a144, held(27)["arrays"])}
+        # v144 against every held version: grown from v33 means v33 matches best on both measures.
+        by_u = {u: (corr(a144["W1"][:, START_WIDTH:all_held[u]["W1"].shape[1]], all_held[u]["W1"][:, START_WIDTH:]),
+                    corr0(a144["E"] - E0, all_held[u]["E"] - E0)) for u in sorted(all_held)}
+        result["v144"]["by_held_version"] = {str(u): {"W1_grown_columns_corr": w, "E_change_since_start_corr": e}
+                                             for u, (w, e) in by_u.items()}
+        # What v33 learned after v27: v144's change since v27 against v33's change since v27.
+        v27, v33 = all_held[27], all_held[33]
+        h27 = v27["W1"].shape[1]
+        dE, dE33 = a144["E"] - v27["E"], v33["E"] - v27["E"]
+        dW, dW33 = a144["W1"][:, :h27] - v27["W1"], v33["W1"][:, :h27] - v27["W1"]
+        since = {"E_corr": corr0(dE, dE33), "E_null": shuffled_null(dE, dE33),
+                 "W1_v27_columns_corr": corr0(dW, dW33), "W1_v27_columns_null": shuffled_null(dW, dW33)}
+        result["v144"]["change_since_v27_vs_v33_change_since_v27"] = since
+        checks["v144_best_match_is_v33"] = all(max(by_u, key=lambda u: by_u[u][i]) == 33 for i in (0, 1))
+        checks["v144_carries_what_v33_learned_after_v27"] = (
+            since["E_corr"] > 0.1 and abs(since["E_null"]) < 0.05
+            and since["W1_v27_columns_corr"] > 0.1 and abs(since["W1_v27_columns_null"]) < 0.05)
         g = result["v144"]["grown_from_v33"]
         checks["v144_pieces_match_parts_manifest"] = pieces_ok
         checks["v144_width_matches_reported"] = result["v144"]["width"] == rep[144]["coder_width_implied"]
