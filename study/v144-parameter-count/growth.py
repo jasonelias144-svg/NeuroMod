@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Check how NeuroMod's coder grew, from the weights this repository holds and Gemini's reported sizes.
+
+Usage (from the repository root):
+    python3 study/v144-parameter-count/growth.py OUT.json [--v144]
+
+Measured, from the weights in reference/python/v27.0.0 to v33.0.0:
+- each version's coder (NeurogenicCoderNet) size and hidden width, and its
+  SHA-256 against the one its model_config.json records;
+- whether each version was grown from the one before: the part of its first
+  weight matrix (W1) that has the old width is compared with the previous
+  version's W1. A fresh start would correlate near zero; the new columns are
+  compared too, as a control.
+With --v144 it reads v144's coder E, W1 and b_out from the release (about 35 MB,
+by range requests) and compares them with v27 and v33 the same way.
+
+Reported, from growth_reported.tsv (Gemini's figures for v32 to v144):
+- the hidden width each coder figure implies never shrinks;
+- the combined totals never shrink, except where listed;
+- the reported figures agree with the measured ones where both exist (v32, v144).
+
+The coder has a 1,024-token vocabulary, 96-wide embeddings over a 6-token
+window (576 inputs), two hidden layers of width H and 1,024 outputs, so it has
+H*H + 1602*H + 99328 parameters. It exits nonzero if a check fails.
+
+CC0-1.0. Written by Claude (AI), technical lead, 2026-12-21.
+"""
+import csv
+import hashlib
+import importlib.util
+import json
+import math
+import sys
+import zipfile
+from pathlib import Path
+
+import platform
+import subprocess
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+HELD = range(27, 34)
+
+
+def coder_params(h):
+    return h * h + 1602 * h + 99328
+
+
+def corr(a, b):
+    return float(np.corrcoef(np.asarray(a, dtype=np.float64).ravel(), np.asarray(b, dtype=np.float64).ravel())[0, 1])
+
+
+def held(v):
+    d = ROOT / f"reference/python/v{v}.0.0/models/neuromod-coder-neurogenic"
+    p = d / "weights_judan_10dan.npz"
+    cfg = json.loads((d / "model_config.json").read_text(encoding="utf-8"))
+    z = np.load(p, allow_pickle=False)
+    arrays = {k: z[k] for k in z.files}
+    return {"path": str(p.relative_to(ROOT)), "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
+            "recorded_sha256": cfg["weights_sha256"], "recorded_param_count": cfg["param_count"],
+            "recorded_growth_events": len(cfg.get("growth_events", [])), "arrays": arrays}
+
+
+def lineage(new, old):
+    h = old["W1"].shape[1]
+    k = min(h, new["W1"].shape[1] - h)  # how many new columns there are to compare
+    return {"old_width": h, "new_width": new["W1"].shape[1],
+            "W1_old_columns_corr": corr(new["W1"][:, :h], old["W1"]),
+            "W1_new_columns_corr_control": corr(new["W1"][:, h:h + k], old["W1"][:, :k]),
+            "E_corr": corr(new["E"], old["E"]), "b_out_corr": corr(new["b_out"], old["b_out"])}
+
+
+def v144_arrays():
+    spec = importlib.util.spec_from_file_location("count", HERE / "count_v144_parameters.py")
+    count = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(count)
+    sizes = {a["name"]: a["bytes"] for a in json.loads(count.ARTIFACTS.read_text(encoding="utf-8"))}
+    w, pieces_ok = count.weight_file("weights_judan_10dan.npz", sizes, json.loads(count.PARTS_MANIFEST.read_text(encoding="utf-8")))
+    nz = zipfile.ZipFile(w)
+    out = {}
+    for a in nz.infolist():
+        if a.filename not in ("E.npy", "W1.npy", "b_out.npy"):
+            continue
+        start = count.data_start(nz, a)
+        w.seek(start)
+        h = count.npy_header(w.read(4096))
+        out[a.filename[:-4]] = count.read_array(w, {"name": a.filename, "shape": list(h["shape"]), "dtype": h["descr"],
+                                                   "elements": math.prod(h["shape"]), "_data": start + h["_data_offset"]})
+    return out, pieces_ok
+
+
+def main(argv):
+    if len(argv) < 2 or argv[1].startswith("--"):
+        print("\n".join(__doc__.strip().splitlines()[2:4]), file=sys.stderr)
+        return 2
+    out_path, do_v144 = Path(argv[1]), "--v144" in argv[2:]
+    checks, measured, prev = {}, [], None
+    for v in HELD:
+        x = held(v)
+        a = x["arrays"]
+        params = sum(int(arr.size) for arr in a.values())
+        width = a["W1"].shape[1]
+        row = {"version": v, "file": x["path"], "parameters": params, "width": width,
+               "sha256_matches_record": x["sha256"] == x["recorded_sha256"],
+               "count_matches_record": params == x["recorded_param_count"],
+               "count_matches_shape_formula": params == coder_params(width),
+               "recorded_growth_events": x["recorded_growth_events"]}
+        if prev:
+            row["grown_from_previous"] = lineage(a, prev)
+        measured.append(row)
+        prev = a
+    checks["held_hashes_match_record"] = all(r["sha256_matches_record"] for r in measured)
+    checks["held_counts_match_record"] = all(r["count_matches_record"] and r["count_matches_shape_formula"] for r in measured)
+    checks["held_widths_grow"] = all(b["width"] > a["width"] for a, b in zip(measured, measured[1:]))
+    links = [r["grown_from_previous"] for r in measured if "grown_from_previous" in r]
+    # The control compares the new columns with the old W1 where there are enough new columns (64 per version here,
+    # so it uses the first 64 old columns); a fresh start would look like the control.
+    checks["held_versions_grown_from_previous"] = all(l["W1_old_columns_corr"] > 0.5 and abs(l["W1_new_columns_corr_control"]) < 0.05 for l in links)
+
+    reported = []
+    with open(HERE / "growth_reported.tsv", encoding="utf-8") as f:
+        for r in csv.DictReader((l for l in f if not l.startswith("#")), delimiter="\t"):
+            reported.append({k: (int(v) if v.isdigit() else v) for k, v in r.items()})
+    widths = [(r["version"], r["coder_width_implied"]) for r in reported if r["coder_width_implied"] != ""]
+    totals = [(r["version"], r["combined"]) for r in reported if r["combined"] != ""]
+    shrinks = [(a[0], b[0]) for a, b in zip(totals, totals[1:]) if b[1] < a[1]]
+    steps = {}
+    for (va, ha), (vb, hb) in zip(widths, widths[1:]):
+        step = (hb - ha) / (vb - va)
+        steps[str(step)] = steps.get(str(step), 0) + 1
+    checks["reported_widths_never_shrink"] = all(b[1] >= a[1] for a, b in zip(widths, widths[1:]))
+    rep = {r["version"]: r for r in reported}
+    v144_reported = rep[144]
+    checks["reported_v144_coder_matches_measured"] = v144_reported["coder"] == 242349952 and v144_reported["coder_width_implied"] == 14784
+    checks["reported_v144_total_matches_measured"] = v144_reported["combined"] == 414720579
+    checks["reported_v32_total_matches_measured_coder"] = abs(rep[32]["combined"] - measured[5]["parameters"]) < 5000  # "3.03M"
+    checks["reported_widths_continue_held_schedule"] = widths[0] == (36, measured[-1]["width"] + 3 * 64)
+
+    def git_head():
+        try:
+            return subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=True, cwd=ROOT).stdout.strip()
+        except (OSError, subprocess.CalledProcessError):
+            return None
+    result = {"run": {"commit": git_head(), "python": platform.python_version(), "numpy": np.__version__},
+              "measured_v27_to_v33": measured, "reported": {"versions": len(reported), "with_coder_figure": len(widths),
+              "with_total": len(totals), "width_steps_per_version": steps, "totals_that_shrink": shrinks,
+              "first": reported[0], "last": reported[-1]}, "checks": checks}
+    if do_v144:
+        a144, pieces_ok = v144_arrays()
+        result["v144"] = {"width": a144["W1"].shape[1], "pieces_match_parts_manifest": pieces_ok,
+                          "grown_from_v33": lineage(a144, held(33)["arrays"]),
+                          "grown_from_v27": lineage(a144, held(27)["arrays"])}
+        g = result["v144"]["grown_from_v33"]
+        checks["v144_width_matches_reported"] = result["v144"]["width"] == 14784
+        checks["v144_carries_v33_weights"] = g["W1_old_columns_corr"] > 0.1 and abs(g["W1_new_columns_corr_control"]) < 0.05 and g["b_out_corr"] > 0.5
+    out_path.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps({"checks": checks, "width_steps_per_version": steps, "totals_that_shrink": shrinks}, indent=1))
+    return 0 if all(checks.values()) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
