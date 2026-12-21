@@ -156,6 +156,26 @@ def dormant_bias(d):
 run("a dormant slot's bias changed in round 4 (layer 0, slot 94, to -20)", patch_change(99, dormant_bias))
 
 
+def dormant_column(d):
+    d["b0_W_router"][0, 94] = 0.1
+run("a dormant slot's router column given a value of 0.1 in round 4 (layer 0, slot 94)", patch_change(99, dormant_column))
+
+
+def wrong_slot_opened(d):
+    d["b1_b_router"][8], d["b1_b_router"][7] = d["b1_b_router"][7], -40.0
+run("layer 1 opening slot 8 instead of slot 7 in round 4", patch_change(99, wrong_slot_opened))
+
+
+def closed_slot(d):
+    d["b0_b_router"][0] = -12.0
+run("an open slot closed again in round 6 (layer 0, slot 0, bias -12)", patch_change(101, closed_slot))
+
+
+def opened_far_from_zero(d):
+    d["b0_b_router"][-1] = 0.5
+run("round 2's new expert ending with bias 0.5 (layer 0)", patch_change(97, opened_far_from_zero))
+
+
 def unchanged_expert(g):
     """Round 2 stores one in-use expert of layer 0 exactly as round 1 left it."""
     real, kept = g.npz, {}

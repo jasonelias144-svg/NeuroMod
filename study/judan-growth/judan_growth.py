@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild Judan's six learning rounds from v144 and measure how it grew.
+"""Rebuild Judan's six rounds after v144 and measure how it grew.
 
 Usage (from the repository root):
     python3 study/judan-growth/judan_growth.py OUT.json --parent PATH
@@ -8,9 +8,10 @@ PATH is a local copy of v144's stage-0 transformer weights,
 golden_414m_v144_weights.npz (687 MB), whose SHA-256 is checked against the one
 the parameter count recorded. `fetch_parent.py` streams it from the release.
 
-After v144, Gemini froze the network's design and let it grow by learning: each
-round reads one record of the project's history, adds one routed expert to each
-of the twelve layers, and trains. Each round is stored as a sparse patch
+After v144, the founder and Gemini froze the network's design and let it grow
+by learning: each of Gemini's round scripts adds one routed expert to each of
+the twelve layers, opens slots, and trains on one record of the project's
+history. Each round is stored as a sparse patch
 (reference/python/judan/r01 to r06): the dense arrays in full, and only the
 routed experts that training changed. Gemini's reconstruction scripts rebuild a
 round from the one before: add a zero routed expert (seeded), then overlay the
@@ -278,7 +279,7 @@ def main(argv):
         db = np.concatenate([w[f"b{i}_b_router"][open_before[i]] - bias_before[i][open_before[i]] for i in range(L)])
         groups["router_biases_of_open_slots"] = {"slots": int(db.size), "rms_change": float(np.sqrt(np.mean(db.astype(np.float64) ** 2))),
                                                  "max_abs_change": float(np.abs(db).max())}
-        # The dormant slots: their biases (-12 or -40) never change; their router columns are near zero and shrink.
+        # The dormant slots: their biases (-12 or -40) never change; their router columns stay near zero.
         dormant = [[e for e in range(new_e) if bias_before[i][e] < -1.0 and e not in opened[i]] for i in range(L)]
         dormant_unchanged = all(np.array_equal(w[f"b{i}_b_router"][dormant[i]], bias_before[i][dormant[i]]) for i in range(L))
         groups["router_columns_of_dormant_slots"] = {
@@ -286,6 +287,13 @@ def main(argv):
             "norm_before": float(np.linalg.norm(np.concatenate([before[f"b{i}_W_router"][:, dormant[i]].ravel() for i in range(L)]))),
             "norm_after": float(np.linalg.norm(np.concatenate([w[f"b{i}_W_router"][:, dormant[i]].ravel() for i in range(L)])))}
         opened_bias_before = sorted({float(bias_before[i][e]) for i in range(L) for e in opened[i] if e < new_e})
+        opened_bias_counts = {str(b): sum(1 for i in range(L) for e in opened[i] if e < new_e and float(bias_before[i][e]) == b)
+                              for b in opened_bias_before}
+        # The scripts open the first dormant slot of each layer; open slots stay open; opened biases end near 0.
+        first_dormant_opened = all(sorted(o - {new_e}) == [min(e for e in range(new_e) if bias_before[i][e] < -1.0)]
+                                   for i, o in enumerate(opened))
+        open_stay_open = all(w[f"b{i}_b_router"][e] >= -1.0 for i in range(L) for e in open_before[i])
+        opened_bias_after_max_abs = float(max(abs(float(w[f"b{i}_b_router"][e])) for i in range(L) for e in opened[i]))
         for g, keys in (("embeddings_and_output", ("W_tok", "W_lm", "rms_final_g")),
                         ("prediction_heads", [k for k in w if re.match(r"m\d+_", k)])):
             new = np.concatenate([w[k].ravel() for k in keys]); old = np.concatenate([before[k].ravel() for k in keys])
@@ -324,7 +332,8 @@ def main(argv):
         row["what_training_changed"] = {
             "experts_replaced_by_layer": replaced, "experts_replaced": sum(len(x) for x in replaced),
             "expert_arrays_replaced": by_array, "experts_replaced_that_differ": differ,
-            "slots_opened": opened_count, "opened_older_slots_bias_before": opened_bias_before,
+            "slots_opened": opened_count, "opened_older_slots_bias_before": opened_bias_counts,
+            "opened_slots_bias_after_max_abs": opened_bias_after_max_abs,
             "dormant_router_biases_unchanged": dormant_unchanged,
             "newly_in_use": newly_in_use, "stopped_being_in_use": stopped,
             "slots_in_use_gemini_rule": used_gemini, "smallest_in_use_w_down_l2": smallest_in_use,
@@ -385,6 +394,10 @@ def main(argv):
             "new_expert_starts_from_its_seed": bool(included) and seeded_rel < 0.01,
             "two_slots_opened_per_layer": all(len(o) == 2 and new_e in o for o in opened),
             "dormant_router_biases_unchanged": dormant_unchanged,
+            "first_dormant_slot_opened": first_dormant_opened,
+            "open_slots_stay_open": open_stay_open,
+            "opened_biases_end_near_zero": opened_bias_after_max_abs < 0.1,
+            "dormant_router_columns_near_zero": groups["router_columns_of_dormant_slots"]["norm_after"] < 1e-5,
             "replaced_experts_all_differ": differ == sum(len(x) for x in replaced),
             "only_opened_slots_come_into_use": newly_in_use["never_opened"] == 0,
             "in_use_rules_agree": used_gemini == used,
