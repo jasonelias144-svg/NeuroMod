@@ -1,6 +1,6 @@
 {
  "run": {
-  "commit": "4eb1209758eccf58b439d58259451cd549e252f0",
+  "commit": "3f3548bc41e51069011fd125a58e78476eb8c384",
   "python": "3.11.18",
   "numpy": "2.4.6"
  },
@@ -161,14 +161,27 @@
      "W_down": 77
     },
     "experts_replaced_that_differ": 77,
+    "slots_opened": {
+     "new_experts": 12,
+     "older_slots": 12,
+     "older_slots_from_v144": 12
+    },
     "newly_in_use": {
-     "v144_slot": 12,
-     "earlier_round": 0,
-     "this_round": 12
+     "new_expert_opened_this_round": 12,
+     "v144_slot_opened_this_round": 12,
+     "earlier_new_expert_opened_earlier": 0,
+     "v144_slot_opened_earlier": 0,
+     "never_opened": 0
     },
     "stopped_being_in_use": 0,
+    "slots_in_use_gemini_rule": 77,
+    "smallest_in_use_w_down_l2": 0.0008086632005870342,
     "replaced_equals_in_use": true,
-    "old_experts_relative_change_median": 0.00031299411120967963,
+    "replaced_experts_relative_change_median": {
+     "W_gate": 2.1256388459271544e-06,
+     "W_up": 2.3586238959729394e-06,
+     "W_down": 0.0016183729923835894
+    },
     "dense": {
      "attention": {
       "relative_change": 0.0027590023248772423,
@@ -181,6 +194,10 @@
      "router": {
       "relative_change": 0.03212937748077995,
       "corr_with_previous": 0.9994812320334503
+     },
+     "router_without_opened_slots": {
+      "relative_change": 0.00011824574462414943,
+      "corr_with_previous": 0.9999999929748161
      },
      "embeddings_and_output": {
       "relative_change": 0.004727848863747137,
@@ -272,7 +289,11 @@
     "adapters_total": true,
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
-    "new_expert_starts_from_its_seed": true
+    "new_expert_starts_from_its_seed": true,
+    "only_opened_slots_come_into_use": true,
+    "in_use_counts_add_up": true,
+    "in_use_rules_agree": true,
+    "new_expert_w_down_l2_mean": true
    }
   },
   {
@@ -446,14 +467,27 @@
      "W_down": 100
     },
     "experts_replaced_that_differ": 100,
+    "slots_opened": {
+     "new_experts": 12,
+     "older_slots": 12,
+     "older_slots_from_v144": 12
+    },
     "newly_in_use": {
-     "v144_slot": 12,
-     "earlier_round": 0,
-     "this_round": 11
+     "new_expert_opened_this_round": 11,
+     "v144_slot_opened_this_round": 12,
+     "earlier_new_expert_opened_earlier": 0,
+     "v144_slot_opened_earlier": 0,
+     "never_opened": 0
     },
     "stopped_being_in_use": 0,
+    "slots_in_use_gemini_rule": 100,
+    "smallest_in_use_w_down_l2": 5.299944677972235e-05,
     "replaced_equals_in_use": true,
-    "old_experts_relative_change_median": 0.0002177596610897297,
+    "replaced_experts_relative_change_median": {
+     "W_gate": 1.6871137500362194e-06,
+     "W_up": 1.6997860708524865e-06,
+     "W_down": 0.09544279502530634
+    },
     "dense": {
      "attention": {
       "relative_change": 0.002762701666659797,
@@ -466,6 +500,10 @@
      "router": {
       "relative_change": 0.03215546993752346,
       "corr_with_previous": 0.9994804295295706
+     },
+     "router_without_opened_slots": {
+      "relative_change": 7.403735505482992e-05,
+      "corr_with_previous": 0.9999999972461057
      },
      "embeddings_and_output": {
       "relative_change": 0.004884253884116411,
@@ -557,7 +595,11 @@
     "adapters_total": true,
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
-    "new_expert_starts_from_its_seed": true
+    "new_expert_starts_from_its_seed": true,
+    "only_opened_slots_come_into_use": true,
+    "in_use_counts_add_up": true,
+    "in_use_rules_agree": true,
+    "new_expert_w_down_l2_mean": true
    }
   },
   {
@@ -750,14 +792,27 @@
      "W_down": 119
     },
     "experts_replaced_that_differ": 119,
+    "slots_opened": {
+     "new_experts": 12,
+     "older_slots": 12,
+     "older_slots_from_v144": 12
+    },
     "newly_in_use": {
-     "v144_slot": 10,
-     "earlier_round": 0,
-     "this_round": 9
+     "new_expert_opened_this_round": 9,
+     "v144_slot_opened_this_round": 10,
+     "earlier_new_expert_opened_earlier": 0,
+     "v144_slot_opened_earlier": 0,
+     "never_opened": 0
     },
     "stopped_being_in_use": 0,
+    "slots_in_use_gemini_rule": 119,
+    "smallest_in_use_w_down_l2": 0.00010205047874478623,
     "replaced_equals_in_use": true,
-    "old_experts_relative_change_median": 3.6431456104530012e-06,
+    "replaced_experts_relative_change_median": {
+     "W_gate": 7.228291733452402e-07,
+     "W_up": 7.11217379572062e-07,
+     "W_down": 0.1444288337774899
+    },
     "dense": {
      "attention": {
       "relative_change": 0.002631642478423043,
@@ -770,6 +825,10 @@
      "router": {
       "relative_change": 0.032144945601165854,
       "corr_with_previous": 0.999480809303538
+     },
+     "router_without_opened_slots": {
+      "relative_change": 4.469162020414032e-05,
+      "corr_with_previous": 0.9999999989966113
      },
      "embeddings_and_output": {
       "relative_change": 0.00505015465235095,
@@ -861,7 +920,11 @@
     "adapters_total": true,
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
-    "new_expert_starts_from_its_seed": true
+    "new_expert_starts_from_its_seed": true,
+    "only_opened_slots_come_into_use": true,
+    "in_use_counts_add_up": true,
+    "in_use_rules_agree": true,
+    "new_expert_w_down_l2_mean": true
    }
   },
   {
@@ -1070,14 +1133,27 @@
      "W_down": 135
     },
     "experts_replaced_that_differ": 135,
+    "slots_opened": {
+     "new_experts": 12,
+     "older_slots": 12,
+     "older_slots_from_v144": 12
+    },
     "newly_in_use": {
-     "v144_slot": 6,
-     "earlier_round": 2,
-     "this_round": 8
+     "new_expert_opened_this_round": 8,
+     "v144_slot_opened_this_round": 6,
+     "earlier_new_expert_opened_earlier": 2,
+     "v144_slot_opened_earlier": 0,
+     "never_opened": 0
     },
     "stopped_being_in_use": 0,
+    "slots_in_use_gemini_rule": 135,
+    "smallest_in_use_w_down_l2": 4.945552063873038e-05,
     "replaced_equals_in_use": true,
-    "old_experts_relative_change_median": 2.988302078545074e-06,
+    "replaced_experts_relative_change_median": {
+     "W_gate": 6.696187060498022e-07,
+     "W_up": 5.982358331855149e-07,
+     "W_down": 0.5421994751580839
+    },
     "dense": {
      "attention": {
       "relative_change": 0.0025458010986306625,
@@ -1090,6 +1166,10 @@
      "router": {
       "relative_change": 0.0734134628122618,
       "corr_with_previous": 0.9972891678493648
+     },
+     "router_without_opened_slots": {
+      "relative_change": 5.338445918315082e-05,
+      "corr_with_previous": 0.9999999985684321
      },
      "embeddings_and_output": {
       "relative_change": 0.0053647561965265815,
@@ -1181,7 +1261,11 @@
     "adapters_total": true,
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
-    "new_expert_starts_from_its_seed": true
+    "new_expert_starts_from_its_seed": true,
+    "only_opened_slots_come_into_use": true,
+    "in_use_counts_add_up": true,
+    "in_use_rules_agree": true,
+    "new_expert_w_down_l2_mean": true
    }
   },
   {
@@ -1414,14 +1498,27 @@
      "W_down": 159
     },
     "experts_replaced_that_differ": 159,
+    "slots_opened": {
+     "new_experts": 12,
+     "older_slots": 12,
+     "older_slots_from_v144": 12
+    },
     "newly_in_use": {
-     "v144_slot": 13,
-     "earlier_round": 4,
-     "this_round": 7
+     "new_expert_opened_this_round": 7,
+     "v144_slot_opened_this_round": 7,
+     "earlier_new_expert_opened_earlier": 4,
+     "v144_slot_opened_earlier": 6,
+     "never_opened": 0
     },
     "stopped_being_in_use": 0,
+    "slots_in_use_gemini_rule": 159,
+    "smallest_in_use_w_down_l2": 7.942781667225063e-05,
     "replaced_equals_in_use": true,
-    "old_experts_relative_change_median": 2.146353083929297e-06,
+    "replaced_experts_relative_change_median": {
+     "W_gate": 5.584648851724687e-07,
+     "W_up": 5.246689840090459e-07,
+     "W_down": 0.48299281509787795
+    },
     "dense": {
      "attention": {
       "relative_change": 0.002416246642019206,
@@ -1434,6 +1531,10 @@
      "router": {
       "relative_change": 0.10747526872751263,
       "corr_with_previous": 0.9941816178448132
+     },
+     "router_without_opened_slots": {
+      "relative_change": 4.7883024060236654e-05,
+      "corr_with_previous": 0.9999999988484151
      },
      "embeddings_and_output": {
       "relative_change": 0.00526459037564983,
@@ -1525,7 +1626,11 @@
     "adapters_total": true,
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
-    "new_expert_starts_from_its_seed": true
+    "new_expert_starts_from_its_seed": true,
+    "only_opened_slots_come_into_use": true,
+    "in_use_counts_add_up": true,
+    "in_use_rules_agree": true,
+    "new_expert_w_down_l2_mean": true
    }
   },
   {
@@ -1774,14 +1879,27 @@
      "W_down": 175
     },
     "experts_replaced_that_differ": 175,
+    "slots_opened": {
+     "new_experts": 12,
+     "older_slots": 12,
+     "older_slots_from_v144": 12
+    },
     "newly_in_use": {
-     "v144_slot": 7,
-     "earlier_round": 4,
-     "this_round": 5
+     "new_expert_opened_this_round": 5,
+     "v144_slot_opened_this_round": 4,
+     "earlier_new_expert_opened_earlier": 4,
+     "v144_slot_opened_earlier": 3,
+     "never_opened": 0
     },
     "stopped_being_in_use": 0,
+    "slots_in_use_gemini_rule": 175,
+    "smallest_in_use_w_down_l2": 1.8422737184664584e-06,
     "replaced_equals_in_use": true,
-    "old_experts_relative_change_median": 1.6631052910619768e-07,
+    "replaced_experts_relative_change_median": {
+     "W_gate": 3.855928833536859e-08,
+     "W_up": 3.166737591241157e-08,
+     "W_down": 0.04799962883556696
+    },
     "dense": {
      "attention": {
       "relative_change": 0.0003483714088953194,
@@ -1794,6 +1912,10 @@
      "router": {
       "relative_change": 0.10813036105939201,
       "corr_with_previous": 0.9941108347191694
+     },
+     "router_without_opened_slots": {
+      "relative_change": 0.0001710317624801376,
+      "corr_with_previous": 0.999999985309142
      },
      "embeddings_and_output": {
       "relative_change": 0.0007382616249537349,
@@ -1837,6 +1959,10 @@
    },
    "coder": {
     "parameters_before": 242349952,
+    "w2_bottom_unread_block": {
+     "parameters": 946176,
+     "all_zero": true
+    },
     "delta_file_sha256": "7ab3663674c9c3f38c01bd4427b5a29c75af31a4bea257dddeebad48ef8e6594",
     "delta_file_bytes": 9609077,
     "delta_sha256_matches_manifest": false,
@@ -2001,6 +2127,10 @@
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
     "new_expert_starts_from_its_seed": true,
+    "only_opened_slots_come_into_use": true,
+    "in_use_counts_add_up": true,
+    "in_use_rules_agree": true,
+    "new_expert_w_down_l2_mean": true,
     "coder_growth_counted": true,
     "coder_after": true
    }
@@ -2019,6 +2149,10 @@
   "round1_total": true,
   "round1_trained_experts_are_the_in_use_ones": true,
   "round1_new_expert_starts_from_its_seed": true,
+  "round1_only_opened_slots_come_into_use": true,
+  "round1_in_use_counts_add_up": true,
+  "round1_in_use_rules_agree": true,
+  "round1_new_expert_w_down_l2_mean": true,
   "round2_patch_matches_manifest": true,
   "round2_experts_per_layer": true,
   "round2_transformer": true,
@@ -2029,6 +2163,10 @@
   "round2_total": true,
   "round2_trained_experts_are_the_in_use_ones": true,
   "round2_new_expert_starts_from_its_seed": true,
+  "round2_only_opened_slots_come_into_use": true,
+  "round2_in_use_counts_add_up": true,
+  "round2_in_use_rules_agree": true,
+  "round2_new_expert_w_down_l2_mean": true,
   "round3_patch_matches_manifest": true,
   "round3_experts_per_layer": true,
   "round3_transformer": true,
@@ -2039,6 +2177,10 @@
   "round3_total": true,
   "round3_trained_experts_are_the_in_use_ones": true,
   "round3_new_expert_starts_from_its_seed": true,
+  "round3_only_opened_slots_come_into_use": true,
+  "round3_in_use_counts_add_up": true,
+  "round3_in_use_rules_agree": true,
+  "round3_new_expert_w_down_l2_mean": true,
   "round4_patch_matches_manifest": true,
   "round4_experts_per_layer": true,
   "round4_transformer": true,
@@ -2049,6 +2191,10 @@
   "round4_total": true,
   "round4_trained_experts_are_the_in_use_ones": true,
   "round4_new_expert_starts_from_its_seed": true,
+  "round4_only_opened_slots_come_into_use": true,
+  "round4_in_use_counts_add_up": true,
+  "round4_in_use_rules_agree": true,
+  "round4_new_expert_w_down_l2_mean": true,
   "round5_patch_matches_manifest": true,
   "round5_experts_per_layer": true,
   "round5_transformer": true,
@@ -2059,6 +2205,10 @@
   "round5_total": true,
   "round5_trained_experts_are_the_in_use_ones": true,
   "round5_new_expert_starts_from_its_seed": true,
+  "round5_only_opened_slots_come_into_use": true,
+  "round5_in_use_counts_add_up": true,
+  "round5_in_use_rules_agree": true,
+  "round5_new_expert_w_down_l2_mean": true,
   "round6_patch_matches_manifest": true,
   "round6_experts_per_layer": true,
   "round6_transformer": true,
@@ -2069,6 +2219,10 @@
   "round6_total": true,
   "round6_trained_experts_are_the_in_use_ones": true,
   "round6_new_expert_starts_from_its_seed": true,
+  "round6_only_opened_slots_come_into_use": true,
+  "round6_in_use_counts_add_up": true,
+  "round6_in_use_rules_agree": true,
+  "round6_new_expert_w_down_l2_mean": true,
   "round6_coder_growth_counted": true,
   "round6_coder_after": true
  }
