@@ -1,8 +1,12 @@
 {
  "run": {
-  "commit": "73fff66ed171e31fc8add7dfca7959db8f757545",
+  "commit": "84be0202f80e2962c2c193083d5620f8c006ed41",
   "python": "3.11.18",
   "numpy": "2.4.6"
+ },
+ "seed42_start": {
+  "v27_first_192_columns_corr_with_seed42_start": 0.5017275397436818,
+  "null": -0.0031265595626654157
  },
  "measured_v27_to_v33": [
   {
@@ -29,10 +33,14 @@
     "new_width": 832,
     "W1_old_columns_corr": 0.8879399864819113,
     "W1_old_columns_null": -0.0042054478118154276,
+    "W1_grown_columns_corr": 0.7951773825794889,
+    "W1_grown_columns_null": 0.0013022129563145352,
+    "W1_start_columns_change_corr": 0.9364593076333091,
     "W1_new_columns_corr_control": -0.006585640660835045,
     "W1_old_columns_relative_change": 0.5066565871238708,
-    "E_corr": 0.9900144162608117,
-    "E_null": 0.0034110134392640002,
+    "E_corr_raw_includes_shared_seed": 0.9900144162608117,
+    "E_change_since_start_corr": 0.9829580834270396,
+    "E_change_since_start_null": 0.0033094095451450998,
     "b_out_corr_not_evidence": 0.9970391300481531
    },
    "old_columns_corr_by_earlier_version": {
@@ -53,10 +61,14 @@
     "new_width": 896,
     "W1_old_columns_corr": 0.894178398879136,
     "W1_old_columns_null": -0.0001786701752223649,
+    "W1_grown_columns_corr": 0.8313574753265282,
+    "W1_grown_columns_null": -0.0017912507180854868,
+    "W1_start_columns_change_corr": 0.9403829799799,
     "W1_new_columns_corr_control": 0.009871413491947536,
     "W1_old_columns_relative_change": 0.4998558759689331,
-    "E_corr": 0.9948104153532557,
-    "E_null": 0.002817280587889156,
+    "E_corr_raw_includes_shared_seed": 0.9948104153532557,
+    "E_change_since_start_corr": 0.9912068314205253,
+    "E_change_since_start_null": 0.003448883236702741,
     "b_out_corr_not_evidence": 0.9983963596844898
    },
    "old_columns_corr_by_earlier_version": {
@@ -78,10 +90,14 @@
     "new_width": 960,
     "W1_old_columns_corr": 0.8377953827911973,
     "W1_old_columns_null": -0.0017614246278111307,
+    "W1_grown_columns_corr": 0.7770500734937702,
+    "W1_grown_columns_null": 0.004432068638060663,
+    "W1_start_columns_change_corr": 0.9021978686635209,
     "W1_new_columns_corr_control": -0.001639095170222615,
     "W1_old_columns_relative_change": 0.6764295697212219,
-    "E_corr": 0.9649604201322974,
-    "E_null": 0.004057183227119746,
+    "E_corr_raw_includes_shared_seed": 0.9649604201322974,
+    "E_change_since_start_corr": 0.9426366021681757,
+    "E_change_since_start_null": 0.0047794393974738975,
     "b_out_corr_not_evidence": 0.9870197436415811
    },
    "old_columns_corr_by_earlier_version": {
@@ -104,10 +120,14 @@
     "new_width": 1024,
     "W1_old_columns_corr": 0.91688575720413,
     "W1_old_columns_null": 0.0028920920072695476,
+    "W1_grown_columns_corr": 0.8928095567257992,
+    "W1_grown_columns_null": -0.002218879578774362,
+    "W1_start_columns_change_corr": 0.9503438459577301,
     "W1_new_columns_corr_control": 0.0019329987272905817,
     "W1_old_columns_relative_change": 0.438818097114563,
-    "E_corr": 0.9854955804357558,
-    "E_null": 0.0048499673037802815,
+    "E_corr_raw_includes_shared_seed": 0.9854955804357558,
+    "E_change_since_start_corr": 0.9768462344596776,
+    "E_change_since_start_null": 0.006769029132762043,
     "b_out_corr_not_evidence": 0.9969162929896315
    },
    "old_columns_corr_by_earlier_version": {
@@ -131,10 +151,14 @@
     "new_width": 1088,
     "W1_old_columns_corr": 0.92035881286821,
     "W1_old_columns_null": 0.0032430912503340383,
+    "W1_grown_columns_corr": 0.9009577062902118,
+    "W1_grown_columns_null": 0.0013201923680095419,
+    "W1_start_columns_change_corr": 0.952330949831942,
     "W1_new_columns_corr_control": 0.005121856979424374,
     "W1_old_columns_relative_change": 0.429462194442749,
-    "E_corr": 0.9838962306969083,
-    "E_null": 0.004616136671365138,
+    "E_corr_raw_includes_shared_seed": 0.9838962306969083,
+    "E_change_since_start_corr": 0.9748215622393399,
+    "E_change_since_start_null": 0.006702388115220419,
     "b_out_corr_not_evidence": 0.9974487040580782
    },
    "old_columns_corr_by_earlier_version": {
@@ -159,10 +183,14 @@
     "new_width": 1152,
     "W1_old_columns_corr": 0.9237191714610875,
     "W1_old_columns_null": -0.0007501413131270218,
+    "W1_grown_columns_corr": 0.9087151221077212,
+    "W1_grown_columns_null": 0.003125505134857991,
+    "W1_start_columns_change_corr": 0.9522023164013919,
     "W1_new_columns_corr_control": -0.010634375321056086,
     "W1_old_columns_relative_change": 0.41724511981010437,
-    "E_corr": 0.9857271396920958,
-    "E_null": 0.005359708829728748,
+    "E_corr_raw_includes_shared_seed": 0.9857271396920958,
+    "E_change_since_start_corr": 0.9780133073254891,
+    "E_change_since_start_null": 0.0071584339279708985,
     "b_out_corr_not_evidence": 0.9976247181232804
    },
    "old_columns_corr_by_earlier_version": {
@@ -209,6 +237,7 @@
   "held_counts_match_record": true,
   "held_widths_grow": true,
   "held_versions_grown_from_previous": true,
+  "v27_began_from_seed42_start": true,
   "held_best_match_is_previous_version": true,
   "reported_widths_never_shrink": true,
   "reported_totals_never_shrink": true,
@@ -222,15 +251,20 @@
  "v144": {
   "width": 14784,
   "pieces_match_parts_manifest": true,
+  "first_192_columns_corr_with_seed42_start": 0.10760728095282915,
   "grown_from_v33": {
    "old_width": 1152,
    "new_width": 14784,
    "W1_old_columns_corr": 0.2513556237514475,
    "W1_old_columns_null": 0.001767035143682424,
+   "W1_grown_columns_corr": 0.22677595782323548,
+   "W1_grown_columns_null": -0.0012662862027662443,
+   "W1_start_columns_change_corr": 0.3329257177586361,
    "W1_new_columns_corr_control": -0.0013871344133014288,
    "W1_old_columns_relative_change": 4.88674259185791,
-   "E_corr": 0.6728004822733838,
-   "E_null": 0.01025829471154401,
+   "E_corr_raw_includes_shared_seed": 0.6728004822733838,
+   "E_change_since_start_corr": 0.6001851509444432,
+   "E_change_since_start_null": 0.011752225988391096,
    "b_out_corr_not_evidence": 0.9550721603677303
   },
   "grown_from_v27": {
@@ -238,10 +272,14 @@
    "new_width": 14784,
    "W1_old_columns_corr": 0.16144092905295976,
    "W1_old_columns_null": 0.00022862821669539224,
+   "W1_grown_columns_corr": 0.10281438504192618,
+   "W1_grown_columns_null": -0.005122171626008413,
+   "W1_start_columns_change_corr": 0.24938929143602256,
    "W1_new_columns_corr_control": -0.0006177707609884322,
    "W1_old_columns_relative_change": 8.536417007446289,
-   "E_corr": 0.5889167576607781,
-   "E_null": 0.00733165976391519,
+   "E_corr_raw_includes_shared_seed": 0.5889167576607781,
+   "E_change_since_start_corr": 0.4857160478047134,
+   "E_change_since_start_null": 0.007821366109974599,
    "b_out_corr_not_evidence": 0.8491339431705881
   }
  }
