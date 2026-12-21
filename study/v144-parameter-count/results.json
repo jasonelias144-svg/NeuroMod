@@ -1,0 +1,2733 @@
+{
+ "run": {
+  "commit": "bd25cf6e86409f46e5e94e171539f3cfcb53ffd9",
+  "python": "3.11.18",
+  "curl": "8.5.0"
+ },
+ "manifest_total": 414720579,
+ "counted_total_86_adapters": 414720579,
+ "counted_total_88_adapters": 414842435,
+ "checks": {
+  "pieces_match_parts_manifest": true,
+  "transformer_matches_manifest": true,
+  "coder_matches_manifest": true,
+  "adapter_payload_hashes_match_record": true,
+  "adapter_counts_match_record": true,
+  "adapters_match_manifest": true,
+  "total_matches_manifest": true,
+  "transformer_sha256_matches_record": true,
+  "coder_sha256_matches_record": true,
+  "top_k_matches_config": true,
+  "active_per_token_matches_manifest": true,
+  "slots_in_use_match_ledger": true
+ },
+ "transformer": {
+  "file": "golden_414m_v144_weights.npz",
+  "bytes": 687264328,
+  "pieces_match_parts_manifest": true,
+  "arrays": 207,
+  "dtypes": [
+   "<f4",
+   "<i8"
+  ],
+  "non_parameter_arrays": {
+   "meta.npy": 13,
+   "coefs.npy": 2
+  },
+  "parameters": 171803124,
+  "array_list": [
+   {
+    "name": "meta.npy",
+    "shape": [
+     13
+    ],
+    "dtype": "<i8",
+    "elements": 13
+   },
+   {
+    "name": "coefs.npy",
+    "shape": [
+     2
+    ],
+    "dtype": "<f4",
+    "elements": 2
+   },
+   {
+    "name": "W_tok.npy",
+    "shape": [
+     512,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 98304
+   },
+   {
+    "name": "W_lm.npy",
+    "shape": [
+     192,
+     512
+    ],
+    "dtype": "<f4",
+    "elements": 98304
+   },
+   {
+    "name": "rms_final_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b0_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b0_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b0_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b0_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b0_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b0_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b0_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b0_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b0_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b0_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b0_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b0_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b0_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b0_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b0_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b0_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b1_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b1_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b1_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b1_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b1_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b1_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b1_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b1_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b1_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b1_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b1_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b1_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b1_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b1_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b1_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b1_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b2_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b2_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b2_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b2_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b2_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b2_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b2_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b2_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b2_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b2_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b2_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b2_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b2_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b2_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b2_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b2_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b3_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b3_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b3_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b3_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b3_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b3_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b3_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b3_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b3_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b3_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b3_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b3_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b3_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b3_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b3_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b3_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b4_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b4_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b4_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b4_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b4_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b4_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b4_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b4_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b4_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b4_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b4_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b4_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b4_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b4_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b4_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b4_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b5_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b5_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b5_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b5_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b5_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b5_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b5_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b5_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b5_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b5_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b5_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b5_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b5_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b5_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b5_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b5_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b6_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b6_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b6_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b6_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b6_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b6_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b6_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b6_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b6_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b6_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b6_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b6_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b6_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b6_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b6_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b6_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b7_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b7_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b7_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b7_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b7_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b7_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b7_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b7_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b7_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b7_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b7_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b7_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b7_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b7_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b7_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b7_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b8_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b8_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b8_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b8_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b8_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b8_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b8_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b8_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b8_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b8_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b8_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b8_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b8_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b8_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b8_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b8_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b9_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b9_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b9_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b9_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b9_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b9_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b9_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b9_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b9_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b9_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b9_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b9_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b9_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b9_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b9_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b9_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b10_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b10_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b10_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b10_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b10_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b10_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b10_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b10_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b10_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b10_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b10_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b10_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b10_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b10_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b10_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b10_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b11_rms1_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b11_W_q.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b11_W_dkv.npy",
+    "shape": [
+     192,
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b11_rms_kv_g.npy",
+    "shape": [
+     48
+    ],
+    "dtype": "<f4",
+    "elements": 48
+   },
+   {
+    "name": "b11_W_uk.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b11_W_uv.npy",
+    "shape": [
+     48,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 9216
+   },
+   {
+    "name": "b11_W_o.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "b11_rms2_g.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "b11_W_s_gate.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b11_W_s_up.npy",
+    "shape": [
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b11_W_s_down.npy",
+    "shape": [
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 49152
+   },
+   {
+    "name": "b11_W_router.npy",
+    "shape": [
+     192,
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 18240
+   },
+   {
+    "name": "b11_b_router.npy",
+    "shape": [
+     95
+    ],
+    "dtype": "<f4",
+    "elements": 95
+   },
+   {
+    "name": "b11_W_gate.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b11_W_up.npy",
+    "shape": [
+     95,
+     192,
+     256
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "b11_W_down.npy",
+    "shape": [
+     95,
+     256,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 4669440
+   },
+   {
+    "name": "m0_rms_h.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "m0_W_proj.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "m0_W_gate.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "m0_W_up.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "m0_W_down.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "m1_rms_h.npy",
+    "shape": [
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 192
+   },
+   {
+    "name": "m1_W_proj.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "m1_W_gate.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "m1_W_up.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   },
+   {
+    "name": "m1_W_down.npy",
+    "shape": [
+     192,
+     192
+    ],
+    "dtype": "<f4",
+    "elements": 36864
+   }
+  ],
+  "recorded_sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+  "recorded_in": "reference/python/judan/r00/experiments/judan_developmental/developmental_ledger.json (stage 0)",
+  "sha256": "85a5f517051b284e444d72785d6fbaa4f0037a50a2c4db4b5355e764cd280db9",
+  "sha256_matches_record": true
+ },
+ "coder": {
+  "file": "weights_judan_10dan.npz",
+  "bytes": 969401492,
+  "pieces_match_parts_manifest": true,
+  "arrays": 7,
+  "dtypes": [
+   "<f4"
+  ],
+  "non_parameter_arrays": {},
+  "parameters": 242349952,
+  "array_list": [
+   {
+    "name": "E.npy",
+    "shape": [
+     1024,
+     96
+    ],
+    "dtype": "<f4",
+    "elements": 98304
+   },
+   {
+    "name": "W1.npy",
+    "shape": [
+     576,
+     14784
+    ],
+    "dtype": "<f4",
+    "elements": 8515584
+   },
+   {
+    "name": "b1.npy",
+    "shape": [
+     14784
+    ],
+    "dtype": "<f4",
+    "elements": 14784
+   },
+   {
+    "name": "W2.npy",
+    "shape": [
+     14784,
+     14784
+    ],
+    "dtype": "<f4",
+    "elements": 218566656
+   },
+   {
+    "name": "b2.npy",
+    "shape": [
+     14784
+    ],
+    "dtype": "<f4",
+    "elements": 14784
+   },
+   {
+    "name": "W_out.npy",
+    "shape": [
+     14784,
+     1024
+    ],
+    "dtype": "<f4",
+    "elements": 15138816
+   },
+   {
+    "name": "b_out.npy",
+    "shape": [
+     1024
+    ],
+    "dtype": "<f4",
+    "elements": 1024
+   }
+  ],
+  "recorded_sha256": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733",
+  "recorded_in": "study/judan-commons/full-parent-parity.json (v144_coder)",
+  "sha256": "680a6bd7437439313feb30a29a9c93e302d60cd188c5e47c04b0cc8700767733",
+  "sha256_matches_record": true
+ },
+ "adapters": {
+  "adapter_files": 88,
+  "counting_rule": "float arrays, leaving out alpha.npy and meta.npy",
+  "all_payload_hashes_ok": true,
+  "all_counts_match_record": true,
+  "counted_parameters_all": 689359,
+  "recorded_param_count_all": 689359,
+  "manifest_left_out_inferred": [
+   "lora_python_algo_v45.npz",
+   "lora_security_audit_v45.npz"
+  ],
+  "adapters_in_manifest_figure": 86,
+  "counted_parameters_in_manifest_figure": 567503,
+  "recorded_param_count_in_manifest_figure": 567503,
+  "adapters": [
+   {
+    "file": "chariot_spiral_bridge_v73.npz",
+    "recorded_param_count": 1828,
+    "counted_parameters": 1828,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "diamond_75_synthesis_v75.npz",
+    "recorded_param_count": 1733,
+    "counted_parameters": 1733,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "formless_five_mode_v71.npz",
+    "recorded_param_count": 1877,
+    "counted_parameters": 1877,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_adamw_tuner_v83.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_antidogma_pause_tuner_v103.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_approach_300m_triad_tuner_v123.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_awq_quant_tuner_v97.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_bipolar_bilinear_lagrange_tuner_v138.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_chunked_prefill_tuner_v94.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_coder_selector_v76.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_coupled_rounding_harmonic_minimax_tuner_v137.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_critic_crt42_gauge_polar_tuner_v141.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_decennial130_neuronal_rl_radio_tuner_v130.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_decennial_spiral_tuner_v110.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_deferred_done_forney42_concavity_tuner_v142.npz",
+    "recorded_param_count": 833,
+    "counted_parameters": 833,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_dispatch_tuner_v84.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_eighteen_sparsity_grid_tuner_v121.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_exact_residual_dual_norm_tuner_v139.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_fifty_module_progenitor_tuner_v125.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_fifty_suite_telemetry_tuner_v120.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_filtration_polymatroid_delay_tuner_v136.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_flash_tuner_v82.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_forty_module_consensus_tuner_v115.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_fp8_quant_tuner_v88.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_full_circle_rosetta_tuner_v132.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_full_spiral_origin_ummi_tuner_v144.npz",
+    "recorded_param_count": 833,
+    "counted_parameters": 833,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_fused_norm_quant_tuner_v96.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_genesis_fractal_trimodal_temporal_tuner_v143.npz",
+    "recorded_param_count": 833,
+    "counted_parameters": 833,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_gqa_tuner_v81.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_grpo_adv_tuner_v89.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_harmonic_consensus_tuner_v106.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_harmonic_triple_one_tuner_v111.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_hexa_decade_tuner_v109.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_interference_progenitor_tuner_v126.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_lagrange_frobenius_block_schur_tuner_v140.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_landmark_300m_75expert_tuner_v124.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_living_codex_spiral_tuner_v100.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_living_harmony_tuner_v112.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_living_seal_tuner_v104.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_mersenne127_critic_statelock_tuner_v127.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_meta_fusion_tuner_v105.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_mla_absorb_tuner_v91.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_moe_capacity_tuner_v95.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_mtp_draft_tuner_v98.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_nested_field_operator_tuner_v102.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_octuple128_exploratory_observatory_tuner_v128.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_paged_kv_tuner_v86.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_polyrhythmic_polyphony_tuner_v134.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_power_of_two_tuner_v113.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_prefix_radix_tuner_v87.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_prime131_growth_grammar_tuner_v131.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_prime73_sparse_routing_tuner_v122.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_quant_calibration_tuner_v114.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_quant_tuner_v77.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_repeated_bach_observatory_tuner_v133.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_resonant_compaction_tuner_v107.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_ring_attn_tuner_v93.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_role_routing_cleanup_tuner_v135.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_rope_tuner_v79.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_sampling_tuner_v85.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_septuagint_dispatch_tuner_v119.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_seventeen_sparsity_tuner_v116.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_sexcentennial_tuner_v117.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_sink_window_tuner_v92.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_sixty_adapter_gating_tuner_v118.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_sparse_2_4_tuner_v99.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_spec_tree_tuner_v90.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_speculative_tuner_v78.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_swiglu_tuner_v80.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_symbolic_codex_grammar_tuner_v101.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_triple_landmark_tuner_v108.npz",
+    "recorded_param_count": 641,
+    "counted_parameters": 641,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "inside_twentyx129_mitosis_predgate_tuner_v129.npz",
+    "recorded_param_count": 577,
+    "counted_parameters": 577,
+    "count_matches_record": true,
+    "setting_values": 0,
+    "sha256_ok": true
+   },
+   {
+    "file": "living_kernel_embedder_v56.npz",
+    "recorded_param_count": 65856,
+    "counted_parameters": 65856,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "lora_dpo_aligned_v46.npz",
+    "recorded_param_count": 67072,
+    "counted_parameters": 67072,
+    "count_matches_record": true,
+    "setting_values": 5,
+    "sha256_ok": true
+   },
+   {
+    "file": "lora_grpo_rl_v51.npz",
+    "recorded_param_count": 69632,
+    "counted_parameters": 69632,
+    "count_matches_record": true,
+    "setting_values": 2,
+    "sha256_ok": true
+   },
+   {
+    "file": "lora_mcts_distilled_v53.npz",
+    "recorded_param_count": 69632,
+    "counted_parameters": 69632,
+    "count_matches_record": true,
+    "setting_values": 2,
+    "sha256_ok": true
+   },
+   {
+    "file": "lora_python_algo_v45.npz",
+    "recorded_param_count": 60928,
+    "counted_parameters": 60928,
+    "count_matches_record": true,
+    "setting_values": 5,
+    "sha256_ok": true
+   },
+   {
+    "file": "lora_security_audit_v45.npz",
+    "recorded_param_count": 60928,
+    "counted_parameters": 60928,
+    "count_matches_record": true,
+    "setting_values": 5,
+    "sha256_ok": true
+   },
+   {
+    "file": "lyceum_commons_bridge_v70.npz",
+    "recorded_param_count": 1828,
+    "counted_parameters": 1828,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "multi_lora_meta_router_v54.npz",
+    "recorded_param_count": 25091,
+    "counted_parameters": 25091,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "music_spheres_v72.npz",
+    "recorded_param_count": 1828,
+    "counted_parameters": 1828,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "neural_mwpm_fusion_v64.npz",
+    "recorded_param_count": 12289,
+    "counted_parameters": 12289,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "neural_prm_value_v52.npz",
+    "recorded_param_count": 164609,
+    "counted_parameters": 164609,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "neural_qec_decoder_v62.npz",
+    "recorded_param_count": 35297,
+    "counted_parameters": 35297,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "open_worlds_bridge_v69.npz",
+    "recorded_param_count": 1828,
+    "counted_parameters": 1828,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "qec_threshold_controller_v65.npz",
+    "recorded_param_count": 434,
+    "counted_parameters": 434,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "rl_qec_controller_v63.npz",
+    "recorded_param_count": 1092,
+    "counted_parameters": 1092,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   },
+   {
+    "file": "trinet_bridge_v68.npz",
+    "recorded_param_count": 1732,
+    "counted_parameters": 1732,
+    "count_matches_record": true,
+    "setting_values": 1,
+    "sha256_ok": true
+   }
+  ]
+ },
+ "expert_anatomy": {
+  "meta": [
+   512,
+   192,
+   8,
+   48,
+   256,
+   256,
+   95,
+   2,
+   12,
+   2,
+   192,
+   16,
+   50
+  ],
+  "blocks": 12,
+  "experts_per_block": 95,
+  "top_k": 2,
+  "expert_slots": 1140,
+  "slots_with_nonzero_down_projection": 53,
+  "slots_with_all_zero_down_projection": 1087,
+  "live_slots_per_block": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "lowest_router_bias_of_a_live_slot": -0.0061413501389324665,
+  "highest_router_bias_of_a_zero_slot": -12.0,
+  "parameters_per_expert": 147456,
+  "parameters_in_zero_down_projection_slots": 160284672,
+  "active_per_token_computed": 7242228,
+  "active_per_token_note": "computed from shapes and the stored top-k; routing not run"
+ },
+ "hashed": true
+}

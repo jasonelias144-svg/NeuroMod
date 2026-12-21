@@ -1,0 +1,325 @@
+{
+ "run": {
+  "commit": "bd25cf6e86409f46e5e94e171539f3cfcb53ffd9",
+  "python": "3.11.18",
+  "numpy": "2.4.6"
+ },
+ "seed42_start": {
+  "v27_first_192_columns_corr_with_seed42_start": 0.5017275397436818,
+  "null": -0.0031265595626654157,
+  "E_raw_corr_untrained_seed42_with_v33": 0.5914479616556471
+ },
+ "measured_v27_to_v33": [
+  {
+   "version": 27,
+   "file": "reference/python/v27.0.0/models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+   "parameters": 1919488,
+   "width": 768,
+   "sha256_matches_record": true,
+   "count_matches_record": true,
+   "count_matches_shape_formula": true,
+   "recorded_growth_events": 9
+  },
+  {
+   "version": 28,
+   "file": "reference/python/v28.0.0/models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+   "parameters": 2124416,
+   "width": 832,
+   "sha256_matches_record": true,
+   "count_matches_record": true,
+   "count_matches_shape_formula": true,
+   "recorded_growth_events": 10,
+   "grown_from_previous": {
+    "old_width": 768,
+    "new_width": 832,
+    "W1_old_columns_corr": 0.8879399864819113,
+    "W1_old_columns_null": -0.0042054478118154276,
+    "W1_grown_columns_corr": 0.7951773825794889,
+    "W1_grown_columns_null": 0.0013022129563145352,
+    "W1_start_columns_change_corr": 0.9364593076333091,
+    "W1_new_columns_corr_control": -0.006585640660835045,
+    "W1_old_columns_relative_change": 0.5066565871238708,
+    "E_corr_raw_includes_shared_seed": 0.9900144162608117,
+    "E_change_since_start_corr": 0.9829580834270396,
+    "E_change_since_start_null": 0.0033094095451450998,
+    "b_out_corr_not_evidence": 0.9970391300481531
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.8879399864819113
+   }
+  },
+  {
+   "version": 29,
+   "file": "reference/python/v29.0.0/models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+   "parameters": 2337536,
+   "width": 896,
+   "sha256_matches_record": true,
+   "count_matches_record": true,
+   "count_matches_shape_formula": true,
+   "recorded_growth_events": 11,
+   "grown_from_previous": {
+    "old_width": 832,
+    "new_width": 896,
+    "W1_old_columns_corr": 0.894178398879136,
+    "W1_old_columns_null": -0.0001786701752223649,
+    "W1_grown_columns_corr": 0.8313574753265282,
+    "W1_grown_columns_null": -0.0017912507180854868,
+    "W1_start_columns_change_corr": 0.9403829799799,
+    "W1_new_columns_corr_control": 0.009871413491947536,
+    "W1_old_columns_relative_change": 0.4998558759689331,
+    "E_corr_raw_includes_shared_seed": 0.9948104153532557,
+    "E_change_since_start_corr": 0.9912068314205253,
+    "E_change_since_start_null": 0.003448883236702741,
+    "b_out_corr_not_evidence": 0.9983963596844898
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.8024518678770912,
+    "28": 0.894178398879136
+   }
+  },
+  {
+   "version": 30,
+   "file": "reference/python/v30.0.0/models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+   "parameters": 2558848,
+   "width": 960,
+   "sha256_matches_record": true,
+   "count_matches_record": true,
+   "count_matches_shape_formula": true,
+   "recorded_growth_events": 12,
+   "grown_from_previous": {
+    "old_width": 896,
+    "new_width": 960,
+    "W1_old_columns_corr": 0.8377953827911973,
+    "W1_old_columns_null": -0.0017614246278111307,
+    "W1_grown_columns_corr": 0.7770500734937702,
+    "W1_grown_columns_null": 0.004432068638060663,
+    "W1_start_columns_change_corr": 0.9021978686635209,
+    "W1_new_columns_corr_control": -0.001639095170222615,
+    "W1_old_columns_relative_change": 0.6764295697212219,
+    "E_corr_raw_includes_shared_seed": 0.9649604201322974,
+    "E_change_since_start_corr": 0.9426366021681757,
+    "E_change_since_start_null": 0.0047794393974738975,
+    "b_out_corr_not_evidence": 0.9870197436415811
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.6932362217731648,
+    "28": 0.7692178919195071,
+    "29": 0.8377953827911973
+   }
+  },
+  {
+   "version": 31,
+   "file": "reference/python/v31.0.0/models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+   "parameters": 2788352,
+   "width": 1024,
+   "sha256_matches_record": true,
+   "count_matches_record": true,
+   "count_matches_shape_formula": true,
+   "recorded_growth_events": 13,
+   "grown_from_previous": {
+    "old_width": 960,
+    "new_width": 1024,
+    "W1_old_columns_corr": 0.91688575720413,
+    "W1_old_columns_null": 0.0028920920072695476,
+    "W1_grown_columns_corr": 0.8928095567257992,
+    "W1_grown_columns_null": -0.002218879578774362,
+    "W1_start_columns_change_corr": 0.9503438459577301,
+    "W1_new_columns_corr_control": 0.0019329987272905817,
+    "W1_old_columns_relative_change": 0.438818097114563,
+    "E_corr_raw_includes_shared_seed": 0.9854955804357558,
+    "E_change_since_start_corr": 0.9768462344596776,
+    "E_change_since_start_null": 0.006769029132762043,
+    "b_out_corr_not_evidence": 0.9969162929896315
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.6465137480960982,
+    "28": 0.7166531059438627,
+    "29": 0.7756795420883126,
+    "30": 0.91688575720413
+   }
+  },
+  {
+   "version": 32,
+   "file": "reference/python/v32.0.0/models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+   "parameters": 3026048,
+   "width": 1088,
+   "sha256_matches_record": true,
+   "count_matches_record": true,
+   "count_matches_shape_formula": true,
+   "recorded_growth_events": 14,
+   "grown_from_previous": {
+    "old_width": 1024,
+    "new_width": 1088,
+    "W1_old_columns_corr": 0.92035881286821,
+    "W1_old_columns_null": 0.0032430912503340383,
+    "W1_grown_columns_corr": 0.9009577062902118,
+    "W1_grown_columns_null": 0.0013201923680095419,
+    "W1_start_columns_change_corr": 0.952330949831942,
+    "W1_new_columns_corr_control": 0.005121856979424374,
+    "W1_old_columns_relative_change": 0.429462194442749,
+    "E_corr_raw_includes_shared_seed": 0.9838962306969083,
+    "E_change_since_start_corr": 0.9748215622393399,
+    "E_change_since_start_null": 0.006702388115220419,
+    "b_out_corr_not_evidence": 0.9974487040580782
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.6043680390701804,
+    "28": 0.6717730752019291,
+    "29": 0.7225307399119436,
+    "30": 0.8512212537878521,
+    "31": 0.92035881286821
+   }
+  },
+  {
+   "version": 33,
+   "file": "reference/python/v33.0.0/models/neuromod-coder-neurogenic/weights_judan_10dan.npz",
+   "parameters": 3271936,
+   "width": 1152,
+   "sha256_matches_record": true,
+   "count_matches_record": true,
+   "count_matches_shape_formula": true,
+   "recorded_growth_events": 15,
+   "grown_from_previous": {
+    "old_width": 1088,
+    "new_width": 1152,
+    "W1_old_columns_corr": 0.9237191714610875,
+    "W1_old_columns_null": -0.0007501413131270218,
+    "W1_grown_columns_corr": 0.9087151221077212,
+    "W1_grown_columns_null": 0.003125505134857991,
+    "W1_start_columns_change_corr": 0.9522023164013919,
+    "W1_new_columns_corr_control": -0.010634375321056086,
+    "W1_old_columns_relative_change": 0.41724511981010437,
+    "E_corr_raw_includes_shared_seed": 0.9857271396920958,
+    "E_change_since_start_corr": 0.9780133073254891,
+    "E_change_since_start_null": 0.0071584339279708985,
+    "b_out_corr_not_evidence": 0.9976247181232804
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.5677801461907184,
+    "28": 0.6296155880156956,
+    "29": 0.6757118981360503,
+    "30": 0.7942973340750322,
+    "31": 0.8567003306354071,
+    "32": 0.9237191714610875
+   }
+  }
+ ],
+ "reported": {
+  "versions": 110,
+  "with_coder_figure": 109,
+  "with_total": 110,
+  "width_steps_per_version": {
+   "64.0": 11,
+   "128.0": 96,
+   "192.0": 1
+  },
+  "totals_that_shrink": [],
+  "first": {
+   "version": 32,
+   "line": 98919,
+   "turn": 215,
+   "combined": 3026048,
+   "combined_kind": "exact",
+   "coder": 3026048,
+   "coder_width_implied": 1088
+  },
+  "last": {
+   "version": 144,
+   "line": 101630,
+   "turn": 372,
+   "combined": 414720579,
+   "combined_kind": "exact",
+   "coder": 242349952,
+   "coder_width_implied": 14784
+  }
+ },
+ "checks": {
+  "held_hashes_match_record": true,
+  "held_counts_match_record": true,
+  "held_widths_grow": true,
+  "held_versions_grown_from_previous": true,
+  "v27_began_from_seed42_start": true,
+  "held_best_match_is_previous_version": true,
+  "reported_widths_never_shrink": true,
+  "reported_totals_never_shrink": true,
+  "reported_v32_v33_match_measured": true,
+  "reported_v144_matches_measured": true,
+  "reported_v34_continues_held_steps": true,
+  "v144_best_match_is_v33": true,
+  "v144_carries_what_v33_learned_after_v27": true,
+  "v144_pieces_match_parts_manifest": true,
+  "v144_width_matches_reported": true,
+  "v144_carries_v33_weights": true
+ },
+ "v144": {
+  "width": 14784,
+  "pieces_match_parts_manifest": true,
+  "first_192_columns_corr_with_seed42_start": 0.10760728095282915,
+  "grown_from_v33": {
+   "old_width": 1152,
+   "new_width": 14784,
+   "W1_old_columns_corr": 0.2513556237514475,
+   "W1_old_columns_null": 0.001767035143682424,
+   "W1_grown_columns_corr": 0.22677595782323548,
+   "W1_grown_columns_null": -0.0012662862027662443,
+   "W1_start_columns_change_corr": 0.3329257177586361,
+   "W1_new_columns_corr_control": -0.0013871344133014288,
+   "W1_old_columns_relative_change": 4.88674259185791,
+   "E_corr_raw_includes_shared_seed": 0.6728004822733838,
+   "E_change_since_start_corr": 0.6001851509444432,
+   "E_change_since_start_null": 0.011752225988391096,
+   "b_out_corr_not_evidence": 0.9550721603677303
+  },
+  "grown_from_v27": {
+   "old_width": 768,
+   "new_width": 14784,
+   "W1_old_columns_corr": 0.16144092905295976,
+   "W1_old_columns_null": 0.00022862821669539224,
+   "W1_grown_columns_corr": 0.10281438504192618,
+   "W1_grown_columns_null": -0.005122171626008413,
+   "W1_start_columns_change_corr": 0.24938929143602256,
+   "W1_new_columns_corr_control": -0.0006177707609884322,
+   "W1_old_columns_relative_change": 8.536417007446289,
+   "E_corr_raw_includes_shared_seed": 0.5889167576607781,
+   "E_change_since_start_corr": 0.4857160478047134,
+   "E_change_since_start_null": 0.007821366109974599,
+   "b_out_corr_not_evidence": 0.8491339431705881
+  },
+  "by_held_version": {
+   "27": {
+    "W1_grown_columns_corr": 0.10281438504192618,
+    "E_change_since_start_corr": 0.4857160478047134
+   },
+   "28": {
+    "W1_grown_columns_corr": 0.12392200573748538,
+    "E_change_since_start_corr": 0.50219241501748
+   },
+   "29": {
+    "W1_grown_columns_corr": 0.13974313327351434,
+    "E_change_since_start_corr": 0.5068761591367005
+   },
+   "30": {
+    "W1_grown_columns_corr": 0.17785482636831637,
+    "E_change_since_start_corr": 0.5493179236536377
+   },
+   "31": {
+    "W1_grown_columns_corr": 0.19312757780168532,
+    "E_change_since_start_corr": 0.5672600124218964
+   },
+   "32": {
+    "W1_grown_columns_corr": 0.20902827625039677,
+    "E_change_since_start_corr": 0.5851341857486214
+   },
+   "33": {
+    "W1_grown_columns_corr": 0.22677595782323548,
+    "E_change_since_start_corr": 0.6001851509444432
+   }
+  },
+  "change_since_v27_vs_v33_change_since_v27": {
+   "E_corr": 0.4048811858547577,
+   "E_null": 0.012017707209311205,
+   "W1_v27_columns_corr": 0.22907329652684055,
+   "W1_v27_columns_null": 0.0010772834210647942
+  }
+ }
+}
