@@ -18,6 +18,8 @@ CC0-1.0. Written by Claude (AI), technical lead, 2026-12-21.
 import contextlib, copy, importlib.util, io, json, subprocess, sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # leave no caches beside the study's or Gemini's code
+
 REPO = Path(__file__).resolve().parents[3]
 WORK, PARENT = Path(sys.argv[1]), sys.argv[3]
 WORK.mkdir(parents=True, exist_ok=True)
@@ -151,7 +153,7 @@ g = load(); patch_change(98, nudge_expert)(g)
 with contextlib.redirect_stdout(io.StringIO()):
     rc = g.main(["judan_growth.py", str(nudged), "--parent", PARENT])
 failed = [k for k, v in json.loads(nudged.read_text())["checks"].items() if not v]
-cross = subprocess.run([sys.executable, "-I", str(REPO / "study/judan-growth/gemini_crosscheck.py"), str(WORK / "cross.json"),
+cross = subprocess.run([sys.executable, "-I", "-B", str(REPO / "study/judan-growth/gemini_crosscheck.py"), str(WORK / "cross.json"),
                         "--parent", PARENT, "--work", str(WORK / "cross-work"), "--against", str(nudged)],
                        capture_output=True, text=True)
 mismatched = [x["round"] for x in json.loads((WORK / "cross.json").read_text())["rounds"] if not x["matches_judan_growth"]]
