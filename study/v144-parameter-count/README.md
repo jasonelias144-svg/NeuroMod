@@ -52,12 +52,17 @@ as its change since that start, and W1's columns from 192 onwards, which were
 grown after the start. With columns shuffled, each correlation drops to about
 0 (the null), which is what no shared weights look like.
 
-Each growth step also draws its new columns from a generator restarted at seed
-42, so a new column's starting values depend only on the width. Trained
-versions keep less and less of that draw: each block of 64 columns correlates
-0.17 to 0.26 with it in the version that grew it, 0.09 to 0.18 in v33, and
-0.01 to 0.03 in v144. Taking the draw out changes v144's figure for those
-columns from 0.189 to 0.188, so the figures here are not adjusted for it.
+From v28 to v33, each growth step also draws its new columns from a generator
+restarted at seed 42, so a new column's starting values depend only on the
+width. (In v27 the widenings happen within one run, with training drawing
+from the same generator between them; for v34 onwards the scripts aren't
+held, so this isn't checked.) Trained versions keep less and less of that
+draw: each block of 64 columns from 768 to 1,151 correlates 0.17 to 0.26 with
+it in the version that grew it, 0.09 to 0.18 in v33, and 0.01 to 0.03 in v144.
+Taking the draw out changes v144's figure for columns 768 to 1,151 from 0.189
+to 0.188, so the figures here are not adjusted for it. These figures were
+measured separately, with a copy of Gemini's `grow_neurons`; `growth.py`
+doesn't compute them, so they aren't in `growth.json`.
 
 | Version | Hidden width | Parameters | W1's grown columns: correlation with the previous version (null) | E's change since the start (null) |
 | --- | ---: | ---: | ---: | ---: |
@@ -133,8 +138,9 @@ v33's, the last version we hold before it:
 After 111 versions of widening and training, the weights v33 had are much
 changed (by about five times their size), but what v33 had learned is still
 there. That fits continuous growth from v27 to v144 rather than a network made
-afresh. For comparison, the raw embeddings correlate 0.673, of which an
-untrained coder with the same seed already gives 0.591: the shared start.
+afresh. For comparison, the raw embeddings correlate 0.673, and an untrained
+coder with the same seed already correlates 0.591 with v33's: the shared
+start.
 
 **It is v33's weights in particular.** Compared the same way with each version
 we hold, v144 matches v33 best, and the match rises steadily from v27: W1's
