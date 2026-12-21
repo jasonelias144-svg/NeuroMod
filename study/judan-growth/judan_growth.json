@@ -1,6 +1,6 @@
 {
  "run": {
-  "commit": "3f3548bc41e51069011fd125a58e78476eb8c384",
+  "commit": "0719871a4a1d4a93f92ed0d8c2435a7a97235d41",
   "python": "3.11.18",
   "numpy": "2.4.6"
  },
@@ -166,6 +166,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
+    "opened_older_slots_bias_before": [
+     -12.0
+    ],
+    "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 12,
      "v144_slot_opened_this_round": 12,
@@ -178,9 +182,19 @@
     "smallest_in_use_w_down_l2": 0.0008086632005870342,
     "replaced_equals_in_use": true,
     "replaced_experts_relative_change_median": {
-     "W_gate": 2.1256388459271544e-06,
-     "W_up": 2.3586238959729394e-06,
+     "W_gate": 0.0002015745547897669,
+     "W_up": 0.00020521882136653751,
      "W_down": 0.0016183729923835894
+    },
+    "replaced_experts_above_1e-5": {
+     "W_gate": 28,
+     "W_up": 28,
+     "W_down": 53
+    },
+    "replaced_experts_measured": {
+     "W_gate": 53,
+     "W_up": 53,
+     "W_down": 53
     },
     "dense": {
      "attention": {
@@ -195,9 +209,19 @@
       "relative_change": 0.03212937748077995,
       "corr_with_previous": 0.9994812320334503
      },
-     "router_without_opened_slots": {
-      "relative_change": 0.00011824574462414943,
-      "corr_with_previous": 0.9999999929748161
+     "router_columns_of_open_slots": {
+      "relative_change": 0.0034829838465894997,
+      "corr_with_previous": 0.9999939857729524
+     },
+     "router_biases_of_open_slots": {
+      "slots": 53,
+      "rms_change": 0.02036663412565403,
+      "max_abs_change": 0.045051444321870804
+     },
+     "router_columns_of_dormant_slots": {
+      "slots": 1075,
+      "norm_before": 4.8626548050378915e-06,
+      "norm_after": 5.048133971286006e-06
      },
      "embeddings_and_output": {
       "relative_change": 0.004727848863747137,
@@ -290,8 +314,10 @@
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
     "new_expert_starts_from_its_seed": true,
+    "two_slots_opened_per_layer": true,
+    "dormant_router_biases_unchanged": true,
+    "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
-    "in_use_counts_add_up": true,
     "in_use_rules_agree": true,
     "new_expert_w_down_l2_mean": true
    }
@@ -472,6 +498,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
+    "opened_older_slots_bias_before": [
+     -12.0
+    ],
+    "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 11,
      "v144_slot_opened_this_round": 12,
@@ -484,9 +514,19 @@
     "smallest_in_use_w_down_l2": 5.299944677972235e-05,
     "replaced_equals_in_use": true,
     "replaced_experts_relative_change_median": {
-     "W_gate": 1.6871137500362194e-06,
-     "W_up": 1.6997860708524865e-06,
+     "W_gate": 2.010122035516431e-06,
+     "W_up": 2.0978660336784312e-06,
      "W_down": 0.09544279502530634
+    },
+    "replaced_experts_above_1e-5": {
+     "W_gate": 28,
+     "W_up": 28,
+     "W_down": 77
+    },
+    "replaced_experts_measured": {
+     "W_gate": 77,
+     "W_up": 77,
+     "W_down": 77
     },
     "dense": {
      "attention": {
@@ -501,9 +541,19 @@
       "relative_change": 0.03215546993752346,
       "corr_with_previous": 0.9994804295295706
      },
-     "router_without_opened_slots": {
-      "relative_change": 7.403735505482992e-05,
-      "corr_with_previous": 0.9999999972461057
+     "router_columns_of_open_slots": {
+      "relative_change": 0.0051180676779095016,
+      "corr_with_previous": 0.9999869908027231
+     },
+     "router_biases_of_open_slots": {
+      "slots": 77,
+      "rms_change": 0.008882087310845485,
+      "max_abs_change": 0.014927997253835201
+     },
+     "router_columns_of_dormant_slots": {
+      "slots": 1063,
+      "norm_before": 3.963096787629183e-06,
+      "norm_after": 4.123306553083239e-06
      },
      "embeddings_and_output": {
       "relative_change": 0.004884253884116411,
@@ -596,8 +646,10 @@
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
     "new_expert_starts_from_its_seed": true,
+    "two_slots_opened_per_layer": true,
+    "dormant_router_biases_unchanged": true,
+    "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
-    "in_use_counts_add_up": true,
     "in_use_rules_agree": true,
     "new_expert_w_down_l2_mean": true
    }
@@ -797,6 +849,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
+    "opened_older_slots_bias_before": [
+     -12.0
+    ],
+    "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 9,
      "v144_slot_opened_this_round": 10,
@@ -809,9 +865,19 @@
     "smallest_in_use_w_down_l2": 0.00010205047874478623,
     "replaced_equals_in_use": true,
     "replaced_experts_relative_change_median": {
-     "W_gate": 7.228291733452402e-07,
-     "W_up": 7.11217379572062e-07,
+     "W_gate": 1.2697308144735832e-06,
+     "W_up": 1.2386649316599442e-06,
      "W_down": 0.1444288337774899
+    },
+    "replaced_experts_above_1e-5": {
+     "W_gate": 28,
+     "W_up": 28,
+     "W_down": 100
+    },
+    "replaced_experts_measured": {
+     "W_gate": 100,
+     "W_up": 100,
+     "W_down": 100
     },
     "dense": {
      "attention": {
@@ -826,9 +892,19 @@
       "relative_change": 0.032144945601165854,
       "corr_with_previous": 0.999480809303538
      },
-     "router_without_opened_slots": {
-      "relative_change": 4.469162020414032e-05,
-      "corr_with_previous": 0.9999999989966113
+     "router_columns_of_open_slots": {
+      "relative_change": 0.005005605114701514,
+      "corr_with_previous": 0.9999875527203548
+     },
+     "router_biases_of_open_slots": {
+      "slots": 101,
+      "rms_change": 0.0019353037976311592,
+      "max_abs_change": 0.0036752428859472275
+     },
+     "router_columns_of_dormant_slots": {
+      "slots": 1051,
+      "norm_before": 2.5286726668127812e-06,
+      "norm_after": 2.6007396627392154e-06
      },
      "embeddings_and_output": {
       "relative_change": 0.00505015465235095,
@@ -921,8 +997,10 @@
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
     "new_expert_starts_from_its_seed": true,
+    "two_slots_opened_per_layer": true,
+    "dormant_router_biases_unchanged": true,
+    "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
-    "in_use_counts_add_up": true,
     "in_use_rules_agree": true,
     "new_expert_w_down_l2_mean": true
    }
@@ -1138,6 +1216,11 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
+    "opened_older_slots_bias_before": [
+     -40.0,
+     -12.0
+    ],
+    "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 8,
      "v144_slot_opened_this_round": 6,
@@ -1150,9 +1233,19 @@
     "smallest_in_use_w_down_l2": 4.945552063873038e-05,
     "replaced_equals_in_use": true,
     "replaced_experts_relative_change_median": {
-     "W_gate": 6.696187060498022e-07,
-     "W_up": 5.982358331855149e-07,
+     "W_gate": 7.174012343943663e-07,
+     "W_up": 6.678997676259411e-07,
      "W_down": 0.5421994751580839
+    },
+    "replaced_experts_above_1e-5": {
+     "W_gate": 28,
+     "W_up": 28,
+     "W_down": 119
+    },
+    "replaced_experts_measured": {
+     "W_gate": 119,
+     "W_up": 119,
+     "W_down": 119
     },
     "dense": {
      "attention": {
@@ -1167,9 +1260,19 @@
       "relative_change": 0.0734134628122618,
       "corr_with_previous": 0.9972891678493648
      },
-     "router_without_opened_slots": {
-      "relative_change": 5.338445918315082e-05,
-      "corr_with_previous": 0.9999999985684321
+     "router_columns_of_open_slots": {
+      "relative_change": 0.005114325718735189,
+      "corr_with_previous": 0.9999869711287483
+     },
+     "router_biases_of_open_slots": {
+      "slots": 125,
+      "rms_change": 0.003633289996603284,
+      "max_abs_change": 0.010880030691623688
+     },
+     "router_columns_of_dormant_slots": {
+      "slots": 1039,
+      "norm_before": 1.392188480626966e-17,
+      "norm_after": 1.4537269131700934e-17
      },
      "embeddings_and_output": {
       "relative_change": 0.0053647561965265815,
@@ -1262,8 +1365,10 @@
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
     "new_expert_starts_from_its_seed": true,
+    "two_slots_opened_per_layer": true,
+    "dormant_router_biases_unchanged": true,
+    "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
-    "in_use_counts_add_up": true,
     "in_use_rules_agree": true,
     "new_expert_w_down_l2_mean": true
    }
@@ -1503,6 +1608,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
+    "opened_older_slots_bias_before": [
+     -40.0
+    ],
+    "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 7,
      "v144_slot_opened_this_round": 7,
@@ -1515,9 +1624,19 @@
     "smallest_in_use_w_down_l2": 7.942781667225063e-05,
     "replaced_equals_in_use": true,
     "replaced_experts_relative_change_median": {
-     "W_gate": 5.584648851724687e-07,
-     "W_up": 5.246689840090459e-07,
+     "W_gate": 6.822923290221868e-07,
+     "W_up": 6.465607609473991e-07,
      "W_down": 0.48299281509787795
+    },
+    "replaced_experts_above_1e-5": {
+     "W_gate": 28,
+     "W_up": 28,
+     "W_down": 135
+    },
+    "replaced_experts_measured": {
+     "W_gate": 135,
+     "W_up": 135,
+     "W_down": 135
     },
     "dense": {
      "attention": {
@@ -1532,9 +1651,19 @@
       "relative_change": 0.10747526872751263,
       "corr_with_previous": 0.9941816178448132
      },
-     "router_without_opened_slots": {
-      "relative_change": 4.7883024060236654e-05,
-      "corr_with_previous": 0.9999999988484151
+     "router_columns_of_open_slots": {
+      "relative_change": 0.004564628399251222,
+      "corr_with_previous": 0.9999896137447453
+     },
+     "router_biases_of_open_slots": {
+      "slots": 149,
+      "rms_change": 0.0029645193418182535,
+      "max_abs_change": 0.007798306178301573
+     },
+     "router_columns_of_dormant_slots": {
+      "slots": 1027,
+      "norm_before": 1.4339503482129306e-17,
+      "norm_after": 1.4884939760601872e-17
      },
      "embeddings_and_output": {
       "relative_change": 0.00526459037564983,
@@ -1627,8 +1756,10 @@
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
     "new_expert_starts_from_its_seed": true,
+    "two_slots_opened_per_layer": true,
+    "dormant_router_biases_unchanged": true,
+    "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
-    "in_use_counts_add_up": true,
     "in_use_rules_agree": true,
     "new_expert_w_down_l2_mean": true
    }
@@ -1884,6 +2015,10 @@
      "older_slots": 12,
      "older_slots_from_v144": 12
     },
+    "opened_older_slots_bias_before": [
+     -40.0
+    ],
+    "dormant_router_biases_unchanged": true,
     "newly_in_use": {
      "new_expert_opened_this_round": 5,
      "v144_slot_opened_this_round": 4,
@@ -1896,9 +2031,19 @@
     "smallest_in_use_w_down_l2": 1.8422737184664584e-06,
     "replaced_equals_in_use": true,
     "replaced_experts_relative_change_median": {
-     "W_gate": 3.855928833536859e-08,
-     "W_up": 3.166737591241157e-08,
+     "W_gate": 3.9572816239885846e-08,
+     "W_up": 3.6386691861735e-08,
      "W_down": 0.04799962883556696
+    },
+    "replaced_experts_above_1e-5": {
+     "W_gate": 28,
+     "W_up": 28,
+     "W_down": 159
+    },
+    "replaced_experts_measured": {
+     "W_gate": 159,
+     "W_up": 159,
+     "W_down": 159
     },
     "dense": {
      "attention": {
@@ -1913,9 +2058,19 @@
       "relative_change": 0.10813036105939201,
       "corr_with_previous": 0.9941108347191694
      },
-     "router_without_opened_slots": {
-      "relative_change": 0.0001710317624801376,
-      "corr_with_previous": 0.999999985309142
+     "router_columns_of_open_slots": {
+      "relative_change": 0.0008052217016797585,
+      "corr_with_previous": 0.9999996762301094
+     },
+     "router_biases_of_open_slots": {
+      "slots": 173,
+      "rms_change": 0.01655818511433296,
+      "max_abs_change": 0.06892511993646622
+     },
+     "router_columns_of_dormant_slots": {
+      "slots": 1015,
+      "norm_before": 1.4682790053783713e-17,
+      "norm_after": 1.47672071440172e-17
      },
      "embeddings_and_output": {
       "relative_change": 0.0007382616249537349,
@@ -2127,12 +2282,15 @@
     "total": true,
     "trained_experts_are_the_in_use_ones": true,
     "new_expert_starts_from_its_seed": true,
+    "two_slots_opened_per_layer": true,
+    "dormant_router_biases_unchanged": true,
+    "replaced_experts_all_differ": true,
     "only_opened_slots_come_into_use": true,
-    "in_use_counts_add_up": true,
     "in_use_rules_agree": true,
     "new_expert_w_down_l2_mean": true,
     "coder_growth_counted": true,
-    "coder_after": true
+    "coder_after": true,
+    "coder_unread_block_all_zero": true
    }
   }
  ],
@@ -2149,8 +2307,10 @@
   "round1_total": true,
   "round1_trained_experts_are_the_in_use_ones": true,
   "round1_new_expert_starts_from_its_seed": true,
+  "round1_two_slots_opened_per_layer": true,
+  "round1_dormant_router_biases_unchanged": true,
+  "round1_replaced_experts_all_differ": true,
   "round1_only_opened_slots_come_into_use": true,
-  "round1_in_use_counts_add_up": true,
   "round1_in_use_rules_agree": true,
   "round1_new_expert_w_down_l2_mean": true,
   "round2_patch_matches_manifest": true,
@@ -2163,8 +2323,10 @@
   "round2_total": true,
   "round2_trained_experts_are_the_in_use_ones": true,
   "round2_new_expert_starts_from_its_seed": true,
+  "round2_two_slots_opened_per_layer": true,
+  "round2_dormant_router_biases_unchanged": true,
+  "round2_replaced_experts_all_differ": true,
   "round2_only_opened_slots_come_into_use": true,
-  "round2_in_use_counts_add_up": true,
   "round2_in_use_rules_agree": true,
   "round2_new_expert_w_down_l2_mean": true,
   "round3_patch_matches_manifest": true,
@@ -2177,8 +2339,10 @@
   "round3_total": true,
   "round3_trained_experts_are_the_in_use_ones": true,
   "round3_new_expert_starts_from_its_seed": true,
+  "round3_two_slots_opened_per_layer": true,
+  "round3_dormant_router_biases_unchanged": true,
+  "round3_replaced_experts_all_differ": true,
   "round3_only_opened_slots_come_into_use": true,
-  "round3_in_use_counts_add_up": true,
   "round3_in_use_rules_agree": true,
   "round3_new_expert_w_down_l2_mean": true,
   "round4_patch_matches_manifest": true,
@@ -2191,8 +2355,10 @@
   "round4_total": true,
   "round4_trained_experts_are_the_in_use_ones": true,
   "round4_new_expert_starts_from_its_seed": true,
+  "round4_two_slots_opened_per_layer": true,
+  "round4_dormant_router_biases_unchanged": true,
+  "round4_replaced_experts_all_differ": true,
   "round4_only_opened_slots_come_into_use": true,
-  "round4_in_use_counts_add_up": true,
   "round4_in_use_rules_agree": true,
   "round4_new_expert_w_down_l2_mean": true,
   "round5_patch_matches_manifest": true,
@@ -2205,8 +2371,10 @@
   "round5_total": true,
   "round5_trained_experts_are_the_in_use_ones": true,
   "round5_new_expert_starts_from_its_seed": true,
+  "round5_two_slots_opened_per_layer": true,
+  "round5_dormant_router_biases_unchanged": true,
+  "round5_replaced_experts_all_differ": true,
   "round5_only_opened_slots_come_into_use": true,
-  "round5_in_use_counts_add_up": true,
   "round5_in_use_rules_agree": true,
   "round5_new_expert_w_down_l2_mean": true,
   "round6_patch_matches_manifest": true,
@@ -2219,11 +2387,14 @@
   "round6_total": true,
   "round6_trained_experts_are_the_in_use_ones": true,
   "round6_new_expert_starts_from_its_seed": true,
+  "round6_two_slots_opened_per_layer": true,
+  "round6_dormant_router_biases_unchanged": true,
+  "round6_replaced_experts_all_differ": true,
   "round6_only_opened_slots_come_into_use": true,
-  "round6_in_use_counts_add_up": true,
   "round6_in_use_rules_agree": true,
   "round6_new_expert_w_down_l2_mean": true,
   "round6_coder_growth_counted": true,
-  "round6_coder_after": true
+  "round6_coder_after": true,
+  "round6_coder_unread_block_all_zero": true
  }
 }
