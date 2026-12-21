@@ -1,12 +1,13 @@
 {
  "run": {
-  "commit": "84be0202f80e2962c2c193083d5620f8c006ed41",
+  "commit": "bd25cf6e86409f46e5e94e171539f3cfcb53ffd9",
   "python": "3.11.18",
   "numpy": "2.4.6"
  },
  "seed42_start": {
   "v27_first_192_columns_corr_with_seed42_start": 0.5017275397436818,
-  "null": -0.0031265595626654157
+  "null": -0.0031265595626654157,
+  "E_raw_corr_untrained_seed42_with_v33": 0.5914479616556471
  },
  "measured_v27_to_v33": [
   {
@@ -244,6 +245,8 @@
   "reported_v32_v33_match_measured": true,
   "reported_v144_matches_measured": true,
   "reported_v34_continues_held_steps": true,
+  "v144_best_match_is_v33": true,
+  "v144_carries_what_v33_learned_after_v27": true,
   "v144_pieces_match_parts_manifest": true,
   "v144_width_matches_reported": true,
   "v144_carries_v33_weights": true
@@ -281,6 +284,42 @@
    "E_change_since_start_corr": 0.4857160478047134,
    "E_change_since_start_null": 0.007821366109974599,
    "b_out_corr_not_evidence": 0.8491339431705881
+  },
+  "by_held_version": {
+   "27": {
+    "W1_grown_columns_corr": 0.10281438504192618,
+    "E_change_since_start_corr": 0.4857160478047134
+   },
+   "28": {
+    "W1_grown_columns_corr": 0.12392200573748538,
+    "E_change_since_start_corr": 0.50219241501748
+   },
+   "29": {
+    "W1_grown_columns_corr": 0.13974313327351434,
+    "E_change_since_start_corr": 0.5068761591367005
+   },
+   "30": {
+    "W1_grown_columns_corr": 0.17785482636831637,
+    "E_change_since_start_corr": 0.5493179236536377
+   },
+   "31": {
+    "W1_grown_columns_corr": 0.19312757780168532,
+    "E_change_since_start_corr": 0.5672600124218964
+   },
+   "32": {
+    "W1_grown_columns_corr": 0.20902827625039677,
+    "E_change_since_start_corr": 0.5851341857486214
+   },
+   "33": {
+    "W1_grown_columns_corr": 0.22677595782323548,
+    "E_change_since_start_corr": 0.6001851509444432
+   }
+  },
+  "change_since_v27_vs_v33_change_since_v27": {
+   "E_corr": 0.4048811858547577,
+   "E_null": 0.012017707209311205,
+   "W1_v27_columns_corr": 0.22907329652684055,
+   "W1_v27_columns_null": 0.0010772834210647942
   }
  }
 }
