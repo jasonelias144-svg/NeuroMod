@@ -71,6 +71,7 @@ MANIFEST_ADAPTERS_LEFT_OUT = ["lora_python_algo_v45.npz", "lora_security_audit_v
 ADAPTER_SETTINGS = {"alpha.npy", "meta.npy"}
 PARTS_MANIFEST = ROOT / "study" / "v144-original" / "v144_parts_manifest.json"
 CONFIG = ROOT / "reference/python/v144.0.0/hf_release_v144/config.json"
+LEDGER = ROOT / "reference/python/judan/r00/experiments/judan_developmental/developmental_ledger.json"
 MANIFEST = ROOT / "reference/python/judan/r00/hf_release_judan_414720579/judan_414720579_manifest.json"
 
 
@@ -359,7 +360,11 @@ def main(argv):
     global CACHE_DIR
     out_path, do_hash, do_experts = Path(argv[1]), "--hash" in argv[2:], "--experts" in argv[2:]
     if "--cache" in argv[2:]:
-        CACHE_DIR = Path(argv[argv.index("--cache") + 1])
+        i = argv.index("--cache")
+        if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
+            print("--cache needs a directory", file=sys.stderr)
+            return 2
+        CACHE_DIR = Path(argv[i + 1])
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
     sizes = {a["name"]: a["bytes"] for a in json.loads(ARTIFACTS.read_text(encoding="utf-8"))}
     parts_manifest = json.loads(PARTS_MANIFEST.read_text(encoding="utf-8"))
@@ -386,6 +391,10 @@ def main(argv):
         config = json.loads(CONFIG.read_text(encoding="utf-8"))
         checks["top_k_matches_config"] = anatomy["top_k"] == config["transformer"]["top_k"]
         checks["active_per_token_matches_manifest"] = anatomy["active_per_token_computed"] == b.get("sparse_moe_12L_95E_active")
+        ledger = json.loads(LEDGER.read_text(encoding="utf-8"))
+        (stage0,) = [st for st in ledger["stages"] if st["stage"] == 0]
+        measured_slots = f"{anatomy['slots_with_nonzero_down_projection']}/{anatomy['expert_slots']}"
+        checks["slots_in_use_match_ledger"] = stage0["active_expert_slots"] == measured_slots
     for part in (transformer, coder):
         part.pop("_joined"), part.pop("_arrays")
     result = {"run": run_info(), "manifest_total": manifest["combined_trained_parameters"],

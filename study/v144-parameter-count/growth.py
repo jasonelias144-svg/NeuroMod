@@ -15,9 +15,15 @@ With --v144 it reads v144's coder E, W1 and b_out from the release (about 35 MB,
 by range requests) and compares them with v27 and v33 the same way.
 
 Reported, from growth_reported.tsv (Gemini's figures for v32 to v144):
-- the hidden width each coder figure implies never shrinks;
-- the combined totals never shrink, except where listed;
-- the reported figures agree with the measured ones where both exist (v32, v144).
+- the hidden width each coder figure implies never shrinks, and nor do the
+  combined totals;
+- the reported figures equal the measured ones where both exist (v32 and v33
+  here; v144 from results.json, which count_v144_parameters.py measured).
+
+Each correlation comes with a null: the same correlation with the older
+matrix's columns (or E's rows) shuffled, which is what no shared weights look
+like. The output biases agree between any two trained coders, because they
+follow token frequency, so they are recorded but not used as evidence.
 
 The coder has a 1,024-token vocabulary, 96-wide embeddings over a 6-token
 window (576 inputs), two hidden layers of width H and 1,024 outputs, so it has
@@ -63,13 +69,27 @@ def held(v):
             "recorded_growth_events": len(cfg.get("growth_events", [])), "arrays": arrays}
 
 
+def shuffled_null(new_block, old, seed=144):
+    """The same correlation with the old matrix's columns (or rows, for E) shuffled: what no shared weights look like."""
+    rng = np.random.default_rng(seed)
+    axis = 1 if old.ndim == 2 and old.shape[1] > 1 else 0
+    perm = rng.permutation(old.shape[axis])
+    return corr(new_block, np.take(old, perm, axis=axis))
+
+
 def lineage(new, old):
     h = old["W1"].shape[1]
     k = min(h, new["W1"].shape[1] - h)  # how many new columns there are to compare
+    block = new["W1"][:, :h]
     return {"old_width": h, "new_width": new["W1"].shape[1],
-            "W1_old_columns_corr": corr(new["W1"][:, :h], old["W1"]),
+            "W1_old_columns_corr": corr(block, old["W1"]),
+            "W1_old_columns_null": shuffled_null(block, old["W1"]),
             "W1_new_columns_corr_control": corr(new["W1"][:, h:h + k], old["W1"][:, :k]),
-            "E_corr": corr(new["E"], old["E"]), "b_out_corr": corr(new["b_out"], old["b_out"])}
+            "W1_old_columns_relative_change": float(np.linalg.norm(block - old["W1"]) / np.linalg.norm(old["W1"])),
+            "E_corr": corr(new["E"], old["E"]), "E_null": shuffled_null(new["E"], old["E"]),
+            # Any trained coder's output biases follow token frequency, so b_out agrees between unrelated
+            # coders too: recorded, but not used as evidence of descent.
+            "b_out_corr_not_evidence": corr(new["b_out"], old["b_out"])}
 
 
 def v144_arrays():
@@ -96,7 +116,7 @@ def main(argv):
         print("\n".join(__doc__.strip().splitlines()[2:4]), file=sys.stderr)
         return 2
     out_path, do_v144 = Path(argv[1]), "--v144" in argv[2:]
-    checks, measured, prev = {}, [], None
+    checks, measured, prev, all_held = {}, [], None, {}
     for v in HELD:
         x = held(v)
         a = x["arrays"]
@@ -109,15 +129,25 @@ def main(argv):
                "recorded_growth_events": x["recorded_growth_events"]}
         if prev:
             row["grown_from_previous"] = lineage(a, prev)
+            # Which earlier version does it match best? Grown from the one before means that one.
+            row["old_columns_corr_by_earlier_version"] = {
+                str(u): corr(a["W1"][:, :all_held[u]["W1"].shape[1]], all_held[u]["W1"]) for u in sorted(all_held)}
         measured.append(row)
         prev = a
+        all_held[v] = a
     checks["held_hashes_match_record"] = all(r["sha256_matches_record"] for r in measured)
     checks["held_counts_match_record"] = all(r["count_matches_record"] and r["count_matches_shape_formula"] for r in measured)
     checks["held_widths_grow"] = all(b["width"] > a["width"] for a, b in zip(measured, measured[1:]))
     links = [r["grown_from_previous"] for r in measured if "grown_from_previous" in r]
     # The control compares the new columns with the old W1 where there are enough new columns (64 per version here,
     # so it uses the first 64 old columns); a fresh start would look like the control.
-    checks["held_versions_grown_from_previous"] = all(l["W1_old_columns_corr"] > 0.5 and abs(l["W1_new_columns_corr_control"]) < 0.05 for l in links)
+    checks["held_versions_grown_from_previous"] = all(
+        l["W1_old_columns_corr"] > 0.5 and abs(l["W1_new_columns_corr_control"]) < 0.05 and abs(l["W1_old_columns_null"]) < 0.05
+        and l["W1_old_columns_relative_change"] > 0.05  # trained after growing, not an untouched copy
+        for l in links)
+    checks["held_best_match_is_previous_version"] = all(
+        max(r["old_columns_corr_by_earlier_version"], key=r["old_columns_corr_by_earlier_version"].get) == str(r["version"] - 1)
+        for r in measured if "old_columns_corr_by_earlier_version" in r)
 
     reported = []
     with open(HERE / "growth_reported.tsv", encoding="utf-8") as f:
@@ -131,12 +161,18 @@ def main(argv):
         step = (hb - ha) / (vb - va)
         steps[str(step)] = steps.get(str(step), 0) + 1
     checks["reported_widths_never_shrink"] = all(b[1] >= a[1] for a, b in zip(widths, widths[1:]))
+    checks["reported_totals_never_shrink"] = not shrinks
     rep = {r["version"]: r for r in reported}
-    v144_reported = rep[144]
-    checks["reported_v144_coder_matches_measured"] = v144_reported["coder"] == 242349952 and v144_reported["coder_width_implied"] == 14784
-    checks["reported_v144_total_matches_measured"] = v144_reported["combined"] == 414720579
-    checks["reported_v32_total_matches_measured_coder"] = abs(rep[32]["combined"] - measured[5]["parameters"]) < 5000  # "3.03M"
-    checks["reported_widths_continue_held_schedule"] = widths[0] == (36, measured[-1]["width"] + 3 * 64)
+    held_by_version = {r["version"]: r for r in measured}
+    # Where both exist, the reported figures equal the measured ones: v32 and v33 here, and v144 from
+    # results.json, which count_v144_parameters.py measured from the release.
+    checks["reported_v32_v33_match_measured"] = all(
+        rep[v]["coder"] == held_by_version[v]["parameters"] and rep[v]["coder_width_implied"] == held_by_version[v]["width"]
+        for v in (32, 33))
+    counted = json.loads((HERE / "results.json").read_text(encoding="utf-8"))
+    checks["reported_v144_matches_measured"] = (rep[144]["coder"] == counted["coder"]["parameters"]
+                                                and rep[144]["combined"] == counted["counted_total_86_adapters"])
+    checks["reported_v34_continues_held_steps"] = rep[34]["coder_width_implied"] == held_by_version[33]["width"] + 64
 
     def git_head():
         try:
@@ -153,8 +189,11 @@ def main(argv):
                           "grown_from_v33": lineage(a144, held(33)["arrays"]),
                           "grown_from_v27": lineage(a144, held(27)["arrays"])}
         g = result["v144"]["grown_from_v33"]
-        checks["v144_width_matches_reported"] = result["v144"]["width"] == 14784
-        checks["v144_carries_v33_weights"] = g["W1_old_columns_corr"] > 0.1 and abs(g["W1_new_columns_corr_control"]) < 0.05 and g["b_out_corr"] > 0.5
+        checks["v144_pieces_match_parts_manifest"] = pieces_ok
+        checks["v144_width_matches_reported"] = result["v144"]["width"] == rep[144]["coder_width_implied"]
+        checks["v144_carries_v33_weights"] = (g["W1_old_columns_corr"] > 0.1 and abs(g["W1_old_columns_null"]) < 0.05
+                                              and abs(g["W1_new_columns_corr_control"]) < 0.05
+                                              and g["E_corr"] > 0.3 and abs(g["E_null"]) < 0.05)
     out_path.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({"checks": checks, "width_steps_per_version": steps, "totals_that_shrink": shrinks}, indent=1))
     return 0 if all(checks.values()) else 1

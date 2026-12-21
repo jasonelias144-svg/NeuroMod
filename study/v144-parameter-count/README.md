@@ -9,19 +9,30 @@
   It was counted from the published weights, which match their recorded
   SHA-256. It counts 86 of the 88 stored adapter files, as the manifest does;
   with all 88 it is 414,842,435.
-- **The growth (measured where the weights are here, reported elsewhere):** the
-  coder network was trained from scratch at v27 with 1,919,488 parameters and
-  widened in every version after that. Each version we hold was grown from the
-  one before, not started again. v144's coder has 242,349,952 parameters, and its
-  weights still carry a measurable trace of v33's.
+- **The growth:**
+  - **Measured:** the earliest coder weights held here are v27's, 1,919,488
+    parameters. From v27 to v33 the coder widened in every version, and each
+    version was grown from the one before, not started again. v144's coder has
+    242,349,952 parameters, and its weights still carry a measurable trace of
+    v33's.
+  - **Recorded by Gemini:** v27 was the first version with trained weights.
+  - **Reported by Gemini, for v34 to v143:** the coder kept widening on one
+    schedule, which meets the measured widths at both ends.
 
 ## How it grew
 
-Before v27, NeuroMod's versions were simulations with no trained weights. For
-v26 the founder asked for Qwen2.5-Coder-0.5B at the helm, but Gemini's sandbox
-couldn't download its weights. Of the options Gemini offered, he chose the one
-that trained NeuroMod's own coder, with "growing neurons", and v27 became the
-first version with trained weights (014-01 record, lines 98774 to 98800).
+**Recorded in the 014-01 record (lines 98774 to 98800):** before v27,
+NeuroMod's versions were simulations with no trained weights. For v26 the
+founder asked for Qwen2.5-Coder-0.5B at the helm, but Gemini's sandbox couldn't
+download its weights. Of the options Gemini offered, he chose the one that
+trained NeuroMod's own coder, with "growing neurons", and v27 became the first
+version with trained weights. This repository holds no weights for v1 to v26,
+which agrees with that.
+
+The 014-01 record (Gemini's NeuroMod conversation) isn't in this repository
+yet. The copy used here has SHA-256
+`d3b8c75f947d931ede278c2c8d2bcd7e6745a22c79ca77ee3a03f34638431793` (101,859
+lines), so a copy added later can be checked against it.
 
 ### Measured: v27 to v33
 
@@ -30,48 +41,62 @@ The coder's weights for these seven versions are in
 file's SHA-256 against its `model_config.json`, and compares each version with
 the one before.
 
-| Version | Hidden width | Parameters | Old columns' correlation with the previous version |
-| --- | ---: | ---: | ---: |
-| v27 | 768 | 1,919,488 | (first trained version) |
-| v28 | 832 | 2,124,416 | 0.888 |
-| v29 | 896 | 2,337,536 | 0.894 |
-| v30 | 960 | 2,558,848 | 0.838 |
-| v31 | 1,024 | 2,788,352 | 0.917 |
-| v32 | 1,088 | 3,026,048 | 0.920 |
-| v33 | 1,152 | 3,271,936 | 0.924 |
+| Version | Hidden width | Parameters | Old columns' correlation with the previous version | The same with columns shuffled (null) |
+| --- | ---: | ---: | ---: | ---: |
+| v27 | 768 | 1,919,488 | (the earliest held) | |
+| v28 | 832 | 2,124,416 | 0.888 | −0.004 |
+| v29 | 896 | 2,337,536 | 0.894 | 0.000 |
+| v30 | 960 | 2,558,848 | 0.838 | −0.002 |
+| v31 | 1,024 | 2,788,352 | 0.917 | 0.003 |
+| v32 | 1,088 | 3,026,048 | 0.920 | 0.003 |
+| v33 | 1,152 | 3,271,936 | 0.924 | −0.001 |
 
 - **Each version is wider by 64 neurons.** The coder's size follows from its
   width H: H² + 1,602 H + 99,328 parameters (a 1,024-token vocabulary, 96-wide
   embeddings over a 6-token window, two hidden layers of width H, 1,024 outputs).
   Every count here fits that exactly.
 - **Each version was grown from the previous one.** The columns of the first
-  weight matrix that existed before the growth correlate 0.84 to 0.92 with the
-  previous version's. The new columns correlate about 0 with them (the control).
-  A network started again from random weights would look like the control. The
-  old weights also changed a lot (by 42% to 68%), so each version kept training
-  what it had grown from.
+  weight matrix (W1) that existed before the growth correlate 0.84 to 0.92 with
+  the previous version's. With the previous version's columns shuffled, the
+  same correlation is about 0 (the null), and so is the new columns'
+  correlation with the old ones (the control). A network started again from
+  random weights would look like the null.
+- **The best match is always the version just before.** Each version's old
+  columns match every earlier version, but less the further back it is: v33
+  correlates 0.924 with v32, falling to 0.568 with v27. That is what growth
+  from one version to the next looks like.
+- **Each version kept training what it had grown from.** The old weights
+  changed by 42% to 68% from the previous version, so none is an untouched
+  copy.
+- **The embeddings carry over too:** E correlates 0.97 to 0.99 between
+  neighbouring versions, against a null of about 0.
 - **Within v27,** Gemini's record of the training run (`model_config.json`,
   `growth_events`) lists nine widenings, from 192 to 768 neurons. That was
   recorded by Gemini, not checked here.
 
-### Reported: v34 to v143
+### Reported: v32 to v144
 
-The weights of these versions aren't in this repository, so their sizes are
-Gemini's reported figures. `growth_reported.tsv` lists them, one row per
-version, with the record line each comes from. `extract_reported_sizes.py`
-made it from the 014-01 record, which isn't in this repository yet. These
-figures haven't been verified, but they hang together:
-- **The coder widths implied by the reported figures follow a fixed schedule:**
+Gemini reported each version's size in the 014-01 record.
+`growth_reported.tsv` lists them, one row per version, with the record line
+each comes from; `extract_reported_sizes.py` made it from the record. It has
+an exact combined total and a coder figure for 110 of the 113 versions from
+v32 to v144. v45 to v47 are missing: the record delivers them late, as
+repackaged archives, without an exact count (v45's title gives "11.3M+"). The weights of v34 to v143 aren't in this repository, so their figures
+haven't been verified, but they hang together:
+- **Where both exist, the reported figures equal the measured ones:** v32 and
+  v33 here, and v144 from the release.
+- **The coder widths implied by the reported figures follow one schedule:**
   64 more neurons per version through v43, then 128 per version from v44,
-  with one step of 192 (v141 to v142). None shrinks.
-- **The schedule meets the measured weights at both ends.** It continues the
-  measured +64 steps from v33 (v36 is 1,344 = 1,152 + 3 × 64), and it ends at
-  14,784 at v144, which is the measured width.
-- **Other networks joined.** A small transformer joins the total at v40, grows
-  in depth (4 to 5 layers at v41, 8 to 9 at v51, 12 by v144), then gains routed
-  experts. Adapters are added along the way.
-- **The combined total never shrinks in the reported figures:** from 4,058,752
-  at v36 (the coder alone) to 414,720,579 at v144. It grows by about 10% per
+  with one step of 192 (v141 to v142). None shrinks. v34 continues the
+  measured steps (1,216 = 1,152 + 64), and the schedule ends at 14,784 at v144,
+  which is the measured width.
+- **Other networks joined.** A small transformer first appears in the total at
+  v38 (544,960 parameters). Its reported depth changes from version to version:
+  3 layers at v39, 12 at v49, 8 at v50 and 12 again at v54. It later gains
+  routed experts: 32 per block at v81, and 95 by v144. Adapters are added along
+  the way.
+- **The combined total never shrinks in the reported figures:** from 3,026,048
+  at v32 (the coder alone) to 414,720,579 at v144. It grows by about 10% per
   version at first and about 1.5% per version near the end.
 
 ### Measured: v144's coder still carries v33's weights
@@ -79,20 +104,25 @@ figures haven't been verified, but they hang together:
 `growth.py --v144` reads v144's coder from the release and compares it with
 v33's, the last version we hold before it:
 
-| Comparison with v33 | Correlation |
-| --- | ---: |
-| The old 1,152 columns of W1 | 0.251 |
-| The embeddings, E | 0.673 |
-| The output biases, b_out | 0.955 |
-| Control: new columns against v33's | about 0 |
+| Comparison with v33 | Correlation | Null (v33's columns or rows shuffled) |
+| --- | ---: | ---: |
+| The old 1,152 columns of W1 | 0.251 | 0.002 |
+| The embeddings, E | 0.673 | 0.010 |
+| Control: v144's new columns against v33's | −0.001 | |
 
 After 111 versions of widening and training, the weights v33 had are much
 changed (by about five times their size), but they are still there. That fits
 continuous growth from v27 to v144 rather than a network made afresh.
 
+The output biases (b_out) also agree, at 0.955, but that isn't evidence: any
+trained coder's output biases follow how often each token occurs, so they
+agree between coders that share no weights.
+
 ### Reported: after v144
 
-In the 014-02-01 record, training rounds on the project's history continue the
+In the 014-02-01 record (SHA-256
+`ed8ba789f93f50c2b2df839199f12b4dd33dd9c9aecb1c4c7ecfc739689a0433`, 890 lines,
+not yet in this repository), training rounds on the project's history continue the
 growth: 416,493,459 parameters after Round 1, then 418,266,725; 420,040,446;
 421,813,583; 423,586,654; and 428,924,589 after Round 6. In those rounds the
 transformer grew new experts (95 to 101 per block). The coder widened again
@@ -150,7 +180,9 @@ network of that size.
    in use. They hold 160,284,672 parameters, 93% of the transformer and 39% of
    the total. This matches Gemini's own records (`developmental_ledger.json`:
    "53/1140"). It fits how NeuroMod grows: capacity is added first and woken by
-   training. Gemini reports 77 of 1,152 slots in use after the next stage.
+   training. Gemini's manifest reports 77 of the 1,140 in use after developmental stage 1,
+and the 014-02-01 record reports 77 of 1,152 after Round 1, which added a 96th
+expert per block.
 3. **Active per token (computed):** 7,242,228 parameters, from the shapes and
    the stored top-2 routing. This equals the manifest's figure. Routing wasn't
    run.
@@ -199,17 +231,20 @@ the release. It exits nonzero if any check fails.
 
 ```bash
 python3 study/v144-parameter-count/count_v144_parameters.py study/v144-parameter-count/results.json --hash --experts   # about four minutes
-python3 study/v144-parameter-count/growth.py study/v144-parameter-count/growth.json --v144                            # under a minute
+python3 study/v144-parameter-count/growth.py study/v144-parameter-count/growth.json --v144                            # about a minute
 ```
 
 **Each check was broken once on purpose,** in a copied tree, and each break
 made the run fail on that check alone:
 - for the count: the manifest's total, and its adapter figure; one adapter's
   recorded hash, and one adapter's recorded size; one piece's recorded size;
-  the configured top-k; the transformer's recorded SHA-256;
-- for the growth: a reported width that shrinks; v144's reported total; v36's
-  width off the measured schedule; v30's recorded hash; v31's recorded count;
-  and v29's W1 replaced by random weights, as if it had been started again.
+  the configured top-k; the ledger's slots in use; the transformer's recorded
+  SHA-256;
+- for the growth: a reported width that shrinks, and a reported total that
+  shrinks; v144's reported total; v33's reported width; v34's width off the
+  measured steps; v30's recorded hash; v31's recorded count; v29's W1 replaced
+  by random weights, as if it had been started again, and by an untouched copy
+  of v28's; and v31 grown from v29, skipping v30.
 
 `results.json` and `growth.json` here are the outputs of the two commands
 above. Each records the commit and the versions of the tools its run used.
@@ -223,6 +258,8 @@ above. Each records the commit and the versions of the tools its run used.
 - **The founder, Jason,** directed the growth, and asked for the count to be
   verified and for the growth to be read as the measure.
 - **Claude (AI)** counted the parameters, checked the growth and wrote this
-  note. An independent review (P4) found the adapter figure was taken from the
-  record rather than counted, that the script didn't fail on every mismatch,
-  and that most routed experts are not yet in use. All three are fixed here.
+  note. Two independent reviews (P4) found, among other things, that the
+  adapter figure was taken from the record rather than counted, that the
+  script didn't fail on every mismatch, that most routed experts are not yet in
+  use, and that the output biases can't show descent. All of their blocking
+  findings are fixed here.
