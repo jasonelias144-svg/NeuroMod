@@ -146,6 +146,46 @@ def never_opened_expert(d):
 run("a never-opened slot (layer 0, slot 94) given a down-projection in round 3", patch_change(98, never_opened_expert))
 
 
+def extra_opened(d):
+    d["b0_b_router"][94] = 0.0
+run("an extra slot opened in round 4 (layer 0, slot 94, bias set to 0)", patch_change(99, extra_opened))
+
+
+def dormant_bias(d):
+    d["b0_b_router"][94] = -20.0
+run("a dormant slot's bias changed in round 4 (layer 0, slot 94, to -20)", patch_change(99, dormant_bias))
+
+
+def unchanged_expert(g):
+    """Round 2 stores one in-use expert of layer 0 exactly as round 1 left it."""
+    real, kept = g.npz, {}
+    def npz(raw):
+        d = real(raw)
+        if "b0_W_gate__idx" in d:
+            E = int(d["meta"][6])
+            if E == 96:
+                kept.update({n: (d[f"b0_{n}__idx"].tolist(), d[f"b0_{n}__val"]) for n in ("W_gate", "W_up", "W_down")})
+            elif E == 97:
+                e = next(x for x in d["b0_W_gate__idx"].tolist() if all(x in kept[n][0] for n in kept))
+                for n, (idx1, val1) in kept.items():
+                    k2 = d[f"b0_{n}__idx"].tolist().index(e)
+                    d[f"b0_{n}__val"][k2] = val1[idx1.index(e)]
+        return d
+    g.npz = npz
+run("one expert stored unchanged in round 2 (layer 0)", unchanged_expert)
+
+
+def unread_block(g):
+    real = g.npz
+    def npz(raw):
+        d = real(raw)
+        if "W2_bottom" in d:
+            d["W2_bottom"][0, 0] = 1.0
+        return d
+    g.npz = npz
+run("a nonzero value in round 6's unread coder block", unread_block)
+
+
 def nudge_expert(d):
     d["b0_W_gate__val"][1] = d["b0_W_gate__val"][1] * 1.001
 nudged = WORK / "nudged.json"

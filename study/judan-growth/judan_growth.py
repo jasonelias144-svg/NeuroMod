@@ -235,7 +235,7 @@ def main(argv):
         seeded_new = {f"b{i}_{n}": w[f"b{i}_{n}"][new_e].copy() for i in range(L) for n in ("W_gate", "W_up")}
         # Each of the three expert arrays names its own replaced experts.
         replaced, differ, by_array = [], 0, {n: 0 for n in EXPERT_ARRAYS}
-        array_rel = {n: [] for n in EXPERT_ARRAYS}  # per array, over replaced experts whose array wasn't all zero
+        array_rel = {n: [] for n in EXPERT_ARRAYS}  # per array, over the experts already in use before the round
         for i in range(L):
             layer = set()
             for n in EXPERT_ARRAYS:
@@ -245,7 +245,7 @@ def main(argv):
                     e = int(e)
                     if not np.array_equal(w[f"b{i}_{n}"][e], val[k]):
                         layer.add(e)
-                    if e != new_e and np.any(w[f"b{i}_{n}"][e] != 0):
+                    if e != new_e and e in used_before[i]:
                         array_rel[n].append(rel_change(val[k], w[f"b{i}_{n}"][e]))
                 w[f"b{i}_{n}"][idx] = val
             replaced.append(sorted({int(e) for n in EXPERT_ARRAYS for e in patch[f"b{i}_{n}__idx"]}))
@@ -267,11 +267,25 @@ def main(argv):
             else:
                 new = np.concatenate([w[k].ravel() for k in keys]); old = np.concatenate([before[k].ravel() for k in keys])
             groups[g] = {"relative_change": rel_change(new, old), "corr_with_previous": corr(new, old)}
-        # The router's old columns and biases without the slots opened this round.
-        keep = [[e for e in range(new_e) if e not in opened[i]] for i in range(L)]
-        new = np.concatenate([np.concatenate([w[f"b{i}_W_router"][:, keep[i]].ravel(), w[f"b{i}_b_router"][keep[i]]]) for i in range(L)])
-        old = np.concatenate([np.concatenate([before[f"b{i}_W_router"][:, keep[i]].ravel(), before[f"b{i}_b_router"][keep[i]]]) for i in range(L)])
-        groups["router_without_opened_slots"] = {"relative_change": rel_change(new, old), "corr_with_previous": corr(new, old)}
+        # The router of the slots already open before the round (bias at least -1, the round scripts' own mask),
+        # leaving out the slots opened this round and the dormant ones, whose entries never change.
+        open_before = [[e for e in range(new_e) if bias_before[i][e] >= -1.0 and e not in opened[i]] for i in range(L)]
+        new = np.concatenate([w[f"b{i}_W_router"][:, open_before[i]].ravel() for i in range(L)])
+        old = np.concatenate([before[f"b{i}_W_router"][:, open_before[i]].ravel() for i in range(L)])
+        groups["router_columns_of_open_slots"] = {"relative_change": rel_change(new, old), "corr_with_previous": corr(new, old)}
+        # Their biases sit near 0, so the change is given in absolute terms. Besides training, every round script
+        # adds a hand-written step to these biases after each epoch (apply_triadic_guard_step in round 1).
+        db = np.concatenate([w[f"b{i}_b_router"][open_before[i]] - bias_before[i][open_before[i]] for i in range(L)])
+        groups["router_biases_of_open_slots"] = {"slots": int(db.size), "rms_change": float(np.sqrt(np.mean(db.astype(np.float64) ** 2))),
+                                                 "max_abs_change": float(np.abs(db).max())}
+        # The dormant slots: their biases (-12 or -40) never change; their router columns are near zero and shrink.
+        dormant = [[e for e in range(new_e) if bias_before[i][e] < -1.0 and e not in opened[i]] for i in range(L)]
+        dormant_unchanged = all(np.array_equal(w[f"b{i}_b_router"][dormant[i]], bias_before[i][dormant[i]]) for i in range(L))
+        groups["router_columns_of_dormant_slots"] = {
+            "slots": sum(len(d) for d in dormant),
+            "norm_before": float(np.linalg.norm(np.concatenate([before[f"b{i}_W_router"][:, dormant[i]].ravel() for i in range(L)]))),
+            "norm_after": float(np.linalg.norm(np.concatenate([w[f"b{i}_W_router"][:, dormant[i]].ravel() for i in range(L)])))}
+        opened_bias_before = sorted({float(bias_before[i][e]) for i in range(L) for e in opened[i] if e < new_e})
         for g, keys in (("embeddings_and_output", ("W_tok", "W_lm", "rms_final_g")),
                         ("prediction_heads", [k for k in w if re.match(r"m\d+_", k)])):
             new = np.concatenate([w[k].ravel() for k in keys]); old = np.concatenate([before[k].ravel() for k in keys])
@@ -281,16 +295,16 @@ def main(argv):
         new_gate_up_rel = float(np.mean([rel_change(w[k][new_e], seeded_new[k]) for k in seeded_new]))
         used, used_by_layer = slots_in_use(w)
         used_after = in_use(w)
-        woke = {"new_expert_opened_this_round": 0, "v144_slot_opened_this_round": 0,
-                "earlier_new_expert_opened_earlier": 0, "v144_slot_opened_earlier": 0, "never_opened": 0}
+        newly_in_use = {"new_expert_opened_this_round": 0, "v144_slot_opened_this_round": 0,
+                        "earlier_new_expert_opened_earlier": 0, "v144_slot_opened_earlier": 0, "never_opened": 0}
         for i in range(L):
             for e in used_after[i] - used_before[i]:
                 if e in opened[i]:
-                    woke["new_expert_opened_this_round" if e == new_e else "v144_slot_opened_this_round"] += 1
+                    newly_in_use["new_expert_opened_this_round" if e == new_e else "v144_slot_opened_this_round"] += 1
                 elif bias_before[i][e] >= -1.0 if e < new_e else False:
-                    woke["earlier_new_expert_opened_earlier" if e in born else "v144_slot_opened_earlier"] += 1
+                    newly_in_use["earlier_new_expert_opened_earlier" if e in born else "v144_slot_opened_earlier"] += 1
                 else:
-                    woke["never_opened"] += 1
+                    newly_in_use["never_opened"] += 1
         stopped = sum(len(used_before[i] - used_after[i]) for i in range(L))
         opened_count = {"new_experts": sum(new_e in o for o in opened), "older_slots": sum(len(o - {new_e}) for o in opened),
                         "older_slots_from_v144": sum(1 for o in opened for e in o - {new_e} if e not in born)}
@@ -310,10 +324,14 @@ def main(argv):
         row["what_training_changed"] = {
             "experts_replaced_by_layer": replaced, "experts_replaced": sum(len(x) for x in replaced),
             "expert_arrays_replaced": by_array, "experts_replaced_that_differ": differ,
-            "slots_opened": opened_count, "newly_in_use": woke, "stopped_being_in_use": stopped,
+            "slots_opened": opened_count, "opened_older_slots_bias_before": opened_bias_before,
+            "dormant_router_biases_unchanged": dormant_unchanged,
+            "newly_in_use": newly_in_use, "stopped_being_in_use": stopped,
             "slots_in_use_gemini_rule": used_gemini, "smallest_in_use_w_down_l2": smallest_in_use,
             "replaced_equals_in_use": all(set(replaced[i]) == used_after[i] for i in range(L)),
             "replaced_experts_relative_change_median": {n: (float(np.median(v)) if v else None) for n, v in array_rel.items()},
+            "replaced_experts_above_1e-5": {n: int(sum(x > 1e-5 for x in v)) for n, v in array_rel.items()},
+            "replaced_experts_measured": {n: len(v) for n, v in array_rel.items()},
             "dense": groups,
             "new_expert": {"w_down_nonzero_layers": int(np.count_nonzero(np.any(new_down != 0, axis=(1, 2)))),
                            "w_down_l2_by_layer": new_l2, "w_down_l2_mean": float(np.mean(new_l2)),
@@ -365,14 +383,17 @@ def main(argv):
             "total": total == rep["combined"],
             "trained_experts_are_the_in_use_ones": row["what_training_changed"]["replaced_equals_in_use"],
             "new_expert_starts_from_its_seed": bool(included) and seeded_rel < 0.01,
-            "only_opened_slots_come_into_use": woke["never_opened"] == 0,
-            "in_use_counts_add_up": used == stage_used + sum(woke.values()) - stopped,
+            "two_slots_opened_per_layer": all(len(o) == 2 and new_e in o for o in opened),
+            "dormant_router_biases_unchanged": dormant_unchanged,
+            "replaced_experts_all_differ": differ == sum(len(x) for x in replaced),
+            "only_opened_slots_come_into_use": newly_in_use["never_opened"] == 0,
             "in_use_rules_agree": used_gemini == used,
             "new_expert_w_down_l2_mean": round(float(np.mean(new_l2)), 5) == rep["new_expert_w_down_l2_mean"],
         }
         if rep["coder_v2"]:
             rows_checks["coder_growth_counted"] = coder_row["counted_added"] == rep["coder_v2"]["total_param_delta"]
             rows_checks["coder_after"] = coder == rep["coder_v2"]["new_params"]
+            rows_checks["coder_unread_block_all_zero"] = coder_row["w2_bottom_unread_block"]["all_zero"]
         row["checks"] = rows_checks
         for k, ok in rows_checks.items():
             checks[f"round{r}_{k}"] = ok

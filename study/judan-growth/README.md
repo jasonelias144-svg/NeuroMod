@@ -1,9 +1,9 @@
-# Judan: how v144 grew by learning
+# Judan: six rounds of growth after v144
 
-After v144, Gemini froze NeuroMod's design and let it grow by learning. The
-network, Judan, read the project's history one record at a time. In each of
-six rounds it added one routed expert to each of its twelve layers and trained
-on the new record. This study rebuilds every round from the weights and checks
+After v144, the founder and Gemini froze NeuroMod's design and let it grow by
+learning, in the founder's words. The network, Judan, was trained on the
+project's history one record at a time. In each of six rounds it added one
+routed expert to each of its twelve layers and trained on the new record. This study rebuilds every round from the weights and checks
 what Gemini reported for each.
 
 Each claim is labelled **measured** (counted or computed here from the
@@ -29,6 +29,18 @@ is below −1. They set both biases to 0 and draw a small router column for each
 then train. So 24 slots are opened in each round. The patch carries the result:
 its router arrays replace the rebuilt ones, so the new expert's starting bias of
 −12, which the reconstruction script sets, never reaches the rebuilt weights.
+The older slots opened had a bias of −12 before, or −40 for some from round 4
+on.
+
+**After each training epoch, the scripts also move the router biases by hand.**
+Each round adds a hand-written step to the bias of every open slot (bias above
+−1): `apply_triadic_guard_step` in round 1, then
+`apply_shield_cycle_and_triadic_step`, `apply_membrane_homeostat_step`,
+`apply_vf_membrane_step`, and `apply_century_spiral_step` in rounds 5 and 6.
+So the router biases come from training and from these rules together.
+
+**Measured:** in every layer of every round, exactly two slots are opened, the
+new expert and one older slot, and the biases of the dormant slots don't change.
 
 **Measured: the rebuild is exact.**
 - `judan_growth.py` rebuilds the rounds this way.
@@ -42,7 +54,7 @@ its router arrays replace the rebuilt ones, so the new expert's starting bias of
 
 ## Measured: the counts
 
-| Round | Record learned | Experts per layer | Transformer | Active per token | Expert slots in use | Total | Growth |
+| Round | Record trained on | Experts per layer | Transformer | Active per token | Expert slots in use | Total | Growth |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | v144 | (frozen) | 95 | 171,803,124 | 7,242,228 | 53 / 1,140 | 414,720,579 | |
 | 1 | `living_harmony_origin_seed.txt` | 96 | 173,574,912 | 7,244,544 | 77 / 1,152 | 416,493,459 | +1,772,880 |
@@ -71,7 +83,8 @@ its router arrays replace the rebuilt ones, so the new expert's starting bias of
 use.**
 - No slot that was never opened came into use.
 - In every layer of every round, the experts the patch replaced are exactly
-  the ones in use after it.
+  the ones in use after it, and every one of them differs from its state
+  before the round.
 - None stopped being in use.
 
 A slot is **in use** when its down-projection isn't all zero. Gemini's scripts
@@ -100,33 +113,48 @@ norm of a new expert's down-projection is 0.00336 in round 1, then 0.00209,
 figures, and the study checks that they do. Its gate and up projections barely
 move from their seeded start, by at most 2 × 10⁻⁶.
 
-**Training changes the experts in use mostly in their down-projections.** The
-median relative change of each replaced expert's arrays, over those that
-weren't all zero before:
+**Training changes the experts already in use mostly in their
+down-projections.** The median relative change of each array, over the experts
+in use before the round:
 
-| Round | Gate | Up | Down |
-| --- | ---: | ---: | ---: |
-| 1 | 2.1 × 10⁻⁶ | 2.4 × 10⁻⁶ | 1.6 × 10⁻³ |
-| 2 | 1.7 × 10⁻⁶ | 1.7 × 10⁻⁶ | 0.095 |
-| 3 | 7.2 × 10⁻⁷ | 7.1 × 10⁻⁷ | 0.14 |
-| 4 | 6.7 × 10⁻⁷ | 6.0 × 10⁻⁷ | 0.54 |
-| 5 | 5.6 × 10⁻⁷ | 5.2 × 10⁻⁷ | 0.48 |
-| 6 | 3.9 × 10⁻⁸ | 3.2 × 10⁻⁸ | 0.048 |
+| Round | Experts | Gate | Up | Down |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 53 | 2.0 × 10⁻⁴ | 2.1 × 10⁻⁴ | 1.6 × 10⁻³ |
+| 2 | 77 | 2.0 × 10⁻⁶ | 2.1 × 10⁻⁶ | 0.095 |
+| 3 | 100 | 1.3 × 10⁻⁶ | 1.2 × 10⁻⁶ | 0.14 |
+| 4 | 119 | 7.2 × 10⁻⁷ | 6.7 × 10⁻⁷ | 0.54 |
+| 5 | 135 | 6.8 × 10⁻⁷ | 6.5 × 10⁻⁷ | 0.48 |
+| 6 | 159 | 4.0 × 10⁻⁸ | 3.6 × 10⁻⁸ | 0.048 |
 
-**The rest of the network changes little.** The relative change since the
-round before:
+The medians hide a group that moves in all three: in every round, 28 of these
+experts change their gate and up projections by more than 10⁻⁵. In round 1
+they are more than half of the 53, which is why that round's gate and up
+medians are higher.
 
-| Round | Attention | Shared expert | Router, without the opened slots | Router, all old columns | Embeddings and output | Prediction heads |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 0.28% | 0.16% | 0.012% | 3.2% | 0.47% | 0.08% |
-| 2 | 0.28% | 0.17% | 0.007% | 3.2% | 0.49% | 0.10% |
-| 3 | 0.26% | 0.17% | 0.005% | 3.2% | 0.51% | 0.11% |
-| 4 | 0.25% | 0.16% | 0.005% | 7.3% | 0.54% | 0.10% |
-| 5 | 0.24% | 0.16% | 0.005% | 10.7% | 0.53% | 0.10% |
-| 6 | 0.03% | 0.02% | 0.017% | 10.8% | 0.07% | 0.02% |
+**The dense arrays change by about half a percent or less per round.** The
+relative change since the round before:
 
-The router's larger figure is the opening itself: the opened slots' biases go
-from −12 to 0. Every group correlates above 0.99 with the round before.
+| Round | Attention | Shared expert | Router columns of open slots | Embeddings and output | Prediction heads |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | 0.28% | 0.16% | 0.35% | 0.47% | 0.08% |
+| 2 | 0.28% | 0.17% | 0.51% | 0.49% | 0.10% |
+| 3 | 0.26% | 0.17% | 0.50% | 0.51% | 0.11% |
+| 4 | 0.25% | 0.16% | 0.51% | 0.54% | 0.10% |
+| 5 | 0.24% | 0.16% | 0.46% | 0.53% | 0.10% |
+| 6 | 0.03% | 0.02% | 0.08% | 0.07% | 0.02% |
+
+Every group correlates above 0.99 with the round before.
+
+The router needs separating, because most of it never moves:
+- **Open slots** (bias −1 or above before the round, not counting those opened
+  in it): their columns are in the table. Their biases sit near 0, so their
+  change is given in absolute terms: a root-mean-square change of 0.020,
+  0.0089, 0.0019, 0.0036, 0.0030 and 0.017 in rounds 1 to 6, and at most
+  0.069. That includes the hand-written step after each epoch.
+- **Dormant slots** (about a thousand in each round): their biases of −12 or
+  −40 never change, and their columns stay near zero (norm below 10⁻⁵).
+- **Slots opened in the round:** their biases go from −12 or −40 to about 0.
+  This alone makes the router as a whole change by 3.2% to 10.8% per round.
 
 ## Measured: one mismatch
 
@@ -144,24 +172,31 @@ from −12 to 0. Every group correlates above 0.99 with the round before.
 
 The study records this rather than failing on it.
 
-## Reported: what the learning did
+## Reported: the losses
 
 Gemini's results for each round (`reference/python/judan/r0N/experiments/`)
 give validation losses. None of these are checked here.
 
 - **Each round lowers the loss on its own record,** for example from 5.84 to
   5.47 in round 2 and from 5.23 to 5.07 in round 5.
-- **Two earlier sets improve every round:** round 1's record, from 5.54 after
-  round 1 to 4.81 after round 6, and the code set, from 6.15 to 5.84.
-- **Not every earlier record does.** Round 2's record goes from 5.06 after
-  round 4 to 5.22 after round 5, and round 3's from 5.10 after round 5 to 5.20
-  after round 6.
-- **From round 5 on, the figures don't join up.** Each round reports a loss
-  before its training and after it. In rounds 2 to 4, a round's "before" equals
-  the previous round's "after", to four decimals. From round 5 they differ: for
-  round 2's record, 5.0648 after round 4 but 5.2777 before round 5.
-- **In round 1, training without the new expert did slightly better:** 5.52
-  for the fixed 95-expert control, compared with 5.54 with the new expert.
+- **Within every round, every earlier record's loss falls too,** from the
+  round's "before" figure to its "after".
+- **Two earlier sets improve from each round to the next:** round 1's record,
+  from 5.54 after round 1 to 4.81 after round 6, and the code set, from 6.15
+  to 5.84.
+- **From round 5 on, the figures don't join up.** In rounds 2 to 4, a round's
+  "before" equals the previous round's "after", to four decimals. From round 5
+  they differ: for round 2's record, 5.0648 after round 4 but 5.2777 before
+  round 5.
+- **So two records look worse from one round to the next only across that
+  gap.** Round 2's record goes from 5.06 after round 4 to 5.22 after round 5,
+  and round 3's from 5.10 after round 5 to 5.20 after round 6. Within rounds
+  5 and 6 both fall. Which figures are right is a question for the loss
+  measurement.
+- **In round 1, the fixed 95-expert control did slightly better:** 5.52,
+  compared with 5.54 for the grown network. The control had no new expert, no
+  opened slot and no hand-written bias step, so the comparison doesn't
+  separate them.
 - **Each new expert's share of the routing falls overall,** from 10.07% in
   round 1 to 0.16% in round 6, though not every round: 1.28% in round 4, then
   1.84% in round 5.
@@ -191,7 +226,8 @@ python3 study/judan-growth/gemini_crosscheck.py study/judan-growth/gemini_crossc
 **Each check was broken on purpose** by `breaks/judan_breaks.py`. Each break
 changes one recorded figure, or what the study sees in memory, and runs the
 study again. Every break made it exit nonzero. Most failed only the check they
-were aimed at; the last three fail several, because those checks overlap:
+were aimed at; a few fail several, because those checks overlap or a change
+carries into later rounds:
 
 | Break | Check that failed |
 | --- | --- |
@@ -209,9 +245,13 @@ were aimed at; the last three fail several, because those checks overlap:
 | the parent's recorded hash zeroed | `parent_sha256_matches_record` |
 | v144's counted transformer +1 | `parent_counts_match_v144_count` |
 | round 2's reported new-expert L2 mean +0.00001 | `round2_new_expert_w_down_l2_mean` |
-| one in-use expert of round 2 hidden from the comparison | `round2_trained_experts_are_the_in_use_ones`, and `in_use_counts_add_up` in rounds 2 and 3 |
-| one more slot counted in use in round 4 | `round4_slots_in_use`, `round4_in_use_rules_agree`, and `in_use_counts_add_up` in rounds 4 and 5 |
+| one in-use expert of round 2 hidden from the comparison | `round2_trained_experts_are_the_in_use_ones` |
+| one more slot counted in use in round 4 | `round4_slots_in_use`, `round4_in_use_rules_agree` |
 | a never-opened slot (layer 0, slot 94) given a down-projection in round 3 | `round3_only_opened_slots_come_into_use`, and the slots in use in rounds 3 to 6 and the trained-experts check in rounds 4 to 6 |
+| an extra slot opened in round 4 (layer 0, slot 94, bias set to 0) | `round4_two_slots_opened_per_layer` |
+| a dormant slot's bias changed in round 4 (layer 0, slot 94, to −20) | `dormant_router_biases_unchanged` in rounds 4 and 5 |
+| one expert stored unchanged in round 2 (layer 0) | `round2_replaced_experts_all_differ` |
+| a nonzero value in round 6's unread coder block | `round6_coder_unread_block_all_zero` |
 
 **The cross-check was broken too.** A change of 0.1% to one replaced expert of
 round 3, made in memory, changes no count, so `judan_growth.py` passes it.
@@ -233,6 +273,6 @@ embeds a private conversation archive, which this repository leaves out.
 - **Gemini (AI)** built Judan, ran the six rounds, and wrote the patches,
   reconstruction scripts, manifests and results.
 - **Codex (AI)** preserved the seven packages and ported them to PyTorch.
-- **The founder, Jason,** froze v144 to let it grow by learning, and asked for
-  the packages to be evaluated as v144 was.
+- **The founder, Jason,** froze v144 with Gemini to let it grow by learning,
+  and asked for the packages to be evaluated as v144 was.
 - **Claude (AI)** rebuilt and counted the rounds and wrote this note.
