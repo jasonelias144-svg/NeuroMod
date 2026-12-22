@@ -1,0 +1,803 @@
+{
+ "run": {
+  "commit": "10ce8150d035a506b6e965951553f04a70eac819",
+  "python": "3.11.18",
+  "numpy": "2.4.6"
+ },
+ "measured_v34_to_v43": [
+  {
+   "version": 34,
+   "edition": "NeuroMod-v34.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1216,
+    "parameters": 3526016,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 16
+   },
+   "networks": {},
+   "newest_networks": [],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1152,
+    "new_width": 1216,
+    "W1_old_columns_corr": 0.9368436698732521,
+    "W1_old_columns_null": 0.0027158463310392117,
+    "W1_grown_columns_corr": 0.9261197364140935,
+    "W1_grown_columns_null": -0.0031712049907991393,
+    "W1_start_columns_change_corr": 0.9599819601280339,
+    "W1_new_columns_corr_control": -0.006582077251926541,
+    "W1_old_columns_relative_change": 0.3800498843193054,
+    "E_corr_raw_includes_shared_seed": 0.9886812360684467,
+    "E_change_since_start_corr": 0.9828081742385455,
+    "E_change_since_start_null": 0.008398871418803822,
+    "b_out_corr_not_evidence": 0.9983833591651181
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.536899145266738,
+    "28": 0.5932888595428665,
+    "29": 0.6362358234956231,
+    "30": 0.7477359685209373,
+    "31": 0.8050463521540464,
+    "32": 0.8661146608300724,
+    "33": 0.9368436698732521
+   },
+   "reported": {
+    "coder": 3526016,
+    "coder_width_implied": 1216,
+    "combined": 3526016,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 35,
+   "edition": "NeuroMod-v35.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1280,
+    "parameters": 3788288,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 17
+   },
+   "networks": {},
+   "newest_networks": [],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1216,
+    "new_width": 1280,
+    "W1_old_columns_corr": 0.9309919294251235,
+    "W1_old_columns_null": -0.0005517506296237001,
+    "W1_grown_columns_corr": 0.920836680641136,
+    "W1_grown_columns_null": -0.0012826951819073932,
+    "W1_start_columns_change_corr": 0.9551197555865972,
+    "W1_new_columns_corr_control": 0.0038575023060403203,
+    "W1_old_columns_relative_change": 0.394285649061203,
+    "E_corr_raw_includes_shared_seed": 0.9846394811459174,
+    "E_change_since_start_corr": 0.9769929934865499,
+    "E_change_since_start_null": 0.010582446490128048,
+    "b_out_corr_not_evidence": 0.9979500064252296
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.5101594393927882,
+    "28": 0.5659310986984317,
+    "29": 0.6051667416943376,
+    "30": 0.7101798270511277,
+    "31": 0.7629420134204083,
+    "32": 0.818517728995762,
+    "33": 0.8796884096703391,
+    "34": 0.9309919294251235
+   },
+   "reported": {
+    "coder": 3788288,
+    "coder_width_implied": 1280,
+    "combined": 3788288,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 36,
+   "edition": "NeuroMod-v36.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1344,
+    "parameters": 4058752,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 18
+   },
+   "networks": {},
+   "newest_networks": [],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1280,
+    "new_width": 1344,
+    "W1_old_columns_corr": 0.9336216722828022,
+    "W1_old_columns_null": 0.001185596810833791,
+    "W1_grown_columns_corr": 0.924816318756225,
+    "W1_grown_columns_null": 0.00026429947757696307,
+    "W1_start_columns_change_corr": 0.9567981446739913,
+    "W1_new_columns_corr_control": -0.0004946705928943084,
+    "W1_old_columns_relative_change": 0.386672705411911,
+    "E_corr_raw_includes_shared_seed": 0.9831300184274289,
+    "E_change_since_start_corr": 0.9751928025049128,
+    "E_change_since_start_null": 0.009341255163810723,
+    "b_out_corr_not_evidence": 0.9981184571212495
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.48543047220971675,
+    "28": 0.5390888165522347,
+    "29": 0.5740656299098541,
+    "30": 0.6727448400401121,
+    "31": 0.7219416634650115,
+    "32": 0.7734717434152201,
+    "33": 0.8293726329416693,
+    "34": 0.8740364251887336,
+    "35": 0.9336216722828022
+   },
+   "reported": {
+    "coder": 4058752,
+    "coder_width_implied": 1344,
+    "combined": 4058752,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 37,
+   "edition": "NeuroMod-v37.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1408,
+    "parameters": 4337408,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 0
+   },
+   "networks": {},
+   "newest_networks": [],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1344,
+    "new_width": 1408,
+    "W1_old_columns_corr": 0.9956731492300008,
+    "W1_old_columns_null": -0.005072106277702074,
+    "W1_grown_columns_corr": 0.9952639007629088,
+    "W1_grown_columns_null": 0.0057499067074990575,
+    "W1_start_columns_change_corr": 0.9966641602914768,
+    "W1_new_columns_corr_control": -0.011556338567118291,
+    "W1_old_columns_relative_change": 0.09312961250543594,
+    "E_corr_raw_includes_shared_seed": 0.9992956371012577,
+    "E_change_since_start_corr": 0.9989689909365442,
+    "E_change_since_start_null": 0.010859358054207126,
+    "b_out_corr_not_evidence": 0.9998206600883316
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.48382445865996515,
+    "28": 0.5375036614689442,
+    "29": 0.5723145402845601,
+    "30": 0.6704543785340015,
+    "31": 0.7195161664224815,
+    "32": 0.770903291483242,
+    "33": 0.8264611958599615,
+    "34": 0.8711842806066694,
+    "35": 0.9309771204424633,
+    "36": 0.9956731492300008
+   },
+   "reported": {
+    "coder": 4337408,
+    "coder_width_implied": 1408,
+    "combined": 4337408,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 38,
+   "edition": "NeuroMod-v38.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1472,
+    "parameters": 4624256,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 1
+   },
+   "networks": {
+    "transformer_v38_weights.npz": {
+     "parameters": 544960,
+     "sha256": "f811b4e046dcd9595839722c8a9038f48186d0c35b7eae12c33102aa028c257d"
+    }
+   },
+   "newest_networks": [
+    "transformer_v38_weights.npz"
+   ],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1408,
+    "new_width": 1472,
+    "W1_old_columns_corr": 0.9907361792844694,
+    "W1_old_columns_null": 0.003025324380210345,
+    "W1_grown_columns_corr": 0.9895826777863789,
+    "W1_grown_columns_null": 0.009034746482593184,
+    "W1_start_columns_change_corr": 0.9938984986360881,
+    "W1_new_columns_corr_control": -0.023482737693939073,
+    "W1_old_columns_relative_change": 0.13693812489509583,
+    "E_corr_raw_includes_shared_seed": 0.9977819264473397,
+    "E_change_since_start_corr": 0.9967610784761973,
+    "E_change_since_start_null": 0.010626469909083372,
+    "b_out_corr_not_evidence": 0.999395443049338
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.4807208234125833,
+    "28": 0.5341420857259062,
+    "29": 0.5686357620234267,
+    "30": 0.6660890772849913,
+    "31": 0.7145865820138897,
+    "32": 0.7654638007181614,
+    "33": 0.8206555648167784,
+    "34": 0.8644767265993892,
+    "35": 0.9235767366907917,
+    "36": 0.9865993610080238,
+    "37": 0.9907361792844694
+   },
+   "reported": {
+    "coder": 4624256,
+    "coder_width_implied": 1472,
+    "combined": 5169216,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "transformer_v38_weights.npz"
+     ]
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 39,
+   "edition": "NeuroMod-v39.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1536,
+    "parameters": 4919296,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 2
+   },
+   "networks": {
+    "deep_transformer_v39_weights.npz": {
+     "parameters": 1234496,
+     "sha256": "12ac1fef3b82d63f4f61fa9c2c718d29594935ef3f20868a0d39c68db7e23ef8"
+    },
+    "transformer_v38_weights.npz": {
+     "parameters": 544960,
+     "sha256": "f811b4e046dcd9595839722c8a9038f48186d0c35b7eae12c33102aa028c257d"
+    }
+   },
+   "newest_networks": [
+    "deep_transformer_v39_weights.npz"
+   ],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1472,
+    "new_width": 1536,
+    "W1_old_columns_corr": 0.9858675902672261,
+    "W1_old_columns_null": -0.005039809097362686,
+    "W1_grown_columns_corr": 0.9840606402143935,
+    "W1_grown_columns_null": -0.008812495430862956,
+    "W1_start_columns_change_corr": 0.9910006515774638,
+    "W1_new_columns_corr_control": -0.016181002493681325,
+    "W1_old_columns_relative_change": 0.16999997198581696,
+    "E_corr_raw_includes_shared_seed": 0.9975034795448373,
+    "E_change_since_start_corr": 0.9963645346666034,
+    "E_change_since_start_null": 0.01108811547607609,
+    "b_out_corr_not_evidence": 0.9994094252309214
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.47549416478841544,
+    "28": 0.5285941925345597,
+    "29": 0.562536870296556,
+    "30": 0.6590060151207746,
+    "31": 0.7069462712919345,
+    "32": 0.7574018559337327,
+    "33": 0.8116786991833886,
+    "34": 0.8547405127174259,
+    "35": 0.9127717671401314,
+    "36": 0.9736668210672874,
+    "37": 0.9772424569061117,
+    "38": 0.9858675902672261
+   },
+   "reported": {
+    "coder": 4919296,
+    "coder_width_implied": 1536,
+    "combined": 6153792,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "deep_transformer_v39_weights.npz"
+     ]
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 40,
+   "edition": "NeuroMod-v40.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1600,
+    "parameters": 5222528,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 3
+   },
+   "networks": {
+    "deep_transformer_v39_weights.npz": {
+     "parameters": 1234496,
+     "sha256": "12ac1fef3b82d63f4f61fa9c2c718d29594935ef3f20868a0d39c68db7e23ef8"
+    },
+    "deep_transformer_v40_weights.npz": {
+     "parameters": 1579264,
+     "sha256": "396d4e2630325b20b21a6827888c71f3e935182d6a228a97116ac83c06906ae4"
+    },
+    "transformer_v38_weights.npz": {
+     "parameters": 544960,
+     "sha256": "f811b4e046dcd9595839722c8a9038f48186d0c35b7eae12c33102aa028c257d"
+    }
+   },
+   "newest_networks": [
+    "deep_transformer_v40_weights.npz"
+   ],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1536,
+    "new_width": 1600,
+    "W1_old_columns_corr": 0.9812370508205737,
+    "W1_old_columns_null": -0.00032212556865300433,
+    "W1_grown_columns_corr": 0.9787537344999983,
+    "W1_grown_columns_null": -0.008507613122200094,
+    "W1_start_columns_change_corr": 0.98860006524457,
+    "W1_new_columns_corr_control": 0.001973732789178117,
+    "W1_old_columns_relative_change": 0.1968996673822403,
+    "E_corr_raw_includes_shared_seed": 0.9959018163032131,
+    "E_change_since_start_corr": 0.9940589192483051,
+    "E_change_since_start_null": 0.011044177216626323,
+    "b_out_corr_not_evidence": 0.998989628098158
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.4702108275304947,
+    "28": 0.5228628359649581,
+    "29": 0.5564018575272343,
+    "30": 0.6517758273856933,
+    "31": 0.698554031073616,
+    "32": 0.748063191235654,
+    "33": 0.8009668656633313,
+    "34": 0.8428671657239394,
+    "35": 0.9002561552890381,
+    "36": 0.9591236899989773,
+    "37": 0.9620594679289016,
+    "38": 0.9691237343755427,
+    "39": 0.9812370508205737
+   },
+   "reported": {
+    "coder": 5222528,
+    "coder_width_implied": 1600,
+    "combined": 6801792,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "deep_transformer_v40_weights.npz"
+     ]
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 41,
+   "edition": "NeuroMod-v41.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1664,
+    "parameters": 5533952,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 4
+   },
+   "networks": {
+    "deep_transformer_v39_weights.npz": {
+     "parameters": 1234496,
+     "sha256": "12ac1fef3b82d63f4f61fa9c2c718d29594935ef3f20868a0d39c68db7e23ef8"
+    },
+    "deep_transformer_v40_weights.npz": {
+     "parameters": 1579264,
+     "sha256": "396d4e2630325b20b21a6827888c71f3e935182d6a228a97116ac83c06906ae4"
+    },
+    "deep_transformer_v41_weights.npz": {
+     "parameters": 1924032,
+     "sha256": "9c2120facd6f8ab33a8c60184674d0e52c9b6f085290dce4e1e827f9c0dd3b79"
+    },
+    "transformer_v38_weights.npz": {
+     "parameters": 544960,
+     "sha256": "f811b4e046dcd9595839722c8a9038f48186d0c35b7eae12c33102aa028c257d"
+    }
+   },
+   "newest_networks": [
+    "deep_transformer_v41_weights.npz"
+   ],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1600,
+    "new_width": 1664,
+    "W1_old_columns_corr": 0.9751762161530424,
+    "W1_old_columns_null": 0.001964125878822708,
+    "W1_grown_columns_corr": 0.9719088364112368,
+    "W1_grown_columns_null": 0.0026801910795427207,
+    "W1_start_columns_change_corr": 0.985309427491423,
+    "W1_new_columns_corr_control": -0.012163603224883527,
+    "W1_old_columns_relative_change": 0.22790494561195374,
+    "E_corr_raw_includes_shared_seed": 0.9942508766231746,
+    "E_change_since_start_corr": 0.99173539315884,
+    "E_change_since_start_null": 0.013471128001956423,
+    "b_out_corr_not_evidence": 0.9991021304816411
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.4619076855452567,
+    "28": 0.5130717383445192,
+    "29": 0.5459583897505562,
+    "30": 0.6392856121640349,
+    "31": 0.6848061749244653,
+    "32": 0.7338566270260725,
+    "33": 0.7860978610532507,
+    "34": 0.826434326230503,
+    "35": 0.8824442063034695,
+    "36": 0.9391034883229262,
+    "37": 0.941355970116493,
+    "38": 0.9474545038348441,
+    "39": 0.9590814764453286,
+    "40": 0.9751762161530424
+   },
+   "reported": {
+    "coder": 5533952,
+    "coder_width_implied": 1664,
+    "combined": 7457984,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "deep_transformer_v41_weights.npz"
+     ]
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 42,
+   "edition": "NeuroMod-v42.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1728,
+    "parameters": 5853568,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 5
+   },
+   "networks": {
+    "deep_transformer_v39_weights.npz": {
+     "parameters": 1234496,
+     "sha256": "12ac1fef3b82d63f4f61fa9c2c718d29594935ef3f20868a0d39c68db7e23ef8"
+    },
+    "deep_transformer_v40_weights.npz": {
+     "parameters": 1579264,
+     "sha256": "396d4e2630325b20b21a6827888c71f3e935182d6a228a97116ac83c06906ae4"
+    },
+    "deep_transformer_v41_weights.npz": {
+     "parameters": 1924032,
+     "sha256": "9c2120facd6f8ab33a8c60184674d0e52c9b6f085290dce4e1e827f9c0dd3b79"
+    },
+    "rmsnorm_transformer_v42_weights.npz": {
+     "parameters": 2271296,
+     "sha256": "48d7ba6d0ad3499adf2dfde31e5b69bdf82118d962e112d81e2d11806c735860"
+    },
+    "transformer_v38_weights.npz": {
+     "parameters": 544960,
+     "sha256": "f811b4e046dcd9595839722c8a9038f48186d0c35b7eae12c33102aa028c257d"
+    }
+   },
+   "newest_networks": [
+    "rmsnorm_transformer_v42_weights.npz"
+   ],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1664,
+    "new_width": 1728,
+    "W1_old_columns_corr": 0.9720079257448814,
+    "W1_old_columns_null": -0.003266031200090979,
+    "W1_grown_columns_corr": 0.9684341979948059,
+    "W1_grown_columns_null": 0.002970254188671212,
+    "W1_start_columns_change_corr": 0.9836780708732109,
+    "W1_new_columns_corr_control": 0.008053823923628729,
+    "W1_old_columns_relative_change": 0.2433125376701355,
+    "E_corr_raw_includes_shared_seed": 0.9950426346927125,
+    "E_change_since_start_corr": 0.9929203813997843,
+    "E_change_since_start_null": 0.013354609214695258,
+    "b_out_corr_not_evidence": 0.9992969747226841
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.4528098414613777,
+    "28": 0.5022476489900024,
+    "29": 0.5340591000552273,
+    "30": 0.6252904977726865,
+    "31": 0.6701251540114568,
+    "32": 0.7170959349053424,
+    "33": 0.7673266838543751,
+    "34": 0.8063400534637495,
+    "35": 0.8601320267973459,
+    "36": 0.9156288304077643,
+    "37": 0.9168400332648793,
+    "38": 0.9221626513543573,
+    "39": 0.9360510246126312,
+    "40": 0.9492150280499182,
+    "41": 0.9720079257448814
+   },
+   "reported": {
+    "coder": 5853568,
+    "coder_width_implied": 1728,
+    "combined": 8124864,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "rmsnorm_transformer_v42_weights.npz"
+     ]
+    ]
+   },
+   "networks_carried_unchanged": true
+  },
+  {
+   "version": 43,
+   "edition": "NeuroMod-v43.0.0-public.zip",
+   "edition_sha256_matches_release": true,
+   "coder": {
+    "width": 1792,
+    "parameters": 6181376,
+    "sha256_matches_config": true,
+    "count_matches_config": true,
+    "count_matches_formula": true,
+    "float32_finite": true,
+    "recorded_growth_events": 6
+   },
+   "networks": {
+    "deep_transformer_v39_weights.npz": {
+     "parameters": 1234496,
+     "sha256": "12ac1fef3b82d63f4f61fa9c2c718d29594935ef3f20868a0d39c68db7e23ef8"
+    },
+    "deep_transformer_v40_weights.npz": {
+     "parameters": 1579264,
+     "sha256": "396d4e2630325b20b21a6827888c71f3e935182d6a228a97116ac83c06906ae4"
+    },
+    "deep_transformer_v41_weights.npz": {
+     "parameters": 1924032,
+     "sha256": "9c2120facd6f8ab33a8c60184674d0e52c9b6f085290dce4e1e827f9c0dd3b79"
+    },
+    "rmsnorm_transformer_v42_weights.npz": {
+     "parameters": 2271296,
+     "sha256": "48d7ba6d0ad3499adf2dfde31e5b69bdf82118d962e112d81e2d11806c735860"
+    },
+    "rope_swiglu_v43_weights.npz": {
+     "parameters": 2780480,
+     "sha256": "92627d443585912482112b9f9cd7e48528505f9e8b33e1c3a233b3c116456eab"
+    },
+    "transformer_v38_weights.npz": {
+     "parameters": 544960,
+     "sha256": "f811b4e046dcd9595839722c8a9038f48186d0c35b7eae12c33102aa028c257d"
+    }
+   },
+   "newest_networks": [
+    "rope_swiglu_v43_weights.npz"
+   ],
+   "previous_package_networks_all_kept": true,
+   "grown_from_previous": {
+    "old_width": 1728,
+    "new_width": 1792,
+    "W1_old_columns_corr": 0.971400060768617,
+    "W1_old_columns_null": 0.00046687572380540266,
+    "W1_grown_columns_corr": 0.9675787240155634,
+    "W1_grown_columns_null": -0.007722453314886997,
+    "W1_start_columns_change_corr": 0.9848194606337874,
+    "W1_new_columns_corr_control": -0.00043613210839371424,
+    "W1_old_columns_relative_change": 0.2473261058330536,
+    "E_corr_raw_includes_shared_seed": 0.994470881327299,
+    "E_change_since_start_corr": 0.9921682799957009,
+    "E_change_since_start_null": 0.01425269887685451,
+    "b_out_corr_not_evidence": 0.9995240589745679
+   },
+   "old_columns_corr_by_earlier_version": {
+    "27": 0.4441544885612717,
+    "28": 0.4925272553482328,
+    "29": 0.5233786486044433,
+    "30": 0.6120774454619995,
+    "31": 0.6555220111940575,
+    "32": 0.7004706083232273,
+    "33": 0.7496091129002979,
+    "34": 0.7872196937187552,
+    "35": 0.8392943788086287,
+    "36": 0.8923978809858819,
+    "37": 0.8924079072015424,
+    "38": 0.8968911096542966,
+    "39": 0.9105266049406657,
+    "40": 0.9219433960324896,
+    "41": 0.9438931088212077,
+    "42": 0.971400060768617
+   },
+   "reported": {
+    "coder": 6181376,
+    "coder_width_implied": 1792,
+    "combined": 8961856,
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "rope_swiglu_v43_weights.npz"
+     ]
+    ]
+   },
+   "networks_carried_unchanged": true
+  }
+ ],
+ "checks": {
+  "editions_match_release": true,
+  "coder_hashes_match_config": true,
+  "coder_counts_match_config_and_formula": true,
+  "coder_float32_finite": true,
+  "coder_widths_grow_by_64": true,
+  "each_grown_from_previous": true,
+  "each_best_match_is_previous_version": true,
+  "reported_coder_figures_match": true,
+  "reported_totals_are_coder_plus_newest_network": true,
+  "networks_kept_in_next_package": true,
+  "networks_carried_unchanged": true,
+  "v144_pieces_match_parts_manifest": true,
+  "v144_best_match_is_v43": true,
+  "v144_carries_what_changed_from_v33_to_v43": true,
+  "v144_carries_v43_weights": true,
+  "v144_changed_since_v43": true
+ },
+ "v144": {
+  "pieces_match_parts_manifest": true,
+  "grown_from_v43": {
+   "old_width": 1792,
+   "new_width": 14784,
+   "W1_old_columns_corr": 0.2966019910122057,
+   "W1_old_columns_null": 0.0026622576891509207,
+   "W1_grown_columns_corr": 0.2787541829070584,
+   "W1_grown_columns_null": -0.0007909946796693288,
+   "W1_start_columns_change_corr": 0.39865820669030316,
+   "W1_new_columns_corr_control": 0.000514696024953559,
+   "W1_old_columns_relative_change": 3.954589605331421,
+   "E_corr_raw_includes_shared_seed": 0.7432379244063438,
+   "E_change_since_start_corr": 0.6911567864755794,
+   "E_change_since_start_null": 0.016635379056329013,
+   "b_out_corr_not_evidence": 0.9881378825099288,
+   "E_relative_change": 1.113433599472046
+  },
+  "by_version": {
+   "27": {
+    "W1_grown_columns_corr": 0.10281438504192618,
+    "E_change_since_start_corr": 0.4857160478047134
+   },
+   "28": {
+    "W1_grown_columns_corr": 0.12392200573748538,
+    "E_change_since_start_corr": 0.50219241501748
+   },
+   "29": {
+    "W1_grown_columns_corr": 0.13974313327351434,
+    "E_change_since_start_corr": 0.5068761591367005
+   },
+   "30": {
+    "W1_grown_columns_corr": 0.17785482636831637,
+    "E_change_since_start_corr": 0.5493179236536377
+   },
+   "31": {
+    "W1_grown_columns_corr": 0.19312757780168532,
+    "E_change_since_start_corr": 0.5672600124218964
+   },
+   "32": {
+    "W1_grown_columns_corr": 0.20902827625039677,
+    "E_change_since_start_corr": 0.5851341857486214
+   },
+   "33": {
+    "W1_grown_columns_corr": 0.22677595782323548,
+    "E_change_since_start_corr": 0.6001851509444432,
+    "W1_columns_192_to_1151_corr": 0.22677595782323548
+   },
+   "34": {
+    "W1_grown_columns_corr": 0.2384594969182229,
+    "E_change_since_start_corr": 0.6154620798356026,
+    "W1_columns_192_to_1151_corr": 0.24372597930616882
+   },
+   "35": {
+    "W1_grown_columns_corr": 0.25490117981956323,
+    "E_change_since_start_corr": 0.6295994394369734,
+    "W1_columns_192_to_1151_corr": 0.26483824078660706
+   },
+   "36": {
+    "W1_grown_columns_corr": 0.2702083119602875,
+    "E_change_since_start_corr": 0.6459887028691016,
+    "W1_columns_192_to_1151_corr": 0.284765010886129
+   },
+   "37": {
+    "W1_grown_columns_corr": 0.26489167229219907,
+    "E_change_since_start_corr": 0.6477761446033368,
+    "W1_columns_192_to_1151_corr": 0.28610413705019255
+   },
+   "38": {
+    "W1_grown_columns_corr": 0.26251292549109445,
+    "E_change_since_start_corr": 0.6522607043999779,
+    "W1_columns_192_to_1151_corr": 0.28934260077145907
+   },
+   "39": {
+    "W1_grown_columns_corr": 0.2639375028685147,
+    "E_change_since_start_corr": 0.6584804289737074,
+    "W1_columns_192_to_1151_corr": 0.29515475310595574
+   },
+   "40": {
+    "W1_grown_columns_corr": 0.26388874244766525,
+    "E_change_since_start_corr": 0.6630222992746344,
+    "W1_columns_192_to_1151_corr": 0.29917230380539916
+   },
+   "41": {
+    "W1_grown_columns_corr": 0.2679926564950311,
+    "E_change_since_start_corr": 0.6719747293105123,
+    "W1_columns_192_to_1151_corr": 0.3058835612951858
+   },
+   "42": {
+    "W1_grown_columns_corr": 0.27417964656518384,
+    "E_change_since_start_corr": 0.6818877208565765,
+    "W1_columns_192_to_1151_corr": 0.3155595862904667
+   },
+   "43": {
+    "W1_grown_columns_corr": 0.2787541829070584,
+    "E_change_since_start_corr": 0.6911567864755794,
+    "W1_columns_192_to_1151_corr": 0.32391227596048255
+   }
+  },
+  "change_since_v33_vs_v43_change_since_v33": {
+   "E_corr": 0.441769472473228,
+   "E_null": 0.01208208037222199,
+   "W1_v33_columns_corr": 0.23931541527103856,
+   "W1_v33_columns_null": -0.00028022318646490966
+  },
+  "same_columns_rise_from_v33_to_v43": true
+ }
+}
