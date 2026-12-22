@@ -15,8 +15,8 @@
     6,181,376 parameters at v43, and each version was grown from the one
     before, not started again; v34 to v43 are read from their public editions.
     Every size Gemini reported for v34 to v43 equals the measured one: the
-    coder, and the combined total (the coder plus the network first included
-    in that version). v144's coder has 242,349,952 parameters; its
+    coder, and the combined total (the coder plus, from v38, the network first
+    included in that version). v144's coder has 242,349,952 parameters; its
     weights still carry a measurable trace of v43's, and match v43's more
     closely than any earlier version's.
   - **Recorded by Gemini:** v27 was the first version with trained weights.
@@ -59,8 +59,8 @@ grown after the start. With columns shuffled, each correlation drops to about
 From v28 to v33, each growth step also draws its new columns from a generator
 restarted at seed 42, so a new column's starting values depend only on the
 width. (In v27 the widenings happen within one run, with training drawing
-from the same generator between them; for v34 onwards the scripts aren't
-held, so this isn't checked.) Trained versions keep less and less of that
+from the same generator between them. For v34 to v43 the scripts are in the
+editions, but this isn't checked; from v44 they aren't held.) Trained versions keep less and less of that
 draw: each block of 64 columns from 768 to 1,151 correlates 0.17 to 0.26 with
 it in the version that grew it, 0.09 to 0.18 in v33, and 0.01 to 0.03 in v144.
 Taking the draw out changes v144's figure for columns 768 to 1,151 from 0.189
@@ -113,7 +113,10 @@ its SHA-256 and count against its `model_config.json`, and compares each
 version with the one before, using `growth.py`'s own comparison. Codex (AI)
 first measured this growth (note codex-0013, on the project's Drive); this
 study measures it again from the editions, with `growth.py`'s comparison.
-It also reads the other networks: the `*_weights.npz` files beside the coder.
+It also reads the other networks: the `*_weights.npz` files beside the coder,
+each counted from its floating-point arrays. Integer settings stored with a
+network are left out; v43's network keeps one, `context_len` (16), and the
+reported total matches only without it.
 
 | Version | Hidden width | Coder parameters | W1's grown columns: correlation with the previous version (null) | E's change since the start (null) | Other network first included (parameters) | Combined total |
 | --- | ---: | ---: | ---: | ---: | --- | ---: |
@@ -144,8 +147,8 @@ It also reads the other networks: the `*_weights.npz` files beside the coder.
   weights show the same continuity as every other step.
 - **Every size Gemini reported for these versions is the measured one.**
   - Each coder figure in `growth_reported.tsv` equals the coder counted here.
-  - Each combined total equals the coder plus the network first included in
-    that version's package. Only that combination adds up.
+  - Each combined total equals the coder plus, from v38, the network first
+    included in that version's package. Only that combination adds up.
   - Each package also keeps the earlier versions' networks, byte-identical to
     the package that first included them, but the total doesn't count them.
 
@@ -223,9 +226,10 @@ version's weights would match that version best. `growth.py` checks both.
 - **Compared directly with v43:** W1's grown columns 0.279 (null −0.001), and
   E's change since the start 0.691 (null 0.017). The control is 0.001. v43's
   weights changed on the way to v144, W1's by about four times their size and
-  E by about its own size, so v144 is not a copy of v43.
+  E by about its own size, and their raw E correlates 0.743, so v144 is not a
+  copy of v43, nor a rescaled one.
 
-The output biases (b_out) also agree, at 0.955, but that isn't evidence: any
+v144's output biases (b_out) also agree with v33's, at 0.955, but that isn't evidence: any
 trained coder's output biases follow how often each token occurs, so they
 agree between coders that share no weights.
 
@@ -403,7 +407,7 @@ what `growth_editions.py` reads:
 
 | Break (v33 to v43) | Checks that failed |
 | --- | --- |
-| v36's recorded edition SHA-256 zeroed | `editions_match_release` |
+| v36's recorded edition SHA-256 zeroed (in memory: on a real run `edition()` refuses the file first) | `editions_match_release` |
 | v35's coder SHA-256 in its config zeroed | `coder_hashes_match_config` |
 | v38's coder count in its config +1 | `coder_counts_match_config_and_formula` |
 | v36's W1 with one NaN | `coder_float32_finite`, `each_grown_from_previous`, `each_best_match_is_previous_version` |
@@ -419,6 +423,7 @@ what `growth_editions.py` reads:
 | Two sets of v40's networks add up to its total (v39's transformer sized as v40's) | `reported_totals_are_coder_plus_newest_network` |
 | v144's E replaced by v40's E | `v144_best_match_is_v43` |
 | v144's E an exact copy of v43's E | `v144_changed_since_v43` |
+| v144's E 1.5 times v43's E | `v144_changed_since_v43` |
 | v144's E an untrained seed-42 E | `v144_best_match_is_v43`, `v144_carries_what_changed_from_v33_to_v43`, `v144_carries_v43_weights` |
 | v144's grown columns replaced by random weights | the same three |
 

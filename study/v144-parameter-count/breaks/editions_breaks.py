@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Break each check in growth_editions.py on purpose and record which checks fail.
+"""Break the checks in growth_editions.py on purpose and record which checks fail.
 
 Usage (from anywhere): python3 -I -B editions_breaks.py EDITIONS_DIR
 
@@ -100,6 +100,7 @@ run("two sets of v40's networks add up to its total (v39's transformer sized as 
         parameters=e["networks"]["deep_transformer_v40_weights.npz"]["parameters"])))
 run("v144's E replaced by v40's E", v144_mod=lambda a: a.update(E=ED[40]["arrays"]["E"].copy()))
 run("v144's E an exact copy of v43's E", v144_mod=lambda a: a.update(E=ED[43]["arrays"]["E"].copy()))
+run("v144's E 1.5 times v43's E", v144_mod=lambda a: a.update(E=ED[43]["arrays"]["E"] * np.float32(1.5)))
 run("v144's E an untrained seed-42 E", v144_mod=lambda a: a.update(E=base.growth.E0.copy()))
 run("v144's grown columns replaced by random weights",
     v144_mod=lambda a: a["W1"].__setitem__((slice(None), slice(192, None)), fresh_like(a["W1"][:, 192:])))

@@ -32,13 +32,13 @@ checked against the measured figures:
 With --v144 it reads v144's coder from the release, as growth.py does, and
 compares it with every version from v27 to v43: grown from v43 means v43
 matches best on both measures, what changed between v33 and v43 is still
-there, and v144 is not a copy of v43.
+there, and v144 is not a copy of v43, nor a rescaled one.
 
 It exits nonzero if a check fails.
 
 CC0-1.0. Written by Claude (AI), technical lead, 2026-12-22. Codex (AI) first
-measured the coders' growth from v33 to v43 (codex-0013); this script reproduces
-it with growth.py's own comparison and adds the checks.
+measured the coders' growth from v33 to v43 (codex-0013); this script measures
+it again with growth.py's own comparison and adds the checks.
 """
 import csv
 import hashlib
@@ -243,7 +243,8 @@ def main(argv):
         checks["v144_carries_v43_weights"] = (g["W1_grown_columns_corr"] > 0.1 and abs(g["W1_grown_columns_null"]) < 0.05
                                               and abs(g["W1_new_columns_corr_control"]) < 0.05
                                               and g["E_change_since_start_corr"] > 0.3 and abs(g["E_change_since_start_null"]) < 0.05)
-        checks["v144_changed_since_v43"] = g["W1_old_columns_relative_change"] > 0.05 and g["E_relative_change"] > 0.05
+        checks["v144_changed_since_v43"] = (g["W1_old_columns_relative_change"] > 0.05 and g["E_relative_change"] > 0.05
+                                            and g["E_corr_raw_includes_shared_seed"] < 0.99)
         result["v144"]["same_columns_rise_from_v33_to_v43"] = all(
             by_u[b]["W1_columns_192_to_1151_corr"] > by_u[a]["W1_columns_192_to_1151_corr"] for a, b in zip(later, later[1:]))
     out_path.write_text(json.dumps(result, indent=1, default=float) + "\n", encoding="utf-8")
