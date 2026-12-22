@@ -8,6 +8,9 @@ on:
     branches: [claude/publish-v34-v43-editions]
 permissions:
   contents: read
+concurrency:
+  group: publish-v34-v43-public
+  cancel-in-progress: false
 
 jobs:
   publish:
@@ -17,7 +20,6 @@ jobs:
       contents: write
     env:
       GH_REPO: ${{ github.repository }}
-      GH_TOKEN: ${{ github.token }}
       TAG: v34-v43-public-20261222
       DRAFT_ID: "491953993"
       TARGET: 849f55de40ccab9c02879a1f9fe4752a1d0bef02
@@ -25,53 +27,72 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Stop if the release already exists
-        run: |
-          set -eu
-          if gh api "repos/$GH_REPO/releases/tags/$TAG" > /dev/null 2>&1; then echo "release $TAG exists"; exit 1; fi
-      - name: Download the originals from the private draft and check them
+      - name: Mark the originals' draft as private (once)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
           test "$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .draft)" = true
+          body=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .body)
+          case "$body" in
+            "**Private originals:"*) echo "already marked" ;;
+            *)
+              tag=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .tag_name)
+              { cat release/v34-v43-public/DRAFT-NOTE.md; printf '%s\n' "$body" | sed '1{/^\*\*Draft for privacy review/d;}'; } > "$RUNNER_TEMP/draft.md"
+              gh api -X PATCH "repos/$GH_REPO/releases/$DRAFT_ID" -f tag_name="$tag" -F draft=true \
+                -f name="NeuroMod v33 to v43: Gemini's original packages (private)" -F body=@"$RUNNER_TEMP/draft.md" > /dev/null
+              test "$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .draft)" = true
+              test "$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .tag_name)" = "$tag"
+              ;;
+          esac
+      - name: Stop if the release already exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if gh api "repos/$GH_REPO/releases?per_page=100" --jq '.[].tag_name' | grep -qx "$TAG"; then echo "release $TAG exists"; exit 1; fi
+      - name: Download the originals from the private draft and check them
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
           mkdir -p "$RUNNER_TEMP/originals"
           while read -r sum name; do
             id=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq ".assets[] | select(.name == \"$name\").id")
+            test -n "$id"
             gh api -H "Accept: application/octet-stream" "repos/$GH_REPO/releases/assets/$id" > "$RUNNER_TEMP/originals/$name"
           done < release/v34-v43-public/originals.sha256
           (cd "$RUNNER_TEMP/originals" && sha256sum -c "$GITHUB_WORKSPACE/release/v34-v43-public/originals.sha256")
       - name: Build the editions
         run: python3 -I -B release/v34-v43-public/derive.py "$RUNNER_TEMP/originals" "$RUNNER_TEMP/public"
       - name: Write the release notes
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           set -eu
-          python3 -I -B - "$RUNNER_TEMP/public/editions.json" release/v34-v43-public/NOTES.md > "$RUNNER_TEMP/notes.md" <<'PY'
+          python3 -I -B - "$RUNNER_TEMP/public/editions.json" release/v34-v43-public/NOTES.md "$RUN_URL" > "$RUNNER_TEMP/notes.md" <<'PY'
           import json, sys
           m = json.load(open(sys.argv[1]))
-          print(open(sys.argv[2]).read())
-          print("| Edition | Bytes | SHA-256 | Files kept | Files left out |")
-          print("| --- | ---: | --- | ---: | ---: |")
+          rows = ["| Edition | Bytes | SHA-256 | Files kept | Files left out |", "| --- | ---: | --- | ---: | ---: |"]
           for e in m["editions"]:
-              print(f"| `{e['edition']}` | {e['edition_bytes']:,} | `{e['edition_sha256']}` | {e['members_kept']} | {len(e['left_out'])} |")
+              rows.append(f"| `{e['edition']}` | {e['edition_bytes']:,} | `{e['edition_sha256']}` | {e['members_kept']} | {len(e['left_out'])} |")
+          notes = open(sys.argv[2]).read()
+          assert notes.count("TABLE") == 1 and notes.count("RUN_URL") == 1
+          print(notes.replace("TABLE", "\n".join(rows)).replace("RUN_URL", sys.argv[3]))
           PY
           cat "$RUNNER_TEMP/notes.md"
       - name: Publish the release and check what was uploaded
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
           cp release/v34-v43-public/derive.py "$RUNNER_TEMP/public/derive.py"
           gh release create "$TAG" "$RUNNER_TEMP"/public/*.zip "$RUNNER_TEMP/public/editions.json" "$RUNNER_TEMP/public/derive.py" \
-            --target "$TARGET" --title "NeuroMod v34 to v43: public editions" --notes-file "$RUNNER_TEMP/notes.md"
+            --target "$TARGET" --latest=false --title "NeuroMod v34 to v43: public editions" --notes-file "$RUNNER_TEMP/notes.md"
           for f in "$RUNNER_TEMP"/public/*; do
             name=$(basename "$f")
             digest=$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq ".assets[] | select(.name == \"$name\").digest")
             test "$digest" = "sha256:$(sha256sum "$f" | cut -d' ' -f1)"
           done
           test "$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq '.assets | length')" = 12
-      - name: Mark the originals' draft as private
-        run: |
-          set -eu
-          body=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .body)
-          tag=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .tag_name)
-          printf '%s\n%s\n' "$(cat release/v34-v43-public/DRAFT-NOTE.md)" "$body" > "$RUNNER_TEMP/draft.md"
-          gh api -X PATCH "repos/$GH_REPO/releases/$DRAFT_ID" -f tag_name="$tag" -F draft=true \
-            -f name="NeuroMod v33 to v43: Gemini's original packages (private)" -F body=@"$RUNNER_TEMP/draft.md" > /dev/null
-          test "$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .draft)" = true
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" != "$TAG"
