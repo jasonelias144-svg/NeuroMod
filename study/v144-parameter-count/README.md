@@ -406,6 +406,7 @@ what `growth_editions.py` reads:
 | v36's recorded edition SHA-256 zeroed | `editions_match_release` |
 | v35's coder SHA-256 in its config zeroed | `coder_hashes_match_config` |
 | v38's coder count in its config +1 | `coder_counts_match_config_and_formula` |
+| v36's W1 with one NaN | `coder_float32_finite`, `each_grown_from_previous`, `each_best_match_is_previous_version` |
 | v37 the same as v36 (no growth) | `coder_counts_match_config_and_formula`, `coder_widths_grow_by_64`, `each_grown_from_previous`, `each_best_match_is_previous_version`, `reported_coder_figures_match`, `reported_totals_are_coder_plus_newest_network` |
 | v39's W1 replaced by random weights, as if started again | `each_grown_from_previous`, `each_best_match_is_previous_version` |
 | v41's old columns an untouched copy of v40's | `each_grown_from_previous`, `each_best_match_is_previous_version` |
@@ -413,9 +414,16 @@ what `growth_editions.py` reads:
 | v42's reported total +1 | `reported_totals_are_coder_plus_newest_network` |
 | v39's total counted with v38's transformer too | `reported_totals_are_coder_plus_newest_network` |
 | v41's copy of the v38 transformer changed | `networks_carried_unchanged` |
+| v42 without the v39 transformer | `reported_totals_are_coder_plus_newest_network`, `networks_kept_in_next_package` |
+| v33's package with a network v34 doesn't have | `networks_kept_in_next_package` |
+| Two sets of v40's networks add up to its total (v39's transformer sized as v40's) | `reported_totals_are_coder_plus_newest_network` |
 | v144's E replaced by v40's E | `v144_best_match_is_v43` |
-| v144's E an untrained seed-42 E | `v144_best_match_is_v43`, `v144_carries_what_v43_learned_after_v33`, `v144_carries_v43_weights` |
+| v144's E an exact copy of v43's E | `v144_changed_since_v43` |
+| v144's E an untrained seed-42 E | `v144_best_match_is_v43`, `v144_carries_what_changed_from_v33_to_v43`, `v144_carries_v43_weights` |
 | v144's grown columns replaced by random weights | the same three |
+
+Given a wrong recorded SHA-256 for v36, `edition()` refuses the file before
+opening it.
 
 The scripts that make these breaks are in `breaks/`.
 

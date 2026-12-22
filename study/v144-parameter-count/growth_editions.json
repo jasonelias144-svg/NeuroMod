@@ -1,6 +1,6 @@
 {
  "run": {
-  "commit": "6bf429c6b642f6c73351f1f31349128e649f18a6",
+  "commit": "4f43a78c06647c54c3a5a5e83b383ac631591975",
   "python": "3.11.18",
   "numpy": "2.4.6"
  },
@@ -20,6 +20,7 @@
    },
    "networks": {},
    "newest_networks": [],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1152,
     "new_width": 1216,
@@ -48,7 +49,10 @@
     "coder": 3526016,
     "coder_width_implied": 1216,
     "combined": 3526016,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -67,6 +71,7 @@
    },
    "networks": {},
    "newest_networks": [],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1216,
     "new_width": 1280,
@@ -96,7 +101,10 @@
     "coder": 3788288,
     "coder_width_implied": 1280,
     "combined": 3788288,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -115,6 +123,7 @@
    },
    "networks": {},
    "newest_networks": [],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1280,
     "new_width": 1344,
@@ -145,7 +154,10 @@
     "coder": 4058752,
     "coder_width_implied": 1344,
     "combined": 4058752,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -164,6 +176,7 @@
    },
    "networks": {},
    "newest_networks": [],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1344,
     "new_width": 1408,
@@ -195,7 +208,10 @@
     "coder": 4337408,
     "coder_width_implied": 1408,
     "combined": 4337408,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     []
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -221,6 +237,7 @@
    "newest_networks": [
     "transformer_v38_weights.npz"
    ],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1408,
     "new_width": 1472,
@@ -253,7 +270,12 @@
     "coder": 4624256,
     "coder_width_implied": 1472,
     "combined": 5169216,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "transformer_v38_weights.npz"
+     ]
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -283,6 +305,7 @@
    "newest_networks": [
     "deep_transformer_v39_weights.npz"
    ],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1472,
     "new_width": 1536,
@@ -316,7 +339,12 @@
     "coder": 4919296,
     "coder_width_implied": 1536,
     "combined": 6153792,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "deep_transformer_v39_weights.npz"
+     ]
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -350,6 +378,7 @@
    "newest_networks": [
     "deep_transformer_v40_weights.npz"
    ],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1536,
     "new_width": 1600,
@@ -384,7 +413,12 @@
     "coder": 5222528,
     "coder_width_implied": 1600,
     "combined": 6801792,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "deep_transformer_v40_weights.npz"
+     ]
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -422,6 +456,7 @@
    "newest_networks": [
     "deep_transformer_v41_weights.npz"
    ],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1600,
     "new_width": 1664,
@@ -457,7 +492,12 @@
     "coder": 5533952,
     "coder_width_implied": 1664,
     "combined": 7457984,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "deep_transformer_v41_weights.npz"
+     ]
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -499,6 +539,7 @@
    "newest_networks": [
     "rmsnorm_transformer_v42_weights.npz"
    ],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1664,
     "new_width": 1728,
@@ -535,7 +576,12 @@
     "coder": 5853568,
     "coder_width_implied": 1728,
     "combined": 8124864,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "rmsnorm_transformer_v42_weights.npz"
+     ]
+    ]
    },
    "networks_carried_unchanged": true
   },
@@ -581,6 +627,7 @@
    "newest_networks": [
     "rope_swiglu_v43_weights.npz"
    ],
+   "previous_package_networks_all_kept": true,
    "grown_from_previous": {
     "old_width": 1728,
     "new_width": 1792,
@@ -618,7 +665,12 @@
     "coder": 6181376,
     "coder_width_implied": 1792,
     "combined": 8961856,
-    "combined_equals_coder_plus_newest_network": true
+    "combined_equals_coder_plus_newest_network": true,
+    "network_sets_adding_up_to_combined_minus_coder": [
+     [
+      "rope_swiglu_v43_weights.npz"
+     ]
+    ]
    },
    "networks_carried_unchanged": true
   }
@@ -633,11 +685,13 @@
   "each_best_match_is_previous_version": true,
   "reported_coder_figures_match": true,
   "reported_totals_are_coder_plus_newest_network": true,
+  "networks_kept_in_next_package": true,
   "networks_carried_unchanged": true,
   "v144_pieces_match_parts_manifest": true,
   "v144_best_match_is_v43": true,
-  "v144_carries_what_v43_learned_after_v33": true,
-  "v144_carries_v43_weights": true
+  "v144_carries_what_changed_from_v33_to_v43": true,
+  "v144_carries_v43_weights": true,
+  "v144_changed_since_v43": true
  },
  "v144": {
   "pieces_match_parts_manifest": true,
@@ -654,7 +708,8 @@
    "E_corr_raw_includes_shared_seed": 0.7432379244063438,
    "E_change_since_start_corr": 0.6911567864755794,
    "E_change_since_start_null": 0.016635379056329013,
-   "b_out_corr_not_evidence": 0.9881378825099288
+   "b_out_corr_not_evidence": 0.9881378825099288,
+   "E_relative_change": 1.113433599472046
   },
   "by_version": {
    "27": {
