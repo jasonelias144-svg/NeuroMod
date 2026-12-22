@@ -60,8 +60,8 @@ From v28 to v33, each growth step also draws its new columns from a generator
 restarted at seed 42, so a new column's starting values depend only on the
 width. (In v27 the widenings happen within one run, with training drawing
 from the same generator between them. For v34 to v43 the scripts are in the
-editions, but this isn't checked; from v44 they aren't held.) Trained versions keep less and less of that
-draw: each block of 64 columns from 768 to 1,151 correlates 0.17 to 0.26 with
+editions, but this isn't checked; for v44 to v143 they aren't held.) Trained
+versions keep less and less of that draw: each block of 64 columns from 768 to 1,151 correlates 0.17 to 0.26 with
 it in the version that grew it, 0.09 to 0.18 in v33, and 0.01 to 0.03 in v144.
 Taking the draw out changes v144's figure for columns 768 to 1,151 from 0.189
 to 0.188, so the figures here are not adjusted for it. These figures were
@@ -226,12 +226,13 @@ version's weights would match that version best. `growth.py` checks both.
 - **Compared directly with v43:** W1's grown columns 0.279 (null −0.001), and
   E's change since the start 0.691 (null 0.017). The control is 0.001. v43's
   weights changed on the way to v144, W1's by about four times their size and
-  E by about its own size, and their raw E correlates 0.743, so v144 is not a
-  copy of v43, nor a rescaled one.
+  E by about its own size, and v144's and v43's raw E correlate 0.743, so v144
+  is not a copy of v43, nor a rescaled one.
 
-v144's output biases (b_out) also agree with v33's, at 0.955, but that isn't evidence: any
-trained coder's output biases follow how often each token occurs, so they
-agree between coders that share no weights.
+v144's output biases (b_out) also agree with v33's, at 0.955, and with v43's,
+at 0.988, but that isn't evidence: any trained coder's output biases follow
+how often each token occurs, so they agree between coders that share no
+weights.
 
 ### After v144
 
