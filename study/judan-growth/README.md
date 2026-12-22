@@ -3,8 +3,8 @@
 After v144, the founder and Gemini froze NeuroMod's design and let it grow by
 learning, in the founder's words. The network, Judan, was trained on the
 project's history one record at a time. In each of six rounds, Gemini's script
-added one routed expert to each of its twelve layers and trained it on the new
-record. This study rebuilds every round from the weights and checks what Gemini
+added one routed expert to each of the network's twelve layers and trained the
+network on the new record. This study rebuilds every round from the weights and checks what Gemini
 reported for each.
 
 Each claim is labelled **measured** (counted or computed here from the
@@ -135,8 +135,8 @@ experts change their gate and up projections by more than 10⁻⁵. In round 1
 they are more than half of the 53, which is why that round's gate and up
 medians are higher.
 
-**Apart from the router's biases, the dense arrays change by about half a
-percent or less per round.** The relative change since the round before:
+**The groups in this table change by about half a percent or less per
+round.** The relative change since the round before:
 
 | Round | Attention | Shared expert | Router columns of open slots | Embeddings and output | Prediction heads |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -191,10 +191,10 @@ give validation losses. None of these are checked here.
   round 5, the records of rounds 2 to 4 differ (for round 2's, 5.0648 after
   round 4 but 5.2777 before round 5), while round 1's record and the code set
   still join. In round 6, every figure differs.
-- **Two earlier sets are lower after each round than after the one before:**
-  round 1's record, from 5.54 after round 1 to 4.81 after round 6, and the code
-  set, from 6.15 to 5.84. From round 5 to round 6 that comparison crosses the
-  gap too.
+- **Most earlier records are lower after each round than after the one
+  before:** round 1's record, from 5.54 after round 1 to 4.81 after round 6;
+  round 4's and round 5's; and the code set, from 6.15 to 5.84. From round 5
+  to round 6 that comparison crosses the gap too.
 - **Two records look worse from one round to the next, both across the gap.**
   Round 2's record goes from 5.06 after round 4 to 5.22 after round 5, and
   round 3's from 5.10 after round 5 to 5.20 after round 6. Within rounds 5 and
