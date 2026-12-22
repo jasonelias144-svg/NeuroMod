@@ -14,8 +14,9 @@
     parameters. From v27 to v43 the coder widened in every version, to
     6,181,376 parameters at v43, and each version was grown from the one
     before, not started again; v34 to v43 are read from their public editions.
-    Every size Gemini reported for v34 to v43, for the coder and in total,
-    equals the measured one. v144's coder has 242,349,952 parameters; its
+    Every size Gemini reported for v34 to v43 equals the measured one: the
+    coder, and the combined total (the coder plus the network first included
+    in that version). v144's coder has 242,349,952 parameters; its
     weights still carry a measurable trace of v43's, and match v43's more
     closely than any earlier version's.
   - **Recorded by Gemini:** v27 was the first version with trained weights.
@@ -104,12 +105,15 @@ doesn't compute them, so they aren't in `growth.json`.
 
 Gemini's packages for v34 to v43 are public as editions (release
 [`v34-v43-public-20261222`](https://github.com/jasonelias144-svg/NeuroMod/releases/tag/v34-v43-public-20261222)):
-each is Gemini's original with two folders left out, and every model file
-unchanged. `fetch_editions.py` downloads them (about 740 MB) and checks their
-SHA-256. `growth_editions.py` reads each coder with pickle disabled, checks
+each is Gemini's original with two folders left out, and the release's
+`editions.json` records every file kept, with its SHA-256 in the original and
+in the edition. `fetch_editions.py` downloads them (about 740 MB) and checks
+their SHA-256. `growth_editions.py` reads each coder with pickle disabled, checks
 its SHA-256 and count against its `model_config.json`, and compares each
 version with the one before, using `growth.py`'s own comparison. Codex (AI)
-first measured this growth (codex-0013); these figures reproduce theirs.
+first measured this growth (note codex-0013, on the project's Drive); this
+study measures it again from the editions, with `growth.py`'s comparison.
+It also reads the other networks: the `*_weights.npz` files beside the coder.
 
 | Version | Hidden width | Coder parameters | W1's grown columns: correlation with the previous version (null) | E's change since the start (null) | Other network first included (parameters) | Combined total |
 | --- | ---: | ---: | ---: | ---: | --- | ---: |
@@ -128,8 +132,8 @@ first measured this growth (codex-0013); these figures reproduce theirs.
   the shape formula and its config.
 - **Each version was grown from the one before,** by the same tests as v27 to
   v33:
-  - the grown columns correlate 0.97 to 0.995 with the previous version's, and
-    E's change since the start 0.98 to 0.999, against nulls of about 0;
+  - the grown columns correlate 0.92 to 0.995 with the previous version's, and
+    E's change since the start 0.975 to 0.999, against nulls of about 0;
   - the control, new columns against old, gives about 0;
   - the best match is always the version just before;
   - none is an untouched copy: the old weights changed by 9% to 39% from the
@@ -184,8 +188,8 @@ v33's, the last version in this repository's reference code:
 | Control: v144's new columns against v33's | −0.001 | |
 
 After 111 versions of widening and training, the weights v33 had are much
-changed (by about five times their size), but what v33 had learned is still
-there. That fits continuous growth from v27 to v144 rather than a network made
+changed (by about five times their size), but how they had changed since the
+seed-42 start is still measurable. That fits continuous growth from v27 to v144 rather than a network made
 afresh. For comparison, the raw embeddings correlate 0.673, and an untrained
 coder with the same seed already correlates 0.591 with v33's: the shared
 start.
@@ -209,7 +213,7 @@ version's weights would match that version best. `growth.py` checks both.
 
 - **v43 matches best on both measures,** and `growth_editions.py` checks that.
 - **E's match rises with every version.** W1's grown columns rise to v36, dip
-  slightly from v37 to v40 (0.262 to 0.265), and rise again to v43.
+  slightly from v37 to v40 (0.263 to 0.265), and rise again to v43.
 - **Over the same columns for every version, the match rises at every step.**
   That comparison was chosen after looking at the others, so it is recorded,
   not used as a check.
@@ -217,8 +221,9 @@ version's weights would match that version best. `growth.py` checks both.
   correlates with v43's change since v33: 0.442 in E (null 0.012), and 0.239 in
   v33's 1,152 columns of W1 (null −0.000).
 - **Compared directly with v43:** W1's grown columns 0.279 (null −0.001), and
-  E's change since the start 0.691 (null 0.017). The control is 0.000. v43's
-  weights changed by about four times their size on the way to v144.
+  E's change since the start 0.691 (null 0.017). The control is 0.001. v43's
+  weights changed on the way to v144, W1's by about four times their size and
+  E by about its own size, so v144 is not a copy of v43.
 
 The output biases (b_out) also agree, at 0.955, but that isn't evidence: any
 trained coder's output biases follow how often each token occurs, so they

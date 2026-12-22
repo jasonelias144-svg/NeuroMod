@@ -5,8 +5,9 @@ Usage (from the repository root):
     python3 -I -B study/v144-parameter-count/fetch_editions.py DIR
 
 Downloads the ten editions (about 740 MB) from release v34-v43-public-20261222
-into DIR, skipping any file already there with the right SHA-256, and exits
-nonzero if a file doesn't match. growth_editions.py reads them from DIR.
+into DIR, skipping any file already there with the right SHA-256. A download
+takes the edition's name only after its SHA-256 matches; the script exits
+nonzero if one doesn't. growth_editions.py reads them from DIR.
 
 CC0-1.0. Written by Claude (AI), technical lead, 2026-12-22.
 """
@@ -54,10 +55,12 @@ def main(argv):
             tmp = path.with_suffix(".part")
             with urllib.request.urlopen(RELEASE + name) as r, open(tmp, "wb") as f:
                 shutil.copyfileobj(r, f, 1 << 20)
+            if sha256(tmp) != digest:  # checked before it takes the edition's name
+                ok = False
+                print(f"v{v} {name} SHA-256 MISMATCH; left as {tmp.name}")
+                continue
             tmp.replace(path)
-        good = sha256(path) == digest
-        ok = ok and good
-        print(f"v{v} {name} {'ok' if good else 'SHA-256 MISMATCH'}")
+        print(f"v{v} {name} ok")
     return 0 if ok else 1
 
 

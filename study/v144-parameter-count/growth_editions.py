@@ -7,7 +7,8 @@ Usage (from the repository root):
 DIR holds the ten public editions, NeuroMod-v34.0.0-public.zip to
 NeuroMod-v43.0.0-public.zip (fetch_editions.py downloads them). Each is checked
 against its SHA-256 first. Nothing in them is run: the weights are read with
-NumPy, pickle disabled, and the ZIPs only as archives.
+NumPy, pickle disabled, and the ZIPs only as archives. An edition whose
+SHA-256 doesn't match is not opened.
 
 Measured, for v34 to v43:
 - each coder's (NeurogenicCoderNet's) size and hidden width, its SHA-256
@@ -16,19 +17,22 @@ Measured, for v34 to v43:
 - whether each version was grown from the one before, compared the way
   growth.py compares v27 to v33 (lineage()), and which earlier version each one
   matches best, from v27 on;
-- every other network in each package (the transformers, from v38), counted
-  from its arrays, and whether a network carried into a later package is
-  byte-identical there.
+- the other networks in each package: the `*_weights.npz` files beside the
+  coder (the transformers, from v38), each counted from its arrays; whether
+  every network in a package is kept in the next one, byte-identical. v34's
+  previous package is packages/NeuroMod-v33.0.0.zip in this repository.
 
 Reported, from growth_reported.tsv (Gemini's figures in the 014-01 record),
 checked against the measured figures:
 - each version's coder figure and the width it implies;
 - each version's combined total: it equals the coder plus the version's newest
-  network, the one first included in that package.
+  network, the one first included in that package, and no other set of the
+  package's networks adds up to it.
 
 With --v144 it reads v144's coder from the release, as growth.py does, and
 compares it with every version from v27 to v43: grown from v43 means v43
-matches best on both measures, and what v43 learned after v33 is still there.
+matches best on both measures, what changed between v33 and v43 is still
+there, and v144 is not a copy of v43.
 
 It exits nonzero if a check fails.
 
@@ -40,6 +44,7 @@ import csv
 import hashlib
 import importlib.util
 import io
+import itertools
 import json
 import platform
 import subprocess
@@ -53,6 +58,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 VERSIONS = range(34, 44)
 CODER = "models/neuromod-coder-neurogenic/weights_judan_10dan.npz"
+V33_PACKAGE = ROOT / "packages/NeuroMod-v33.0.0.zip"
 
 
 def load(name):
@@ -79,14 +85,8 @@ def npz_arrays(raw):
         return {k: z[k] for k in z.files}
 
 
-def edition(v, directory):
-    """One edition: its SHA-256, its coder's arrays and config, and its other networks."""
-    name, _ = EDITIONS[v]
-    path = Path(directory) / name
-    z = zipfile.ZipFile(path)
-    [coder] = [n for n in z.namelist() if n.endswith(CODER)]
-    base = coder.rsplit("/", 1)[0]
-    raw = z.read(coder)
+def networks_beside(z, base):
+    """The `*_weights.npz` files beside the coder: parameters (floating-point elements) and SHA-256 of each."""
     networks = {}
     for n in z.namelist():
         if n.startswith(base + "/") and n.endswith("_weights.npz"):
@@ -94,8 +94,40 @@ def edition(v, directory):
             a = npz_arrays(b)
             networks[n.rsplit("/", 1)[1]] = {"parameters": int(sum(x.size for x in a.values() if x.dtype.kind == "f")),
                                             "sha256": hashlib.sha256(b).hexdigest()}
-    return {"sha256": sha256_file(path), "coder_sha256": hashlib.sha256(raw).hexdigest(),
-            "config": json.loads(z.read(base + "/model_config.json")), "arrays": npz_arrays(raw), "networks": networks}
+    return networks
+
+
+def coder_base(z):
+    [coder] = [n for n in z.namelist() if n.endswith(CODER)]
+    return coder, coder.rsplit("/", 1)[0]
+
+
+def edition(v, directory):
+    """One edition: its SHA-256, its coder's arrays and config, and its other networks."""
+    name, expected = EDITIONS[v]
+    path = Path(directory) / name
+    digest = sha256_file(path)
+    if digest != expected:
+        raise ValueError(f"{name}: SHA-256 {digest} is not the release's {expected}; not opened")
+    with zipfile.ZipFile(path) as z:
+        coder, base = coder_base(z)
+        raw = z.read(coder)
+        return {"sha256": digest, "coder_sha256": hashlib.sha256(raw).hexdigest(),
+                "config": json.loads(z.read(base + "/model_config.json")), "arrays": npz_arrays(raw),
+                "networks": networks_beside(z, base)}
+
+
+def v33_package_networks():
+    """The networks beside the coder in v33's package, the one before v34."""
+    with zipfile.ZipFile(V33_PACKAGE) as z:
+        return networks_beside(z, coder_base(z)[1])
+
+
+def matching_network_sets(networks, target):
+    """Every set of the package's networks whose parameters add up to target."""
+    names = sorted(networks)
+    return [list(c) for k in range(len(names) + 1) for c in itertools.combinations(names, k)
+            if sum(networks[n]["parameters"] for n in c) == target]
 
 
 def reported():
@@ -114,26 +146,32 @@ def main(argv):
     arrays = {v: held[v]["arrays"] for v in held}
     rows, checks, seen = [], {}, {}
     ed = {v: edition(v, directory) for v in VERSIONS}
+    previous_networks = {33: v33_package_networks()}
+    previous_networks.update({v: ed[v]["networks"] for v in VERSIONS})
     for v in VERSIONS:
         e = ed[v]
         a, cfg = e["arrays"], e["config"]
         h = a["W1"].shape[1]
         n = sum(int(x.size) for x in a.values())
         prev = v - 1
-        newest = sorted(k for k in e["networks"] if k not in (ed[prev]["networks"] if prev in ed else {}))
+        before = previous_networks[prev]
+        newest = sorted(k for k in e["networks"] if k not in before)
         row = {"version": v, "edition": EDITIONS[v][0], "edition_sha256_matches_release": e["sha256"] == EDITIONS[v][1],
                "coder": {"width": h, "parameters": n, "sha256_matches_config": e["coder_sha256"] == cfg["weights_sha256"],
                          "count_matches_config": n == cfg["param_count"], "count_matches_formula": n == growth.coder_params(h),
                          "float32_finite": all(x.dtype == np.dtype("<f4") and bool(np.isfinite(x).all()) for x in a.values()),
                          "recorded_growth_events": len(cfg.get("growth_events", []))},
                "networks": e["networks"], "newest_networks": newest,
+               "previous_package_networks_all_kept": all(k in e["networks"] for k in before),
                "grown_from_previous": growth.lineage(a, arrays[prev]),
                "old_columns_corr_by_earlier_version": {
                    str(u): growth.corr(a["W1"][:, :arrays[u]["W1"].shape[1]], arrays[u]["W1"]) for u in sorted(arrays)}}
         r = rep[v]
         newest_count = sum(e["networks"][k]["parameters"] for k in newest)
+        sets = matching_network_sets(e["networks"], r["combined"] - n)
         row["reported"] = {"coder": r["coder"], "coder_width_implied": r["coder_width_implied"], "combined": r["combined"],
-                           "combined_equals_coder_plus_newest_network": r["combined"] == n + newest_count}
+                           "combined_equals_coder_plus_newest_network": r["combined"] == n + newest_count,
+                           "network_sets_adding_up_to_combined_minus_coder": sets}
         for k, x in e["networks"].items():
             seen.setdefault(k, (v, x["sha256"]))
         row["networks_carried_unchanged"] = all(x["sha256"] == seen[k][1] for k, x in e["networks"].items())
@@ -159,7 +197,10 @@ def main(argv):
         for r in rows)
     checks["reported_coder_figures_match"] = all(
         r["reported"]["coder"] == r["coder"]["parameters"] and r["reported"]["coder_width_implied"] == r["coder"]["width"] for r in rows)
-    checks["reported_totals_are_coder_plus_newest_network"] = all(r["reported"]["combined_equals_coder_plus_newest_network"] for r in rows)
+    checks["reported_totals_are_coder_plus_newest_network"] = all(
+        r["reported"]["combined_equals_coder_plus_newest_network"]
+        and r["reported"]["network_sets_adding_up_to_combined_minus_coder"] == [r["newest_networks"]] for r in rows)
+    checks["networks_kept_in_next_package"] = all(r["previous_package_networks_all_kept"] for r in rows)
     checks["networks_carried_unchanged"] = all(r["networks_carried_unchanged"] for r in rows)
 
     def git_head():
@@ -188,6 +229,7 @@ def main(argv):
         since = {"E_corr": growth.corr0(dE, dE43), "E_null": growth.shuffled_null(dE, dE43),
                  "W1_v33_columns_corr": growth.corr0(dW, dW43), "W1_v33_columns_null": growth.shuffled_null(dW, dW43)}
         g = growth.lineage(a144, v43)
+        g["E_relative_change"] = float(np.linalg.norm(a144["E"] - v43["E"]) / np.linalg.norm(v43["E"]))
         result["v144"] = {"pieces_match_parts_manifest": pieces_ok, "grown_from_v43": g,
                           "by_version": {str(u): x for u, x in by_u.items()},
                           "change_since_v33_vs_v43_change_since_v33": since}
@@ -195,12 +237,13 @@ def main(argv):
         checks["v144_pieces_match_parts_manifest"] = pieces_ok
         checks["v144_best_match_is_v43"] = all(max(by_u, key=lambda u: by_u[u][k]) == 43
                                                for k in ("W1_grown_columns_corr", "E_change_since_start_corr"))
-        checks["v144_carries_what_v43_learned_after_v33"] = (
+        checks["v144_carries_what_changed_from_v33_to_v43"] = (
             since["E_corr"] > 0.1 and abs(since["E_null"]) < 0.05
             and since["W1_v33_columns_corr"] > 0.1 and abs(since["W1_v33_columns_null"]) < 0.05)
         checks["v144_carries_v43_weights"] = (g["W1_grown_columns_corr"] > 0.1 and abs(g["W1_grown_columns_null"]) < 0.05
                                               and abs(g["W1_new_columns_corr_control"]) < 0.05
                                               and g["E_change_since_start_corr"] > 0.3 and abs(g["E_change_since_start_null"]) < 0.05)
+        checks["v144_changed_since_v43"] = g["W1_old_columns_relative_change"] > 0.05 and g["E_relative_change"] > 0.05
         result["v144"]["same_columns_rise_from_v33_to_v43"] = all(
             by_u[b]["W1_columns_192_to_1151_corr"] > by_u[a]["W1_columns_192_to_1151_corr"] for a, b in zip(later, later[1:]))
     out_path.write_text(json.dumps(result, indent=1, default=float) + "\n", encoding="utf-8")
