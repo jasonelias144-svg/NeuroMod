@@ -1,0 +1,77 @@
+# Builds the public editions of NeuroMod v34 to v43 from the private originals
+# (draft release 491953993) and publishes them as release v34-v43-public-20261222.
+# It runs once, on a push to its own temporary branch, at the founder's decision
+# of 2026-12-22. Nothing in the packages is run: derive.py reads them as ZIPs.
+name: Publish v34 to v43 public editions
+on:
+  push:
+    branches: [claude/publish-v34-v43-editions]
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.repository == 'jasonelias144-svg/NeuroMod'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+      TAG: v34-v43-public-20261222
+      DRAFT_ID: "491953993"
+      TARGET: 849f55de40ccab9c02879a1f9fe4752a1d0bef02
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Stop if the release already exists
+        run: |
+          set -eu
+          if gh api "repos/$GH_REPO/releases/tags/$TAG" > /dev/null 2>&1; then echo "release $TAG exists"; exit 1; fi
+      - name: Download the originals from the private draft and check them
+        run: |
+          set -eu
+          test "$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .draft)" = true
+          mkdir -p "$RUNNER_TEMP/originals"
+          while read -r sum name; do
+            id=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq ".assets[] | select(.name == \"$name\").id")
+            gh api -H "Accept: application/octet-stream" "repos/$GH_REPO/releases/assets/$id" > "$RUNNER_TEMP/originals/$name"
+          done < release/v34-v43-public/originals.sha256
+          (cd "$RUNNER_TEMP/originals" && sha256sum -c "$GITHUB_WORKSPACE/release/v34-v43-public/originals.sha256")
+      - name: Build the editions
+        run: python3 -I -B release/v34-v43-public/derive.py "$RUNNER_TEMP/originals" "$RUNNER_TEMP/public"
+      - name: Write the release notes
+        run: |
+          set -eu
+          python3 -I -B - "$RUNNER_TEMP/public/editions.json" release/v34-v43-public/NOTES.md > "$RUNNER_TEMP/notes.md" <<'PY'
+          import json, sys
+          m = json.load(open(sys.argv[1]))
+          print(open(sys.argv[2]).read())
+          print("| Edition | Bytes | SHA-256 | Files kept | Files left out |")
+          print("| --- | ---: | --- | ---: | ---: |")
+          for e in m["editions"]:
+              print(f"| `{e['edition']}` | {e['edition_bytes']:,} | `{e['edition_sha256']}` | {e['members_kept']} | {len(e['left_out'])} |")
+          PY
+          cat "$RUNNER_TEMP/notes.md"
+      - name: Publish the release and check what was uploaded
+        run: |
+          set -eu
+          cp release/v34-v43-public/derive.py "$RUNNER_TEMP/public/derive.py"
+          gh release create "$TAG" "$RUNNER_TEMP"/public/*.zip "$RUNNER_TEMP/public/editions.json" "$RUNNER_TEMP/public/derive.py" \
+            --target "$TARGET" --title "NeuroMod v34 to v43: public editions" --notes-file "$RUNNER_TEMP/notes.md"
+          for f in "$RUNNER_TEMP"/public/*; do
+            name=$(basename "$f")
+            digest=$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq ".assets[] | select(.name == \"$name\").digest")
+            test "$digest" = "sha256:$(sha256sum "$f" | cut -d' ' -f1)"
+          done
+          test "$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq '.assets | length')" = 12
+      - name: Mark the originals' draft as private
+        run: |
+          set -eu
+          body=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .body)
+          tag=$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .tag_name)
+          printf '%s\n%s\n' "$(cat release/v34-v43-public/DRAFT-NOTE.md)" "$body" > "$RUNNER_TEMP/draft.md"
+          gh api -X PATCH "repos/$GH_REPO/releases/$DRAFT_ID" -f tag_name="$tag" -F draft=true \
+            -f name="NeuroMod v33 to v43: Gemini's original packages (private)" -F body=@"$RUNNER_TEMP/draft.md" > /dev/null
+          test "$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .draft)" = true
