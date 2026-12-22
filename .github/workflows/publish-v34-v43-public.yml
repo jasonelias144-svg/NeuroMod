@@ -50,7 +50,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          if gh api "repos/$GH_REPO/releases?per_page=100" --jq '.[].tag_name' | grep -qx "$TAG"; then echo "release $TAG exists"; exit 1; fi
+          tags=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq '.[].tag_name')
+          if printf '%s\n' "$tags" | grep -qx "$TAG"; then echo "release $TAG exists"; exit 1; fi
       - name: Download the originals from the private draft and check them
         env:
           GH_TOKEN: ${{ github.token }}
@@ -95,4 +96,5 @@ jobs:
             test "$digest" = "sha256:$(sha256sum "$f" | cut -d' ' -f1)"
           done
           test "$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq '.assets | length')" = 12
-          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" != "$TAG"
+          latest=$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)
+          test -n "$latest" && test "$latest" != "$TAG"
