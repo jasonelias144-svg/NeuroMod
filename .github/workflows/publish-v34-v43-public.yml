@@ -23,6 +23,7 @@ jobs:
       TAG: v34-v43-public-20261222
       DRAFT_ID: "491953993"
       TARGET: 849f55de40ccab9c02879a1f9fe4752a1d0bef02
+      KEEP_LATEST: v144-original-20261209
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,14 +46,28 @@ jobs:
               test "$(gh api "repos/$GH_REPO/releases/$DRAFT_ID" --jq .tag_name)" = "$tag"
               ;;
           esac
-      - name: Stop if the release already exists
+      - name: Check whether the release exists
+        id: exists
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
           tags=$(gh api "repos/$GH_REPO/releases?per_page=100" --jq '.[].tag_name')
-          if printf '%s\n' "$tags" | grep -qx "$TAG"; then echo "release $TAG exists"; exit 1; fi
+          if printf '%s\n' "$tags" | grep -qx "$TAG"; then echo "exists=true" >> "$GITHUB_OUTPUT"; else echo "exists=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Keep v144's complete edition as Latest (release already published)
+        if: steps.exists.outputs.exists == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          # The first run published with --latest=false, yet GitHub made the new release Latest.
+          id=$(gh api "repos/$GH_REPO/releases/tags/$KEEP_LATEST" --jq .id)
+          gh api -X PATCH "repos/$GH_REPO/releases/$id" -f make_latest=true > /dev/null
+          latest=$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)
+          echo "Latest is now $latest"
+          test "$latest" = "$KEEP_LATEST"
       - name: Download the originals from the private draft and check them
+        if: steps.exists.outputs.exists == 'false'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -65,8 +80,10 @@ jobs:
           done < release/v34-v43-public/originals.sha256
           (cd "$RUNNER_TEMP/originals" && sha256sum -c "$GITHUB_WORKSPACE/release/v34-v43-public/originals.sha256")
       - name: Build the editions
+        if: steps.exists.outputs.exists == 'false'
         run: python3 -I -B release/v34-v43-public/derive.py "$RUNNER_TEMP/originals" "$RUNNER_TEMP/public"
       - name: Write the release notes
+        if: steps.exists.outputs.exists == 'false'
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
@@ -83,6 +100,7 @@ jobs:
           PY
           cat "$RUNNER_TEMP/notes.md"
       - name: Publish the release and check what was uploaded
+        if: steps.exists.outputs.exists == 'false'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -96,5 +114,7 @@ jobs:
             test "$digest" = "sha256:$(sha256sum "$f" | cut -d' ' -f1)"
           done
           test "$(gh api "repos/$GH_REPO/releases/tags/$TAG" --jq '.assets | length')" = 12
+          id=$(gh api "repos/$GH_REPO/releases/tags/$KEEP_LATEST" --jq .id)
+          gh api -X PATCH "repos/$GH_REPO/releases/$id" -f make_latest=true > /dev/null
           latest=$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)
-          test -n "$latest" && test "$latest" != "$TAG"
+          test "$latest" = "$KEEP_LATEST"
