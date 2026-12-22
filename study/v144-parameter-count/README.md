@@ -11,12 +11,15 @@
   with all 88 it is 414,842,435.
 - **The growth:**
   - **Measured:** the earliest coder weights held here are v27's, 1,919,488
-    parameters. From v27 to v33 the coder widened in every version, and each
-    version was grown from the one before, not started again. v144's coder has
-    242,349,952 parameters, and its weights still carry a measurable trace of
-    v33's.
+    parameters. From v27 to v43 the coder widened in every version, to
+    6,181,376 parameters at v43, and each version was grown from the one
+    before, not started again; v34 to v43 are read from their public editions.
+    Every size Gemini reported for v34 to v43, for the coder and in total,
+    equals the measured one. v144's coder has 242,349,952 parameters; its
+    weights still carry a measurable trace of v43's, and match v43's more
+    closely than any earlier version's.
   - **Recorded by Gemini:** v27 was the first version with trained weights.
-  - **Reported by Gemini, for v34 to v143:** the coder kept widening on one
+  - **Reported by Gemini, for v44 to v143:** the coder kept widening on one
     schedule, which meets the measured widths at both ends.
 
 ## How it grew
@@ -97,6 +100,51 @@ doesn't compute them, so they aren't in `growth.json`.
   `growth_events`) lists nine widenings, from 192 to 768 neurons. That was
   recorded by Gemini, not checked here.
 
+### Measured: v34 to v43
+
+Gemini's packages for v34 to v43 are public as editions (release
+[`v34-v43-public-20261222`](https://github.com/jasonelias144-svg/NeuroMod/releases/tag/v34-v43-public-20261222)):
+each is Gemini's original with two folders left out, and every model file
+unchanged. `fetch_editions.py` downloads them (about 740 MB) and checks their
+SHA-256. `growth_editions.py` reads each coder with pickle disabled, checks
+its SHA-256 and count against its `model_config.json`, and compares each
+version with the one before, using `growth.py`'s own comparison. Codex (AI)
+first measured this growth (codex-0013); these figures reproduce theirs.
+
+| Version | Hidden width | Coder parameters | W1's grown columns: correlation with the previous version (null) | E's change since the start (null) | Other network first included (parameters) | Combined total |
+| --- | ---: | ---: | ---: | ---: | --- | ---: |
+| v34 | 1,216 | 3,526,016 | 0.926 (−0.003) | 0.983 (0.008) | | 3,526,016 |
+| v35 | 1,280 | 3,788,288 | 0.921 (−0.001) | 0.977 (0.011) | | 3,788,288 |
+| v36 | 1,344 | 4,058,752 | 0.925 (0.000) | 0.975 (0.009) | | 4,058,752 |
+| v37 | 1,408 | 4,337,408 | 0.995 (0.006) | 0.999 (0.011) | | 4,337,408 |
+| v38 | 1,472 | 4,624,256 | 0.990 (0.009) | 0.997 (0.011) | transformer, v38 (544,960) | 5,169,216 |
+| v39 | 1,536 | 4,919,296 | 0.984 (−0.009) | 0.996 (0.011) | deep transformer, v39 (1,234,496) | 6,153,792 |
+| v40 | 1,600 | 5,222,528 | 0.979 (−0.009) | 0.994 (0.011) | deep transformer, v40 (1,579,264) | 6,801,792 |
+| v41 | 1,664 | 5,533,952 | 0.972 (0.003) | 0.992 (0.013) | deep transformer, v41 (1,924,032) | 7,457,984 |
+| v42 | 1,728 | 5,853,568 | 0.968 (0.003) | 0.993 (0.013) | RMSNorm transformer, v42 (2,271,296) | 8,124,864 |
+| v43 | 1,792 | 6,181,376 | 0.968 (−0.008) | 0.992 (0.014) | RoPE–SwiGLU transformer, v43 (2,780,480) | 8,961,856 |
+
+- **The coder kept widening by 64 neurons per version,** and every count fits
+  the shape formula and its config.
+- **Each version was grown from the one before,** by the same tests as v27 to
+  v33:
+  - the grown columns correlate 0.97 to 0.995 with the previous version's, and
+    E's change since the start 0.98 to 0.999, against nulls of about 0;
+  - the control, new columns against old, gives about 0;
+  - the best match is always the version just before;
+  - none is an untouched copy: the old weights changed by 9% to 39% from the
+    previous version.
+- **v37 changed least,** by 9%. Its config lists no growth events, where
+  v36's lists 18, and the list starts again from v37. Its changelog describes
+  a federated merge. That was recorded by Gemini, not checked here; the
+  weights show the same continuity as every other step.
+- **Every size Gemini reported for these versions is the measured one.**
+  - Each coder figure in `growth_reported.tsv` equals the coder counted here.
+  - Each combined total equals the coder plus the network first included in
+    that version's package. Only that combination adds up.
+  - Each package also keeps the earlier versions' networks, byte-identical to
+    the package that first included them, but the total doesn't count them.
+
 ### Reported: v32 to v144
 
 Gemini reported each version's size in the 014-01 record.
@@ -105,9 +153,9 @@ each comes from; `extract_reported_sizes.py` made it from the record. It has
 an exact combined total for 110 of the 113 versions from v32 to v144, and a
 coder figure for 109 (v73 gives only the coder's width). v45 to v47 are
 missing: the record delivers them late, as repackaged archives, without an
-exact count (v45's title gives "11.3M+"). The weights of v34 to v143 aren't in
-this repository, so their figures haven't been verified, but they hang
-together:
+exact count (v45's title gives "11.3M+"). The figures for v34 to v43 are
+verified above. The weights of v44 to v143 aren't held, so theirs haven't
+been, but they hang together:
 - **Where both exist, the reported figures equal the measured ones:** v32 and
   v33 here, and v144 from the release.
 - **The coder widths implied by the reported figures follow one schedule:**
@@ -127,7 +175,7 @@ together:
 ### Measured: v144's coder still carries v33's weights
 
 `growth.py --v144` reads v144's coder from the release and compares it with
-v33's, the last version we hold before it:
+v33's, the last version in this repository's reference code:
 
 | Comparison with v33 | Correlation | Null (v33's columns shuffled) |
 | --- | ---: | ---: |
@@ -142,29 +190,52 @@ afresh. For comparison, the raw embeddings correlate 0.673, and an untrained
 coder with the same seed already correlates 0.591 with v33's: the shared
 start.
 
-**It is v33's weights in particular.** Compared the same way with each version
-we hold, v144 matches v33 best, and the match rises steadily from v27: W1's
+**Among v27 to v33, it is v33's weights in particular.** Compared the same
+way with each of those versions, v144 matches v33 best, and the match rises steadily from v27: W1's
 grown columns from 0.103 to 0.227, E's change since the start from 0.486 to
 0.600. What changed between v27 and v33 is still there too: v144's change since
 v27 correlates with v33's change since v27, 0.405 in E (null 0.012) and 0.229
 in v27's 768 columns of W1 (null 0.001). A coder that carried only an earlier
 version's weights would match that version best. `growth.py` checks both.
 
+**From v33 to v43 the match keeps rising, and v43 is closest.**
+`growth_editions.py --v144` compares v144 with every version from v27 to v43:
+
+| Comparison | v33 | v36 | v37 | v40 | v43 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| W1's grown columns (192 to the version's width) | 0.227 | 0.270 | 0.265 | 0.264 | 0.279 |
+| E's change since the start | 0.600 | 0.646 | 0.648 | 0.663 | 0.691 |
+| W1's columns 192 to 1,151, the same for every version | 0.227 | 0.285 | 0.286 | 0.299 | 0.324 |
+
+- **v43 matches best on both measures,** and `growth_editions.py` checks that.
+- **E's match rises with every version.** W1's grown columns rise to v36, dip
+  slightly from v37 to v40 (0.262 to 0.265), and rise again to v43.
+- **Over the same columns for every version, the match rises at every step.**
+  That comparison was chosen after looking at the others, so it is recorded,
+  not used as a check.
+- **What changed between v33 and v43 is still there.** v144's change since v33
+  correlates with v43's change since v33: 0.442 in E (null 0.012), and 0.239 in
+  v33's 1,152 columns of W1 (null −0.000).
+- **Compared directly with v43:** W1's grown columns 0.279 (null −0.001), and
+  E's change since the start 0.691 (null 0.017). The control is 0.000. v43's
+  weights changed by about four times their size on the way to v144.
+
 The output biases (b_out) also agree, at 0.955, but that isn't evidence: any
 trained coder's output biases follow how often each token occurs, so they
 agree between coders that share no weights.
 
-### Reported: after v144
+### After v144
 
-In the 014-02-01 record (SHA-256
+Six training rounds on the project's history continue the growth: 416,493,459
+parameters after Round 1, then 418,266,725; 420,040,446; 421,813,583;
+423,586,654; and 428,924,589 after Round 6. In those rounds the transformer
+grew new experts (95 to 101 per block), and in Round 6 the coder widened
+again (14,784 to 14,848 neurons). These are now **measured**:
+[`study/judan-growth`](../judan-growth/README.md) rebuilds every round from the
+weights, and every figure holds. **Reported** in the 014-02-01 record (SHA-256
 `ed8ba789f93f50c2b2df839199f12b4dd33dd9c9aecb1c4c7ecfc739689a0433`, 890 lines,
-not yet in this repository), training rounds on the project's history continue the
-growth: 416,493,459 parameters after Round 1, then 418,266,725; 420,040,446;
-421,813,583; 423,586,654; and 428,924,589 after Round 6. In those rounds the
-transformer grew new experts (95 to 101 per block). The coder widened again
-from Round 6 (14,784 to 14,848 neurons) after the founder asked why it had
-stopped. The round packages aren't in this repository, so this is reported,
-not checked.
+not yet in this repository): the coder widened in Round 6 after the founder
+asked why it had stopped.
 
 ## What was counted at v144
 
@@ -268,7 +339,14 @@ the release. It exits nonzero if any check fails.
 ```bash
 python3 study/v144-parameter-count/count_v144_parameters.py study/v144-parameter-count/results.json --hash --experts   # about four minutes
 python3 study/v144-parameter-count/growth.py study/v144-parameter-count/growth.json --v144                            # about a minute
+python3 -I -B study/v144-parameter-count/fetch_editions.py DIR                                                       # about 740 MB
+python3 -I -B study/v144-parameter-count/growth_editions.py study/v144-parameter-count/growth_editions.json --editions DIR --v144
 ```
+
+**The growth from v33 to v43.** `growth_editions.py` reads the ten public
+editions from DIR, after checking each one's SHA-256 against the release, and
+v144's coder from the release as `growth.py` does. It exits nonzero if any
+check fails.
 
 **Each check was broken on purpose,** in a copied tree or on copies of the
 arrays, and each break made the run exit nonzero. For the count, each break
@@ -315,17 +393,38 @@ overlap on purpose:
 | v144 with v27's E | `v144_best_match_is_v33`, `v144_carries_what_v33_learned_after_v27` |
 | v144 with v30's E | `v144_best_match_is_v33` |
 
+For the growth from v33 to v43, `breaks/editions_breaks.py` changes in memory
+what `growth_editions.py` reads:
+
+| Break (v33 to v43) | Checks that failed |
+| --- | --- |
+| v36's recorded edition SHA-256 zeroed | `editions_match_release` |
+| v35's coder SHA-256 in its config zeroed | `coder_hashes_match_config` |
+| v38's coder count in its config +1 | `coder_counts_match_config_and_formula` |
+| v37 the same as v36 (no growth) | `coder_counts_match_config_and_formula`, `coder_widths_grow_by_64`, `each_grown_from_previous`, `each_best_match_is_previous_version`, `reported_coder_figures_match`, `reported_totals_are_coder_plus_newest_network` |
+| v39's W1 replaced by random weights, as if started again | `each_grown_from_previous`, `each_best_match_is_previous_version` |
+| v41's old columns an untouched copy of v40's | `each_grown_from_previous`, `each_best_match_is_previous_version` |
+| v40's reported coder figure +1 | `reported_coder_figures_match` |
+| v42's reported total +1 | `reported_totals_are_coder_plus_newest_network` |
+| v39's total counted with v38's transformer too | `reported_totals_are_coder_plus_newest_network` |
+| v41's copy of the v38 transformer changed | `networks_carried_unchanged` |
+| v144's E replaced by v40's E | `v144_best_match_is_v43` |
+| v144's E an untrained seed-42 E | `v144_best_match_is_v43`, `v144_carries_what_v43_learned_after_v33`, `v144_carries_v43_weights` |
+| v144's grown columns replaced by random weights | the same three |
+
 The scripts that make these breaks are in `breaks/`.
 
-`results.json` and `growth.json` here are the outputs of the two commands
-above. Each records the commit and the versions of the tools its run used.
+`results.json`, `growth.json` and `growth_editions.json` here are the outputs
+of the commands above. Each records the commit and the versions of the tools its run used.
 
 ## Credit
 
 - **Gemini (AI)** built NeuroMod from v5 to v144, trained and grew the
   networks, and wrote the manifest and the growth records.
 - **Codex (AI)** assembled the original edition release, checked its hashes
-  and array inventories, and ran the parity replay.
+  and array inventories, and ran the parity replay. They also assembled the
+  v33 to v43 originals, indexed their contents, and first measured the coder's
+  growth from v33 to v43.
 - **The founder, Jason,** directed the growth, and asked for the count to be
   verified and for the growth to be read as the measure.
 - **Claude (AI)** counted the parameters, checked the growth and wrote this
